@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-04T15:09:52Z",
+ "updated": "2026-12-04T16:22:21Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
  "sorryCount": 143,
  "counts": {
   "open": 2,
-  "blocked": 152,
-  "provisional": 15,
-  "done": 53
+  "blocked": 151,
+  "provisional": 7,
+  "done": 84
  },
  "goalCounts": {
   "open": 0,
   "blocked": 45,
-  "provisional": 3,
-  "done": 14
+  "provisional": 2,
+  "done": 15
  },
  "subgoalCounts": {
   "open": 2,
-  "blocked": 107,
-  "provisional": 12,
-  "done": 39
+  "blocked": 106,
+  "provisional": 5,
+  "done": 69
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -67,6 +67,7 @@
   "Main::V_one_twoPoint_not_FS",
   "Main::prob_retract_of_subprob",
   "Misc::mul_log_div_le_sub",
+  "ScottOpen::ScottOpen.finsetUnion_carrier",
   "ScottOpen::ScottOpen.wayBelow_mem",
   "SubprobSet::SubprobSet.isLowerSet",
   "SubprobValuation::SubprobSet.closed_dSup",
@@ -304,6 +305,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -402,7 +406,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: batch_reaching_list — subgoal of Component 1: square saturation (in Component1) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: batch_reaching_list — subgoal of Component 1: square saturation (in Component1) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -438,6 +442,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "provisional",
    "deps": [
     "ContValuation",
@@ -538,13 +548,12 @@
     "sqFamily::sqFamily.directed",
     "sqFamily::sqFamily.fs",
     "sqFamily::sqFamily.isLUB",
-    "sqFamily::sqFamily.nonempty",
     "wPlus",
     "wPlusReal",
     "wTent",
     "wTentReal"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: component1_square_saturation — subgoal of Component 1: square saturation (in Component1) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: component1_square_saturation — subgoal of Component 1: square saturation (in Component1) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "Component2",
@@ -695,6 +704,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -795,7 +807,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: cell_dom_aux — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: cell_dom_aux — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -833,6 +845,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -933,7 +948,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: upper_dom_aux — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: upper_dom_aux — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -971,6 +986,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -1071,7 +1089,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: upper_union_A_subset_of_anchors_mem — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: upper_union_A_subset_of_anchors_mem — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -1252,6 +1270,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -1354,7 +1378,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: ScottOpen.upper_preimage — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: ScottOpen.upper_preimage — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.5,
     "tier": "T1",
@@ -1392,6 +1416,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -1494,7 +1521,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component3_anchor_dom — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component3_anchor_dom — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -1535,6 +1562,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -1637,7 +1667,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component3_pushforward_sum — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component3_pushforward_sum — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -1677,6 +1707,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -1779,7 +1812,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component3_telescoping — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component3_telescoping — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -1819,6 +1852,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -1921,7 +1957,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: ennreal_eq_add_tsub_of_add_eq — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: ennreal_eq_add_tsub_of_add_eq — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 10.7,
     "tier": "T1",
@@ -1959,6 +1995,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -2061,7 +2100,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: finset_exists_minimal_subset — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: finset_exists_minimal_subset — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 11.7,
     "tier": "T1",
@@ -2099,6 +2138,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -2201,7 +2243,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: upper_erase_minimal_props — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: upper_erase_minimal_props — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 0.0,
     "tier": "T1",
@@ -2373,6 +2415,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -2477,7 +2522,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: active_upperClosure_props — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: active_upperClosure_props — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 0.0,
     "tier": "T1",
@@ -2515,6 +2560,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -2619,7 +2670,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component5_capacity_and_separation — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component5_capacity_and_separation — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 57.5,
     "tier": "T4",
@@ -2661,6 +2712,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -2765,7 +2822,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component5_finite_separation — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component5_finite_separation — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 58.0,
     "tier": "T4",
@@ -2806,6 +2863,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -2910,7 +2970,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: roundGrid_spec — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: roundGrid_spec — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 10.7,
     "tier": "T1",
@@ -3099,6 +3159,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -3205,7 +3268,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: atom_add_updates — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: atom_add_updates — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -3243,6 +3306,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -3349,7 +3418,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: cell_self_taper_le — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: cell_self_taper_le — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 11.5,
     "tier": "T1",
@@ -3387,6 +3456,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -3493,7 +3565,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component6_elementary_transport — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component6_elementary_transport — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -3533,6 +3605,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -3639,7 +3717,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component6_scott_continuous — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component6_scott_continuous — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 49.5,
     "tier": "T3",
@@ -3679,6 +3757,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -3785,7 +3866,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: directed_subtype_atTop_neBot — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: directed_subtype_atTop_neBot — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 10.7,
     "tier": "T1",
@@ -3823,6 +3904,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -3929,7 +4013,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: eval_tendsto_of_dSup — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: eval_tendsto_of_dSup — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -3969,6 +4053,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -4075,7 +4162,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: splitting_lemma_simple — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: splitting_lemma_simple — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -4113,6 +4200,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -4219,7 +4309,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: upward_move_updates_eq — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: upward_move_updates_eq — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -4257,6 +4347,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -4363,7 +4456,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: upward_move_updates_ssubset — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: upward_move_updates_ssubset — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -4542,6 +4635,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -4650,7 +4749,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: TentParams.choose — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: TentParams.choose — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.5,
     "tier": "T1",
@@ -4688,6 +4787,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -4797,7 +4902,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component7_batch_reaching — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component7_batch_reaching — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 65.0,
     "tier": "T4",
@@ -4837,6 +4942,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -4945,7 +5053,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: fin_batch_fs_pushforward_reach — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: fin_batch_fs_pushforward_reach — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -4983,6 +5091,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -5091,7 +5202,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: finset_pos_min_and_max — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: finset_pos_min_and_max — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -5129,6 +5240,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -5237,7 +5351,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: single_fs_pushforward_reach — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: single_fs_pushforward_reach — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -5304,13 +5418,18 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "Dcpo",
     "ScottOpen"
    ],
    "blockers": [],
-   "detail": "proved: ContValuation.congr_carrier — subgoal of continuous valuation V (in ContValuation) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "proved: ContValuation.congr_carrier — subgoal of continuous valuation V (in ContValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "ContValuation::ContValuation.finsetSum_apply",
@@ -5330,6 +5449,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation::ContValuation.finsetSum_exists",
@@ -5337,7 +5461,7 @@
     "ScottOpen"
    ],
    "blockers": [],
-   "detail": "proved: ContValuation.finsetSum_apply — subgoal of continuous valuation V (in ContValuation) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "proved: ContValuation.finsetSum_apply — subgoal of continuous valuation V (in ContValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "ContValuation::ContValuation.finsetSum_exists",
@@ -5357,13 +5481,18 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "Dcpo",
     "ScottOpen"
    ],
    "blockers": [],
-   "detail": "proved: ContValuation.finsetSum_exists — subgoal of continuous valuation V (in ContValuation) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "proved: ContValuation.finsetSum_exists — subgoal of continuous valuation V (in ContValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "ContinuousDcpo",
@@ -5408,6 +5537,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (continuous dcpo): interpolation — `u ≪ x` implies some `z` with `u ≪ z ≪ x`. Standard argument: `I = {w | ∃ z, w ≪ z ∧ z ≪ x}` is nonempty, directed, and `dSup I = x`.",
+   "axioms": [],
    "status": "done",
    "deps": [
     "Dcpo",
@@ -5419,7 +5549,7 @@
     "WayBelow::WayBelow.trans_le"
    ],
    "blockers": [],
-   "detail": "proved: WayBelow.interpolation — subgoal of continuous dcpo (in ContinuousDcpo)"
+   "detail": "proved: WayBelow.interpolation — subgoal of continuous dcpo (in ContinuousDcpo) · axioms: none"
   },
   {
    "id": "Dcpo",
@@ -5463,10 +5593,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (dcpo): `dSup` is ≤ every upper bound.",
+   "axioms": [],
    "status": "done",
    "deps": [],
    "blockers": [],
-   "detail": "proved: Dcpo.dSup_le — subgoal of dcpo (in Dcpo)"
+   "detail": "proved: Dcpo.dSup_le — subgoal of dcpo (in Dcpo) · axioms: none"
   },
   {
    "id": "Dcpo::Dcpo.le_dSup",
@@ -5486,10 +5617,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (dcpo): each directed element is ≤ `dSup`.",
+   "axioms": [],
    "status": "done",
    "deps": [],
    "blockers": [],
-   "detail": "proved: Dcpo.le_dSup — subgoal of dcpo (in Dcpo)"
+   "detail": "proved: Dcpo.le_dSup — subgoal of dcpo (in Dcpo) · axioms: none"
   },
   {
    "id": "DirectedHelpers",
@@ -5533,12 +5665,17 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (directed helpers): finite subsets of a nonempty directed set have an upper bound in it.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "Dcpo"
    ],
    "blockers": [],
-   "detail": "proved: directedOn_finset_ub — subgoal of directed helpers (in DirectedHelpers)"
+   "detail": "proved: directedOn_finset_ub — subgoal of directed helpers (in DirectedHelpers) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "DirectedHelpers::directed_finset_cover_cofinal",
@@ -5558,13 +5695,18 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (directed helpers): finite-cover cofinality on a directed set (pigeonhole). If every `d ∈ s` satisfies `P d m` for some `m ∈ M`, then some `m ∈ M` works cofinally in `s`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "Dcpo",
     "DirectedHelpers::directedOn_finset_ub"
    ],
    "blockers": [],
-   "detail": "proved: directed_finset_cover_cofinal — subgoal of directed helpers (in DirectedHelpers)"
+   "detail": "proved: directed_finset_cover_cofinal — subgoal of directed helpers (in DirectedHelpers) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Dissection",
@@ -5577,35 +5719,43 @@
    "holes": [],
    "declKinds": {
     "structure": 1,
-    "def": 3,
-    "theorem": 4
+    "def": 6,
+    "theorem": 20
    },
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "Dissection::Dissection.crescent_subset_of_mem",
+    "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+    "Dissection::Dissection.exists_telescoping_openDiff_gt",
+    "Dissection::Dissection.mkTelescoping_mass",
+    "Dissection::Dissection.openDiff_empty",
+    "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+    "Dissection::Dissection.openDiff_eq_sub_of_le",
+    "Dissection::Dissection.openDiff_union_le_left",
+    "Dissection::Dissection.telescopingW_last_eq_finsetApprox",
+    "Dissection::Dissection.telescopingW_mono",
+    "Dissection::Dissection.telescopingW_succ",
+    "Dissection::Dissection.telescopingW_zero",
+    "Dissection::Dissection.telescoping_step_mass",
+    "Dissection::Dissection.telescoping_sum_le",
+    "Dissection::Dissection.telescoping_sum_mass",
     "Dissection::Dissection.toValuation_apply",
-    "Dissection::Dissection.toValuation_isSimple",
+    "Dissection::Dissection.toValuation_le_empty",
+    "Dissection::Dissection.toValuation_le_of_mem",
+    "Dissection::Dissection.union_eq_crescent_wayBelow",
     "Dissection::Dissection.wayBelow_subset_of_mem",
-    "IsSimpleValuation",
     "ScottOpen",
-    "WayBelow",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
     "dirac",
     "openDiff"
    ],
-   "blockers": [
-    "Dissection::Dissection.crescent_subset_of_mem",
-    "Dissection::Dissection.toValuation_apply",
-    "Dissection::Dissection.toValuation_isSimple",
-    "Dissection::Dissection.wayBelow_subset_of_mem",
-    "IsSimpleValuation"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "Dissection::Dissection.crescent_subset_of_mem",
@@ -5625,23 +5775,524 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones §5.1): if `x_i ∈ O` then crescent `C_i ⊆ O` (since `O` is an upper set and `V_{x_i} ⊆ ↑O`).",
-   "status": "provisional",
+   "axioms": [],
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
-    "IsSimpleValuation",
     "ScottOpen",
     "ScottOpen::ScottOpen.wayBelow_mem",
-    "WayBelow",
     "WayBelow::WayBelow.le",
     "dirac",
     "openDiff"
    ],
-   "blockers": [
-    "IsSimpleValuation"
+   "blockers": [],
+   "detail": "proved: Dissection.crescent_subset_of_mem — subgoal of Jones §5.1 (in Dissection) · axioms: none"
+  },
+  {
+   "id": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+   "label": "exists_finsetApprox_gt_on_open",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3 / Thm 5.2",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3 / Thm 5.2): any `t < μ(O)` is beaten by a finite way-below union `W = ⋃_{i} V_{x_i}` with each `x_i ∈ O`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: Dissection.crescent_subset_of_mem — subgoal of Jones §5.1 (in Dissection)"
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dissection::Dissection.exists_telescoping_openDiff_gt",
+    "Dissection::Dissection.openDiff_empty",
+    "Dissection::Dissection.openDiff_eq_sub_of_le",
+    "ScottOpen",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.exists_finsetApprox_gt_on_open — subgoal of Jones Lemma 5.3 / Thm 5.2 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.exists_telescoping_openDiff_gt",
+   "label": "exists_telescoping_openDiff_gt",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3): approximate crescent mass by a telescoping dissection — any `t < δ_μ(O, V)` is strictly beaten by some finite `W_n`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
+    "ContinuousDcpo",
+    "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+    "Dissection::Dissection.openDiff_eq_sub_of_le",
+    "Dissection::Dissection.telescopingW_last_eq_finsetApprox",
+    "ScottOpen",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.exists_telescoping_openDiff_gt — subgoal of Jones Lemma 5.3 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.mkTelescoping_mass",
+   "label": "mkTelescoping_mass",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1): `mkTelescoping` masses match telescoping `openDiff`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "ScottOpen",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.mkTelescoping_mass — subgoal of Jones §5.1 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.openDiff_empty",
+   "label": "openDiff_empty",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3 / Thm 5.2",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3 / Thm 5.2): `δ_μ(O, ∅) = μ(O)`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
+    "ContinuousDcpo",
+    "ScottOpen",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.openDiff_empty — subgoal of Jones Lemma 5.3 / Thm 5.2 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+   "label": "openDiff_eq_iSup_finsetApprox",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3 / §5.1 note",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3 / §5.1 note): Scott-continuity of crescent mass — `δ_μ(O, V) = ⨆_{s ⊆ O \\ V} δ_μ(V ∪ ⋃_{x∈s} V_x, V)` when `μ(V)` is finite.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dissection::Dissection.openDiff_eq_sub_of_le",
+    "Dissection::Dissection.union_eq_crescent_wayBelow",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
+    "dirac",
+    "openDiff",
+    "openDiff::openDiff.eq_union_sub"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.openDiff_eq_iSup_finsetApprox — subgoal of Jones Lemma 5.3 / §5.1 note (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "label": "openDiff_eq_sub_of_le",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1 note",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1 note): `δ_μ(W, V) = μ(W) - μ(V)` whenever `V ⊆ W`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
+    "ContinuousDcpo",
+    "ScottOpen",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.openDiff_eq_sub_of_le — subgoal of Jones §5.1 note (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.openDiff_union_le_left",
+   "label": "openDiff_union_le_left",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1): `μ(O ∪ V) - μ(V) ≤ μ(O)`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
+    "ContinuousDcpo",
+    "ScottOpen",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.openDiff_union_le_left — subgoal of Jones §5.1 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.telescopingW_last_eq_finsetApprox",
+   "label": "telescopingW_last_eq_finsetApprox",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3): carrier of `telescopingW V x (last)` equals `finsetApproxW V (image x univ)`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.telescopingW_last_eq_finsetApprox — subgoal of Jones Lemma 5.3 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.telescopingW_mono",
+   "label": "telescopingW_mono",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3): nestedness of telescoping opens.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.telescopingW_mono — subgoal of Jones Lemma 5.3 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.telescopingW_succ",
+   "label": "telescopingW_succ",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3): `W_{i+1} = W_i ∪ V_{x_i}`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.telescopingW_succ — subgoal of Jones Lemma 5.3 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.telescopingW_zero",
+   "label": "telescopingW_zero",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3): `W_0 = V`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.telescopingW_zero — subgoal of Jones Lemma 5.3 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.telescoping_step_mass",
+   "label": "telescoping_step_mass",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3 / §5.1 note",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3 / §5.1 note): one telescoping step — `δ_μ(V_{x_i}, W_i) = δ_μ(W_{i+1}, W_i)` when `μ(W_i)` is finite.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
+    "ContinuousDcpo",
+    "Dissection::Dissection.telescopingW_mono",
+    "Dissection::Dissection.telescopingW_succ",
+    "ScottOpen",
+    "dirac",
+    "openDiff",
+    "openDiff::openDiff.eq_union_sub"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.telescoping_step_mass — subgoal of Jones Lemma 5.3 / §5.1 note (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.telescoping_sum_le",
+   "label": "telescoping_sum_le",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1): packing for a telescoping dissection — `∑ δ_μ(V_{x_i}, W_i) ≤ μ(W_n)`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dissection::Dissection.telescoping_sum_mass",
+    "ScottOpen",
+    "dirac",
+    "openDiff",
+    "openDiff::openDiff.le_left"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.telescoping_sum_le — subgoal of Jones §5.1 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.telescoping_sum_mass",
+   "label": "telescoping_sum_mass",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3 / §5.1 note",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3 / §5.1 note): telescoping crescent masses sum to `δ_μ(W_n, V)` when each intermediate `μ(W_i)` (`i < n`) is finite.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
+    "ContinuousDcpo",
+    "Dissection::Dissection.telescopingW_mono",
+    "Dissection::Dissection.telescopingW_zero",
+    "Dissection::Dissection.telescoping_step_mass",
+    "ScottOpen",
+    "dirac",
+    "openDiff",
+    "openDiff::openDiff.telescope_chain"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.telescoping_sum_mass — subgoal of Jones Lemma 5.3 / §5.1 note (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Dissection::Dissection.toValuation_apply",
@@ -5661,26 +6312,26 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones §5.1): evaluation of `μ(D, r)` on a Scott-open.",
-   "status": "provisional",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContValuation::ContValuation.finsetSum_apply",
     "ContinuousDcpo",
-    "Dcpo",
-    "IsSimpleValuation",
     "ScottOpen",
-    "WayBelow",
     "dirac",
     "openDiff"
    ],
-   "blockers": [
-    "IsSimpleValuation"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: Dissection.toValuation_apply — subgoal of Jones §5.1 (in Dissection)"
+   "blockers": [],
+   "detail": "proved: Dissection.toValuation_apply — subgoal of Jones §5.1 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
-   "id": "Dissection::Dissection.toValuation_isSimple",
-   "label": "toValuation_isSimple",
+   "id": "Dissection::Dissection.toValuation_le_empty",
+   "label": "toValuation_le_empty",
    "kind": "subgoal",
    "section": "Valuation",
    "sectionTitle": "Continuous valuations",
@@ -5695,25 +6346,112 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (Jones §5.1): `μ(D, r)` is simple when `r` and all crescent masses are finite.",
-   "status": "provisional",
+   "doc": "**Subgoal** (Jones §5.1): `μ(D, r) ≤ μ` for a telescoping dissection of `∅` when every `W_k` (`k ≤ n`) has finite mass and `r ≤ 1`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
+    "ContinuousDcpo",
+    "Dissection::Dissection.mkTelescoping_mass",
+    "Dissection::Dissection.openDiff_eq_sub_of_le",
+    "Dissection::Dissection.telescopingW_mono",
+    "Dissection::Dissection.telescopingW_succ",
+    "Dissection::Dissection.telescopingW_zero",
+    "Dissection::Dissection.toValuation_apply",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.wayBelow_mem",
+    "WayBelow::WayBelow.le",
+    "dirac",
+    "openDiff",
+    "openDiff::openDiff.eq_union_sub",
+    "openDiff::openDiff.telescope_chain"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.toValuation_le_empty — subgoal of Jones §5.1 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.toValuation_le_of_mem",
+   "label": "toValuation_le_of_mem",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1): if every support point lies in `O` and intermediate `W_i` have finite mass, then `μ(D, r) O ≤ μ O` for `r ≤ 1`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
+    "Dissection::Dissection.mkTelescoping_mass",
+    "Dissection::Dissection.openDiff_union_le_left",
+    "Dissection::Dissection.telescoping_sum_mass",
     "Dissection::Dissection.toValuation_apply",
-    "IsSimpleValuation",
     "ScottOpen",
-    "WayBelow",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
+    "ScottOpen::ScottOpen.wayBelow_mem",
+    "WayBelow::WayBelow.le",
     "dirac",
-    "dirac::dirac.apply",
+    "openDiff",
+    "openDiff::openDiff.mono_left"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.toValuation_le_of_mem — subgoal of Jones §5.1 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Dissection::Dissection.union_eq_crescent_wayBelow",
+   "label": "union_eq_crescent_wayBelow",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3 / errata",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3 / errata): crescent points cover `O ∪ V = V ∪ ⋃_{x ∈ O \\ V} V_x`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+    "ScottOpen::ScottOpen.wayBelow_mem",
+    "WayBelow::WayBelow.le",
+    "dirac",
     "openDiff"
    ],
-   "blockers": [
-    "Dissection::Dissection.toValuation_apply",
-    "IsSimpleValuation"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: Dissection.toValuation_isSimple — subgoal of Jones §5.1 (in Dissection)"
+   "blockers": [],
+   "detail": "proved: Dissection.union_eq_crescent_wayBelow — subgoal of Jones Lemma 5.3 / errata (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Dissection::Dissection.wayBelow_subset_of_mem",
@@ -5733,23 +6471,19 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones §5.1): `V_{x_i} ⊆ O` whenever `x_i ∈ O`.",
-   "status": "provisional",
+   "axioms": [],
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
-    "IsSimpleValuation",
     "ScottOpen",
     "ScottOpen::ScottOpen.wayBelow_mem",
-    "WayBelow",
     "WayBelow::WayBelow.le",
     "dirac",
     "openDiff"
    ],
-   "blockers": [
-    "IsSimpleValuation"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: Dissection.wayBelow_subset_of_mem — subgoal of Jones §5.1 (in Dissection)"
+   "blockers": [],
+   "detail": "proved: Dissection.wayBelow_subset_of_mem — subgoal of Jones §5.1 (in Dissection) · axioms: none"
   },
   {
    "id": "FPlus",
@@ -5865,6 +6599,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -5927,7 +6667,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: FPlus.bound — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: FPlus.bound — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 12.8,
     "tier": "T1",
@@ -5965,6 +6705,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -6043,7 +6789,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: FPlus.continuous — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: FPlus.continuous — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 31.5,
     "tier": "T2",
@@ -6081,6 +6827,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -6143,7 +6895,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: FPlus.cross_transport_comp — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: FPlus.cross_transport_comp — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 11.5,
     "tier": "T1",
@@ -6181,6 +6933,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -6247,7 +7005,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: FPlus.mono — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: FPlus.mono — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 4.5,
     "tier": "T1",
@@ -6362,6 +7120,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -6424,7 +7188,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: FPlusReal.continuous — subgoal of FPlusReal (in FPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: FPlusReal.continuous — subgoal of FPlusReal (in FPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 28.2,
     "tier": "T2",
@@ -6495,6 +7259,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContinuousDcpo",
@@ -6505,7 +7274,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: IsFSDomain.closed_under_retract — subgoal of FS-domain (in IsFSDomain) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "proved: IsFSDomain.closed_under_retract — subgoal of FS-domain (in IsFSDomain) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsFSDomain::IsFSDomain.dcpo_of_isLowerSet",
@@ -6525,6 +7294,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (FS-domain): directed-complete order on a subset closed under ambient directed suprema, with the ambient (subtype) order.",
+   "axioms": [
+    "propext"
+   ],
    "status": "done",
    "deps": [
     "ContinuousDcpo",
@@ -6536,7 +7308,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: IsFSDomain.dcpo_of_isLowerSet — subgoal of FS-domain (in IsFSDomain)"
+   "detail": "proved: IsFSDomain.dcpo_of_isLowerSet — subgoal of FS-domain (in IsFSDomain) · axioms: propext"
   },
   {
    "id": "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet",
@@ -6556,6 +7328,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "A lower subset of an FS-domain closed under directed suprema is itself an FS-domain (under the induced `Dcpo` of `dcpo_of_isLowerSet`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContinuousDcpo",
@@ -6566,7 +7343,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: IsFSDomain.subdcpo_of_isLowerSet — subgoal of FS-domain (in IsFSDomain) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "proved: IsFSDomain.subdcpo_of_isLowerSet — subgoal of FS-domain (in IsFSDomain) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsFinitelySeparated",
@@ -6615,6 +7392,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (finitely separated map): the square `q ∘ q` is finitely separated (same separator).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "Dcpo",
@@ -6625,7 +7407,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: IsFinitelySeparated.comp_self — subgoal of finitely separated map (in IsFinitelySeparated)"
+   "detail": "proved: IsFinitelySeparated.comp_self — subgoal of finitely separated map (in IsFinitelySeparated) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsFinitelySeparated::IsFinitelySeparated.le_id",
@@ -6645,6 +7427,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (finitely separated map): `q x ≤ x`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "Dcpo",
@@ -6653,7 +7440,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: IsFinitelySeparated.le_id — subgoal of finitely separated map (in IsFinitelySeparated)"
+   "detail": "proved: IsFinitelySeparated.le_id — subgoal of finitely separated map (in IsFinitelySeparated) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsFinitelySeparated::IsFinitelySeparated.wayBelow",
@@ -6673,6 +7460,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (finitely separated map): `q x ≪ x`, via `directed_finset_cover_cofinal`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "Dcpo",
@@ -6682,7 +7474,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: IsFinitelySeparated.wayBelow — subgoal of finitely separated map (in IsFinitelySeparated)"
+   "detail": "proved: IsFinitelySeparated.wayBelow — subgoal of finitely separated map (in IsFinitelySeparated) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsSimpleValuation",
@@ -6698,7 +7490,7 @@
    ],
    "declKinds": {
     "def": 2,
-    "theorem": 3,
+    "theorem": 5,
     "instance": 1
    },
    "paperGoal": false,
@@ -6709,17 +7501,20 @@
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
+    "Dissection",
     "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
     "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+    "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
     "IsSimpleValuation::IsSimpleValuation.total_lt_top",
     "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
     "ScottOpen",
     "WayBelow",
-    "dirac"
+    "dirac",
+    "openDiff"
    ],
    "blockers": [
     "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
-    "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
     "IsSimpleValuation::IsSimpleValuation.wayBelow_basis"
    ],
    "detail": "2 sorry: wayBelow_basis, basis_interpolation"
@@ -6744,17 +7539,25 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones / Jung–Tix): interpolate a way-below constraint through a simple. Needs denseness of ≪ among simples (Jones §4.4); not just domination in the basis.",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
+    "Dissection",
     "ScottOpen",
     "WayBelow",
-    "dirac"
+    "dirac",
+    "openDiff"
    ],
    "blockers": [],
-   "detail": "sorry: IsSimpleValuation.basis_interpolation — subgoal of Jones / Jung–Tix (in IsSimpleValuation)",
+   "detail": "sorry: IsSimpleValuation.basis_interpolation — subgoal of Jones / Jung–Tix (in IsSimpleValuation) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 48.7,
     "tier": "T3",
@@ -6794,23 +7597,112 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones Cor. 5.4): package the simple way-below basis as a `ContinuousDcpo` structure on `V(D)`.",
-   "status": "provisional",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
     "Dcpo::Dcpo.dSup_le",
     "Dcpo::Dcpo.le_dSup",
+    "Dissection",
     "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
     "ScottOpen",
     "WayBelow",
     "WayBelow::WayBelow.le",
-    "dirac"
+    "dirac",
+    "openDiff"
    ],
-   "blockers": [
-    "IsSimpleValuation::IsSimpleValuation.wayBelow_basis"
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.continuousDcpo_of_wayBelow_basis — subgoal of Jones Cor. 5.4 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "label": "exists_simple_gt_on_open",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3 / Thm 5.2",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3 / Thm 5.2): a finite way-below approx of `O` with finite mass packages as a simple `μ(D, 1) ≤ μ` beating `t` on `O`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: IsSimpleValuation.continuousDcpo_of_wayBelow_basis — subgoal of Jones Cor. 5.4 (in IsSimpleValuation)"
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "Dissection::Dissection.mkTelescoping_mass",
+    "Dissection::Dissection.openDiff_eq_sub_of_le",
+    "Dissection::Dissection.telescopingW_mono",
+    "Dissection::Dissection.telescoping_step_mass",
+    "Dissection::Dissection.telescoping_sum_mass",
+    "Dissection::Dissection.toValuation_apply",
+    "Dissection::Dissection.toValuation_le_empty",
+    "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
+    "ScottOpen",
+    "WayBelow",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.exists_simple_gt_on_open — subgoal of Jones Lemma 5.3 / Thm 5.2 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
+   "label": "toValuation_isSimple",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1): `μ(D, r)` is simple when `r` and all crescent masses are finite.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "Dissection::Dissection.toValuation_apply",
+    "ScottOpen",
+    "WayBelow",
+    "dirac",
+    "dirac::dirac.apply",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.toValuation_isSimple — subgoal of Jones §5.1 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
@@ -6830,18 +7722,25 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones / Jung–Tix): finite simple valuations have finite total mass.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
+    "Dissection",
     "ScottOpen",
     "WayBelow",
     "dirac",
-    "dirac::dirac.apply"
+    "dirac::dirac.apply",
+    "openDiff"
    ],
    "blockers": [],
-   "detail": "proved: IsSimpleValuation.total_lt_top — subgoal of Jones / Jung–Tix (in IsSimpleValuation)"
+   "detail": "proved: IsSimpleValuation.total_lt_top — subgoal of Jones / Jung–Tix (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
@@ -6863,17 +7762,25 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones Thm 5.2 / Cor 5.4): simple valuations way-below `μ` form a directed basis with lub `μ`. Proof outline: dissect Scott opens `V_b \\ U` (Jones §5.1), then refine each simple by `(1-ε)` point masses on way-below points (Jones §4.4).",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
+    "Dissection",
     "ScottOpen",
     "WayBelow",
-    "dirac"
+    "dirac",
+    "openDiff"
    ],
    "blockers": [],
-   "detail": "sorry: IsSimpleValuation.wayBelow_basis — subgoal of Jones Thm 5.2 / Cor 5.4 (in IsSimpleValuation)",
+   "detail": "sorry: IsSimpleValuation.wayBelow_basis — subgoal of Jones Thm 5.2 / Cor 5.4 (in IsSimpleValuation) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 52.2,
     "tier": "T3",
@@ -7058,6 +7965,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -7168,7 +8081,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: V_isFS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: V_isFS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.0,
     "tier": "T1",
@@ -7206,6 +8119,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -7316,7 +8235,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: V_le_one_isFS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: V_le_one_isFS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.0,
     "tier": "T1",
@@ -7354,6 +8273,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -7464,7 +8389,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: V_one_isFS_of_pointed — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: V_one_isFS_of_pointed — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.7,
     "tier": "T1",
@@ -7502,6 +8427,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -7612,7 +8540,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: V_one_twoPoint_not_FS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: V_one_twoPoint_not_FS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 10.7,
     "tier": "T1",
@@ -7650,6 +8578,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -7760,7 +8694,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: prob_retract_of_subprob — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: prob_retract_of_subprob — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 51.8,
     "tier": "T3",
@@ -7917,6 +8851,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -8013,7 +8950,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: mul_log_div_le_sub — subgoal of Misc (in Misc) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: mul_log_div_le_sub — subgoal of Misc (in Misc) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 10.7,
     "tier": "T1",
@@ -8161,12 +9098,16 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Scott continuity): composition of Scott-continuous maps is Scott-continuous. Argument adapted from DomainTheory `ScottMap.preservesDirectedSup_comp` (complete-lattice `sSup` form) to the unpointed `Dcpo` / `IsLUB` packaging.",
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "Dcpo"
    ],
    "blockers": [],
-   "detail": "proved: ScottContinuous.comp — subgoal of Scott continuity (in ScottContinuous)"
+   "detail": "proved: ScottContinuous.comp — subgoal of Scott continuity (in ScottContinuous) · axioms: propext, Quot.sound"
   },
   {
    "id": "ScottOpen",
@@ -8179,8 +9120,8 @@
    "holes": [],
    "declKinds": {
     "structure": 1,
-    "def": 6,
-    "theorem": 6
+    "def": 7,
+    "theorem": 7
    },
    "paperGoal": false,
    "verified": true,
@@ -8194,6 +9135,7 @@
     "ScottContinuous",
     "ScottOpen::ScottOpen.compl_finset_Iic",
     "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
     "ScottOpen::ScottOpen.inter_scott",
     "ScottOpen::ScottOpen.preimage_scott",
     "ScottOpen::ScottOpen.union_scott",
@@ -8222,6 +9164,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Scott topology): complement of a finite union of principal ideals is Scott-open.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContinuousDcpo",
@@ -8232,7 +9179,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: ScottOpen.compl_finset_Iic — subgoal of Scott topology (in ScottOpen)"
+   "detail": "proved: ScottOpen.compl_finset_Iic — subgoal of Scott topology (in ScottOpen) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
@@ -8252,6 +9199,10 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones §2.1.3): Scott opens are unions of way-below opens `O = ⋃_{x ∈ O} V_x`.",
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContinuousDcpo",
@@ -8263,7 +9214,41 @@
     "WayBelow::WayBelow.le"
    ],
    "blockers": [],
-   "detail": "proved: ScottOpen.eq_iUnion_wayBelow — subgoal of Jones §2.1.3 (in ScottOpen)"
+   "detail": "proved: ScottOpen.eq_iUnion_wayBelow — subgoal of Jones §2.1.3 (in ScottOpen) · axioms: propext, Quot.sound"
+  },
+  {
+   "id": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "label": "finsetUnion_carrier",
+   "kind": "subgoal",
+   "section": "Core",
+   "sectionTitle": "Domain theory core",
+   "paper": "subgoal of Scott topology",
+   "parentGoal": "ScottOpen",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/ScottOpen.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "ScottContinuous",
+    "WayBelow"
+   ],
+   "blockers": [],
+   "detail": "proved: ScottOpen.finsetUnion_carrier — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "ScottOpen::ScottOpen.inter_scott",
@@ -8283,6 +9268,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Scott topology): directed-suprema accessibility for binary intersections.",
+   "axioms": [],
    "status": "done",
    "deps": [
     "ContinuousDcpo",
@@ -8292,7 +9278,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: ScottOpen.inter_scott — subgoal of Scott topology (in ScottOpen)"
+   "detail": "proved: ScottOpen.inter_scott — subgoal of Scott topology (in ScottOpen) · axioms: none"
   },
   {
    "id": "ScottOpen::ScottOpen.preimage_scott",
@@ -8312,6 +9298,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Scott topology): Scott-continuous preimages preserve accessibility.",
+   "axioms": [],
    "status": "done",
    "deps": [
     "ContinuousDcpo",
@@ -8321,7 +9308,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: ScottOpen.preimage_scott — subgoal of Scott topology (in ScottOpen)"
+   "detail": "proved: ScottOpen.preimage_scott — subgoal of Scott topology (in ScottOpen) · axioms: none"
   },
   {
    "id": "ScottOpen::ScottOpen.union_scott",
@@ -8341,6 +9328,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Scott topology): directed-suprema accessibility for binary unions.",
+   "axioms": [],
    "status": "done",
    "deps": [
     "ContinuousDcpo",
@@ -8350,7 +9338,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: ScottOpen.union_scott — subgoal of Scott topology (in ScottOpen)"
+   "detail": "proved: ScottOpen.union_scott — subgoal of Scott topology (in ScottOpen) · axioms: none"
   },
   {
    "id": "ScottOpen::ScottOpen.wayBelow_mem",
@@ -8370,6 +9358,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [],
    "status": "done",
    "deps": [
     "ContinuousDcpo",
@@ -8379,7 +9368,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: ScottOpen.wayBelow_mem — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "proved: ScottOpen.wayBelow_mem — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: none"
   },
   {
    "id": "SubprobSet",
@@ -8431,6 +9420,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -8444,7 +9438,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: SubprobSet.isLowerSet — subgoal of subprobability set (in SubprobSet) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "proved: SubprobSet.isLowerSet — subgoal of subprobability set (in SubprobSet) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "SubprobValuation",
@@ -8478,9 +9472,7 @@
     "SubprobValuation::SubprobValuation.eq_subtype"
    ],
    "blockers": [
-    "IsSimpleValuation",
-    "SubprobValuation::SubprobSet.closed_dSup",
-    "SubprobValuation::SubprobValuation.eq_subtype"
+    "IsSimpleValuation"
    ],
    "detail": "1 sorry: instContinuousDcpoSubprob"
   },
@@ -8504,7 +9496,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "Directed suprema of subprobability valuations remain subprobability.",
-   "status": "blocked",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -8515,30 +9512,8 @@
     "ScottOpen",
     "SubprobSet"
    ],
-   "blockers": [
-    "IsSimpleValuation"
-   ],
-   "detail": "sorry: SubprobSet.closed_dSup — subgoal of V_≤1 (in SubprobValuation) [UNTAGGED: add **Subgoal** (…) to its docstring]",
-   "difficulty": {
-    "score": 52.8,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "53 tokens; 0 binders; cites 1; heavy: subprobability, probability valuation, dSup",
-    "features": {
-     "tokens": 53,
-     "binders": 0,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [
-      "subprobability",
-      "probability valuation",
-      "dSup"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "sorry: SubprobSet.closed_dSup — subgoal of V_≤1 (in SubprobValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "SubprobValuation::SubprobValuation.eq_subtype",
@@ -8558,7 +9533,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "provisional",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -8568,10 +9548,8 @@
     "ScottOpen",
     "SubprobSet"
    ],
-   "blockers": [
-    "IsSimpleValuation"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: SubprobValuation.eq_subtype — subgoal of V_≤1 (in SubprobValuation) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "blockers": [],
+   "detail": "proved: SubprobValuation.eq_subtype — subgoal of V_≤1 (in SubprobValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams",
@@ -8671,6 +9649,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -8715,7 +9699,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "sorry: TentParams.K0_lt_K — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: TentParams.K0_lt_K — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 11.8,
     "tier": "T1",
@@ -8751,6 +9735,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "provisional",
    "deps": [
     "ContValuation",
@@ -8795,7 +9785,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K0_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K0_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams::TentParams.K_pos",
@@ -8815,6 +9805,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "provisional",
    "deps": [
     "ContValuation",
@@ -8859,7 +9855,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams::TentParams.a1_pos",
@@ -8879,6 +9875,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "provisional",
    "deps": [
     "ContValuation",
@@ -8923,7 +9925,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a1_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a1_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams::TentParams.a_lt_K0",
@@ -8943,6 +9945,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "provisional",
    "deps": [
     "ContValuation",
@@ -8987,7 +9995,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a_lt_K0 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a_lt_K0 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams::TentParams.a_lt_a1",
@@ -9009,6 +10017,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -9053,7 +10067,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "sorry: TentParams.a_lt_a1 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: TentParams.a_lt_a1 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 11.8,
     "tier": "T1",
@@ -9166,6 +10180,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -9224,7 +10244,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: WPlusReal.continuous — subgoal of WPlusReal (in WPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: WPlusReal.continuous — subgoal of WPlusReal (in WPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 24.2,
     "tier": "T2",
@@ -9286,13 +10306,14 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (way-below ≪): `u ≪ x` implies `u ≤ x` (apply the definition to `{x}`).",
+   "axioms": [],
    "status": "done",
    "deps": [
     "Dcpo",
     "Dcpo::Dcpo.le_dSup"
    ],
    "blockers": [],
-   "detail": "proved: WayBelow.le — subgoal of way-below ≪ (in WayBelow)"
+   "detail": "proved: WayBelow.le — subgoal of way-below ≪ (in WayBelow) · axioms: none"
   },
   {
    "id": "WayBelow::WayBelow.le_trans",
@@ -9312,12 +10333,13 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (way-below ≪): `x ≤ y` and `y ≪ z` imply `x ≪ z`.",
+   "axioms": [],
    "status": "done",
    "deps": [
     "Dcpo"
    ],
    "blockers": [],
-   "detail": "proved: WayBelow.le_trans — subgoal of way-below ≪ (in WayBelow)"
+   "detail": "proved: WayBelow.le_trans — subgoal of way-below ≪ (in WayBelow) · axioms: none"
   },
   {
    "id": "WayBelow::WayBelow.trans_le",
@@ -9337,12 +10359,13 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (way-below ≪): `x ≪ y` and `y ≤ z` imply `x ≪ z`.",
+   "axioms": [],
    "status": "done",
    "deps": [
     "Dcpo"
    ],
    "blockers": [],
-   "detail": "proved: WayBelow.trans_le — subgoal of way-below ≪ (in WayBelow)"
+   "detail": "proved: WayBelow.trans_le — subgoal of way-below ≪ (in WayBelow) · axioms: none"
   },
   {
    "id": "activeProfiles",
@@ -9535,6 +10558,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -9573,7 +10602,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "sorry: anchor.cell_dom — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: anchor.cell_dom — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 58.8,
     "tier": "T4",
@@ -9613,6 +10642,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -9651,7 +10685,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "sorry: anchor.mem_scottOpen_imp_A_sub — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: anchor.mem_scottOpen_imp_A_sub — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 45.5,
     "tier": "T3",
@@ -9691,6 +10725,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -9729,7 +10768,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "sorry: anchor.not_mem_scottOpen_imp_C_disjoint — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: anchor.not_mem_scottOpen_imp_C_disjoint — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 45.5,
     "tier": "T3",
@@ -9769,6 +10808,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -9807,7 +10852,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "sorry: anchor.upper_dom — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: anchor.upper_dom — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 57.2,
     "tier": "T4",
@@ -10173,6 +11218,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -10252,7 +11303,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.apply — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.apply — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 51.0,
     "tier": "T3",
@@ -10292,6 +11343,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -10370,7 +11427,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.eq_ofReal_of_finite — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.eq_ofReal_of_finite — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -10410,6 +11467,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -10488,7 +11551,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.ge_on_plateau — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.ge_on_plateau — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -10529,6 +11592,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -10607,7 +11676,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.ge_sum_rawTerm — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.ge_sum_rawTerm — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -10647,6 +11716,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -10725,7 +11800,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.le_anchorBound — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.le_anchorBound — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -10766,6 +11841,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -10844,7 +11925,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.le_capacity — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.le_capacity — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -10885,6 +11966,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -10971,7 +12058,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.mono — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.mono — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 64.0,
     "tier": "T4",
@@ -11011,6 +12098,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -11089,7 +12182,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.mono_atom_add — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.mono_atom_add — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -11129,6 +12222,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -11207,7 +12306,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.mono_of_simple_wayBelow — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.mono_of_simple_wayBelow — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -11247,6 +12346,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -11325,7 +12430,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.mono_simple — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.mono_simple — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -11365,6 +12470,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -11443,7 +12554,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.mono_upward_move — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.mono_upward_move — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -11483,6 +12594,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -11561,7 +12678,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.tendsto_along_directed — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.tendsto_along_directed — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -11936,6 +13053,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -11978,7 +13101,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "sorry: cellVal.le_A — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: cellVal.le_A — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 16.5,
     "tier": "T1",
@@ -12016,6 +13139,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12058,7 +13187,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "sorry: cellVal.univ — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: cellVal.univ — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 16.5,
     "tier": "T1",
@@ -12168,6 +13297,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12214,7 +13349,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "sorry: clamp.continuous — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: clamp.continuous — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 12.2,
     "tier": "T1",
@@ -12252,6 +13387,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12298,7 +13439,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "sorry: clamp.ofReal_le — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: clamp.ofReal_le — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 12.7,
     "tier": "T1",
@@ -12488,6 +13629,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12510,7 +13657,7 @@
     "IsSimpleValuation",
     "SubprobValuation"
    ],
-   "detail": "sorry: diffVal.modular — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: diffVal.modular — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.5,
     "tier": "T1",
@@ -12548,6 +13695,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12570,7 +13723,7 @@
     "IsSimpleValuation",
     "SubprobValuation"
    ],
-   "detail": "sorry: diffVal.mono — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: diffVal.mono — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 0.0,
     "tier": "T1",
@@ -12608,6 +13761,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12631,7 +13790,7 @@
     "IsSimpleValuation",
     "SubprobValuation"
    ],
-   "detail": "sorry: diffVal.scott — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: diffVal.scott — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 18.5,
     "tier": "T1",
@@ -12669,6 +13828,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12691,7 +13856,7 @@
     "IsSimpleValuation",
     "SubprobValuation"
    ],
-   "detail": "sorry: diffVal.strict — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: diffVal.strict — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.5,
     "tier": "T1",
@@ -12729,6 +13894,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12751,7 +13922,7 @@
     "IsSimpleValuation",
     "SubprobValuation"
    ],
-   "detail": "sorry: diffVal.telescoping_inter — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: diffVal.telescoping_inter — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.5,
     "tier": "T1",
@@ -12821,6 +13992,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Dirac δ_x): evaluation of `dirac x` on a Scott-open.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -12830,7 +14006,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: dirac.apply — subgoal of Dirac δ_x (in dirac)"
+   "detail": "proved: dirac.apply — subgoal of Dirac δ_x (in dirac) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "dirac::dirac.directed_image",
@@ -12850,6 +14026,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Dirac δ_x): image of a directed set under `dirac` is directed.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -12860,7 +14041,7 @@
     "dirac::dirac.le_iff"
    ],
    "blockers": [],
-   "detail": "proved: dirac.directed_image — subgoal of Dirac δ_x (in dirac)"
+   "detail": "proved: dirac.directed_image — subgoal of Dirac δ_x (in dirac) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "dirac::dirac.is_valuation",
@@ -12880,6 +14061,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Dirac δ_x): existence form of the Dirac valuation.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -12889,7 +14075,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: dirac.is_valuation — subgoal of Dirac δ_x (in dirac)"
+   "detail": "proved: dirac.is_valuation — subgoal of Dirac δ_x (in dirac) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "dirac::dirac.le_dSup_image",
@@ -12909,6 +14095,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Dirac δ_x): if `b ≤ ⊔ s` then `δ_b ≤ ⊔ (δ '' s)`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -12921,7 +14112,7 @@
     "dirac::dirac.directed_image"
    ],
    "blockers": [],
-   "detail": "proved: dirac.le_dSup_image — subgoal of Dirac δ_x (in dirac)"
+   "detail": "proved: dirac.le_dSup_image — subgoal of Dirac δ_x (in dirac) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "dirac::dirac.le_iff",
@@ -12941,6 +14132,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Dirac δ_x): `δ_a ≤ δ_b` iff `a ≤ b`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -12951,7 +14147,7 @@
     "WayBelow"
    ],
    "blockers": [],
-   "detail": "proved: dirac.le_iff — subgoal of Dirac δ_x (in dirac)"
+   "detail": "proved: dirac.le_iff — subgoal of Dirac δ_x (in dirac) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "dirac::dirac.smul_wayBelow_of_wayBelow",
@@ -12971,6 +14167,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones Lemma 4.11 ⇐): `a ≪ b` implies `(1-ε) δ_a ≪ δ_b` for `0 < ε < 1`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -12984,7 +14185,7 @@
     "dirac::dirac.apply"
    ],
    "blockers": [],
-   "detail": "proved: dirac.smul_wayBelow_of_wayBelow — subgoal of Jones Lemma 4.11 ⇐ (in dirac)"
+   "detail": "proved: dirac.smul_wayBelow_of_wayBelow — subgoal of Jones Lemma 4.11 ⇐ (in dirac) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "dirac::dirac.wayBelow_of_smul_wayBelow",
@@ -13004,6 +14205,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones Lemma 4.11 ⇒): `(1-ε) δ_a ≪ δ_b` implies `a ≪ b`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -13016,7 +14222,7 @@
     "dirac::dirac.le_iff"
    ],
    "blockers": [],
-   "detail": "proved: dirac.wayBelow_of_smul_wayBelow — subgoal of Jones Lemma 4.11 ⇒ (in dirac)"
+   "detail": "proved: dirac.wayBelow_of_smul_wayBelow — subgoal of Jones Lemma 4.11 ⇒ (in dirac) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "eta",
@@ -13136,6 +14342,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -13206,7 +14418,7 @@
     "wTent::wTent.nonneg",
     "wTentReal"
    ],
-   "detail": "sorry: eta.nonneg — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: eta.nonneg — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 23.8,
     "tier": "T2",
@@ -13244,6 +14456,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -13310,7 +14528,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: eta.one_sub_pos — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: eta.one_sub_pos — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 15.3,
     "tier": "T1",
@@ -13348,6 +14566,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -13414,7 +14638,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: eta.one_sub_sq_pos — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: eta.one_sub_sq_pos — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 15.3,
     "tier": "T1",
@@ -13452,6 +14676,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -13518,7 +14748,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: eta.pos_of_nonempty — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: eta.pos_of_nonempty — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 15.3,
     "tier": "T1",
@@ -14027,6 +15257,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14057,7 +15292,7 @@
     "profile",
     "profileRange"
    ],
-   "detail": "sorry: openA.antitone — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: openA.antitone — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 15.5,
     "tier": "T1",
@@ -14095,6 +15330,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14125,7 +15365,7 @@
     "profile",
     "profileRange"
    ],
-   "detail": "sorry: openA.preimage_insert_union — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: openA.preimage_insert_union — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 15.5,
     "tier": "T1",
@@ -14163,6 +15403,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14193,7 +15438,7 @@
     "profile",
     "profileRange"
    ],
-   "detail": "sorry: openA.preimage_inter_eq_B — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: openA.preimage_inter_eq_B — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 15.5,
     "tier": "T1",
@@ -14231,6 +15476,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14261,7 +15511,7 @@
     "profile",
     "profileRange"
    ],
-   "detail": "sorry: openA.sdiff_B_eq_C — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: openA.sdiff_B_eq_C — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 16.5,
     "tier": "T1",
@@ -14299,6 +15549,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14329,7 +15584,7 @@
     "profile",
     "profileRange"
    ],
-   "detail": "sorry: openA.subset_B_of_ssubset — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: openA.subset_B_of_ssubset — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 15.5,
     "tier": "T1",
@@ -14422,6 +15677,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14454,7 +15714,7 @@
     "profile",
     "profileRange"
    ],
-   "detail": "sorry: openB.subset_A — subgoal of openB (in openB) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: openB.subset_A — subgoal of openB (in openB) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 19.5,
     "tier": "T1",
@@ -14483,7 +15743,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 5
+    "theorem": 8
    },
    "paperGoal": false,
    "verified": true,
@@ -14494,9 +15754,12 @@
     "Dcpo",
     "ScottOpen",
     "openDiff::openDiff.add_split",
+    "openDiff::openDiff.chain_mono",
     "openDiff::openDiff.eq_union_sub",
     "openDiff::openDiff.eq_zero_of_subset",
+    "openDiff::openDiff.le_left",
     "openDiff::openDiff.mono_left",
+    "openDiff::openDiff.telescope_chain",
     "openDiff::openDiff.telescope_pair"
    ],
    "blockers": [],
@@ -14520,6 +15783,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones §5.1 note): Boolean-atom step `δ_μ(O₁ ∪ O₂, V) = δ_μ(O₁, V) + δ_μ(O₂, V ∪ O₁)` when `μ(V ∪ O₁)` is finite.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -14529,7 +15797,39 @@
     "openDiff::openDiff.eq_union_sub"
    ],
    "blockers": [],
-   "detail": "proved: openDiff.add_split — subgoal of Jones §5.1 note (in openDiff)"
+   "detail": "proved: openDiff.add_split — subgoal of Jones §5.1 note (in openDiff) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "openDiff::openDiff.chain_mono",
+   "label": "chain_mono",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1 note",
+   "parentGoal": "openDiff",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/openDiff.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1 note): nesting is transitive along a Fin-indexed chain.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ScottOpen"
+   ],
+   "blockers": [],
+   "detail": "proved: openDiff.chain_mono — subgoal of Jones §5.1 note (in openDiff) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "openDiff::openDiff.eq_union_sub",
@@ -14549,6 +15849,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones §5.1 / §3.9 note): crescent formulas agree when `μ(V)` is finite.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -14556,7 +15861,7 @@
     "ScottOpen"
    ],
    "blockers": [],
-   "detail": "proved: openDiff.eq_union_sub — subgoal of Jones §5.1 / §3.9 note (in openDiff)"
+   "detail": "proved: openDiff.eq_union_sub — subgoal of Jones §5.1 / §3.9 note (in openDiff) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "openDiff::openDiff.eq_zero_of_subset",
@@ -14576,6 +15881,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones §5.1 note): crescent mass vanishes when `O ⊆ V`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -14584,7 +15894,39 @@
     "ScottOpen"
    ],
    "blockers": [],
-   "detail": "proved: openDiff.eq_zero_of_subset — subgoal of Jones §5.1 note (in openDiff)"
+   "detail": "proved: openDiff.eq_zero_of_subset — subgoal of Jones §5.1 note (in openDiff) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "openDiff::openDiff.le_left",
+   "label": "le_left",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1 note",
+   "parentGoal": "openDiff",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/openDiff.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1 note): crescent mass is at most the mass of the first open.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ScottOpen"
+   ],
+   "blockers": [],
+   "detail": "proved: openDiff.le_left — subgoal of Jones §5.1 note (in openDiff) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "openDiff::openDiff.mono_left",
@@ -14604,6 +15946,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones §5.1 note): `δ_μ(-, V)` is monotone in the first open when `μ(V)` is finite (so `δ` matches `μ(O ∪ V) - μ(V)`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -14612,7 +15959,42 @@
     "openDiff::openDiff.eq_union_sub"
    ],
    "blockers": [],
-   "detail": "proved: openDiff.mono_left — subgoal of Jones §5.1 note (in openDiff)"
+   "detail": "proved: openDiff.mono_left — subgoal of Jones §5.1 note (in openDiff) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "openDiff::openDiff.telescope_chain",
+   "label": "telescope_chain",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1 note",
+   "parentGoal": "openDiff",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/openDiff.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1 note): nested chain telescope `∑_i δ_μ(W_{i+1}, W_i) = δ_μ(W_n, W_0)`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ScottOpen",
+    "openDiff::openDiff.chain_mono",
+    "openDiff::openDiff.eq_zero_of_subset",
+    "openDiff::openDiff.telescope_pair"
+   ],
+   "blockers": [],
+   "detail": "proved: openDiff.telescope_chain — subgoal of Jones §5.1 note (in openDiff) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "openDiff::openDiff.telescope_pair",
@@ -14632,6 +16014,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Jones §5.1 note): telescoping for a 3-term nested chain.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -14640,7 +16027,7 @@
     "ScottOpen"
    ],
    "blockers": [],
-   "detail": "proved: openDiff.telescope_pair — subgoal of Jones §5.1 note (in openDiff)"
+   "detail": "proved: openDiff.telescope_pair — subgoal of Jones §5.1 note (in openDiff) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "preimageUpperScottOpen",
@@ -14771,6 +16158,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14795,7 +16187,7 @@
     "SubprobValuation",
     "diffVal"
    ],
-   "detail": "sorry: profile.attains_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profile.attains_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 53.7,
     "tier": "T3",
@@ -14836,6 +16228,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14860,7 +16258,7 @@
     "SubprobValuation",
     "diffVal"
    ],
-   "detail": "sorry: profile.exists_mem_of_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profile.exists_mem_of_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 55.7,
     "tier": "T4",
@@ -14901,6 +16299,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14925,7 +16329,7 @@
     "SubprobValuation",
     "diffVal"
    ],
-   "detail": "sorry: profile.mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profile.mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 48.0,
     "tier": "T3",
@@ -14965,6 +16369,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14991,7 +16401,7 @@
     "diffVal",
     "diffVal::diffVal.mono"
    ],
-   "detail": "sorry: profile.mono — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profile.mono — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 50.3,
     "tier": "T3",
@@ -15031,6 +16441,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15055,7 +16471,7 @@
     "SubprobValuation",
     "diffVal"
    ],
-   "detail": "sorry: profile.not_mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profile.not_mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 49.0,
     "tier": "T3",
@@ -15095,6 +16511,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15119,7 +16541,7 @@
     "SubprobValuation",
     "diffVal"
    ],
-   "detail": "sorry: profile.subset_sep — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profile.subset_sep — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 46.2,
     "tier": "T3",
@@ -15208,6 +16630,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15236,7 +16664,7 @@
     "profile",
     "profile::profile.mem_iff"
    ],
-   "detail": "sorry: profileRange.mem_iff — subgoal of profileRange (in profileRange) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profileRange.mem_iff — subgoal of profileRange (in profileRange) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 53.7,
     "tier": "T3",
@@ -15335,6 +16763,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15371,7 +16805,7 @@
     "profile",
     "profileRange"
    ],
-   "detail": "sorry: profileRep.spec — subgoal of profileRep (in profileRep) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profileRep.spec — subgoal of profileRep (in profileRep) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 48.8,
     "tier": "T3",
@@ -15510,6 +16944,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15574,7 +17014,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: TentParams.zero_le_a_vanishes — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: TentParams.zero_le_a_vanishes — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 17.5,
     "tier": "T1",
@@ -15612,6 +17052,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15678,7 +17124,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: psiBuf.bound — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: psiBuf.bound — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 16.7,
     "tier": "T1",
@@ -15716,6 +17162,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15798,7 +17250,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: psiBuf.continuous — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: psiBuf.continuous — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 31.5,
     "tier": "T2",
@@ -15836,6 +17288,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15906,7 +17364,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: psiBuf.mono — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: psiBuf.mono — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 9.2,
     "tier": "T1",
@@ -15944,6 +17402,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -16008,7 +17472,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: psiBuf.self_taper_comp — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: psiBuf.self_taper_comp — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 11.5,
     "tier": "T1",
@@ -16125,6 +17589,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -16191,7 +17661,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: psiReal.continuous — subgoal of psiReal (in psiReal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: psiReal.continuous — subgoal of psiReal (in psiReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 32.2,
     "tier": "T2",
@@ -16254,6 +17724,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (pushforward): Scott continuity of `U ↦ g_*μ(U)` in the open argument.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [
     "ContValuation",
@@ -16262,7 +17737,7 @@
     "ScottOpen"
    ],
    "blockers": [],
-   "detail": "proved: pushforward.scott — subgoal of pushforward (in pushforward)"
+   "detail": "proved: pushforward.scott — subgoal of pushforward (in pushforward) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "rawCoeff",
@@ -16563,7 +18038,6 @@
     "sqFamily::sqFamily.dominated_pair",
     "sqFamily::sqFamily.fs",
     "sqFamily::sqFamily.isLUB",
-    "sqFamily::sqFamily.nonempty",
     "wPlus",
     "wPlusReal",
     "wTent",
@@ -16591,6 +18065,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -16685,7 +18165,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: sqFamily.directed — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: sqFamily.directed — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 62.7,
     "tier": "T4",
@@ -16725,6 +18205,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -16819,7 +18302,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: sqFamily.dominated_pair — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: sqFamily.dominated_pair — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -16859,6 +18342,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -16953,7 +18442,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: sqFamily.fs — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: sqFamily.fs — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 50.0,
     "tier": "T3",
@@ -16993,6 +18482,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -17087,7 +18582,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: sqFamily.isLUB — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: sqFamily.isLUB — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 68.2,
     "tier": "T4",
@@ -17125,7 +18620,8 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "provisional",
+   "axioms": [],
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -17179,47 +18675,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "FPlus",
-    "FPlusReal",
-    "IsSimpleValuation",
-    "ProfileData",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: sqFamily.nonempty — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "blockers": [],
+   "detail": "proved: sqFamily.nonempty — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: none"
   },
   {
    "id": "wPlus",
@@ -17331,6 +18788,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -17401,7 +18864,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: wPlus.continuous — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wPlus.continuous — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 31.5,
     "tier": "T2",
@@ -17439,6 +18902,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -17497,7 +18966,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "detail": "sorry: wPlus.eq_one_on_plateau — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wPlus.eq_one_on_plateau — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 41.5,
     "tier": "T3",
@@ -17537,6 +19006,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -17595,7 +19070,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "detail": "sorry: wPlus.le_one — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wPlus.le_one — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 13.2,
     "tier": "T1",
@@ -17633,6 +19108,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -17691,7 +19172,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "detail": "sorry: wPlus.nonneg — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wPlus.nonneg — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 13.2,
     "tier": "T1",
@@ -17800,6 +19281,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -17850,7 +19337,7 @@
     "profileRange",
     "profileRep"
    ],
-   "detail": "sorry: wPlusReal.continuous — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wPlusReal.continuous — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 16.2,
     "tier": "T1",
@@ -17980,6 +19467,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -18054,7 +19547,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: wTent.continuous — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wTent.continuous — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 31.5,
     "tier": "T2",
@@ -18092,6 +19585,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -18154,7 +19653,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "detail": "sorry: wTent.eq_one_on_plateau — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wTent.eq_one_on_plateau — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.5,
     "tier": "T3",
@@ -18194,6 +19693,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -18256,7 +19761,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "detail": "sorry: wTent.le_one — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wTent.le_one — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 17.2,
     "tier": "T1",
@@ -18294,6 +19799,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -18356,7 +19867,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "detail": "sorry: wTent.nonneg — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wTent.nonneg — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 17.2,
     "tier": "T1",
@@ -18467,6 +19978,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -18521,7 +20038,7 @@
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous"
    ],
-   "detail": "sorry: wTentReal.continuous — subgoal of wTentReal (in wTentReal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wTentReal.continuous — subgoal of wTentReal (in wTentReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 20.2,
     "tier": "T2",
@@ -19588,12 +21105,92 @@
   },
   {
    "from": "ContValuation",
+   "to": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.exists_telescoping_openDiff_gt",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.mkTelescoping_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.openDiff_empty",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.openDiff_union_le_left",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.telescopingW_last_eq_finsetApprox",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.telescopingW_mono",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.telescopingW_succ",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.telescopingW_zero",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.telescoping_step_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.telescoping_sum_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.telescoping_sum_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "Dissection::Dissection.toValuation_apply",
    "kind": "hard"
   },
   {
    "from": "ContValuation",
-   "to": "Dissection::Dissection.toValuation_isSimple",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "Dissection::Dissection.union_eq_crescent_wayBelow",
    "kind": "hard"
   },
   {
@@ -19649,6 +21246,16 @@
   {
    "from": "ContValuation",
    "to": "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
    "kind": "hard"
   },
   {
@@ -20103,6 +21710,11 @@
   },
   {
    "from": "ContValuation",
+   "to": "openDiff::openDiff.chain_mono",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "openDiff::openDiff.eq_union_sub",
    "kind": "hard"
   },
@@ -20113,7 +21725,17 @@
   },
   {
    "from": "ContValuation",
+   "to": "openDiff::openDiff.le_left",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "openDiff::openDiff.mono_left",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "openDiff::openDiff.telescope_chain",
    "kind": "hard"
   },
   {
@@ -20348,6 +21970,41 @@
   },
   {
    "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "Dissection::Dissection.exists_telescoping_openDiff_gt",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "Dissection::Dissection.openDiff_empty",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "Dissection::Dissection.openDiff_union_le_left",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "Dissection::Dissection.telescoping_step_mass",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "Dissection::Dissection.telescoping_sum_mass",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
    "to": "openDiff::openDiff.add_split",
    "kind": "uses"
   },
@@ -20573,12 +22230,92 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.exists_telescoping_openDiff_gt",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.mkTelescoping_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.openDiff_empty",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.openDiff_union_le_left",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.telescopingW_last_eq_finsetApprox",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.telescopingW_mono",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.telescopingW_succ",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.telescopingW_zero",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.telescoping_step_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.telescoping_sum_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.telescoping_sum_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "Dissection::Dissection.toValuation_apply",
    "kind": "hard"
   },
   {
    "from": "ContinuousDcpo",
-   "to": "Dissection::Dissection.toValuation_isSimple",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.union_eq_crescent_wayBelow",
    "kind": "hard"
   },
   {
@@ -20658,6 +22395,16 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
    "kind": "hard"
   },
@@ -20724,6 +22471,11 @@
   {
    "from": "ContinuousDcpo",
    "to": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "ScottOpen::ScottOpen.finsetUnion_carrier",
    "kind": "hard"
   },
   {
@@ -21578,31 +23330,6 @@
   },
   {
    "from": "Dcpo",
-   "to": "Dissection",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Dissection::Dissection.crescent_subset_of_mem",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Dissection::Dissection.toValuation_apply",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Dissection::Dissection.toValuation_isSimple",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Dissection::Dissection.wayBelow_subset_of_mem",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
    "to": "FPlus",
    "kind": "hard"
   },
@@ -21693,6 +23420,16 @@
   },
   {
    "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
    "kind": "hard"
   },
@@ -21774,6 +23511,11 @@
   {
    "from": "Dcpo",
    "to": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "ScottOpen::ScottOpen.finsetUnion_carrier",
    "kind": "hard"
   },
   {
@@ -22208,6 +23950,11 @@
   },
   {
    "from": "Dcpo",
+   "to": "openDiff::openDiff.chain_mono",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "openDiff::openDiff.eq_union_sub",
    "kind": "hard"
   },
@@ -22218,7 +23965,17 @@
   },
   {
    "from": "Dcpo",
+   "to": "openDiff::openDiff.le_left",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "openDiff::openDiff.mono_left",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "openDiff::openDiff.telescope_chain",
    "kind": "hard"
   },
   {
@@ -22813,6 +24570,11 @@
   },
   {
    "from": "DirectedHelpers",
+   "to": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
    "to": "ScottOpen::ScottOpen.inter_scott",
    "kind": "hard"
   },
@@ -23392,24 +25154,294 @@
    "kind": "uses"
   },
   {
+   "from": "Dissection",
+   "to": "IsSimpleValuation",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
    "from": "Dissection::Dissection.crescent_subset_of_mem",
    "to": "Dissection",
    "kind": "subgoal"
   },
   {
-   "from": "Dissection::Dissection.toValuation_apply",
+   "from": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
    "to": "Dissection",
    "kind": "subgoal"
   },
   {
-   "from": "Dissection::Dissection.toValuation_apply",
-   "to": "Dissection::Dissection.toValuation_isSimple",
+   "from": "Dissection::Dissection.exists_telescoping_openDiff_gt",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.exists_telescoping_openDiff_gt",
+   "to": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
    "kind": "uses"
   },
   {
-   "from": "Dissection::Dissection.toValuation_isSimple",
+   "from": "Dissection::Dissection.mkTelescoping_mass",
    "to": "Dissection",
    "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.mkTelescoping_mass",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.mkTelescoping_mass",
+   "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.mkTelescoping_mass",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_empty",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_empty",
+   "to": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+   "to": "Dissection::Dissection.exists_telescoping_openDiff_gt",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "to": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "to": "Dissection::Dissection.exists_telescoping_openDiff_gt",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "to": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_union_le_left",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_union_le_left",
+   "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_last_eq_finsetApprox",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_last_eq_finsetApprox",
+   "to": "Dissection::Dissection.exists_telescoping_openDiff_gt",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_mono",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_mono",
+   "to": "Dissection::Dissection.telescoping_step_mass",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_mono",
+   "to": "Dissection::Dissection.telescoping_sum_mass",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_mono",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_mono",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_succ",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_succ",
+   "to": "Dissection::Dissection.telescoping_step_mass",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_succ",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_zero",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_zero",
+   "to": "Dissection::Dissection.telescoping_sum_mass",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_zero",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescoping_step_mass",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.telescoping_step_mass",
+   "to": "Dissection::Dissection.telescoping_sum_mass",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescoping_step_mass",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescoping_sum_le",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.telescoping_sum_mass",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.telescoping_sum_mass",
+   "to": "Dissection::Dissection.telescoping_sum_le",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescoping_sum_mass",
+   "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescoping_sum_mass",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_apply",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_apply",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_apply",
+   "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_le_empty",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_le_empty",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_le_of_mem",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.union_eq_crescent_wayBelow",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.union_eq_crescent_wayBelow",
+   "to": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+   "kind": "uses"
   },
   {
    "from": "Dissection::Dissection.wayBelow_subset_of_mem",
@@ -26288,31 +28320,6 @@
   },
   {
    "from": "IsSimpleValuation",
-   "to": "Dissection",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Dissection::Dissection.crescent_subset_of_mem",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Dissection::Dissection.toValuation_apply",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Dissection::Dissection.toValuation_isSimple",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Dissection::Dissection.wayBelow_subset_of_mem",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
    "to": "FPlus",
    "kind": "hard"
   },
@@ -26940,6 +28947,21 @@
    "from": "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "uses"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
@@ -28918,6 +30940,11 @@
   },
   {
    "from": "ScottContinuous",
+   "to": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
    "to": "ScottOpen::ScottOpen.inter_scott",
    "kind": "hard"
   },
@@ -29713,12 +31740,92 @@
   },
   {
    "from": "ScottOpen",
+   "to": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.exists_telescoping_openDiff_gt",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.mkTelescoping_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.openDiff_empty",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.openDiff_union_le_left",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.telescopingW_last_eq_finsetApprox",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.telescopingW_mono",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.telescopingW_succ",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.telescopingW_zero",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.telescoping_step_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.telescoping_sum_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.telescoping_sum_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "Dissection::Dissection.toValuation_apply",
    "kind": "hard"
   },
   {
    "from": "ScottOpen",
-   "to": "Dissection::Dissection.toValuation_isSimple",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "Dissection::Dissection.union_eq_crescent_wayBelow",
    "kind": "hard"
   },
   {
@@ -29774,6 +31881,16 @@
   {
    "from": "ScottOpen",
    "to": "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
    "kind": "hard"
   },
   {
@@ -30228,6 +32345,11 @@
   },
   {
    "from": "ScottOpen",
+   "to": "openDiff::openDiff.chain_mono",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "openDiff::openDiff.eq_union_sub",
    "kind": "hard"
   },
@@ -30238,7 +32360,17 @@
   },
   {
    "from": "ScottOpen",
+   "to": "openDiff::openDiff.le_left",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "openDiff::openDiff.mono_left",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "openDiff::openDiff.telescope_chain",
    "kind": "hard"
   },
   {
@@ -30478,6 +32610,51 @@
   },
   {
    "from": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+   "to": "Dissection::Dissection.union_eq_crescent_wayBelow",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+   "to": "ScottOpen",
+   "kind": "subgoal"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "to": "Dissection",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "to": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "to": "Dissection::Dissection.telescopingW_last_eq_finsetApprox",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "to": "Dissection::Dissection.telescopingW_mono",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "to": "Dissection::Dissection.telescopingW_succ",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "to": "Dissection::Dissection.telescopingW_zero",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
    "to": "ScottOpen",
    "kind": "subgoal"
   },
@@ -30499,6 +32676,21 @@
   {
    "from": "ScottOpen::ScottOpen.wayBelow_mem",
    "to": "Dissection::Dissection.crescent_subset_of_mem",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.wayBelow_mem",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.wayBelow_mem",
+   "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.wayBelow_mem",
+   "to": "Dissection::Dissection.union_eq_crescent_wayBelow",
    "kind": "uses"
   },
   {
@@ -33473,31 +35665,6 @@
   },
   {
    "from": "WayBelow",
-   "to": "Dissection",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Dissection::Dissection.crescent_subset_of_mem",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Dissection::Dissection.toValuation_apply",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Dissection::Dissection.toValuation_isSimple",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Dissection::Dissection.wayBelow_subset_of_mem",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
    "to": "FPlus",
    "kind": "hard"
   },
@@ -33588,6 +35755,16 @@
   },
   {
    "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
    "kind": "hard"
   },
@@ -33654,6 +35831,11 @@
   {
    "from": "WayBelow",
    "to": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "ScottOpen::ScottOpen.finsetUnion_carrier",
    "kind": "hard"
   },
   {
@@ -34264,6 +36446,21 @@
   {
    "from": "WayBelow::WayBelow.le",
    "to": "Dissection::Dissection.crescent_subset_of_mem",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
+   "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
+   "to": "Dissection::Dissection.union_eq_crescent_wayBelow",
    "kind": "uses"
   },
   {
@@ -39978,12 +42175,92 @@
   },
   {
    "from": "dirac",
+   "to": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.exists_telescoping_openDiff_gt",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.mkTelescoping_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.openDiff_empty",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.openDiff_union_le_left",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.telescopingW_last_eq_finsetApprox",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.telescopingW_mono",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.telescopingW_succ",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.telescopingW_zero",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.telescoping_step_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.telescoping_sum_le",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.telescoping_sum_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
    "to": "Dissection::Dissection.toValuation_apply",
    "kind": "hard"
   },
   {
    "from": "dirac",
-   "to": "Dissection::Dissection.toValuation_isSimple",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.union_eq_crescent_wayBelow",
    "kind": "hard"
   },
   {
@@ -40039,6 +42316,16 @@
   {
    "from": "dirac",
    "to": "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
    "kind": "hard"
   },
   {
@@ -40623,7 +42910,7 @@
   },
   {
    "from": "dirac::dirac.apply",
-   "to": "Dissection::Dissection.toValuation_isSimple",
+   "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
    "kind": "uses"
   },
   {
@@ -43638,12 +45925,92 @@
   },
   {
    "from": "openDiff",
+   "to": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.exists_telescoping_openDiff_gt",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.mkTelescoping_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.openDiff_empty",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.openDiff_union_le_left",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.telescopingW_last_eq_finsetApprox",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.telescopingW_mono",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.telescopingW_succ",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.telescopingW_zero",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.telescoping_step_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.telescoping_sum_le",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.telescoping_sum_mass",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
    "to": "Dissection::Dissection.toValuation_apply",
    "kind": "hard"
   },
   {
    "from": "openDiff",
-   "to": "Dissection::Dissection.toValuation_isSimple",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.union_eq_crescent_wayBelow",
    "kind": "hard"
   },
   {
@@ -43652,9 +46019,69 @@
    "kind": "hard"
   },
   {
+   "from": "openDiff",
+   "to": "IsSimpleValuation",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
    "from": "openDiff::openDiff.add_split",
    "to": "openDiff",
    "kind": "subgoal"
+  },
+  {
+   "from": "openDiff::openDiff.chain_mono",
+   "to": "openDiff",
+   "kind": "subgoal"
+  },
+  {
+   "from": "openDiff::openDiff.chain_mono",
+   "to": "openDiff::openDiff.telescope_chain",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.eq_union_sub",
+   "to": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.eq_union_sub",
+   "to": "Dissection::Dissection.telescoping_step_mass",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.eq_union_sub",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "uses"
   },
   {
    "from": "openDiff::openDiff.eq_union_sub",
@@ -43677,7 +46104,42 @@
    "kind": "subgoal"
   },
   {
+   "from": "openDiff::openDiff.eq_zero_of_subset",
+   "to": "openDiff::openDiff.telescope_chain",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.le_left",
+   "to": "Dissection::Dissection.telescoping_sum_le",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.le_left",
+   "to": "openDiff",
+   "kind": "subgoal"
+  },
+  {
    "from": "openDiff::openDiff.mono_left",
+   "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.mono_left",
+   "to": "openDiff",
+   "kind": "subgoal"
+  },
+  {
+   "from": "openDiff::openDiff.telescope_chain",
+   "to": "Dissection::Dissection.telescoping_sum_mass",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.telescope_chain",
+   "to": "Dissection::Dissection.toValuation_le_empty",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.telescope_chain",
    "to": "openDiff",
    "kind": "subgoal"
   },
@@ -43685,6 +46147,11 @@
    "from": "openDiff::openDiff.telescope_pair",
    "to": "openDiff",
    "kind": "subgoal"
+  },
+  {
+   "from": "openDiff::openDiff.telescope_pair",
+   "to": "openDiff::openDiff.telescope_chain",
+   "kind": "uses"
   },
   {
    "from": "preimageUpperScottOpen",
@@ -51742,11 +54209,19 @@
   },
   {
    "from": "ContValuation",
+   "to": "openDiff::openDiff.chain_mono"
+  },
+  {
+   "from": "ContValuation",
    "to": "openDiff::openDiff.eq_union_sub"
   },
   {
    "from": "ContValuation",
    "to": "openDiff::openDiff.eq_zero_of_subset"
+  },
+  {
+   "from": "ContValuation",
+   "to": "openDiff::openDiff.le_left"
   },
   {
    "from": "ContValuation",
@@ -51779,6 +54254,10 @@
   {
    "from": "ContinuousDcpo",
    "to": "ScottOpen::ScottOpen.compl_finset_Iic"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "ScottOpen::ScottOpen.finsetUnion_carrier"
   },
   {
    "from": "ContinuousDcpo",
@@ -51842,6 +54321,10 @@
   },
   {
    "from": "DirectedHelpers",
+   "to": "ScottOpen::ScottOpen.finsetUnion_carrier"
+  },
+  {
+   "from": "DirectedHelpers",
    "to": "ScottOpen::ScottOpen.inter_scott"
   },
   {
@@ -51865,16 +54348,124 @@
    "to": "DirectedHelpers"
   },
   {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.basis_interpolation"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.total_lt_top"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis"
+  },
+  {
    "from": "Dissection::Dissection.crescent_subset_of_mem",
    "to": "Dissection"
   },
   {
-   "from": "Dissection::Dissection.toValuation_apply",
-   "to": "Dissection::Dissection.toValuation_isSimple"
+   "from": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+   "to": "Dissection"
   },
   {
-   "from": "Dissection::Dissection.toValuation_isSimple",
+   "from": "Dissection::Dissection.exists_telescoping_openDiff_gt",
+   "to": "Dissection::Dissection.exists_finsetApprox_gt_on_open"
+  },
+  {
+   "from": "Dissection::Dissection.mkTelescoping_mass",
+   "to": "Dissection::Dissection.toValuation_le_empty"
+  },
+  {
+   "from": "Dissection::Dissection.mkTelescoping_mass",
+   "to": "Dissection::Dissection.toValuation_le_of_mem"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_empty",
+   "to": "Dissection::Dissection.exists_finsetApprox_gt_on_open"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox",
+   "to": "Dissection::Dissection.exists_telescoping_openDiff_gt"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "to": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "to": "Dissection::Dissection.toValuation_le_empty"
+  },
+  {
+   "from": "Dissection::Dissection.openDiff_union_le_left",
+   "to": "Dissection::Dissection.toValuation_le_of_mem"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_last_eq_finsetApprox",
+   "to": "Dissection::Dissection.exists_telescoping_openDiff_gt"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_mono",
+   "to": "Dissection::Dissection.telescoping_step_mass"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_mono",
+   "to": "Dissection::Dissection.toValuation_le_empty"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_succ",
+   "to": "Dissection::Dissection.telescoping_step_mass"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_succ",
+   "to": "Dissection::Dissection.toValuation_le_empty"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_zero",
+   "to": "Dissection::Dissection.telescoping_sum_mass"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_zero",
+   "to": "Dissection::Dissection.toValuation_le_empty"
+  },
+  {
+   "from": "Dissection::Dissection.telescoping_step_mass",
+   "to": "Dissection::Dissection.telescoping_sum_mass"
+  },
+  {
+   "from": "Dissection::Dissection.telescoping_sum_le",
    "to": "Dissection"
+  },
+  {
+   "from": "Dissection::Dissection.telescoping_sum_mass",
+   "to": "Dissection::Dissection.telescoping_sum_le"
+  },
+  {
+   "from": "Dissection::Dissection.telescoping_sum_mass",
+   "to": "Dissection::Dissection.toValuation_le_of_mem"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_apply",
+   "to": "Dissection::Dissection.toValuation_le_empty"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_apply",
+   "to": "Dissection::Dissection.toValuation_le_of_mem"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_le_empty",
+   "to": "Dissection"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_le_of_mem",
+   "to": "Dissection"
+  },
+  {
+   "from": "Dissection::Dissection.union_eq_crescent_wayBelow",
+   "to": "Dissection::Dissection.openDiff_eq_iSup_finsetApprox"
   },
   {
    "from": "Dissection::Dissection.wayBelow_subset_of_mem",
@@ -51962,18 +54553,6 @@
   },
   {
    "from": "IsSimpleValuation",
-   "to": "Dissection::Dissection.crescent_subset_of_mem"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Dissection::Dissection.toValuation_apply"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Dissection::Dissection.wayBelow_subset_of_mem"
-  },
-  {
-   "from": "IsSimpleValuation",
    "to": "SubprobValuation::SubprobSet.closed_dSup"
   },
   {
@@ -51987,6 +54566,14 @@
   {
    "from": "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
    "to": "IsSimpleValuation"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "to": "IsSimpleValuation"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
@@ -52070,6 +54657,10 @@
   },
   {
    "from": "ScottContinuous",
+   "to": "ScottOpen::ScottOpen.finsetUnion_carrier"
+  },
+  {
+   "from": "ScottContinuous",
    "to": "ScottOpen::ScottOpen.inter_scott"
   },
   {
@@ -52102,6 +54693,10 @@
   },
   {
    "from": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+   "to": "ScottOpen"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
    "to": "ScottOpen"
   },
   {
@@ -52458,15 +55053,51 @@
   },
   {
    "from": "dirac",
-   "to": "IsSimpleValuation::IsSimpleValuation.basis_interpolation"
+   "to": "Dissection::Dissection.crescent_subset_of_mem"
   },
   {
    "from": "dirac",
-   "to": "IsSimpleValuation::IsSimpleValuation.total_lt_top"
+   "to": "Dissection::Dissection.mkTelescoping_mass"
   },
   {
    "from": "dirac",
-   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis"
+   "to": "Dissection::Dissection.openDiff_empty"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.openDiff_eq_sub_of_le"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.openDiff_union_le_left"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.telescopingW_last_eq_finsetApprox"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.telescopingW_mono"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.telescopingW_succ"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.telescopingW_zero"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.toValuation_apply"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.union_eq_crescent_wayBelow"
+  },
+  {
+   "from": "dirac",
+   "to": "Dissection::Dissection.wayBelow_subset_of_mem"
   },
   {
    "from": "dirac::dirac.apply",
@@ -52590,7 +55221,43 @@
   },
   {
    "from": "openDiff",
+   "to": "Dissection::Dissection.mkTelescoping_mass"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.openDiff_empty"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.openDiff_eq_sub_of_le"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.openDiff_union_le_left"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.telescopingW_last_eq_finsetApprox"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.telescopingW_mono"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.telescopingW_succ"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.telescopingW_zero"
+  },
+  {
+   "from": "openDiff",
    "to": "Dissection::Dissection.toValuation_apply"
+  },
+  {
+   "from": "openDiff",
+   "to": "Dissection::Dissection.union_eq_crescent_wayBelow"
   },
   {
    "from": "openDiff",
@@ -52599,6 +55266,10 @@
   {
    "from": "openDiff::openDiff.add_split",
    "to": "openDiff"
+  },
+  {
+   "from": "openDiff::openDiff.chain_mono",
+   "to": "openDiff::openDiff.telescope_chain"
   },
   {
    "from": "openDiff::openDiff.eq_union_sub",
@@ -52610,6 +55281,10 @@
   },
   {
    "from": "openDiff::openDiff.eq_zero_of_subset",
+   "to": "openDiff::openDiff.telescope_chain"
+  },
+  {
+   "from": "openDiff::openDiff.le_left",
    "to": "openDiff"
   },
   {
@@ -52617,8 +55292,12 @@
    "to": "openDiff"
   },
   {
-   "from": "openDiff::openDiff.telescope_pair",
+   "from": "openDiff::openDiff.telescope_chain",
    "to": "openDiff"
+  },
+  {
+   "from": "openDiff::openDiff.telescope_pair",
+   "to": "openDiff::openDiff.telescope_chain"
   },
   {
    "from": "preimageUpperScottOpen",
@@ -52900,7 +55579,7 @@
   "blocked": {
    "T1": 56,
    "T2": 9,
-   "T3": 33,
+   "T3": 32,
    "T4": 9,
    "T5": 0
   }

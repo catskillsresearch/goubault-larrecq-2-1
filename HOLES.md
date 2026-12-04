@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-04T15:09:52Z  
-**`sorry` occurrences:** 143 · 2 open · 152 blocked · 53 done + 15 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 45, 'provisional': 3, 'done': 14} · subgoals {'open': 2, 'blocked': 107, 'provisional': 12, 'done': 39} · 45 file(s) with `sorry`.
+**Updated:** 2026-12-04T16:22:21Z  
+**`sorry` occurrences:** 143 · 2 open · 151 blocked · 84 done + 7 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 45, 'provisional': 2, 'done': 15} · subgoals {'open': 2, 'blocked': 106, 'provisional': 5, 'done': 69} · 45 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -70,10 +70,26 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `Dcpo::Dcpo.le_dSup` | subgoal of dcpo | 0 |
 | done | `DirectedHelpers::directedOn_finset_ub` | subgoal of directed helpers | 0 |
 | done | `DirectedHelpers::directed_finset_cover_cofinal` | subgoal of directed helpers | 0 |
-| provisional | `Dissection::Dissection.crescent_subset_of_mem` | subgoal of Jones §5.1 | 0 |
-| provisional | `Dissection::Dissection.toValuation_apply` | subgoal of Jones §5.1 | 0 |
-| provisional | `Dissection::Dissection.toValuation_isSimple` | subgoal of Jones §5.1 | 0 |
-| provisional | `Dissection::Dissection.wayBelow_subset_of_mem` | subgoal of Jones §5.1 | 0 |
+| done | `Dissection::Dissection.crescent_subset_of_mem` | subgoal of Jones §5.1 | 0 |
+| done | `Dissection::Dissection.exists_finsetApprox_gt_on_open` | subgoal of Jones Lemma 5.3 / Thm 5.2 | 0 |
+| done | `Dissection::Dissection.exists_telescoping_openDiff_gt` | subgoal of Jones Lemma 5.3 | 0 |
+| done | `Dissection::Dissection.mkTelescoping_mass` | subgoal of Jones §5.1 | 0 |
+| done | `Dissection::Dissection.openDiff_empty` | subgoal of Jones Lemma 5.3 / Thm 5.2 | 0 |
+| done | `Dissection::Dissection.openDiff_eq_iSup_finsetApprox` | subgoal of Jones Lemma 5.3 / §5.1 note | 0 |
+| done | `Dissection::Dissection.openDiff_eq_sub_of_le` | subgoal of Jones §5.1 note | 0 |
+| done | `Dissection::Dissection.openDiff_union_le_left` | subgoal of Jones §5.1 | 0 |
+| done | `Dissection::Dissection.telescopingW_last_eq_finsetApprox` | subgoal of Jones Lemma 5.3 | 0 |
+| done | `Dissection::Dissection.telescopingW_mono` | subgoal of Jones Lemma 5.3 | 0 |
+| done | `Dissection::Dissection.telescopingW_succ` | subgoal of Jones Lemma 5.3 | 0 |
+| done | `Dissection::Dissection.telescopingW_zero` | subgoal of Jones Lemma 5.3 | 0 |
+| done | `Dissection::Dissection.telescoping_step_mass` | subgoal of Jones Lemma 5.3 / §5.1 note | 0 |
+| done | `Dissection::Dissection.telescoping_sum_le` | subgoal of Jones §5.1 | 0 |
+| done | `Dissection::Dissection.telescoping_sum_mass` | subgoal of Jones Lemma 5.3 / §5.1 note | 0 |
+| done | `Dissection::Dissection.toValuation_apply` | subgoal of Jones §5.1 | 0 |
+| done | `Dissection::Dissection.toValuation_le_empty` | subgoal of Jones §5.1 | 0 |
+| done | `Dissection::Dissection.toValuation_le_of_mem` | subgoal of Jones §5.1 | 0 |
+| done | `Dissection::Dissection.union_eq_crescent_wayBelow` | subgoal of Jones Lemma 5.3 / errata | 0 |
+| done | `Dissection::Dissection.wayBelow_subset_of_mem` | subgoal of Jones §5.1 | 0 |
 | blocked | `FPlus::FPlus.bound` | subgoal of FPlus (untagged) | 1 |
 | blocked | `FPlus::FPlus.continuous` | subgoal of FPlus (untagged) | 1 |
 | blocked | `FPlus::FPlus.cross_transport_comp` | subgoal of FPlus (untagged) | 1 |
@@ -86,7 +102,9 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `IsFinitelySeparated::IsFinitelySeparated.le_id` | subgoal of finitely separated map | 0 |
 | done | `IsFinitelySeparated::IsFinitelySeparated.wayBelow` | subgoal of finitely separated map | 0 |
 | open | `IsSimpleValuation::IsSimpleValuation.basis_interpolation` | subgoal of Jones / Jung–Tix | 1 |
-| provisional | `IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis` | subgoal of Jones Cor. 5.4 | 0 |
+| done | `IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis` | subgoal of Jones Cor. 5.4 | 0 |
+| done | `IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open` | subgoal of Jones Lemma 5.3 / Thm 5.2 | 0 |
+| done | `IsSimpleValuation::IsSimpleValuation.toValuation_isSimple` | subgoal of Jones §5.1 | 0 |
 | done | `IsSimpleValuation::IsSimpleValuation.total_lt_top` | subgoal of Jones / Jung–Tix | 0 |
 | open | `IsSimpleValuation::IsSimpleValuation.wayBelow_basis` | subgoal of Jones Thm 5.2 / Cor 5.4 | 1 |
 | blocked | `Main::V_isFS` | subgoal of Main theorems (V, V_≤1, V_1) (untagged) | 1 |
@@ -98,13 +116,14 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `ScottContinuous::ScottContinuous.comp` | subgoal of Scott continuity | 0 |
 | done | `ScottOpen::ScottOpen.compl_finset_Iic` | subgoal of Scott topology | 0 |
 | done | `ScottOpen::ScottOpen.eq_iUnion_wayBelow` | subgoal of Jones §2.1.3 | 0 |
+| done | `ScottOpen::ScottOpen.finsetUnion_carrier` | subgoal of Scott topology (untagged) | 0 |
 | done | `ScottOpen::ScottOpen.inter_scott` | subgoal of Scott topology | 0 |
 | done | `ScottOpen::ScottOpen.preimage_scott` | subgoal of Scott topology | 0 |
 | done | `ScottOpen::ScottOpen.union_scott` | subgoal of Scott topology | 0 |
 | done | `ScottOpen::ScottOpen.wayBelow_mem` | subgoal of Scott topology (untagged) | 0 |
 | done | `SubprobSet::SubprobSet.isLowerSet` | subgoal of subprobability set (untagged) | 0 |
-| blocked | `SubprobValuation::SubprobSet.closed_dSup` | subgoal of V_≤1 (untagged) | 1 |
-| provisional | `SubprobValuation::SubprobValuation.eq_subtype` | subgoal of V_≤1 (untagged) | 0 |
+| done | `SubprobValuation::SubprobSet.closed_dSup` | subgoal of V_≤1 (untagged) | 1 |
+| done | `SubprobValuation::SubprobValuation.eq_subtype` | subgoal of V_≤1 (untagged) | 0 |
 | blocked | `TentParams::TentParams.K0_lt_K` | subgoal of log-tent parameters (Component 4) (untagged) | 1 |
 | provisional | `TentParams::TentParams.K0_pos` | subgoal of log-tent parameters (Component 4) (untagged) | 0 |
 | provisional | `TentParams::TentParams.K_pos` | subgoal of log-tent parameters (Component 4) (untagged) | 0 |
@@ -158,9 +177,12 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | blocked | `openA::openA.subset_B_of_ssubset` | subgoal of openA (untagged) | 1 |
 | blocked | `openB::openB.subset_A` | subgoal of openB (untagged) | 1 |
 | done | `openDiff::openDiff.add_split` | subgoal of Jones §5.1 note | 0 |
+| done | `openDiff::openDiff.chain_mono` | subgoal of Jones §5.1 note | 0 |
 | done | `openDiff::openDiff.eq_union_sub` | subgoal of Jones §5.1 / §3.9 note | 0 |
 | done | `openDiff::openDiff.eq_zero_of_subset` | subgoal of Jones §5.1 note | 0 |
+| done | `openDiff::openDiff.le_left` | subgoal of Jones §5.1 note | 0 |
 | done | `openDiff::openDiff.mono_left` | subgoal of Jones §5.1 note | 0 |
+| done | `openDiff::openDiff.telescope_chain` | subgoal of Jones §5.1 note | 0 |
 | done | `openDiff::openDiff.telescope_pair` | subgoal of Jones §5.1 note | 0 |
 | blocked | `profile::profile.attains_dSup` | subgoal of profile (untagged) | 1 |
 | blocked | `profile::profile.exists_mem_of_dSup` | subgoal of profile (untagged) | 1 |
@@ -181,7 +203,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | blocked | `sqFamily::sqFamily.dominated_pair` | subgoal of square family {h²} (untagged) | 1 |
 | blocked | `sqFamily::sqFamily.fs` | subgoal of square family {h²} (untagged) | 1 |
 | blocked | `sqFamily::sqFamily.isLUB` | subgoal of square family {h²} (untagged) | 1 |
-| provisional | `sqFamily::sqFamily.nonempty` | subgoal of square family {h²} (untagged) | 0 |
+| done | `sqFamily::sqFamily.nonempty` | subgoal of square family {h²} (untagged) | 0 |
 | blocked | `wPlus::wPlus.continuous` | subgoal of wPlus (untagged) | 1 |
 | blocked | `wPlus::wPlus.eq_one_on_plateau` | subgoal of wPlus (untagged) | 1 |
 | blocked | `wPlus::wPlus.le_one` | subgoal of wPlus (untagged) | 1 |
@@ -213,11 +235,11 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
 | done | `ContValuation` | continuous valuation V | 0 |  |
-| provisional | `Dissection` | dissection (Jones §5.1) | 0 | `Dissection::Dissection.crescent_subset_of_mem`, `Dissection::Dissection.toValuation_apply`, `Dissection::Dissection.toValuation_isSimple`, `Dissection::Dissection.wayBelow_subset_of_mem`, `IsSimpleValuation` |
-| blocked | `IsSimpleValuation` | simple valuations | 2 | `IsSimpleValuation::IsSimpleValuation.basis_interpolation`, `IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis`, `IsSimpleValuation::IsSimpleValuation.wayBelow_basis` |
+| done | `Dissection` | dissection (Jones §5.1) | 0 |  |
+| blocked | `IsSimpleValuation` | simple valuations | 2 | `IsSimpleValuation::IsSimpleValuation.basis_interpolation`, `IsSimpleValuation::IsSimpleValuation.wayBelow_basis` |
 | done | `ProbValuation` | V_1 | 0 |  |
 | done | `SubprobSet` | subprobability set | 0 |  |
-| blocked | `SubprobValuation` | V_≤1 | 1 | `IsSimpleValuation`, `SubprobValuation::SubprobSet.closed_dSup`, `SubprobValuation::SubprobValuation.eq_subtype` |
+| blocked | `SubprobValuation` | V_≤1 | 1 | `IsSimpleValuation` |
 | blocked | `cellVal` |  | 3 | `IsSimpleValuation`, `ProfileData`, `SubprobValuation`, `anchor`, `cellC`, `cellVal::cellVal.le_A`, `cellVal::cellVal.univ`, `diffVal`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep` |
 | blocked | `diffVal` |  | 6 | `IsSimpleValuation`, `SubprobValuation`, `diffVal::diffVal.modular`, `diffVal::diffVal.mono`, `diffVal::diffVal.scott`, `diffVal::diffVal.strict`, `diffVal::diffVal.telescoping_inter` |
 | done | `dirac` | Dirac δ_x | 0 |  |
@@ -272,7 +294,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | blocked | `kappa` |  | 1 | `FPlus`, `FPlusReal`, `IsSimpleValuation`, `ProfileData`, `SubprobValuation`, `TentParams`, `WPlusReal`, `anchor`, `cellC`, `cellVal`, `clamp`, `diffVal`, `eta`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
 | blocked | `rawCoeff` |  | 1 | `FPlus`, `FPlusReal`, `IsSimpleValuation`, `ProfileData`, `SubprobValuation`, `TentParams`, `WPlusReal`, `anchor`, `cellC`, `cellVal`, `clamp`, `diffVal`, `eta`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `rawTerm`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
 | blocked | `rawTerm` |  | 1 | `FPlus`, `FPlusReal`, `IsSimpleValuation`, `ProfileData`, `SubprobValuation`, `TentParams`, `WPlusReal`, `anchor`, `cellC`, `cellVal`, `clamp`, `diffVal`, `eta`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
-| blocked | `sqFamily` | square family {h²} | 4 | `FPlus`, `FPlusReal`, `IsSimpleValuation`, `ProfileData`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellC`, `cellPushReal`, `cellVal`, `clamp`, `coeffMax`, `diffVal`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB`, `sqFamily::sqFamily.nonempty`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| blocked | `sqFamily` | square family {h²} | 4 | `FPlus`, `FPlusReal`, `IsSimpleValuation`, `ProfileData`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellC`, `cellPushReal`, `cellVal`, `clamp`, `coeffMax`, `diffVal`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
 
 ### Proof components 1–7
 
