@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-04T14:10:58Z",
+ "updated": "2026-12-04T14:12:32Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 167,
+ "sorryCount": 166,
  "counts": {
   "open": 1,
-  "blocked": 177,
+  "blocked": 175,
   "provisional": 12,
-  "done": 8
+  "done": 10
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 55,
+  "blocked": 54,
   "provisional": 4,
-  "done": 1
+  "done": 2
  },
  "subgoalCounts": {
   "open": 1,
-  "blocked": 122,
+  "blocked": 121,
   "provisional": 8,
-  "done": 7
+  "done": 8
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -55,7 +55,6 @@
   "ContValuation::ContValuation.finsetSum_apply",
   "ContValuation::ContValuation.finsetSum_exists",
   "ContinuousDcpo::WayBelow.interpolation",
-  "DirectedHelpers::directed_finset_cover_cofinal",
   "FPlus::FPlus.bound",
   "FPlus::FPlus.continuous",
   "FPlus::FPlus.cross_transport_comp",
@@ -257,7 +256,6 @@
     "Component1::component1_square_saturation",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -392,7 +390,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -548,7 +545,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -692,7 +688,6 @@
     "Component2::upper_union_A_subset_of_anchors_mem",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -829,7 +824,6 @@
     "Component1",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -982,7 +976,6 @@
     "Component1",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -1135,7 +1128,6 @@
     "Component1",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -1306,7 +1298,6 @@
     "Component3::upper_erase_minimal_props",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -1448,7 +1439,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -1603,7 +1593,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -1761,7 +1750,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -1918,7 +1906,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -2075,7 +2062,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -2230,7 +2216,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -2385,7 +2370,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -2547,7 +2531,6 @@
     "Component5::roundGrid_spec",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -2688,7 +2671,6 @@
     "Component3",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -2848,7 +2830,6 @@
     "Component3",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -3012,7 +2993,6 @@
     "Component3",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -3172,7 +3152,6 @@
     "Component3",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -3351,7 +3330,6 @@
     "Component6::upward_move_updates_ssubset",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -3494,7 +3472,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -3656,7 +3633,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -3815,7 +3791,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -3979,7 +3954,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -4140,7 +4114,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -4299,7 +4272,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -4460,7 +4432,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -4619,7 +4590,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -4778,7 +4748,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -4947,7 +4916,6 @@
     "Component7::single_fs_pushforward_reach",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -5095,7 +5063,6 @@
     "Component6",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -5260,7 +5227,6 @@
     "Component6",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -5424,7 +5390,6 @@
     "Component6",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -5585,7 +5550,6 @@
     "Component6",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -5746,7 +5710,6 @@
     "Component6",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -5858,7 +5821,6 @@
     "ContValuation::ContValuation.finsetSum_apply",
     "ContValuation::ContValuation.finsetSum_exists",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -5944,7 +5906,6 @@
    "blockers": [
     "ContValuation::ContValuation.finsetSum_exists",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -5992,7 +5953,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -6047,7 +6007,6 @@
    ],
    "blockers": [
     "ContinuousDcpo::WayBelow.interpolation",
-    "DirectedHelpers",
     "ScottContinuous",
     "WayBelow"
    ],
@@ -6084,7 +6043,6 @@
     "WayBelow"
    ],
    "blockers": [
-    "DirectedHelpers",
     "ScottContinuous",
     "WayBelow"
    ],
@@ -6187,26 +6145,22 @@
    "sectionTitle": "Domain theory core",
    "paper": null,
    "file": "GoubaultLarrecq21/DirectedHelpers.lean",
-   "sorryCount": 1,
-   "holes": [
-    "directed_finset_cover_cofinal"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 2
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "Dcpo",
     "DirectedHelpers::directedOn_finset_ub",
     "DirectedHelpers::directed_finset_cover_cofinal"
    ],
-   "blockers": [
-    "DirectedHelpers::directed_finset_cover_cofinal"
-   ],
-   "detail": "1 sorry: directed_finset_cover_cofinal"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "DirectedHelpers::directedOn_finset_ub",
@@ -6244,48 +6198,30 @@
    "kind": "subgoal",
    "section": "Core",
    "sectionTitle": "Domain theory core",
-   "paper": "subgoal of DirectedHelpers",
+   "paper": "subgoal of directed helpers",
    "parentGoal": "DirectedHelpers",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/DirectedHelpers.lean",
-   "sorryCount": 1,
-   "holes": [
-    "directed_finset_cover_cofinal"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "Finite-cover cofinality on a directed set (pigeonhole).",
+   "doc": "**Subgoal** (directed helpers): finite-cover cofinality on a directed set (pigeonhole). If every `d ∈ s` satisfies `P d m` for some `m ∈ M`, then some `m ∈ M` works cofinally in `s`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
-    "Dcpo"
+    "Dcpo",
+    "DirectedHelpers::directedOn_finset_ub"
    ],
    "blockers": [],
-   "detail": "sorry: directed_finset_cover_cofinal — subgoal of DirectedHelpers (in DirectedHelpers) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 32.5,
-    "tier": "T2",
-    "tierName": "easy",
-    "reason": "90 tokens; 5 binders; cites 0",
-    "features": {
-     "tokens": 90,
-     "binders": 5,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: directed_finset_cover_cofinal — subgoal of directed helpers (in DirectedHelpers) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "FPlus",
@@ -6354,7 +6290,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus::FPlus.bound",
     "FPlus::FPlus.continuous",
     "FPlus::FPlus.cross_transport_comp",
@@ -6460,7 +6395,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -6586,7 +6520,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
     "IsFSDomain",
@@ -6712,7 +6645,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -6832,7 +6764,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -6942,7 +6873,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal::FPlusReal.continuous",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -7041,7 +6971,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -7126,7 +7055,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain::IsFSDomain.closed_under_retract",
     "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet",
     "IsFinitelySeparated",
@@ -7172,7 +7100,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFinitelySeparated",
     "ScottContinuous",
     "WayBelow"
@@ -7234,7 +7161,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFinitelySeparated",
     "ScottContinuous",
     "WayBelow"
@@ -7286,7 +7212,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFinitelySeparated::IsFinitelySeparated.comp_self",
     "IsFinitelySeparated::IsFinitelySeparated.wayBelow",
     "ScottContinuous",
@@ -7330,7 +7255,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "DirectedHelpers",
     "ScottContinuous",
     "ScottContinuous::ScottContinuous.comp",
     "WayBelow"
@@ -7406,8 +7330,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "DirectedHelpers",
-    "DirectedHelpers::directed_finset_cover_cofinal",
     "ScottContinuous",
     "WayBelow"
    ],
@@ -7455,7 +7377,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
@@ -7516,7 +7437,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ProbValuation",
@@ -7590,7 +7510,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ProbValuation",
@@ -7664,7 +7583,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ProbValuation",
@@ -7791,7 +7709,6 @@
     "Component7",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -7946,7 +7863,6 @@
     "Component7",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -8112,7 +8028,6 @@
     "Component7",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -8278,7 +8193,6 @@
     "Component7",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -8441,7 +8355,6 @@
     "Component7",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -8607,7 +8520,6 @@
     "Component7",
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -8754,7 +8666,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -8888,7 +8799,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -8991,7 +8901,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -9049,7 +8958,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -9100,7 +9008,6 @@
     "ScottContinuous::ScottContinuous.comp"
    ],
    "blockers": [
-    "DirectedHelpers",
     "ScottContinuous::ScottContinuous.comp"
    ],
    "detail": "1 sorry: comp"
@@ -9128,14 +9035,12 @@
    "axioms": [
     "sorryAx"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "Dcpo",
     "DirectedHelpers"
    ],
-   "blockers": [
-    "DirectedHelpers"
-   ],
+   "blockers": [],
    "detail": "sorry: ScottContinuous.comp — subgoal of Scott continuity (in ScottContinuous) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 19.2,
@@ -9192,7 +9097,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -9242,7 +9146,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -9301,7 +9204,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -9360,7 +9262,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -9419,7 +9320,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -9477,7 +9377,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -9559,7 +9458,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -9627,7 +9525,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -9717,7 +9614,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -9815,7 +9711,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -9897,7 +9792,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -9979,7 +9873,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -10061,7 +9954,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -10145,7 +10037,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -10243,7 +10134,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -10339,7 +10229,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -10414,7 +10303,6 @@
     "WayBelow::WayBelow.le"
    ],
    "blockers": [
-    "DirectedHelpers",
     "ScottContinuous",
     "WayBelow::WayBelow.le"
    ],
@@ -10450,7 +10338,6 @@
     "ScottContinuous"
    ],
    "blockers": [
-    "DirectedHelpers",
     "ScottContinuous"
    ],
    "detail": "sorry: WayBelow.le — subgoal of way-below ≪ (in WayBelow) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -10539,7 +10426,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -10639,7 +10525,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -10721,7 +10606,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -10816,7 +10700,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -10911,7 +10794,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -11007,7 +10889,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -11115,7 +10996,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -11223,7 +11103,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -11355,7 +11234,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -11486,7 +11364,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -11623,7 +11500,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -11759,7 +11635,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -11896,7 +11771,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -12032,7 +11906,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -12169,7 +12042,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -12310,7 +12182,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlus::FPlus.mono",
     "FPlusReal",
@@ -12450,7 +12321,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -12586,7 +12456,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -12722,7 +12591,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -12858,7 +12726,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -12994,7 +12861,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -13126,7 +12992,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -13216,7 +13081,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -13309,7 +13173,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -13411,7 +13274,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -13495,7 +13357,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -13593,7 +13454,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -13689,7 +13549,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -13777,7 +13636,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -13879,7 +13737,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -13987,7 +13844,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -14078,7 +13934,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -14145,7 +14000,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -14223,7 +14077,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -14302,7 +14155,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -14381,7 +14233,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -14459,7 +14310,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -14527,7 +14377,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -14579,7 +14428,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -14645,7 +14493,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
@@ -14739,7 +14586,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -14851,7 +14697,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -14975,7 +14820,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -15097,7 +14941,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -15219,7 +15062,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -15341,7 +15183,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -15457,7 +15298,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -15577,7 +15417,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -15688,7 +15527,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -15779,7 +15617,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -15853,7 +15690,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -15938,7 +15774,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16023,7 +15858,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16108,7 +15942,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16193,7 +16026,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16274,7 +16106,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16346,7 +16177,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16423,7 +16253,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16493,7 +16322,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16562,7 +16390,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16645,7 +16472,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16728,7 +16554,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16811,7 +16636,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16894,7 +16718,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16976,7 +16799,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -17053,7 +16875,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -17121,7 +16942,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -17205,7 +17025,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -17282,7 +17101,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -17392,7 +17210,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -17501,7 +17318,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -17622,7 +17438,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlus::FPlus.bound",
     "FPlusReal",
@@ -17752,7 +17567,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlus::FPlus.continuous",
     "FPlusReal",
@@ -17884,7 +17698,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlus::FPlus.mono",
     "FPlusReal",
@@ -18007,7 +17820,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -18117,7 +17929,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -18219,7 +18030,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
     "IsFSDomain",
@@ -18312,7 +18122,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -18373,7 +18182,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -18466,7 +18274,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -18568,7 +18375,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -18690,7 +18496,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -18828,7 +18633,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -18977,7 +18781,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -19129,7 +18932,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -19281,7 +19083,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
@@ -19491,7 +19292,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -19599,7 +19399,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
     "IsFSDomain",
@@ -19719,7 +19518,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -19835,7 +19633,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -19949,7 +19746,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -20052,7 +19848,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -20142,7 +19937,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -20253,7 +20047,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -20364,7 +20157,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
     "IsFSDomain",
@@ -20488,7 +20280,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -20608,7 +20399,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -20726,7 +20516,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -20832,7 +20621,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -20925,7 +20713,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -25583,6 +25370,11 @@
    "from": "DirectedHelpers::directedOn_finset_ub",
    "to": "DirectedHelpers",
    "kind": "subgoal"
+  },
+  {
+   "from": "DirectedHelpers::directedOn_finset_ub",
+   "to": "DirectedHelpers::directed_finset_cover_cofinal",
+   "kind": "uses"
   },
   {
    "from": "DirectedHelpers::directed_finset_cover_cofinal",
@@ -53829,10 +53621,6 @@
    "to": "DirectedHelpers::directedOn_finset_ub"
   },
   {
-   "from": "Dcpo",
-   "to": "DirectedHelpers::directed_finset_cover_cofinal"
-  },
-  {
    "from": "Dcpo::Dcpo.dSup_le",
    "to": "Dcpo"
   },
@@ -53846,7 +53634,7 @@
   },
   {
    "from": "DirectedHelpers::directedOn_finset_ub",
-   "to": "DirectedHelpers"
+   "to": "DirectedHelpers::directed_finset_cover_cofinal"
   },
   {
    "from": "DirectedHelpers::directed_finset_cover_cofinal",
@@ -54707,14 +54495,14 @@
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 0,
-   "T2": 1,
+   "T1": 1,
+   "T2": 0,
    "T3": 0,
    "T4": 0,
    "T5": 0
   },
   "blocked": {
-   "T1": 61,
+   "T1": 60,
    "T2": 16,
    "T3": 36,
    "T4": 9,

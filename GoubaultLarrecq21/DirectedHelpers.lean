@@ -32,11 +32,28 @@ theorem directedOn_finset_ub {X : Type*} [Preorder X] {s : Set X}
     · exact hae
     · exact (hdA x hxA).trans hde
 
-/-- Finite-cover cofinality on a directed set (pigeonhole). -/
+/-- **Subgoal** (directed helpers): finite-cover cofinality on a directed set (pigeonhole).
+If every `d ∈ s` satisfies `P d m` for some `m ∈ M`, then some `m ∈ M` works cofinally in `s`. -/
 theorem directed_finset_cover_cofinal {X Y : Type*} [Preorder X]
     {s : Set X} (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s)
     (M : Finset Y) (P : X → Y → Prop)
     (hcover : ∀ d ∈ s, ∃ m ∈ M, P d m) :
-    ∃ m ∈ M, ∀ d ∈ s, ∃ d' ∈ s, d ≤ d' ∧ P d' m := sorry
+    ∃ m ∈ M, ∀ d ∈ s, ∃ d' ∈ s, d ≤ d' ∧ P d' m := by
+  classical
+  by_contra hfail
+  push Not at hfail
+  -- For each `m ∈ M`, pick a witness `d_m ∈ s` above which `P · m` never holds.
+  let D : Finset X :=
+    M.attach.image fun m : { x // x ∈ M } => Classical.choose (hfail m.1 m.2)
+  have hD_s : ∀ x ∈ D, x ∈ s := by
+    intro x hx
+    obtain ⟨m, _, rfl⟩ := Finset.mem_image.mp hx
+    exact (Classical.choose_spec (hfail m.1 m.2)).1
+  obtain ⟨e, he, heub⟩ := directedOn_finset_ub hne hdir D hD_s
+  obtain ⟨m, hm, hPm⟩ := hcover e he
+  let d_m := Classical.choose (hfail m hm)
+  have hd_mem : d_m ∈ D :=
+    Finset.mem_image.mpr ⟨⟨m, hm⟩, Finset.mem_attach M ⟨m, hm⟩, rfl⟩
+  exact (Classical.choose_spec (hfail m hm)).2 e he (heub d_m hd_mem) hPm
 
 end GoubaultLarrecq21

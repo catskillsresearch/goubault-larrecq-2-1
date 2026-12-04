@@ -921,6 +921,7 @@ DirectedHelpers -hard-> wTent::wTent.nonneg
 DirectedHelpers -hard-> wTentReal
 DirectedHelpers -hard-> wTentReal::wTentReal.continuous
 DirectedHelpers::directedOn_finset_ub -hard-> DirectedHelpers
+DirectedHelpers::directedOn_finset_ub -uses-> DirectedHelpers::directed_finset_cover_cofinal
 DirectedHelpers::directed_finset_cover_cofinal -hard-> DirectedHelpers
 DirectedHelpers::directed_finset_cover_cofinal -uses-> IsFinitelySeparated::IsFinitelySeparated.wayBelow
 FPlus -hard-> Component1

@@ -71,6 +71,7 @@ DECL_RE = re.compile(
 VERIFIED: set[str] = {
     # Add a module id only after a successful `lake build` of that module with no sorry.
     "Dcpo",
+    "DirectedHelpers",
 }
 
 # Paper labels for modules that carry a numbered result or definition.
