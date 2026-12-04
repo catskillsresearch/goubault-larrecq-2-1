@@ -13,6 +13,8 @@ public import GoubaultLarrecq21.IsFinitelySeparated
 public import GoubaultLarrecq21.IsFSDomain
 public import GoubaultLarrecq21.ScottOpen
 public import GoubaultLarrecq21.ContValuation
+public import GoubaultLarrecq21.openDiff
+public import GoubaultLarrecq21.Dissection
 public import GoubaultLarrecq21.SubprobSet
 public import GoubaultLarrecq21.SubprobValuation
 public import GoubaultLarrecq21.ProbValuation

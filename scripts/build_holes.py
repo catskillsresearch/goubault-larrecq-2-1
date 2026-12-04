@@ -78,7 +78,13 @@ VERIFIED: set[str] = {
     "IsFinitelySeparated",
     "IsFSDomain",
     "ScottOpen",
+    "ContValuation",
+    "pushforward",
+    "SubprobSet",
+    "ProbValuation",
     "dirac",
+    "openDiff",
+    "Dissection",
 }
 
 # Paper labels for modules that carry a numbered result or definition.
@@ -96,6 +102,8 @@ PAPER_LABEL: dict[str, str] = {
     "ProbValuation": "V_1",
     "IsSimpleValuation": "simple valuations",
     "dirac": "Dirac δ_x",
+    "openDiff": "crescent mass δ_μ (Jones §5.1)",
+    "Dissection": "dissection (Jones §5.1)",
     "pushforward": "pushforward g_*μ",
     "ProfileData": "profile–anchor data (Component 2)",
     "TentParams": "log-tent parameters (Component 4)",
@@ -129,7 +137,8 @@ MODULE_SECTION: dict[str, str] = {
     "ContValuation": "Valuation", "SubprobSet": "Valuation",
     "SubprobValuation": "Valuation", "ProbValuation": "Valuation",
     "IsSimpleValuation": "Valuation", "dirac": "Valuation", "pushforward": "Valuation",
-    "diffVal": "Valuation", "cellVal": "Valuation",
+    "openDiff": "Valuation", "diffVal": "Valuation", "cellVal": "Valuation",
+    "Dissection": "Valuation",
     "profile": "Profile", "profileRange": "Profile", "preimageUpperScottOpen": "Profile",
     "openA": "Profile", "openB": "Profile", "cellC": "Profile", "profileRep": "Profile",
     "anchor": "Profile", "ProfileData": "Profile",

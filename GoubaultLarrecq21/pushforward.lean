@@ -6,40 +6,54 @@ module
 
 public import Mathlib
 public import GoubaultLarrecq21.Dcpo
-public import GoubaultLarrecq21.DirectedHelpers
 public import GoubaultLarrecq21.ScottContinuous
-public import GoubaultLarrecq21.WayBelow
-public import GoubaultLarrecq21.ContinuousDcpo
-public import GoubaultLarrecq21.IsFinitelySeparated
-public import GoubaultLarrecq21.IsFSDomain
 public import GoubaultLarrecq21.ScottOpen
 public import GoubaultLarrecq21.ContValuation
-public import GoubaultLarrecq21.SubprobSet
-public import GoubaultLarrecq21.SubprobValuation
-public import GoubaultLarrecq21.ProbValuation
-public import GoubaultLarrecq21.dirac
-public import GoubaultLarrecq21.IsSimpleValuation
 
 @[expose] public section
 
 open scoped ENNReal BigOperators
 
+universe u
+
 namespace GoubaultLarrecq21
 
 /-- Pushforward of a continuous valuation along a Scott-continuous map. -/
-noncomputable def pushforward {D E : Type*} [Dcpo D] [Dcpo E]
-    (g : D → E) (hg : ScottContinuous g) (μ : ContValuation D) : ContValuation E :=
-  sorry
+noncomputable def pushforward {D E : Type u} [Dcpo D] [Dcpo E]
+    (g : D → E) (hg : ScottContinuous g) (μ : ContValuation D) : ContValuation E where
+  toFun := fun U => μ (ScottOpen.preimage g hg U)
+  strict := by
+    intro U hU
+    exact μ.strict _ (by simp [ScottOpen.preimage, hU])
+  mono := by
+    intro U V h
+    exact μ.mono _ _ fun x hx => h hx
+  modular := by
+    intro U V Ucup Ucap hcup hcap
+    refine μ.modular _ _ _ _ ?_ ?_
+    · simp [ScottOpen.preimage, hcup]
+    · simp [ScottOpen.preimage, hcap]
+  scott := by
+    intro ι U Utop hι hdir hUnion
+    let V : ι → ScottOpen D := fun i => ScottOpen.preimage g hg (U i)
+    let Vtop : ScottOpen D := ScottOpen.preimage g hg Utop
+    have hdirV : Directed (· ⊆ ·) (fun i => (V i).carrier) := fun i j => by
+      obtain ⟨k, hik, hjk⟩ := hdir i j
+      exact ⟨k, Set.preimage_mono hik, Set.preimage_mono hjk⟩
+    have hUnionV : Vtop.carrier = ⋃ i, (V i).carrier := by
+      simp [V, Vtop, ScottOpen.preimage, hUnion, Set.preimage_iUnion]
+    exact μ.scott ι V Vtop hι hdirV hUnionV
 
 namespace pushforward
 
-theorem scott {D E : Type*} [Dcpo D] [Dcpo E]
+/-- **Subgoal** (pushforward): Scott continuity of `U ↦ g_*μ(U)` in the open argument. -/
+theorem scott {D E : Type u} [Dcpo D] [Dcpo E]
     (g : D → E) (hg : ScottContinuous g) (μ : ContValuation D)
-    {ι : Type*} (U : ι → ScottOpen E) (Utop : ScottOpen E)
+    (ι : Type u) (U : ι → ScottOpen E) (Utop : ScottOpen E)
     (hι : Nonempty ι) (hdir : Directed (· ⊆ ·) (fun i => (U i).carrier))
     (hUtop : Utop.carrier = ⋃ i, (U i).carrier) :
     pushforward g hg μ Utop = ⨆ i, pushforward g hg μ (U i) :=
-  sorry
+  (pushforward g hg μ).scott ι U Utop hι hdir hUtop
 
 end pushforward
 

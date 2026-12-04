@@ -6,8 +6,6 @@ module
 
 public import Mathlib
 public import GoubaultLarrecq21.Dcpo
-public import GoubaultLarrecq21.WayBelow
-public import GoubaultLarrecq21.ContinuousDcpo
 public import GoubaultLarrecq21.ScottOpen
 
 @[expose] public section
@@ -203,11 +201,5 @@ noncomputable instance instDcpoContValuation (D : Type*) [Dcpo D] : Dcpo (ContVa
       exact le_iSup (fun ν : S => (ν : ContValuation D) U) ⟨μ, hμ⟩
     · intro ν hν U
       exact iSup_le fun μ : S => (hν μ.2) U
-
-/-- Continuity of `V(D)` for continuous `D` is Jones' theorem (simple valuations form a
-basis); deferred pending the simple-valuation interpolation API. -/
-noncomputable instance instContinuousDcpoContValuation (D : Type*) [ContinuousDcpo D] :
-    ContinuousDcpo (ContValuation D) :=
-  sorry
 
 end GoubaultLarrecq21

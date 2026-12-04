@@ -8,6 +8,8 @@ public import Mathlib
 public import GoubaultLarrecq21.Dcpo
 public import GoubaultLarrecq21.DirectedHelpers
 public import GoubaultLarrecq21.ScottContinuous
+public import GoubaultLarrecq21.WayBelow
+public import GoubaultLarrecq21.ContinuousDcpo
 
 @[expose] public section
 
@@ -124,6 +126,37 @@ theorem compl_finset_Iic {D : Type*} [Dcpo D] {m : ℕ} (y : Fin m → D) (J : F
       exact hsup j hj this
   }, rfl⟩
 
+/-- Jones' `V_b = {x | b ≪ x}`: Scott-open on a continuous dcpo. -/
+def wayBelow {D : Type*} [ContinuousDcpo D] (b : D) : ScottOpen D where
+  carrier := {x : D | b ≪ x}
+  isUpper := fun _ _ hxy hx => WayBelow.trans_le hx hxy
+  scott := by
+    intro s hne hdir hb
+    obtain ⟨z, hbz, hzs⟩ := WayBelow.interpolation hb
+    obtain ⟨x, hx, hzx⟩ := hzs s hne hdir le_rfl
+    exact ⟨x, hx, WayBelow.trans_le hbz hzx⟩
+
+theorem wayBelow_mem {D : Type*} [ContinuousDcpo D] (b x : D) :
+    x ∈ (wayBelow b).carrier ↔ b ≪ x :=
+  Iff.rfl
+
+/-- **Subgoal** (Jones §2.1.3): Scott opens are unions of way-below opens
+`O = ⋃_{x ∈ O} V_x`. -/
+theorem eq_iUnion_wayBelow {D : Type*} [ContinuousDcpo D] (O : ScottOpen D) :
+    O.carrier = ⋃ x ∈ O.carrier, (wayBelow x).carrier := by
+  ext y
+  constructor
+  · intro hy
+    have hne : {x : D | x ≪ y}.Nonempty := ContinuousDcpo.wayBelow_nonempty y
+    have hdir : DirectedOn (· ≤ ·) {x : D | x ≪ y} := ContinuousDcpo.wayBelow_directed y
+    have hsup : Dcpo.dSup {x | x ≪ y} hne hdir = y := ContinuousDcpo.wayBelow_dSup y
+    have hy' : Dcpo.dSup {x | x ≪ y} hne hdir ∈ O.carrier := by
+      rwa [hsup]
+    obtain ⟨x, hxWB, hxO⟩ := O.scott _ hne hdir hy'
+    exact (Set.mem_iUnion₂).2 ⟨x, hxO, (wayBelow_mem x y).mpr hxWB⟩
+  · intro hy
+    obtain ⟨x, hxO, hyx⟩ := (Set.mem_iUnion₂).1 hy
+    exact O.isUpper (WayBelow.le ((wayBelow_mem x y).mp hyx)) hxO
 end ScottOpen
 
 end GoubaultLarrecq21

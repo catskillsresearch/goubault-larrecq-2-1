@@ -1,23 +1,67 @@
 {
- "updated": "2026-12-04T14:28:53Z",
+ "updated": "2026-12-04T15:09:52Z",
  "formula": "Quick heuristic difficulty ranking of unfinished subgoals (no proving, no Lean runs).\n\nEach open or blocked subgoal gets a 0–100 score from cheap static features of its Lean statement\nand docstring, and a tier T1 (trivial) … T5 (major theorem):\n\n  score = 10 (base)\n        + length   min(30, tokens / 6)          statement size\n        + binders  min(15, 1.5 · #∀∃∑∫⨆⨅⋃fun)   quantifier / binder load\n        + uses     min(20, 4 · #cited subgoals)  how many other subgoals it assembles\n        + depth    min(15, 1.5 · #unfinished subgoals reachable only transitively through cited\n                   subgoals)  how much unfinished theory sits underneath it\n        + heavy    30 if it names a big theorem or theory (BDG, Fukushima, Riesz, Hausdorff,\n                   stopping times / first exit times, joint measurability, …),\n                   +10 more if the docstring cites a reference ([AM71], [Fuk93], …) or says\n                   \"standard\"; +10 for an assembly step (\"assembly\", \"proof\")\n        − light    15 if it looks like bookkeeping (coord, mono, congr, measurable, a.e.\n                   transfer, linearity, monotonicity, subsequence, trivial cases) and names no\n                   heavy theory\n  clamped to [0, 100].  Tiers: T1 < 20 ≤ T2 < 35 ≤ T3 < 55 ≤ T4 < 75 ≤ T5.",
  "counts": {
   "open": {
    "T1": 0,
    "T2": 0,
-   "T3": 0,
+   "T3": 2,
    "T4": 0,
    "T5": 0
   },
   "blocked": {
-   "T1": 58,
-   "T2": 11,
-   "T3": 32,
+   "T1": 56,
+   "T2": 9,
+   "T3": 33,
    "T4": 9,
    "T5": 0
   }
  },
- "open": [],
+ "open": [
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
+   "score": 48.7,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "43 tokens; 1 binders; cites 0; heavy: way-below, ≪, Jung",
+   "features": {
+    "tokens": 43,
+    "binders": 1,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "way-below",
+     "≪",
+     "Jung"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Jones / Jung–Tix"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "score": 52.2,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "55 tokens; 2 binders; cites 0; heavy: way-below, simple valuation",
+   "features": {
+    "tokens": 55,
+    "binders": 2,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "way-below",
+     "simple valuation"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Jones Thm 5.2 / Cor 5.4"
+  }
+ ],
  "blocked": [
   {
    "id": "Component3::upper_erase_minimal_props",
@@ -776,24 +820,6 @@
    "paper": "subgoal of eta"
   },
   {
-   "id": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
-   "score": 15.5,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "33 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 33,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of simple valuations"
-  },
-  {
    "id": "openA::openA.antitone",
    "score": 15.5,
    "tier": "T1",
@@ -1028,24 +1054,6 @@
    "paper": "subgoal of diffVal"
   },
   {
-   "id": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
-   "score": 18.7,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "43 tokens; 1 binders; cites 0",
-   "features": {
-    "tokens": 43,
-    "binders": 1,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of simple valuations"
-  },
-  {
    "id": "openB::openB.subset_A",
    "score": 19.5,
    "tier": "T1",
@@ -1080,24 +1088,6 @@
     "light": false
    },
    "paper": "subgoal of wTentReal"
-  },
-  {
-   "id": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
-   "score": 21.8,
-   "tier": "T2",
-   "tierName": "easy",
-   "reason": "53 tokens; 2 binders; cites 0",
-   "features": {
-    "tokens": 53,
-    "binders": 2,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of simple valuations"
   },
   {
    "id": "eta::eta.nonneg",
@@ -1242,24 +1232,6 @@
     "light": false
    },
    "paper": "subgoal of psiReal"
-  },
-  {
-   "id": "pushforward::pushforward.scott",
-   "score": 34.2,
-   "tier": "T2",
-   "tierName": "easy",
-   "reason": "118 tokens; 3 binders; cites 0",
-   "features": {
-    "tokens": 118,
-    "binders": 3,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of pushforward g_*μ"
   },
   {
    "id": "wPlus::wPlus.eq_one_on_plateau",
@@ -1864,6 +1836,28 @@
     "light": false
    },
    "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
+  },
+  {
+   "id": "SubprobValuation::SubprobSet.closed_dSup",
+   "score": 52.8,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "53 tokens; 0 binders; cites 1; heavy: subprobability, probability valuation, dSup",
+   "features": {
+    "tokens": 53,
+    "binders": 0,
+    "uses": 1,
+    "deep": 0,
+    "heavy": [
+     "subprobability",
+     "probability valuation",
+     "dSup"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of V_≤1"
   },
   {
    "id": "profile::profile.attains_dSup",
