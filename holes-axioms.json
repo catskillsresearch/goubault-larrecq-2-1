@@ -1,0 +1,713 @@
+{
+ "axioms": {
+  "Component1::batch_reaching_list": [
+   "sorryAx"
+  ],
+  "Component1::component1_square_saturation": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component2::cell_dom_aux": [
+   "sorryAx"
+  ],
+  "Component2::upper_dom_aux": [
+   "sorryAx"
+  ],
+  "Component2::upper_union_A_subset_of_anchors_mem": [
+   "sorryAx"
+  ],
+  "Component3::ScottOpen.upper_preimage": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component3::component3_anchor_dom": [
+   "sorryAx"
+  ],
+  "Component3::component3_pushforward_sum": [
+   "sorryAx"
+  ],
+  "Component3::component3_telescoping": [
+   "sorryAx"
+  ],
+  "Component3::ennreal_eq_add_tsub_of_add_eq": [
+   "sorryAx"
+  ],
+  "Component3::finset_exists_minimal_subset": [
+   "sorryAx"
+  ],
+  "Component3::upper_erase_minimal_props": [
+   "sorryAx"
+  ],
+  "Component5::active_upperClosure_props": [
+   "sorryAx"
+  ],
+  "Component5::component5_capacity_and_separation": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component5::component5_finite_separation": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component5::roundGrid_spec": [
+   "sorryAx"
+  ],
+  "Component6::atom_add_updates": [
+   "sorryAx"
+  ],
+  "Component6::cell_self_taper_le": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component6::component6_elementary_transport": [
+   "sorryAx"
+  ],
+  "Component6::component6_scott_continuous": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component6::directed_subtype_atTop_neBot": [
+   "sorryAx"
+  ],
+  "Component6::eval_tendsto_of_dSup": [
+   "sorryAx"
+  ],
+  "Component6::splitting_lemma_simple": [
+   "sorryAx"
+  ],
+  "Component6::upward_move_updates_eq": [
+   "sorryAx"
+  ],
+  "Component6::upward_move_updates_ssubset": [
+   "sorryAx"
+  ],
+  "Component7::TentParams.choose": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component7::component7_batch_reaching": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component7::fin_batch_fs_pushforward_reach": [
+   "sorryAx"
+  ],
+  "Component7::finset_pos_min_and_max": [
+   "sorryAx"
+  ],
+  "Component7::single_fs_pushforward_reach": [
+   "sorryAx"
+  ],
+  "ContValuation::ContValuation.congr_carrier": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ContValuation::ContValuation.finsetSum_apply": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ContValuation::ContValuation.finsetSum_exists": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ContinuousDcpo::WayBelow.interpolation": [
+   "sorryAx"
+  ],
+  "Dcpo::Dcpo.dSup_le": [],
+  "Dcpo::Dcpo.le_dSup": [],
+  "DirectedHelpers::directedOn_finset_ub": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "DirectedHelpers::directed_finset_cover_cofinal": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlus::FPlus.bound": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlus::FPlus.continuous": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlus::FPlus.cross_transport_comp": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlus::FPlus.mono": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.continuous": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsFSDomain::IsFSDomain.closed_under_retract": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsFinitelySeparated::IsFinitelySeparated.comp_self": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsFinitelySeparated::IsFinitelySeparated.le_id": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsFinitelySeparated::IsFinitelySeparated.wayBelow": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.basis_interpolation": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.total_lt_top": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.wayBelow_basis": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::V_isFS": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::V_le_one_isFS": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::V_one_isFS_of_pointed": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::V_one_twoPoint_not_FS": [
+   "sorryAx"
+  ],
+  "Main::prob_retract_of_subprob": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Misc::mul_log_div_le_sub": [
+   "sorryAx"
+  ],
+  "ScottContinuous::ScottContinuous.comp": [
+   "sorryAx"
+  ],
+  "ScottOpen::ScottOpen.compl_finset_Iic": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ScottOpen::ScottOpen.inter_scott": [
+   "sorryAx"
+  ],
+  "ScottOpen::ScottOpen.preimage_scott": [
+   "sorryAx"
+  ],
+  "ScottOpen::ScottOpen.union_scott": [
+   "sorryAx"
+  ],
+  "SubprobSet::SubprobSet.isLowerSet": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "TentParams::TentParams.K0_lt_K": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "TentParams::TentParams.K0_pos": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "TentParams::TentParams.K_pos": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "TentParams::TentParams.a1_pos": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "TentParams::TentParams.a_lt_K0": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "TentParams::TentParams.a_lt_a1": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "WPlusReal::WPlusReal.continuous": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "WayBelow::WayBelow.le": [
+   "sorryAx"
+  ],
+  "anchor::anchor.cell_dom": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchor::anchor.mem_scottOpen_imp_A_sub": [
+   "propext",
+   "sorryAx",
+   "Quot.sound"
+  ],
+  "anchor::anchor.not_mem_scottOpen_imp_C_disjoint": [
+   "propext",
+   "sorryAx",
+   "Quot.sound"
+  ],
+  "anchor::anchor.upper_dom": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.apply": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.eq_ofReal_of_finite": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.ge_on_plateau": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.ge_sum_rawTerm": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.le_anchorBound": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.le_capacity": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.mono": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.mono_atom_add": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.mono_of_simple_wayBelow": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.mono_simple": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.mono_upward_move": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.tendsto_along_directed": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellVal::cellVal.le_A": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellVal::cellVal.univ": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "clamp::clamp.continuous": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "clamp::clamp.ofReal_le": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "diffVal::diffVal.modular": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "diffVal::diffVal.mono": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "diffVal::diffVal.scott": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "diffVal::diffVal.strict": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "diffVal::diffVal.telescoping_inter": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "dirac::dirac.apply": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "dirac::dirac.is_valuation": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "eta::eta.nonneg": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "eta::eta.one_sub_pos": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "eta::eta.one_sub_sq_pos": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "eta::eta.pos_of_nonempty": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openA::openA.antitone": [
+   "propext",
+   "sorryAx",
+   "Quot.sound"
+  ],
+  "openA::openA.preimage_insert_union": [
+   "propext",
+   "sorryAx",
+   "Quot.sound"
+  ],
+  "openA::openA.preimage_inter_eq_B": [
+   "propext",
+   "sorryAx",
+   "Quot.sound"
+  ],
+  "openA::openA.sdiff_B_eq_C": [
+   "propext",
+   "sorryAx",
+   "Quot.sound"
+  ],
+  "openA::openA.subset_B_of_ssubset": [
+   "propext",
+   "sorryAx",
+   "Quot.sound"
+  ],
+  "openB::openB.subset_A": [
+   "propext",
+   "sorryAx",
+   "Quot.sound"
+  ],
+  "profile::profile.attains_dSup": [
+   "propext",
+   "sorryAx",
+   "Quot.sound"
+  ],
+  "profile::profile.exists_mem_of_dSup": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profile::profile.mem_iff": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profile::profile.mono": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profile::profile.not_mem_iff": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profile::profile.subset_sep": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profileRange::profileRange.mem_iff": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profileRep::profileRep.spec": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiBuf::TentParams.zero_le_a_vanishes": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiBuf::psiBuf.bound": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiBuf::psiBuf.continuous": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiBuf::psiBuf.mono": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiBuf::psiBuf.self_taper_comp": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.continuous": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "pushforward::pushforward.scott": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "sqFamily::sqFamily.directed": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "sqFamily::sqFamily.dominated_pair": [
+   "sorryAx"
+  ],
+  "sqFamily::sqFamily.fs": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "sqFamily::sqFamily.isLUB": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "sqFamily::sqFamily.nonempty": [],
+  "wPlus::wPlus.continuous": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlus::wPlus.eq_one_on_plateau": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlus::wPlus.le_one": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlus::wPlus.nonneg": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.continuous": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTent::wTent.continuous": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTent::wTent.eq_one_on_plateau": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTent::wTent.le_one": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTent::wTent.nonneg": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.continuous": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ]
+ },
+ "generated": "2026-12-04T14:09:09Z"
+}

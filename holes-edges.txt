@@ -726,6 +726,8 @@ Dcpo -hard-> wTent::wTent.le_one
 Dcpo -hard-> wTent::wTent.nonneg
 Dcpo -hard-> wTentReal
 Dcpo -hard-> wTentReal::wTentReal.continuous
+Dcpo::Dcpo.dSup_le -hard-> Dcpo
+Dcpo::Dcpo.le_dSup -hard-> Dcpo
 DirectedHelpers -hard-> Component1
 DirectedHelpers -hard-> Component1::batch_reaching_list
 DirectedHelpers -hard-> Component1::component1_square_saturation

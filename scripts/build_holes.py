@@ -70,6 +70,7 @@ DECL_RE = re.compile(
 # See AGENTS.md: add an id only after a successful `lake build` of that module.
 VERIFIED: set[str] = {
     # Add a module id only after a successful `lake build` of that module with no sorry.
+    "Dcpo",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-04T14:05:22Z",
+ "updated": "2026-12-04T14:09:10Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
  "sorryCount": 168,
  "counts": {
-  "open": 1,
-  "blocked": 179,
-  "provisional": 16,
-  "done": 0
+  "open": 2,
+  "blocked": 177,
+  "provisional": 12,
+  "done": 7
  },
  "goalCounts": {
-  "open": 1,
+  "open": 0,
   "blocked": 55,
   "provisional": 4,
-  "done": 0
+  "done": 1
  },
  "subgoalCounts": {
-  "open": 0,
-  "blocked": 124,
-  "provisional": 12,
-  "done": 0
+  "open": 2,
+  "blocked": 122,
+  "provisional": 8,
+  "done": 6
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -258,7 +258,6 @@
     "Component1::component1_square_saturation",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -332,6 +331,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -391,7 +393,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -443,7 +444,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: batch_reaching_list — subgoal of Component 1: square saturation (in Component1) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: batch_reaching_list — subgoal of Component 1: square saturation (in Component1) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -479,6 +480,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "provisional",
    "deps": [
     "ContValuation",
@@ -542,7 +549,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -592,13 +598,12 @@
     "sqFamily::sqFamily.directed",
     "sqFamily::sqFamily.fs",
     "sqFamily::sqFamily.isLUB",
-    "sqFamily::sqFamily.nonempty",
     "wPlus",
     "wPlusReal",
     "wTent",
     "wTentReal"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: component1_square_saturation — subgoal of Component 1: square saturation (in Component1) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: component1_square_saturation — subgoal of Component 1: square saturation (in Component1) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "Component2",
@@ -688,7 +693,6 @@
     "Component2::upper_union_A_subset_of_anchors_mem",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -762,6 +766,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -823,7 +830,6 @@
     "Component1",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -875,7 +881,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: cell_dom_aux — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: cell_dom_aux — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -913,6 +919,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -974,7 +983,6 @@
     "Component1",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -1026,7 +1034,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: upper_dom_aux — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: upper_dom_aux — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -1064,6 +1072,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -1125,7 +1136,6 @@
     "Component1",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -1177,7 +1187,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: upper_union_A_subset_of_anchors_mem — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: upper_union_A_subset_of_anchors_mem — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -1297,7 +1307,6 @@
     "Component3::upper_erase_minimal_props",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -1371,6 +1380,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -1434,7 +1449,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -1486,7 +1500,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: ScottOpen.upper_preimage — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: ScottOpen.upper_preimage — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.5,
     "tier": "T1",
@@ -1524,6 +1538,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -1587,7 +1604,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -1639,7 +1655,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component3_anchor_dom — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component3_anchor_dom — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -1680,6 +1696,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -1743,7 +1762,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -1795,7 +1813,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component3_pushforward_sum — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component3_pushforward_sum — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -1835,6 +1853,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -1898,7 +1919,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -1950,7 +1970,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component3_telescoping — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component3_telescoping — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -1990,6 +2010,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -2053,7 +2076,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -2105,7 +2127,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: ennreal_eq_add_tsub_of_add_eq — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: ennreal_eq_add_tsub_of_add_eq — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 10.7,
     "tier": "T1",
@@ -2143,6 +2165,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -2206,7 +2231,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -2258,7 +2282,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: finset_exists_minimal_subset — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: finset_exists_minimal_subset — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 11.7,
     "tier": "T1",
@@ -2296,6 +2320,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -2359,7 +2386,6 @@
     "Component2",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -2411,7 +2437,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: upper_erase_minimal_props — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: upper_erase_minimal_props — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 0.0,
     "tier": "T1",
@@ -2522,7 +2548,6 @@
     "Component5::roundGrid_spec",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -2596,6 +2621,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -2661,7 +2689,6 @@
     "Component3",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -2713,7 +2740,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: active_upperClosure_props — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: active_upperClosure_props — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 0.0,
     "tier": "T1",
@@ -2751,6 +2778,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -2816,7 +2849,6 @@
     "Component3",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -2868,7 +2900,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component5_capacity_and_separation — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component5_capacity_and_separation — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 57.5,
     "tier": "T4",
@@ -2910,6 +2942,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -2975,7 +3013,6 @@
     "Component3",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -3027,7 +3064,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component5_finite_separation — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component5_finite_separation — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 58.0,
     "tier": "T4",
@@ -3068,6 +3105,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -3133,7 +3173,6 @@
     "Component3",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -3185,7 +3224,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: roundGrid_spec — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: roundGrid_spec — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 10.7,
     "tier": "T1",
@@ -3313,7 +3352,6 @@
     "Component6::upward_move_updates_ssubset",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -3387,6 +3425,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -3454,7 +3495,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -3506,7 +3546,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: atom_add_updates — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: atom_add_updates — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -3544,6 +3584,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -3611,7 +3657,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -3663,7 +3708,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: cell_self_taper_le — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: cell_self_taper_le — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 11.5,
     "tier": "T1",
@@ -3701,6 +3746,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -3768,7 +3816,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -3820,7 +3867,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component6_elementary_transport — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component6_elementary_transport — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -3860,6 +3907,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -3927,7 +3980,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -3979,7 +4031,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component6_scott_continuous — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component6_scott_continuous — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 49.5,
     "tier": "T3",
@@ -4019,6 +4071,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -4086,7 +4141,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -4138,7 +4192,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: directed_subtype_atTop_neBot — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: directed_subtype_atTop_neBot — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 10.7,
     "tier": "T1",
@@ -4176,6 +4230,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -4243,7 +4300,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -4295,7 +4351,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: eval_tendsto_of_dSup — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: eval_tendsto_of_dSup — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -4335,6 +4391,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -4402,7 +4461,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -4454,7 +4512,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: splitting_lemma_simple — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: splitting_lemma_simple — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -4492,6 +4550,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -4559,7 +4620,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -4611,7 +4671,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: upward_move_updates_eq — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: upward_move_updates_eq — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -4649,6 +4709,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -4716,7 +4779,6 @@
     "Component5",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -4768,7 +4830,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: upward_move_updates_ssubset — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: upward_move_updates_ssubset — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -4886,7 +4948,6 @@
     "Component7::single_fs_pushforward_reach",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -4960,6 +5021,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -5029,7 +5096,6 @@
     "Component6",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -5081,7 +5147,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: TentParams.choose — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: TentParams.choose — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.5,
     "tier": "T1",
@@ -5119,6 +5185,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -5189,7 +5261,6 @@
     "Component6",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -5242,7 +5313,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: component7_batch_reaching — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: component7_batch_reaching — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 65.0,
     "tier": "T4",
@@ -5282,6 +5353,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -5351,7 +5425,6 @@
     "Component6",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -5403,7 +5476,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: fin_batch_fs_pushforward_reach — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: fin_batch_fs_pushforward_reach — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -5441,6 +5514,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -5510,7 +5586,6 @@
     "Component6",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -5562,7 +5637,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: finset_pos_min_and_max — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: finset_pos_min_and_max — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -5600,6 +5675,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -5669,7 +5747,6 @@
     "Component6",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -5721,7 +5798,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: single_fs_pushforward_reach — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: single_fs_pushforward_reach — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -5779,11 +5856,9 @@
     "WayBelow::WayBelow.le"
    ],
    "blockers": [
-    "ContValuation::ContValuation.congr_carrier",
     "ContValuation::ContValuation.finsetSum_apply",
     "ContValuation::ContValuation.finsetSum_exists",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -5812,7 +5887,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "provisional",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
    "deps": [
     "ContinuousDcpo",
     "Dcpo",
@@ -5823,17 +5903,8 @@
     "ScottOpen",
     "WayBelow"
    ],
-   "blockers": [
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "ScottContinuous",
-    "ScottOpen",
-    "WayBelow"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: ContValuation.congr_carrier — subgoal of continuous valuation V (in ContValuation) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "blockers": [],
+   "detail": "proved: ContValuation.congr_carrier — subgoal of continuous valuation V (in ContValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "ContValuation::ContValuation.finsetSum_apply",
@@ -5853,6 +5924,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "provisional",
    "deps": [
     "ContValuation::ContValuation.finsetSum_exists",
@@ -5868,7 +5945,6 @@
    "blockers": [
     "ContValuation::ContValuation.finsetSum_exists",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -5876,7 +5952,7 @@
     "ScottOpen",
     "WayBelow"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: ContValuation.finsetSum_apply — subgoal of continuous valuation V (in ContValuation) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: ContValuation.finsetSum_apply — subgoal of continuous valuation V (in ContValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "ContValuation::ContValuation.finsetSum_exists",
@@ -5898,6 +5974,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContinuousDcpo",
@@ -5911,7 +5993,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -5919,7 +6000,7 @@
     "ScottOpen",
     "WayBelow"
    ],
-   "detail": "sorry: ContValuation.finsetSum_exists — subgoal of continuous valuation V (in ContValuation) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: ContValuation.finsetSum_exists — subgoal of continuous valuation V (in ContValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 52.0,
     "tier": "T3",
@@ -5967,7 +6048,6 @@
    ],
    "blockers": [
     "ContinuousDcpo::WayBelow.interpolation",
-    "Dcpo",
     "DirectedHelpers",
     "ScottContinuous",
     "WayBelow"
@@ -5994,6 +6074,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "Interpolation: `u ≪ x` implies there is `z` with `u ≪ z ≪ x`.",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Dcpo",
@@ -6002,12 +6085,11 @@
     "WayBelow"
    ],
    "blockers": [
-    "Dcpo",
     "DirectedHelpers",
     "ScottContinuous",
     "WayBelow"
    ],
-   "detail": "sorry: WayBelow.interpolation — subgoal of continuous dcpo (in ContinuousDcpo) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: WayBelow.interpolation — subgoal of continuous dcpo (in ContinuousDcpo) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 47.8,
     "tier": "T3",
@@ -6037,15 +6119,67 @@
    "sorryCount": 0,
    "holes": [],
    "declKinds": {
-    "class": 1
+    "class": 1,
+    "theorem": 2
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "open",
+   "status": "done",
+   "deps": [
+    "Dcpo::Dcpo.dSup_le",
+    "Dcpo::Dcpo.le_dSup"
+   ],
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "Dcpo::Dcpo.dSup_le",
+   "label": "dSup_le",
+   "kind": "subgoal",
+   "section": "Core",
+   "sectionTitle": "Domain theory core",
+   "paper": "subgoal of dcpo",
+   "parentGoal": "Dcpo",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dcpo.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (dcpo): `dSup` is ≤ every upper bound.",
+   "axioms": [],
+   "status": "done",
    "deps": [],
    "blockers": [],
-   "detail": "No sorry; not yet in VERIFIED (build + review, then add)."
+   "detail": "proved: Dcpo.dSup_le — subgoal of dcpo (in Dcpo) · axioms: none"
+  },
+  {
+   "id": "Dcpo::Dcpo.le_dSup",
+   "label": "le_dSup",
+   "kind": "subgoal",
+   "section": "Core",
+   "sectionTitle": "Domain theory core",
+   "paper": "subgoal of dcpo",
+   "parentGoal": "Dcpo",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dcpo.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (dcpo): each directed element is ≤ `dSup`.",
+   "axioms": [],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: Dcpo.le_dSup — subgoal of dcpo (in Dcpo) · axioms: none"
   },
   {
    "id": "DirectedHelpers",
@@ -6072,7 +6206,6 @@
     "DirectedHelpers::directed_finset_cover_cofinal"
    ],
    "blockers": [
-    "Dcpo",
     "DirectedHelpers::directedOn_finset_ub",
     "DirectedHelpers::directed_finset_cover_cofinal"
    ],
@@ -6098,14 +6231,18 @@
    "paperGoal": false,
    "verified": true,
    "doc": "Finite subsets of a nonempty directed set have an upper bound in it.",
-   "status": "blocked",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "open",
    "deps": [
     "Dcpo"
    ],
-   "blockers": [
-    "Dcpo"
-   ],
-   "detail": "sorry: directedOn_finset_ub — subgoal of DirectedHelpers (in DirectedHelpers) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "blockers": [],
+   "detail": "sorry: directedOn_finset_ub — subgoal of DirectedHelpers (in DirectedHelpers) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 25.5,
     "tier": "T2",
@@ -6143,14 +6280,18 @@
    "paperGoal": false,
    "verified": true,
    "doc": "Finite-cover cofinality on a directed set (pigeonhole).",
-   "status": "blocked",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "open",
    "deps": [
     "Dcpo"
    ],
-   "blockers": [
-    "Dcpo"
-   ],
-   "detail": "sorry: directed_finset_cover_cofinal — subgoal of DirectedHelpers (in DirectedHelpers) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "blockers": [],
+   "detail": "sorry: directed_finset_cover_cofinal — subgoal of DirectedHelpers (in DirectedHelpers) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 32.5,
     "tier": "T2",
@@ -6235,7 +6376,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus::FPlus.bound",
     "FPlus::FPlus.continuous",
@@ -6295,6 +6435,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -6336,7 +6482,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
@@ -6370,7 +6515,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: FPlus.bound — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: FPlus.bound — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 12.8,
     "tier": "T1",
@@ -6408,6 +6553,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -6457,7 +6608,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
@@ -6499,7 +6649,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: FPlus.continuous — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: FPlus.continuous — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 31.5,
     "tier": "T2",
@@ -6537,6 +6687,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -6578,7 +6734,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
@@ -6612,7 +6767,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: FPlus.cross_transport_comp — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: FPlus.cross_transport_comp — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 11.5,
     "tier": "T1",
@@ -6650,6 +6805,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -6693,7 +6854,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
@@ -6729,7 +6889,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: FPlus.mono — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: FPlus.mono — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 4.5,
     "tier": "T1",
@@ -6804,7 +6964,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal::FPlusReal.continuous",
     "IsFSDomain",
@@ -6857,6 +7016,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -6898,7 +7063,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -6932,7 +7096,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: FPlusReal.continuous — subgoal of FPlusReal (in FPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: FPlusReal.continuous — subgoal of FPlusReal (in FPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 28.2,
     "tier": "T2",
@@ -6984,7 +7148,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain::IsFSDomain.closed_under_retract",
     "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet",
@@ -7014,6 +7177,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContinuousDcpo",
@@ -7025,13 +7194,12 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFinitelySeparated",
     "ScottContinuous",
     "WayBelow"
    ],
-   "detail": "sorry: IsFSDomain.closed_under_retract — subgoal of FS-domain (in IsFSDomain) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: IsFSDomain.closed_under_retract — subgoal of FS-domain (in IsFSDomain) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 52.5,
     "tier": "T3",
@@ -7071,6 +7239,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContinuousDcpo",
@@ -7082,13 +7256,12 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFinitelySeparated",
     "ScottContinuous",
     "WayBelow"
    ],
-   "detail": "sorry: IsFSDomain.subdcpo_of_isLowerSet — subgoal of FS-domain (in IsFSDomain) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: IsFSDomain.subdcpo_of_isLowerSet — subgoal of FS-domain (in IsFSDomain) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 26.3,
     "tier": "T2",
@@ -7135,10 +7308,8 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFinitelySeparated::IsFinitelySeparated.comp_self",
-    "IsFinitelySeparated::IsFinitelySeparated.le_id",
     "IsFinitelySeparated::IsFinitelySeparated.wayBelow",
     "ScottContinuous",
     "WayBelow"
@@ -7163,6 +7334,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "The square `q ∘ q` of a finitely separated map is finitely separated (with the same separator).",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "provisional",
    "deps": [
     "ContinuousDcpo",
@@ -7175,14 +7352,12 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
-    "IsFinitelySeparated::IsFinitelySeparated.le_id",
     "ScottContinuous",
     "ScottContinuous::ScottContinuous.comp",
     "WayBelow"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: IsFinitelySeparated.comp_self — subgoal of finitely separated map (in IsFinitelySeparated) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: IsFinitelySeparated.comp_self — subgoal of finitely separated map (in IsFinitelySeparated) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "IsFinitelySeparated::IsFinitelySeparated.le_id",
@@ -7202,7 +7377,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "provisional",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
    "deps": [
     "ContinuousDcpo",
     "Dcpo",
@@ -7210,14 +7390,8 @@
     "ScottContinuous",
     "WayBelow"
    ],
-   "blockers": [
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "ScottContinuous",
-    "WayBelow"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: IsFinitelySeparated.le_id — subgoal of finitely separated map (in IsFinitelySeparated) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "blockers": [],
+   "detail": "proved: IsFinitelySeparated.le_id — subgoal of finitely separated map (in IsFinitelySeparated) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsFinitelySeparated::IsFinitelySeparated.wayBelow",
@@ -7237,6 +7411,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "Key structural lemma: every finitely separated map satisfies `q x ≪ x`. (Proved directly from `directed_finset_cover_cofinal`.)",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "provisional",
    "deps": [
     "ContinuousDcpo",
@@ -7248,13 +7428,12 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "DirectedHelpers::directed_finset_cover_cofinal",
     "ScottContinuous",
     "WayBelow"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: IsFinitelySeparated.wayBelow — subgoal of finitely separated map (in IsFinitelySeparated) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: IsFinitelySeparated.wayBelow — subgoal of finitely separated map (in IsFinitelySeparated) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "IsSimpleValuation",
@@ -7298,7 +7477,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -7335,6 +7513,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -7354,7 +7538,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -7366,7 +7549,7 @@
     "WayBelow",
     "dirac"
    ],
-   "detail": "sorry: IsSimpleValuation.basis_interpolation — subgoal of simple valuations (in IsSimpleValuation) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: IsSimpleValuation.basis_interpolation — subgoal of simple valuations (in IsSimpleValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 18.7,
     "tier": "T1",
@@ -7404,6 +7587,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -7423,7 +7612,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -7435,7 +7623,7 @@
     "WayBelow",
     "dirac"
    ],
-   "detail": "sorry: IsSimpleValuation.total_lt_top — subgoal of simple valuations (in IsSimpleValuation) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: IsSimpleValuation.total_lt_top — subgoal of simple valuations (in IsSimpleValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 15.5,
     "tier": "T1",
@@ -7473,6 +7661,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -7492,7 +7686,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -7504,7 +7697,7 @@
     "WayBelow",
     "dirac"
    ],
-   "detail": "sorry: IsSimpleValuation.wayBelow_basis — subgoal of simple valuations (in IsSimpleValuation) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: IsSimpleValuation.wayBelow_basis — subgoal of simple valuations (in IsSimpleValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 21.8,
     "tier": "T2",
@@ -7620,7 +7813,6 @@
     "Component7",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -7699,6 +7891,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -7770,7 +7968,6 @@
     "Component7",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -7822,7 +8019,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: V_isFS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: V_isFS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.0,
     "tier": "T1",
@@ -7860,6 +8057,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -7931,7 +8134,6 @@
     "Component7",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -7983,7 +8185,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: V_le_one_isFS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: V_le_one_isFS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.0,
     "tier": "T1",
@@ -8021,6 +8223,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -8092,7 +8300,6 @@
     "Component7",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -8144,7 +8351,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: V_one_isFS_of_pointed — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: V_one_isFS_of_pointed — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.7,
     "tier": "T1",
@@ -8182,6 +8389,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -8253,7 +8463,6 @@
     "Component7",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -8305,7 +8514,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: V_one_twoPoint_not_FS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: V_one_twoPoint_not_FS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 10.7,
     "tier": "T1",
@@ -8343,6 +8552,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "Component1",
@@ -8414,7 +8629,6 @@
     "Component7",
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -8466,7 +8680,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: prob_retract_of_subprob — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: prob_retract_of_subprob — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 51.8,
     "tier": "T3",
@@ -8562,7 +8776,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -8636,6 +8849,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -8694,7 +8910,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -8745,7 +8960,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: mul_log_div_le_sub — subgoal of Misc (in Misc) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: mul_log_div_le_sub — subgoal of Misc (in Misc) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 10.7,
     "tier": "T1",
@@ -8798,7 +9013,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -8857,7 +9071,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -8909,7 +9122,6 @@
     "ScottContinuous::ScottContinuous.comp"
    ],
    "blockers": [
-    "Dcpo",
     "DirectedHelpers",
     "ScottContinuous::ScottContinuous.comp"
    ],
@@ -8935,16 +9147,18 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Dcpo",
     "DirectedHelpers"
    ],
    "blockers": [
-    "Dcpo",
     "DirectedHelpers"
    ],
-   "detail": "sorry: ScottContinuous.comp — subgoal of Scott continuity (in ScottContinuous) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: ScottContinuous.comp — subgoal of Scott continuity (in ScottContinuous) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 19.2,
     "tier": "T1",
@@ -9000,7 +9214,6 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -9033,6 +9246,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContinuousDcpo",
@@ -9045,14 +9264,13 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
     "WayBelow"
    ],
-   "detail": "sorry: ScottOpen.compl_finset_Iic — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: ScottOpen.compl_finset_Iic — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 22.8,
     "tier": "T2",
@@ -9090,6 +9308,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "ContinuousDcpo",
@@ -9102,14 +9323,13 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
     "WayBelow"
    ],
-   "detail": "sorry: ScottOpen.inter_scott — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: ScottOpen.inter_scott — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 24.2,
     "tier": "T2",
@@ -9147,6 +9367,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "ContinuousDcpo",
@@ -9159,14 +9382,13 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
     "WayBelow"
    ],
-   "detail": "sorry: ScottOpen.preimage_scott — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: ScottOpen.preimage_scott — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 27.7,
     "tier": "T2",
@@ -9204,6 +9426,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "Subproblem 3.1a: Binary union, intersection, and Scott-continuous preimage of `ScottOpen`.",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "ContinuousDcpo",
@@ -9216,14 +9441,13 @@
    ],
    "blockers": [
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
     "WayBelow"
    ],
-   "detail": "sorry: ScottOpen.union_scott — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: ScottOpen.union_scott — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 54.2,
     "tier": "T3",
@@ -9275,13 +9499,11 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
     "ScottContinuous",
     "ScottOpen",
-    "SubprobSet::SubprobSet.isLowerSet",
     "WayBelow"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · No sorry; not yet in VERIFIED (build + review, then add)."
@@ -9304,7 +9526,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "provisional",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -9316,18 +9543,8 @@
     "ScottOpen",
     "WayBelow"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "ScottContinuous",
-    "ScottOpen",
-    "WayBelow"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: SubprobSet.isLowerSet — subgoal of subprobability set (in SubprobSet) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "blockers": [],
+   "detail": "proved: SubprobSet.isLowerSet — subgoal of subprobability set (in SubprobSet) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "SubprobValuation",
@@ -9364,7 +9581,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -9433,7 +9649,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -9486,6 +9701,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -9518,7 +9739,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -9543,7 +9763,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "sorry: TentParams.K0_lt_K — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: TentParams.K0_lt_K — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 11.8,
     "tier": "T1",
@@ -9579,6 +9799,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "provisional",
    "deps": [
     "ContValuation",
@@ -9611,7 +9837,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -9636,7 +9861,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K0_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K0_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams::TentParams.K_pos",
@@ -9656,6 +9881,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "provisional",
    "deps": [
     "ContValuation",
@@ -9688,7 +9919,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -9713,7 +9943,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams::TentParams.a1_pos",
@@ -9733,6 +9963,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "provisional",
    "deps": [
     "ContValuation",
@@ -9765,7 +10001,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -9790,7 +10025,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a1_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a1_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams::TentParams.a_lt_K0",
@@ -9810,6 +10045,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "provisional",
    "deps": [
     "ContValuation",
@@ -9842,7 +10083,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -9867,7 +10107,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a_lt_K0 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a_lt_K0 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams::TentParams.a_lt_a1",
@@ -9889,6 +10129,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -9921,7 +10167,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -9946,7 +10191,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "sorry: TentParams.a_lt_a1 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: TentParams.a_lt_a1 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 11.8,
     "tier": "T1",
@@ -10020,7 +10265,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -10072,6 +10316,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -10111,7 +10361,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -10143,7 +10392,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: WPlusReal.continuous — subgoal of WPlusReal (in WPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: WPlusReal.continuous — subgoal of WPlusReal (in WPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 24.2,
     "tier": "T2",
@@ -10187,7 +10436,6 @@
     "WayBelow::WayBelow.le"
    ],
    "blockers": [
-    "Dcpo",
     "DirectedHelpers",
     "ScottContinuous",
     "WayBelow::WayBelow.le"
@@ -10214,6 +10462,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "Dcpo",
@@ -10221,11 +10472,10 @@
     "ScottContinuous"
    ],
    "blockers": [
-    "Dcpo",
     "DirectedHelpers",
     "ScottContinuous"
    ],
-   "detail": "sorry: WayBelow.le — subgoal of way-below ≪ (in WayBelow) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: WayBelow.le — subgoal of way-below ≪ (in WayBelow) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 14.8,
     "tier": "T1",
@@ -10311,7 +10561,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -10412,7 +10661,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -10460,6 +10708,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -10489,7 +10743,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -10511,7 +10764,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "sorry: anchor.cell_dom — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: anchor.cell_dom — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 58.8,
     "tier": "T4",
@@ -10551,6 +10804,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -10580,7 +10838,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -10602,7 +10859,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "sorry: anchor.mem_scottOpen_imp_A_sub — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: anchor.mem_scottOpen_imp_A_sub — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 45.5,
     "tier": "T3",
@@ -10642,6 +10899,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -10671,7 +10933,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -10693,7 +10954,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "sorry: anchor.not_mem_scottOpen_imp_C_disjoint — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: anchor.not_mem_scottOpen_imp_C_disjoint — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 45.5,
     "tier": "T3",
@@ -10733,6 +10994,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -10762,7 +11029,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -10784,7 +11050,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "sorry: anchor.upper_dom — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: anchor.upper_dom — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 57.2,
     "tier": "T4",
@@ -10871,7 +11137,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -10980,7 +11245,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -11113,7 +11377,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -11189,6 +11452,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -11239,7 +11508,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -11282,7 +11550,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.apply — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.apply — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 51.0,
     "tier": "T3",
@@ -11322,6 +11590,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -11371,7 +11645,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -11413,7 +11686,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.eq_ofReal_of_finite — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.eq_ofReal_of_finite — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -11453,6 +11726,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -11502,7 +11781,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -11544,7 +11822,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.ge_on_plateau — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.ge_on_plateau — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -11585,6 +11863,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -11634,7 +11918,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -11676,7 +11959,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.ge_sum_rawTerm — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.ge_sum_rawTerm — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -11716,6 +11999,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -11765,7 +12054,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -11807,7 +12095,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.le_anchorBound — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.le_anchorBound — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -11848,6 +12136,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -11897,7 +12191,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -11939,7 +12232,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.le_capacity — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.le_capacity — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -11980,6 +12273,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12033,7 +12332,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlus::FPlus.mono",
@@ -12079,7 +12377,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.mono — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.mono — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 64.0,
     "tier": "T4",
@@ -12119,6 +12417,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12168,7 +12472,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -12210,7 +12513,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.mono_atom_add — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.mono_atom_add — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -12250,6 +12553,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12299,7 +12608,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -12341,7 +12649,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.mono_of_simple_wayBelow — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.mono_of_simple_wayBelow — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -12381,6 +12689,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12430,7 +12744,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -12472,7 +12785,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.mono_simple — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.mono_simple — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -12512,6 +12825,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12561,7 +12880,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -12603,7 +12921,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.mono_upward_move — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.mono_upward_move — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -12643,6 +12961,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -12692,7 +13016,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -12734,7 +13057,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: approxOp.tendsto_along_directed — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: approxOp.tendsto_along_directed — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.3,
     "tier": "T3",
@@ -12825,7 +13148,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -12916,7 +13238,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -13010,7 +13331,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -13113,7 +13433,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -13161,6 +13480,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -13192,7 +13517,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -13216,7 +13540,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "sorry: cellVal.le_A — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: cellVal.le_A — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 16.5,
     "tier": "T1",
@@ -13254,6 +13578,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -13285,7 +13615,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -13309,7 +13638,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "sorry: cellVal.univ — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: cellVal.univ — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 16.5,
     "tier": "T1",
@@ -13382,7 +13711,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -13432,6 +13760,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -13465,7 +13799,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -13491,7 +13824,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "sorry: clamp.continuous — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: clamp.continuous — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 12.2,
     "tier": "T1",
@@ -13529,6 +13862,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -13562,7 +13901,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -13588,7 +13926,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "sorry: clamp.ofReal_le — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: clamp.ofReal_le — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 12.7,
     "tier": "T1",
@@ -13671,7 +14009,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -13763,7 +14100,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -13804,6 +14140,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -13825,7 +14167,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -13839,7 +14180,7 @@
     "dirac",
     "pushforward"
    ],
-   "detail": "sorry: diffVal.modular — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: diffVal.modular — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.5,
     "tier": "T1",
@@ -13877,6 +14218,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -13898,7 +14245,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -13912,7 +14258,7 @@
     "dirac",
     "pushforward"
    ],
-   "detail": "sorry: diffVal.mono — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: diffVal.mono — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 0.0,
     "tier": "T1",
@@ -13950,6 +14296,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -13972,7 +14324,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -13987,7 +14338,7 @@
     "pushforward",
     "pushforward::pushforward.scott"
    ],
-   "detail": "sorry: diffVal.scott — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: diffVal.scott — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 18.5,
     "tier": "T1",
@@ -14025,6 +14376,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14046,7 +14403,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -14060,7 +14416,7 @@
     "dirac",
     "pushforward"
    ],
-   "detail": "sorry: diffVal.strict — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: diffVal.strict — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.5,
     "tier": "T1",
@@ -14098,6 +14454,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14119,7 +14481,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -14133,7 +14494,7 @@
     "dirac",
     "pushforward"
    ],
-   "detail": "sorry: diffVal.telescoping_inter — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: diffVal.telescoping_inter — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.5,
     "tier": "T1",
@@ -14188,7 +14549,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -14220,6 +14580,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14235,7 +14601,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -14243,7 +14608,7 @@
     "ScottOpen",
     "WayBelow"
    ],
-   "detail": "sorry: dirac.apply — subgoal of Dirac δ_x (in dirac) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: dirac.apply — subgoal of Dirac δ_x (in dirac) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 2.5,
     "tier": "T1",
@@ -14281,6 +14646,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14296,7 +14667,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -14304,7 +14674,7 @@
     "ScottOpen",
     "WayBelow"
    ],
-   "detail": "sorry: dirac.is_valuation — subgoal of Dirac δ_x (in dirac) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: dirac.is_valuation — subgoal of Dirac δ_x (in dirac) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 21.2,
     "tier": "T2",
@@ -14391,7 +14761,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -14453,6 +14822,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14498,7 +14873,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -14536,7 +14910,7 @@
     "wTent::wTent.nonneg",
     "wTentReal"
    ],
-   "detail": "sorry: eta.nonneg — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: eta.nonneg — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 23.8,
     "tier": "T2",
@@ -14574,6 +14948,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14617,7 +14997,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -14653,7 +15032,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: eta.one_sub_pos — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: eta.one_sub_pos — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 15.3,
     "tier": "T1",
@@ -14691,6 +15070,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14734,7 +15119,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -14770,7 +15154,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: eta.one_sub_sq_pos — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: eta.one_sub_sq_pos — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 15.3,
     "tier": "T1",
@@ -14808,6 +15192,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -14851,7 +15241,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -14887,7 +15276,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: eta.pos_of_nonempty — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: eta.pos_of_nonempty — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 15.3,
     "tier": "T1",
@@ -14974,7 +15363,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -15091,7 +15479,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -15212,7 +15599,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -15324,7 +15710,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -15416,7 +15801,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -15461,6 +15845,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15486,7 +15875,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -15504,7 +15892,7 @@
     "profileRange",
     "pushforward"
    ],
-   "detail": "sorry: openA.antitone — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: openA.antitone — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 15.5,
     "tier": "T1",
@@ -15542,6 +15930,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15567,7 +15960,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -15585,7 +15977,7 @@
     "profileRange",
     "pushforward"
    ],
-   "detail": "sorry: openA.preimage_insert_union — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: openA.preimage_insert_union — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 15.5,
     "tier": "T1",
@@ -15623,6 +16015,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15648,7 +16045,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -15666,7 +16062,7 @@
     "profileRange",
     "pushforward"
    ],
-   "detail": "sorry: openA.preimage_inter_eq_B — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: openA.preimage_inter_eq_B — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 15.5,
     "tier": "T1",
@@ -15704,6 +16100,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15729,7 +16130,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -15747,7 +16147,7 @@
     "profileRange",
     "pushforward"
    ],
-   "detail": "sorry: openA.sdiff_B_eq_C — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: openA.sdiff_B_eq_C — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 16.5,
     "tier": "T1",
@@ -15785,6 +16185,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15810,7 +16215,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -15828,7 +16232,7 @@
     "profileRange",
     "pushforward"
    ],
-   "detail": "sorry: openA.subset_B_of_ssubset — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: openA.subset_B_of_ssubset — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 15.5,
     "tier": "T1",
@@ -15892,7 +16296,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -15934,6 +16337,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -15960,7 +16368,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -15979,7 +16386,7 @@
     "profileRange",
     "pushforward"
    ],
-   "detail": "sorry: openB.subset_A — subgoal of openB (in openB) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: openB.subset_A — subgoal of openB (in openB) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 19.5,
     "tier": "T1",
@@ -16038,7 +16445,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -16109,7 +16515,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -16152,6 +16557,11 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -16174,7 +16584,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -16189,7 +16598,7 @@
     "dirac",
     "pushforward"
    ],
-   "detail": "sorry: profile.attains_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profile.attains_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 53.7,
     "tier": "T3",
@@ -16230,6 +16639,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -16252,7 +16667,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -16267,7 +16681,7 @@
     "dirac",
     "pushforward"
    ],
-   "detail": "sorry: profile.exists_mem_of_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profile.exists_mem_of_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 55.7,
     "tier": "T4",
@@ -16308,6 +16722,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -16330,7 +16750,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -16345,7 +16764,7 @@
     "dirac",
     "pushforward"
    ],
-   "detail": "sorry: profile.mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profile.mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 48.0,
     "tier": "T3",
@@ -16385,6 +16804,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -16408,7 +16833,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -16424,7 +16848,7 @@
     "dirac",
     "pushforward"
    ],
-   "detail": "sorry: profile.mono — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profile.mono — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 50.3,
     "tier": "T3",
@@ -16464,6 +16888,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -16486,7 +16916,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -16501,7 +16930,7 @@
     "dirac",
     "pushforward"
    ],
-   "detail": "sorry: profile.not_mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profile.not_mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 49.0,
     "tier": "T3",
@@ -16541,6 +16970,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -16563,7 +16998,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -16578,7 +17012,7 @@
     "dirac",
     "pushforward"
    ],
-   "detail": "sorry: profile.subset_sep — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profile.subset_sep — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 46.2,
     "tier": "T3",
@@ -16641,7 +17075,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -16680,6 +17113,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -16704,7 +17143,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -16721,7 +17159,7 @@
     "profile::profile.mem_iff",
     "pushforward"
    ],
-   "detail": "sorry: profileRange.mem_iff — subgoal of profileRange (in profileRange) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profileRange.mem_iff — subgoal of profileRange (in profileRange) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 53.7,
     "tier": "T3",
@@ -16789,7 +17227,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -16833,6 +17270,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -16861,7 +17304,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -16882,7 +17324,7 @@
     "profileRange",
     "pushforward"
    ],
-   "detail": "sorry: profileRep.spec — subgoal of profileRep (in profileRep) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: profileRep.spec — subgoal of profileRep (in profileRep) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 48.8,
     "tier": "T3",
@@ -16972,7 +17414,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -17034,6 +17475,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -17076,7 +17523,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -17111,7 +17557,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: TentParams.zero_le_a_vanishes — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: TentParams.zero_le_a_vanishes — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 17.5,
     "tier": "T1",
@@ -17149,6 +17595,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -17192,7 +17644,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlus::FPlus.bound",
@@ -17228,7 +17679,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: psiBuf.bound — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: psiBuf.bound — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 16.7,
     "tier": "T1",
@@ -17266,6 +17717,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -17317,7 +17774,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlus::FPlus.continuous",
@@ -17361,7 +17817,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: psiBuf.continuous — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: psiBuf.continuous — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 31.5,
     "tier": "T2",
@@ -17399,6 +17855,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -17444,7 +17906,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlus::FPlus.mono",
@@ -17482,7 +17943,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: psiBuf.mono — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: psiBuf.mono — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 9.2,
     "tier": "T1",
@@ -17520,6 +17981,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -17562,7 +18029,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -17597,7 +18063,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: psiBuf.self_taper_comp — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: psiBuf.self_taper_comp — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 11.5,
     "tier": "T1",
@@ -17673,7 +18139,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
@@ -17727,6 +18192,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -17770,7 +18241,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
@@ -17806,7 +18276,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: psiReal.continuous — subgoal of psiReal (in psiReal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: psiReal.continuous — subgoal of psiReal (in psiReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 32.2,
     "tier": "T2",
@@ -17864,7 +18334,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -17900,6 +18369,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -17920,7 +18395,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -17933,7 +18407,7 @@
     "WayBelow",
     "dirac"
    ],
-   "detail": "sorry: pushforward.scott — subgoal of pushforward g_*μ (in pushforward) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: pushforward.scott — subgoal of pushforward g_*μ (in pushforward) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 34.2,
     "tier": "T2",
@@ -18014,7 +18488,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -18117,7 +18590,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -18240,7 +18712,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -18289,7 +18760,6 @@
     "sqFamily::sqFamily.dominated_pair",
     "sqFamily::sqFamily.fs",
     "sqFamily::sqFamily.isLUB",
-    "sqFamily::sqFamily.nonempty",
     "wPlus",
     "wPlusReal",
     "wTent",
@@ -18317,6 +18787,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -18374,7 +18850,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -18424,7 +18899,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: sqFamily.directed — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: sqFamily.directed — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 62.7,
     "tier": "T4",
@@ -18464,6 +18939,9 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "sorryAx"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -18521,7 +18999,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -18571,7 +19048,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: sqFamily.dominated_pair — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: sqFamily.dominated_pair — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
     "score": 42.3,
     "tier": "T3",
@@ -18611,6 +19088,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -18668,7 +19151,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -18718,7 +19200,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: sqFamily.fs — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: sqFamily.fs — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 50.0,
     "tier": "T3",
@@ -18758,6 +19240,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -18815,7 +19303,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
@@ -18865,7 +19352,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "sorry: sqFamily.isLUB — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: sqFamily.isLUB — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 68.2,
     "tier": "T4",
@@ -18903,7 +19390,8 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "provisional",
+   "axioms": [],
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -18957,60 +19445,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: sqFamily.nonempty — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "blockers": [],
+   "detail": "proved: sqFamily.nonempty — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: none"
   },
   {
    "id": "wPlus",
@@ -19077,7 +19513,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
@@ -19135,6 +19570,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -19180,7 +19621,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
@@ -19218,7 +19658,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: wPlus.continuous — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wPlus.continuous — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 31.5,
     "tier": "T2",
@@ -19256,6 +19696,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -19295,7 +19741,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
@@ -19327,7 +19772,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "detail": "sorry: wPlus.eq_one_on_plateau — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wPlus.eq_one_on_plateau — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 41.5,
     "tier": "T3",
@@ -19367,6 +19812,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -19406,7 +19857,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
@@ -19438,7 +19888,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "detail": "sorry: wPlus.le_one — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wPlus.le_one — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 13.2,
     "tier": "T1",
@@ -19476,6 +19926,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -19515,7 +19971,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
@@ -19547,7 +20002,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "detail": "sorry: wPlus.nonneg — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wPlus.nonneg — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 13.2,
     "tier": "T1",
@@ -19619,7 +20074,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -19669,6 +20123,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -19704,7 +20164,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -19732,7 +20191,7 @@
     "profileRep",
     "pushforward"
    ],
-   "detail": "sorry: wPlusReal.continuous — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wPlusReal.continuous — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 16.2,
     "tier": "T1",
@@ -19816,7 +20275,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
@@ -19875,6 +20333,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -19922,7 +20386,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
@@ -19962,7 +20425,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "detail": "sorry: wTent.continuous — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wTent.continuous — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 31.5,
     "tier": "T2",
@@ -20000,6 +20463,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -20041,7 +20510,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
@@ -20075,7 +20543,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "detail": "sorry: wTent.eq_one_on_plateau — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wTent.eq_one_on_plateau — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 45.5,
     "tier": "T3",
@@ -20115,6 +20583,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -20156,7 +20630,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
@@ -20190,7 +20663,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "detail": "sorry: wTent.le_one — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wTent.le_one — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 17.2,
     "tier": "T1",
@@ -20228,6 +20701,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -20269,7 +20748,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "FPlusReal",
     "IsFSDomain",
@@ -20303,7 +20781,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "detail": "sorry: wTent.nonneg — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wTent.nonneg — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 17.2,
     "tier": "T1",
@@ -20376,7 +20854,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -20427,6 +20904,12 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "blocked",
    "deps": [
     "ContValuation",
@@ -20464,7 +20947,6 @@
    "blockers": [
     "ContValuation",
     "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -20494,7 +20976,7 @@
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous"
    ],
-   "detail": "sorry: wTentReal.continuous — subgoal of wTentReal (in wTentReal) [UNTAGGED: add **Subgoal** (…) to its docstring]",
+   "detail": "sorry: wTentReal.continuous — subgoal of wTentReal (in wTentReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 20.2,
     "tier": "T2",
@@ -24148,6 +24630,16 @@
    "from": "Dcpo",
    "to": "wTentReal::wTentReal.continuous",
    "kind": "hard"
+  },
+  {
+   "from": "Dcpo::Dcpo.dSup_le",
+   "to": "Dcpo",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dcpo::Dcpo.le_dSup",
+   "to": "Dcpo",
+   "kind": "subgoal"
   },
   {
    "from": "DirectedHelpers",
@@ -53363,6 +53855,14 @@
    "to": "DirectedHelpers::directed_finset_cover_cofinal"
   },
   {
+   "from": "Dcpo::Dcpo.dSup_le",
+   "to": "Dcpo"
+  },
+  {
+   "from": "Dcpo::Dcpo.le_dSup",
+   "to": "Dcpo"
+  },
+  {
    "from": "DirectedHelpers",
    "to": "ScottContinuous::ScottContinuous.comp"
   },
@@ -54230,14 +54730,14 @@
  "difficultyCounts": {
   "open": {
    "T1": 0,
-   "T2": 0,
+   "T2": 2,
    "T3": 0,
    "T4": 0,
    "T5": 0
   },
   "blocked": {
    "T1": 61,
-   "T2": 18,
+   "T2": 16,
    "T3": 36,
    "T4": 9,
    "T5": 0
