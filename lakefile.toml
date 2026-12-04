@@ -1,0 +1,35 @@
+name = "GoubaultLarrecq"
+defaultTargets = ["GoubaultLarrecq21"]
+
+moreLeanArgs = [
+  "-Dbackward.privateInPublic=true",
+  "-Dbackward.privateInPublic.warn=false",
+]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+# Skeleton uses `sorry` freely; keep the build green.
+warn.sorry = false
+warn.classDefReducibility = false
+# Style noise
+linter.unusedVariables = false
+linter.unusedSimpArgs = false
+linter.unnecessarySimpa = false
+linter.unusedTactic = false
+linter.unreachableTactic = false
+linter.unnecessarySeqFocus = false
+linter.unusedSectionVars = false
+linter.style.haveILetI = false
+linter.defProp = false
+
+# Same Mathlib pin as ananova-cont-2026 (Lean v4.36.0-rc1).
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "d88814353fcbcc0461c55b2a4585d3f44d903df1"
+
+[[lean_lib]]
+name = "GoubaultLarrecq21"
+globs = ["GoubaultLarrecq21", "GoubaultLarrecq21.+"]

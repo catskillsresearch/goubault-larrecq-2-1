@@ -1,0 +1,28 @@
+/.lake
+# Nested Lake build dirs under path deps
+**/.lake/
+/lake-packages
+/build
+*.olean
+*.ilean
+*.c
+*.trace
+.vscode/
+*~
+*.swp
+
+# Local agent / tool noise
+.cursor/
+scripts/__pycache__/
+.cache
+.venv-editorial
+.cache/
+.work/
+
+# Writeup PDF pipeline intermediates
+arxiv.*
+view.pdf
+arxiv_with_code.md
+lean-listings/
+figures/
+Writeup/_lean_extract.json
