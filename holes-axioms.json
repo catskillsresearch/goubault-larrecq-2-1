@@ -121,19 +121,15 @@
   ],
   "ContValuation::ContValuation.finsetSum_apply": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "ContValuation::ContValuation.finsetSum_exists": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
-  "ContinuousDcpo::WayBelow.interpolation": [
-   "sorryAx"
-  ],
+  "ContinuousDcpo::WayBelow.interpolation": [],
   "Dcpo::Dcpo.dSup_le": [],
   "Dcpo::Dcpo.le_dSup": [],
   "DirectedHelpers::directedOn_finset_ub": [
@@ -178,19 +174,19 @@
   ],
   "IsFSDomain::IsFSDomain.closed_under_retract": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
+  "IsFSDomain::IsFSDomain.dcpo_of_isLowerSet": [
+   "propext"
+  ],
   "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "IsFinitelySeparated::IsFinitelySeparated.comp_self": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -201,7 +197,6 @@
   ],
   "IsFinitelySeparated::IsFinitelySeparated.wayBelow": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -254,23 +249,17 @@
    "sorryAx"
   ],
   "ScottContinuous::ScottContinuous.comp": [
-   "sorryAx"
+   "propext",
+   "Quot.sound"
   ],
   "ScottOpen::ScottOpen.compl_finset_Iic": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
-  "ScottOpen::ScottOpen.inter_scott": [
-   "sorryAx"
-  ],
-  "ScottOpen::ScottOpen.preimage_scott": [
-   "sorryAx"
-  ],
-  "ScottOpen::ScottOpen.union_scott": [
-   "sorryAx"
-  ],
+  "ScottOpen::ScottOpen.inter_scott": [],
+  "ScottOpen::ScottOpen.preimage_scott": [],
+  "ScottOpen::ScottOpen.union_scott": [],
   "SubprobSet::SubprobSet.isLowerSet": [
    "propext",
    "Classical.choice",
@@ -318,9 +307,9 @@
    "Classical.choice",
    "Quot.sound"
   ],
-  "WayBelow::WayBelow.le": [
-   "sorryAx"
-  ],
+  "WayBelow::WayBelow.le": [],
+  "WayBelow::WayBelow.le_trans": [],
+  "WayBelow::WayBelow.trans_le": [],
   "anchor::anchor.cell_dom": [
    "propext",
    "sorryAx",
@@ -471,13 +460,11 @@
   ],
   "dirac::dirac.apply": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "dirac::dirac.is_valuation": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -707,5 +694,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-04T14:12:31Z"
+ "generated": "2026-12-04T14:28:52Z"
 }

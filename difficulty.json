@@ -1,42 +1,23 @@
 {
- "updated": "2026-12-04T14:12:32Z",
+ "updated": "2026-12-04T14:28:53Z",
  "formula": "Quick heuristic difficulty ranking of unfinished subgoals (no proving, no Lean runs).\n\nEach open or blocked subgoal gets a 0–100 score from cheap static features of its Lean statement\nand docstring, and a tier T1 (trivial) … T5 (major theorem):\n\n  score = 10 (base)\n        + length   min(30, tokens / 6)          statement size\n        + binders  min(15, 1.5 · #∀∃∑∫⨆⨅⋃fun)   quantifier / binder load\n        + uses     min(20, 4 · #cited subgoals)  how many other subgoals it assembles\n        + depth    min(15, 1.5 · #unfinished subgoals reachable only transitively through cited\n                   subgoals)  how much unfinished theory sits underneath it\n        + heavy    30 if it names a big theorem or theory (BDG, Fukushima, Riesz, Hausdorff,\n                   stopping times / first exit times, joint measurability, …),\n                   +10 more if the docstring cites a reference ([AM71], [Fuk93], …) or says\n                   \"standard\"; +10 for an assembly step (\"assembly\", \"proof\")\n        − light    15 if it looks like bookkeeping (coord, mono, congr, measurable, a.e.\n                   transfer, linearity, monotonicity, subsequence, trivial cases) and names no\n                   heavy theory\n  clamped to [0, 100].  Tiers: T1 < 20 ≤ T2 < 35 ≤ T3 < 55 ≤ T4 < 75 ≤ T5.",
  "counts": {
   "open": {
-   "T1": 1,
+   "T1": 0,
    "T2": 0,
    "T3": 0,
    "T4": 0,
    "T5": 0
   },
   "blocked": {
-   "T1": 60,
-   "T2": 16,
-   "T3": 36,
+   "T1": 58,
+   "T2": 11,
+   "T3": 32,
    "T4": 9,
    "T5": 0
   }
  },
- "open": [
-  {
-   "id": "ScottContinuous::ScottContinuous.comp",
-   "score": 19.2,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "55 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 55,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of Scott continuity"
-  }
- ],
+ "open": [],
  "blocked": [
   {
    "id": "Component3::upper_erase_minimal_props",
@@ -91,24 +72,6 @@
     "light": true
    },
    "paper": "subgoal of diffVal"
-  },
-  {
-   "id": "dirac::dirac.apply",
-   "score": 2.5,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "45 tokens; 0 binders; cites 0; looks like bookkeeping",
-   "features": {
-    "tokens": 45,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": true
-   },
-   "paper": "subgoal of Dirac δ_x"
   },
   {
    "id": "FPlus::FPlus.mono",
@@ -759,24 +722,6 @@
    "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
   },
   {
-   "id": "WayBelow::WayBelow.le",
-   "score": 14.8,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "29 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 29,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of way-below ≪"
-  },
-  {
    "id": "eta::eta.one_sub_pos",
    "score": 15.3,
    "tier": "T1",
@@ -1137,24 +1082,6 @@
    "paper": "subgoal of wTentReal"
   },
   {
-   "id": "dirac::dirac.is_valuation",
-   "score": 21.2,
-   "tier": "T2",
-   "tierName": "easy",
-   "reason": "49 tokens; 2 binders; cites 0",
-   "features": {
-    "tokens": 49,
-    "binders": 2,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of Dirac δ_x"
-  },
-  {
    "id": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
    "score": 21.8,
    "tier": "T2",
@@ -1171,24 +1098,6 @@
     "light": false
    },
    "paper": "subgoal of simple valuations"
-  },
-  {
-   "id": "ScottOpen::ScottOpen.compl_finset_Iic",
-   "score": 22.8,
-   "tier": "T2",
-   "tierName": "easy",
-   "reason": "59 tokens; 2 binders; cites 0",
-   "features": {
-    "tokens": 59,
-    "binders": 2,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of Scott topology"
   },
   {
    "id": "eta::eta.nonneg",
@@ -1209,24 +1118,6 @@
    "paper": "subgoal of eta"
   },
   {
-   "id": "ScottOpen::ScottOpen.inter_scott",
-   "score": 24.2,
-   "tier": "T2",
-   "tierName": "easy",
-   "reason": "67 tokens; 2 binders; cites 0",
-   "features": {
-    "tokens": 67,
-    "binders": 2,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of Scott topology"
-  },
-  {
    "id": "WPlusReal::WPlusReal.continuous",
    "score": 24.2,
    "tier": "T2",
@@ -1243,42 +1134,6 @@
     "light": false
    },
    "paper": "subgoal of WPlusReal"
-  },
-  {
-   "id": "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet",
-   "score": 26.3,
-   "tier": "T2",
-   "tierName": "easy",
-   "reason": "89 tokens; 1 binders; cites 0",
-   "features": {
-    "tokens": 89,
-    "binders": 1,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of FS-domain"
-  },
-  {
-   "id": "ScottOpen::ScottOpen.preimage_scott",
-   "score": 27.7,
-   "tier": "T2",
-   "tierName": "easy",
-   "reason": "88 tokens; 2 binders; cites 0",
-   "features": {
-    "tokens": 88,
-    "binders": 2,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of Scott topology"
   },
   {
    "id": "FPlusReal::FPlusReal.continuous",
@@ -1851,26 +1706,6 @@
    "paper": "subgoal of profile"
   },
   {
-   "id": "ContinuousDcpo::WayBelow.interpolation",
-   "score": 47.8,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "38 tokens; 1 binders; cites 0; heavy: ≪",
-   "features": {
-    "tokens": 38,
-    "binders": 1,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "≪"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of continuous dcpo"
-  },
-  {
    "id": "profile::profile.mem_iff",
    "score": 48.0,
    "tier": "T3",
@@ -2031,46 +1866,6 @@
    "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
   },
   {
-   "id": "ContValuation::ContValuation.finsetSum_exists",
-   "score": 52.0,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "45 tokens; 3 binders; cites 0; heavy: ContValuation",
-   "features": {
-    "tokens": 45,
-    "binders": 3,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "ContValuation"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of continuous valuation V"
-  },
-  {
-   "id": "IsFSDomain::IsFSDomain.closed_under_retract",
-   "score": 52.5,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "66 tokens; 1 binders; cites 0; heavy: retract",
-   "features": {
-    "tokens": 66,
-    "binders": 1,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "retract"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of FS-domain"
-  },
-  {
    "id": "profile::profile.attains_dSup",
    "score": 53.7,
    "tier": "T3",
@@ -2110,26 +1905,6 @@
     "light": false
    },
    "paper": "subgoal of profileRange"
-  },
-  {
-   "id": "ScottOpen::ScottOpen.union_scott",
-   "score": 54.2,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "67 tokens; 2 binders; cites 0; heavy: Scott-continuous",
-   "features": {
-    "tokens": 67,
-    "binders": 2,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "Scott-continuous"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of Scott topology"
   },
   {
    "id": "profile::profile.exists_mem_of_dSup",

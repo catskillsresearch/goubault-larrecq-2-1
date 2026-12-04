@@ -8,14 +8,8 @@ public import Mathlib
 public import GoubaultLarrecq21.Dcpo
 public import GoubaultLarrecq21.DirectedHelpers
 public import GoubaultLarrecq21.ScottContinuous
-public import GoubaultLarrecq21.WayBelow
-public import GoubaultLarrecq21.ContinuousDcpo
-public import GoubaultLarrecq21.IsFinitelySeparated
-public import GoubaultLarrecq21.IsFSDomain
 
 @[expose] public section
-
-open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
@@ -41,22 +35,50 @@ def univ (D : Type*) [Dcpo D] : ScottOpen D where
   isUpper := isUpperSet_univ
   scott := fun _ ⟨x, hx⟩ _ _ => ⟨x, hx, trivial⟩
 
-/-- Subproblem 3.1a: Binary union, intersection, and Scott-continuous preimage of `ScottOpen`. -/
+/-- **Subgoal** (Scott topology): directed-suprema accessibility for binary unions. -/
 theorem union_scott {D : Type*} [Dcpo D] (U V : ScottOpen D) :
     ∀ (s : Set D) (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s),
       Dcpo.dSup s hne hdir ∈ (U.carrier ∪ V.carrier) →
-      ∃ x ∈ s, x ∈ (U.carrier ∪ V.carrier) := sorry
+      ∃ x ∈ s, x ∈ (U.carrier ∪ V.carrier) := by
+  intro s hne hdir hsup
+  rcases hsup with hU | hV
+  · obtain ⟨x, hx, hxU⟩ := U.scott s hne hdir hU
+    exact ⟨x, hx, Or.inl hxU⟩
+  · obtain ⟨x, hx, hxV⟩ := V.scott s hne hdir hV
+    exact ⟨x, hx, Or.inr hxV⟩
 
+/-- **Subgoal** (Scott topology): directed-suprema accessibility for binary intersections. -/
 theorem inter_scott {D : Type*} [Dcpo D] (U V : ScottOpen D) :
     ∀ (s : Set D) (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s),
       Dcpo.dSup s hne hdir ∈ (U.carrier ∩ V.carrier) →
-      ∃ x ∈ s, x ∈ (U.carrier ∩ V.carrier) := sorry
+      ∃ x ∈ s, x ∈ (U.carrier ∩ V.carrier) := by
+  intro s hne hdir ⟨hU, hV⟩
+  obtain ⟨x, hx, hxU⟩ := U.scott s hne hdir hU
+  obtain ⟨y, hy, hyV⟩ := V.scott s hne hdir hV
+  obtain ⟨z, hz, hxz, hyz⟩ := hdir x hx y hy
+  exact ⟨z, hz, U.isUpper hxz hxU, V.isUpper hyz hyV⟩
 
+/-- **Subgoal** (Scott topology): Scott-continuous preimages preserve accessibility. -/
 theorem preimage_scott {D E : Type*} [Dcpo D] [Dcpo E]
     (g : D → E) (hg : ScottContinuous g) (U : ScottOpen E) :
     ∀ (s : Set D) (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s),
       Dcpo.dSup s hne hdir ∈ (g ⁻¹' U.carrier) →
-      ∃ x ∈ s, x ∈ (g ⁻¹' U.carrier) := sorry
+      ∃ x ∈ s, x ∈ (g ⁻¹' U.carrier) := by
+  intro s hne hdir hsup
+  have hne' : (g '' s).Nonempty := hne.image _
+  have hdir' : DirectedOn (· ≤ ·) (g '' s) := by
+    intro a ha b hb
+    obtain ⟨x, hx, rfl⟩ := ha
+    obtain ⟨y, hy, rfl⟩ := hb
+    obtain ⟨z, hz, hxz, hyz⟩ := hdir x hx y hy
+    exact ⟨g z, Set.mem_image_of_mem g hz, hg.1 hxz, hg.1 hyz⟩
+  have heq : Dcpo.dSup (g '' s) hne' hdir' = g (Dcpo.dSup s hne hdir) :=
+    IsLUB.unique (Dcpo.isLUB_dSup _ _ _) (hg.2 s hne hdir)
+  have hU : Dcpo.dSup (g '' s) hne' hdir' ∈ U.carrier := by
+    rw [heq]; exact hsup
+  obtain ⟨y, hy, hyU⟩ := U.scott (g '' s) hne' hdir' hU
+  obtain ⟨x, hx, rfl⟩ := hy
+  exact ⟨x, hx, hyU⟩
 
 def union {D : Type*} [Dcpo D] (U V : ScottOpen D) : ScottOpen D where
   carrier := U.carrier ∪ V.carrier
@@ -74,8 +96,33 @@ def preimage {D E : Type*} [Dcpo D] [Dcpo E]
   isUpper := fun _ _ hxy hx => U.isUpper (hg.1 hxy) hx
   scott := preimage_scott g hg U
 
+/-- **Subgoal** (Scott topology): complement of a finite union of principal ideals is Scott-open. -/
 theorem compl_finset_Iic {D : Type*} [Dcpo D] {m : ℕ} (y : Fin m → D) (J : Finset (Fin m)) :
-    ∃ U : ScottOpen D, U.carrier = {x : D | ∀ j ∈ J, ¬ x ≤ y j} := sorry
+    ∃ U : ScottOpen D, U.carrier = {x : D | ∀ j ∈ J, ¬ x ≤ y j} := by
+  classical
+  refine ⟨{
+    carrier := {x : D | ∀ j ∈ J, ¬ x ≤ y j}
+    isUpper := by
+      intro a b hab ha j hj
+      exact fun hbj => ha j hj (hab.trans hbj)
+    scott := by
+      intro s hne hdir hsup
+      by_contra hnone
+      push Not at hnone
+      have hcover : ∀ d ∈ s, ∃ j ∈ J, d ≤ y j := by
+        intro d hd
+        have : ¬ ∀ j ∈ J, ¬ d ≤ y j := hnone d hd
+        push Not at this
+        exact this
+      obtain ⟨j, hj, hcof⟩ :=
+        directed_finset_cover_cofinal hne hdir J (fun d j => d ≤ y j) hcover
+      have hy_ub : y j ∈ upperBounds s := by
+        intro a ha
+        obtain ⟨a', _, haa', ha'y⟩ := hcof a ha
+        exact haa'.trans ha'y
+      have : Dcpo.dSup s hne hdir ≤ y j := (Dcpo.isLUB_dSup s hne hdir).2 hy_ub
+      exact hsup j hj this
+  }, rfl⟩
 
 end ScottOpen
 
