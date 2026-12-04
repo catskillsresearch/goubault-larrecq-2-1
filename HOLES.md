@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-04T14:09:10Z  
-**`sorry` occurrences:** 168 · 2 open · 177 blocked · 7 done + 12 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 55, 'provisional': 4, 'done': 1} · subgoals {'open': 2, 'blocked': 122, 'provisional': 8, 'done': 6} · 55 file(s) with `sorry`.
+**Updated:** 2026-12-04T14:10:58Z  
+**`sorry` occurrences:** 167 · 1 open · 177 blocked · 8 done + 12 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 55, 'provisional': 4, 'done': 1} · subgoals {'open': 1, 'blocked': 122, 'provisional': 8, 'done': 7} · 55 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -68,7 +68,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | blocked | `ContinuousDcpo::WayBelow.interpolation` | subgoal of continuous dcpo (untagged) | 1 |
 | done | `Dcpo::Dcpo.dSup_le` | subgoal of dcpo | 0 |
 | done | `Dcpo::Dcpo.le_dSup` | subgoal of dcpo | 0 |
-| open | `DirectedHelpers::directedOn_finset_ub` | subgoal of DirectedHelpers (untagged) | 1 |
+| done | `DirectedHelpers::directedOn_finset_ub` | subgoal of directed helpers | 0 |
 | open | `DirectedHelpers::directed_finset_cover_cofinal` | subgoal of DirectedHelpers (untagged) | 1 |
 | blocked | `FPlus::FPlus.bound` | subgoal of FPlus (untagged) | 1 |
 | blocked | `FPlus::FPlus.continuous` | subgoal of FPlus (untagged) | 1 |
@@ -179,7 +179,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 |---|---|---|---|---|
 | blocked | `ContinuousDcpo` | continuous dcpo | 1 | `ContinuousDcpo::WayBelow.interpolation`, `DirectedHelpers`, `ScottContinuous`, `WayBelow` |
 | done | `Dcpo` | dcpo (unpointed) | 0 |  |
-| blocked | `DirectedHelpers` |  | 2 | `DirectedHelpers::directedOn_finset_ub`, `DirectedHelpers::directed_finset_cover_cofinal` |
+| blocked | `DirectedHelpers` |  | 1 | `DirectedHelpers::directed_finset_cover_cofinal` |
 | blocked | `IsFSDomain` | FS-domain | 3 | `ContinuousDcpo`, `DirectedHelpers`, `IsFSDomain::IsFSDomain.closed_under_retract`, `IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet`, `IsFinitelySeparated`, `ScottContinuous`, `WayBelow` |
 | provisional | `IsFinitelySeparated` | finitely separated map | 0 | `ContinuousDcpo`, `DirectedHelpers`, `IsFinitelySeparated::IsFinitelySeparated.comp_self`, `IsFinitelySeparated::IsFinitelySeparated.wayBelow`, `ScottContinuous`, `WayBelow` |
 | blocked | `ScottContinuous` | Scott continuity | 1 | `DirectedHelpers`, `ScottContinuous::ScottContinuous.comp` |

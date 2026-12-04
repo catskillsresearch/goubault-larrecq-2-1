@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T14:09:10Z",
+ "updated": "2026-12-04T14:10:58Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 168,
+ "sorryCount": 167,
  "counts": {
-  "open": 2,
+  "open": 1,
   "blocked": 177,
   "provisional": 12,
-  "done": 7
+  "done": 8
  },
  "goalCounts": {
   "open": 0,
@@ -15,10 +15,10 @@
   "done": 1
  },
  "subgoalCounts": {
-  "open": 2,
+  "open": 1,
   "blocked": 122,
   "provisional": 8,
-  "done": 6
+  "done": 7
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -55,7 +55,6 @@
   "ContValuation::ContValuation.finsetSum_apply",
   "ContValuation::ContValuation.finsetSum_exists",
   "ContinuousDcpo::WayBelow.interpolation",
-  "DirectedHelpers::directedOn_finset_ub",
   "DirectedHelpers::directed_finset_cover_cofinal",
   "FPlus::FPlus.bound",
   "FPlus::FPlus.continuous",
@@ -6188,9 +6187,8 @@
    "sectionTitle": "Domain theory core",
    "paper": null,
    "file": "GoubaultLarrecq21/DirectedHelpers.lean",
-   "sorryCount": 2,
+   "sorryCount": 1,
    "holes": [
-    "directedOn_finset_ub",
     "directed_finset_cover_cofinal"
    ],
    "declKinds": {
@@ -6206,10 +6204,9 @@
     "DirectedHelpers::directed_finset_cover_cofinal"
    ],
    "blockers": [
-    "DirectedHelpers::directedOn_finset_ub",
     "DirectedHelpers::directed_finset_cover_cofinal"
    ],
-   "detail": "2 sorry: directedOn_finset_ub, directed_finset_cover_cofinal"
+   "detail": "1 sorry: directed_finset_cover_cofinal"
   },
   {
    "id": "DirectedHelpers::directedOn_finset_ub",
@@ -6217,48 +6214,29 @@
    "kind": "subgoal",
    "section": "Core",
    "sectionTitle": "Domain theory core",
-   "paper": "subgoal of DirectedHelpers",
+   "paper": "subgoal of directed helpers",
    "parentGoal": "DirectedHelpers",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/DirectedHelpers.lean",
-   "sorryCount": 1,
-   "holes": [
-    "directedOn_finset_ub"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "Finite subsets of a nonempty directed set have an upper bound in it.",
+   "doc": "**Subgoal** (directed helpers): finite subsets of a nonempty directed set have an upper bound in it.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "Dcpo"
    ],
    "blockers": [],
-   "detail": "sorry: directedOn_finset_ub — subgoal of DirectedHelpers (in DirectedHelpers) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 25.5,
-    "tier": "T2",
-    "tierName": "easy",
-    "reason": "66 tokens; 3 binders; cites 0",
-    "features": {
-     "tokens": 66,
-     "binders": 3,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: directedOn_finset_ub — subgoal of directed helpers (in DirectedHelpers) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "DirectedHelpers::directed_finset_cover_cofinal",
@@ -54730,7 +54708,7 @@
  "difficultyCounts": {
   "open": {
    "T1": 0,
-   "T2": 2,
+   "T2": 1,
    "T3": 0,
    "T4": 0,
    "T5": 0
