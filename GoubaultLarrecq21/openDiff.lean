@@ -68,6 +68,11 @@ theorem eq_zero_of_subset {D : Type*} [Dcpo D] (μ : ContValuation D)
     ext x; exact ⟨And.left, fun hx => ⟨hx, h hx⟩⟩
   simp [openDiff, ContValuation.congr_carrier μ hinter]
 
+/-- **Subgoal** (Jones §5.1 note): crescent mass is at most the mass of the first open. -/
+theorem le_left {D : Type*} [Dcpo D] (μ : ContValuation D) (O V : ScottOpen D) :
+    openDiff μ O V ≤ μ O :=
+  tsub_le_self
+
 /-- **Subgoal** (Jones §5.1 note): telescoping for a 3-term nested chain. -/
 theorem telescope_pair {D : Type*} [Dcpo D] (μ : ContValuation D)
     (W₀ W₁ W₂ : ScottOpen D)

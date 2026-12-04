@@ -92,6 +92,25 @@ def inter {D : Type*} [Dcpo D] (U V : ScottOpen D) : ScottOpen D where
   isUpper := U.isUpper.inter V.isUpper
   scott := inter_scott U V
 
+/-- Finite union of Scott-opens (Jones dissections / Lemma 5.3). -/
+noncomputable def finsetUnion {D : Type*} [Dcpo D] {ι : Type*} (s : Finset ι)
+    (U : ι → ScottOpen D) : ScottOpen D where
+  carrier := ⋃ i ∈ s, (U i).carrier
+  isUpper := by
+    intro a b hab ha
+    obtain ⟨i, hi, hai⟩ := (Set.mem_iUnion₂).1 ha
+    exact (Set.mem_iUnion₂).2 ⟨i, hi, (U i).isUpper hab hai⟩
+  scott := by
+    intro S hne hdir hsup
+    obtain ⟨i, hi, hsupi⟩ := (Set.mem_iUnion₂).1 hsup
+    obtain ⟨x, hxS, hxU⟩ := (U i).scott S hne hdir hsupi
+    exact ⟨x, hxS, (Set.mem_iUnion₂).2 ⟨i, hi, hxU⟩⟩
+
+@[simp] theorem finsetUnion_carrier {D : Type*} [Dcpo D] {ι : Type*} (s : Finset ι)
+    (U : ι → ScottOpen D) :
+    (finsetUnion s U).carrier = ⋃ i ∈ s, (U i).carrier :=
+  rfl
+
 def preimage {D E : Type*} [Dcpo D] [Dcpo E]
     (g : D → E) (hg : ScottContinuous g) (U : ScottOpen E) : ScottOpen D where
   carrier := g ⁻¹' U.carrier

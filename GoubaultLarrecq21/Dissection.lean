@@ -77,6 +77,7 @@ theorem toValuation_isSimple (Δ : Dissection D) (μ : ContValuation D)
     simp [hx, hdir, ENNReal.coe_mul, hm]
   · have hdir : dirac (Δ.x i) O = 0 := (dirac.apply (Δ.x i) O).2 hx
     simp [hx, hdir]
+
 /-- **Subgoal** (Jones §5.1): if `x_i ∈ O` then crescent `C_i ⊆ O`
 (since `O` is an upper set and `V_{x_i} ⊆ ↑O`). -/
 theorem crescent_subset_of_mem (Δ : Dissection D) (i : Fin Δ.n) (O : ScottOpen D)
@@ -92,6 +93,96 @@ theorem wayBelow_subset_of_mem (Δ : Dissection D) (i : Fin Δ.n) (O : ScottOpen
     (ScottOpen.wayBelow (Δ.x i)).carrier ⊆ O.carrier := by
   intro y hy
   exact O.isUpper (WayBelow.le ((ScottOpen.wayBelow_mem _ _).mp hy)) hx
+
+/-- Jones telescoping opens `W_k = V ∪ ⋃_{j < k} V_{x_j}` (with `W_0 = V`). -/
+noncomputable def telescopingW {n : ℕ} (V : ScottOpen D) (x : Fin n → D)
+    (k : Fin (n + 1)) : ScottOpen D :=
+  ScottOpen.union V
+    (ScottOpen.finsetUnion (Finset.univ.filter (fun j : Fin n => (j : ℕ) < k))
+      (fun j => ScottOpen.wayBelow (x j)))
+
+/-- **Subgoal** (Jones Lemma 5.3): nestedness of telescoping opens. -/
+theorem telescopingW_mono {n : ℕ} (V : ScottOpen D) (x : Fin n → D)
+    {k₁ k₂ : Fin (n + 1)} (h : (k₁ : ℕ) ≤ k₂) :
+    (telescopingW V x k₁).carrier ⊆ (telescopingW V x k₂).carrier := by
+  intro y hy
+  simp only [telescopingW, ScottOpen.union, ScottOpen.finsetUnion_carrier, Set.mem_union,
+    Set.mem_iUnion] at hy ⊢
+  refine hy.elim Or.inl fun ⟨j, hj, hyj⟩ => Or.inr ?_
+  refine ⟨j, ?_, hyj⟩
+  simp only [Finset.mem_filter, Finset.mem_univ, true_and] at hj ⊢
+  exact hj.trans_le h
+
+/-- **Subgoal** (Jones Lemma 5.3): `W_{i+1} = W_i ∪ V_{x_i}`. -/
+theorem telescopingW_succ {n : ℕ} (V : ScottOpen D) (x : Fin n → D) (i : Fin n) :
+    (telescopingW V x i.succ).carrier =
+      (ScottOpen.union (telescopingW V x i.castSucc)
+        (ScottOpen.wayBelow (x i))).carrier := by
+  ext y
+  simp only [telescopingW, ScottOpen.union, ScottOpen.finsetUnion_carrier, Set.mem_union,
+    Set.mem_iUnion, Fin.val_castSucc, Fin.val_succ]
+  constructor
+  · intro hy
+    rcases hy with hV | ⟨j, hj, hyj⟩
+    · exact Or.inl (Or.inl hV)
+    · simp only [Finset.mem_filter, Finset.mem_univ, true_and] at hj
+      by_cases hji : (j : ℕ) < (i : ℕ)
+      · exact Or.inl (Or.inr ⟨j, Finset.mem_filter.mpr ⟨Finset.mem_univ j, hji⟩, hyj⟩)
+      · have hjval : (j : ℕ) = (i : ℕ) := by omega
+        have hj_eq : j = i := Fin.ext hjval
+        exact Or.inr (hj_eq ▸ hyj)
+  · intro hy
+    rcases hy with hW | hyx
+    · rcases hW with hV | ⟨j, hj, hyj⟩
+      · exact Or.inl hV
+      · simp only [Finset.mem_filter, Finset.mem_univ, true_and] at hj
+        exact Or.inr ⟨j,
+          Finset.mem_filter.mpr ⟨Finset.mem_univ j, Nat.lt_succ_of_lt hj⟩, hyj⟩
+    · exact Or.inr ⟨i, Finset.mem_filter.mpr ⟨Finset.mem_univ i, Nat.lt_succ_self _⟩, hyx⟩
+
+/-- **Subgoal** (Jones Lemma 5.3): `W_0 = V`. -/
+theorem telescopingW_zero {n : ℕ} (V : ScottOpen D) (x : Fin n → D) :
+    (telescopingW V x 0).carrier = V.carrier := by
+  ext y
+  constructor
+  · intro hy
+    simp only [telescopingW, ScottOpen.union, ScottOpen.finsetUnion_carrier, Set.mem_union,
+      Set.mem_iUnion] at hy
+    rcases hy with hV | ⟨j, hj, _⟩
+    · exact hV
+    · simp only [Finset.mem_filter, Finset.mem_univ, true_and] at hj
+      exact (Nat.not_lt_zero _ hj).elim
+  · intro hy
+    exact Or.inl hy
+
+/-- **Subgoal** (Jones Lemma 5.3 / §5.1 note): one telescoping step —
+`δ_μ(V_{x_i}, W_i) = δ_μ(W_{i+1}, W_i)` when `μ(W_i)` is finite. -/
+theorem telescoping_step_mass {n : ℕ} (μ : ContValuation D) (V : ScottOpen D)
+    (x : Fin n → D) (i : Fin n)
+    (hW : μ (telescopingW V x i.castSucc) ≠ ∞) :
+    openDiff μ (ScottOpen.wayBelow (x i)) (telescopingW V x i.castSucc) =
+      openDiff μ (telescopingW V x i.succ) (telescopingW V x i.castSucc) := by
+  have hcar := telescopingW_succ V x i
+  have hnest :
+      (telescopingW V x i.castSucc).carrier ⊆ (telescopingW V x i.succ).carrier :=
+    telescopingW_mono V x (Nat.le_succ _)
+  have hR :
+      openDiff μ (telescopingW V x i.succ) (telescopingW V x i.castSucc) =
+        μ (telescopingW V x i.succ) - μ (telescopingW V x i.castSucc) := by
+    have hinter :
+        (ScottOpen.inter (telescopingW V x i.succ)
+          (telescopingW V x i.castSucc)).carrier =
+          (telescopingW V x i.castSucc).carrier := by
+      ext y; exact ⟨And.right, fun hy => ⟨hnest hy, hy⟩⟩
+    simp [openDiff, ContValuation.congr_carrier μ hinter]
+  have hL := openDiff.eq_union_sub μ (ScottOpen.wayBelow (x i))
+      (telescopingW V x i.castSucc) hW
+  have hcup :
+      (ScottOpen.union (ScottOpen.wayBelow (x i))
+        (telescopingW V x i.castSucc)).carrier =
+        (telescopingW V x i.succ).carrier := by
+    simpa [ScottOpen.union, Set.union_comm] using hcar.symm
+  rw [hL, hR, ContValuation.congr_carrier μ hcup]
 
 end Dissection
 
