@@ -111,6 +111,40 @@ noncomputable def finsetUnion {D : Type*} [Dcpo D] {ι : Type*} (s : Finset ι)
     (finsetUnion s U).carrier = ⋃ i ∈ s, (U i).carrier :=
   rfl
 
+/-- Finite intersection of Scott-opens (Jones Lemma 5.3 boolean atoms).
+Empty intersection is the whole space. -/
+noncomputable def finsetInter {D : Type*} [Dcpo D] {ι : Type*} (s : Finset ι)
+    (U : ι → ScottOpen D) : ScottOpen D where
+  carrier := ⋂ i ∈ s, (U i).carrier
+  isUpper := by
+    intro a b hab ha
+    simp only [Set.mem_iInter] at ha ⊢
+    intro i hi
+    exact (U i).isUpper hab (ha i hi)
+  scott := by
+    intro S hne hdir hsup
+    simp only [Set.mem_iInter] at hsup ⊢
+    classical
+    have hpt : ∀ i ∈ s, ∃ x ∈ S, x ∈ (U i).carrier := fun i hi =>
+      (U i).scott S hne hdir (hsup i hi)
+    -- Collect one witness per index and take a directed upper bound in `S`.
+    let A : Finset D :=
+      s.attach.image fun i : { x // x ∈ s } => Classical.choose (hpt i.1 i.2)
+    have hA_s : ∀ a ∈ A, a ∈ S := by
+      intro a ha
+      obtain ⟨i, _, rfl⟩ := Finset.mem_image.mp ha
+      exact (Classical.choose_spec (hpt i.1 i.2)).1
+    obtain ⟨d, hdS, hdub⟩ := directedOn_finset_ub hne hdir A hA_s
+    refine ⟨d, hdS, fun i hi => ?_⟩
+    have hmem : Classical.choose (hpt i hi) ∈ A :=
+      Finset.mem_image.mpr ⟨⟨i, hi⟩, Finset.mem_attach s ⟨i, hi⟩, rfl⟩
+    exact (U i).isUpper (hdub _ hmem) (Classical.choose_spec (hpt i hi)).2
+
+@[simp] theorem finsetInter_carrier {D : Type*} [Dcpo D] {ι : Type*} (s : Finset ι)
+    (U : ι → ScottOpen D) :
+    (finsetInter s U).carrier = ⋂ i ∈ s, (U i).carrier :=
+  rfl
+
 def preimage {D E : Type*} [Dcpo D] [Dcpo E]
     (g : D → E) (hg : ScottContinuous g) (U : ScottOpen E) : ScottOpen D where
   carrier := g ⁻¹' U.carrier

@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T16:22:21Z",
+ "updated": "2026-12-04T16:44:36Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 143,
+ "sorryCount": 144,
  "counts": {
   "open": 2,
-  "blocked": 151,
-  "provisional": 7,
-  "done": 84
+  "blocked": 152,
+  "provisional": 8,
+  "done": 94
  },
  "goalCounts": {
   "open": 0,
@@ -16,9 +16,9 @@
  },
  "subgoalCounts": {
   "open": 2,
-  "blocked": 106,
-  "provisional": 5,
-  "done": 69
+  "blocked": 107,
+  "provisional": 6,
+  "done": 79
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -67,6 +67,7 @@
   "Main::V_one_twoPoint_not_FS",
   "Main::prob_retract_of_subprob",
   "Misc::mul_log_div_le_sub",
+  "ScottOpen::ScottOpen.finsetInter_carrier",
   "ScottOpen::ScottOpen.finsetUnion_carrier",
   "ScottOpen::ScottOpen.wayBelow_mem",
   "SubprobSet::SubprobSet.isLowerSet",
@@ -7483,14 +7484,15 @@
    "sectionTitle": "Continuous valuations",
    "paper": "simple valuations",
    "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
-   "sorryCount": 2,
+   "sorryCount": 3,
    "holes": [
-    "wayBelow_basis",
+    "exists_simple_le_gt_on_opens",
+    "exists_simple_wayBelow_join",
     "basis_interpolation"
    ],
    "declKinds": {
-    "def": 2,
-    "theorem": 5,
+    "def": 3,
+    "theorem": 16,
     "instance": 1
    },
    "paperGoal": false,
@@ -7504,7 +7506,18 @@
     "Dissection",
     "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
     "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
+    "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+    "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
     "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+    "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+    "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+    "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+    "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+    "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+    "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
     "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
     "IsSimpleValuation::IsSimpleValuation.total_lt_top",
     "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
@@ -7515,9 +7528,11 @@
    ],
    "blockers": [
     "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
     "IsSimpleValuation::IsSimpleValuation.wayBelow_basis"
    ],
-   "detail": "2 sorry: wayBelow_basis, basis_interpolation"
+   "detail": "3 sorry: exists_simple_le_gt_on_opens, exists_simple_wayBelow_join, basis_interpolation"
   },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
@@ -7621,6 +7636,81 @@
    "detail": "proved: IsSimpleValuation.continuousDcpo_of_wayBelow_basis — subgoal of Jones Cor. 5.4 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
+   "id": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "label": "exists_lt_one_smul_ge",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Cor 5.4 / §4.4",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Cor 5.4 / §4.4): `ν ≪ μ` yields some `t < 1` with `ν ≤ t · μ`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "ScottOpen",
+    "WayBelow",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.exists_lt_one_smul_ge — subgoal of Jones Cor 5.4 / §4.4 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "label": "exists_mem_wayBelow_of_mem_open",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §2.1.3 / §5.1",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §2.1.3 / §5.1): if `x ∈ O` then some `y ∈ O` has `y ≪ x`.",
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+    "ScottOpen::ScottOpen.wayBelow_mem",
+    "WayBelow",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.exists_mem_wayBelow_of_mem_open — subgoal of Jones §2.1.3 / §5.1 (in IsSimpleValuation) · axioms: propext, Quot.sound"
+  },
+  {
    "id": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
    "label": "exists_simple_gt_on_open",
    "kind": "subgoal",
@@ -7664,6 +7754,412 @@
    ],
    "blockers": [],
    "detail": "proved: IsSimpleValuation.exists_simple_gt_on_open — subgoal of Jones Lemma 5.3 / Thm 5.2 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "label": "exists_simple_le_gt_on_opens",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 1,
+   "holes": [
+    "IsSimpleValuation.exists_simple_le_gt_on_opens"
+   ],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3): for opens `O_0..O_{m-1}` and `0 < r < 1`, a simple `ν ≤ μ` with `r · μ(⋃_{i∈B} O_i) ≤ ν(⋃_{i∈B} O_i)` for every `B`.",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "open",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
+    "WayBelow",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "sorry: IsSimpleValuation.exists_simple_le_gt_on_opens — subgoal of Jones Lemma 5.3 (in IsSimpleValuation) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
+   "difficulty": {
+    "score": 35.8,
+    "tier": "T3",
+    "tierName": "medium",
+    "reason": "89 tokens; 2 binders; cites 2",
+    "features": {
+     "tokens": 89,
+     "binders": 2,
+     "uses": 2,
+     "deep": 0,
+     "heavy": [],
+     "cite": false,
+     "assembly": false,
+     "light": false
+    }
+   }
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "label": "exists_simple_wayBelow_gt_on_open",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3 / §4.4",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3 / §4.4): package a finite-mass telescoping approx of `O` as a simple `ν ≪ μ` with `t < ν O`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "Dissection::Dissection.mkTelescoping_mass",
+    "Dissection::Dissection.openDiff_eq_sub_of_le",
+    "Dissection::Dissection.telescopingW_mono",
+    "Dissection::Dissection.telescoping_step_mass",
+    "Dissection::Dissection.telescoping_sum_mass",
+    "Dissection::Dissection.toValuation_apply",
+    "Dissection::Dissection.toValuation_le_empty",
+    "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+    "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+    "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+    "ScottOpen",
+    "WayBelow",
+    "WayBelow::WayBelow.trans_le",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.exists_simple_wayBelow_gt_on_open — subgoal of Jones Lemma 5.3 / §4.4 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "label": "exists_simple_wayBelow_join",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Thm 5.2 / Lemma 5.3",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 1,
+   "holes": [
+    "IsSimpleValuation.exists_simple_wayBelow_join"
+   ],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Thm 5.2 / Lemma 5.3): join two simples way-below `μ` under a common simple still way-below `μ`.",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "blocked",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+    "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+    "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+    "ScottOpen",
+    "WayBelow",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens"
+   ],
+   "detail": "sorry: IsSimpleValuation.exists_simple_wayBelow_join — subgoal of Jones Thm 5.2 / Lemma 5.3 (in IsSimpleValuation) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
+   "difficulty": {
+    "score": 69.8,
+    "tier": "T4",
+    "tierName": "hard",
+    "reason": "74 tokens; 1 binders; cites 4; heavy: way-below",
+    "features": {
+     "tokens": 74,
+     "binders": 1,
+     "uses": 4,
+     "deep": 0,
+     "heavy": [
+      "way-below"
+     ],
+     "cite": false,
+     "assembly": false,
+     "light": false
+    }
+   }
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "label": "finsetDirac_apply",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1): evaluation of a finite Dirac combination.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.finsetSum_apply",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "ScottOpen",
+    "WayBelow",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.finsetDirac_apply — subgoal of Jones §5.1 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "label": "finsetDirac_le_of_le_on_wayBelow_unions",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 4.8 / Thm 5.2",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 4.8 / Thm 5.2): a finite Dirac sum is `≤ ν` once it is dominated on all finite unions of `V_{x_i}` (sufficient since `x_i ∈ O ⇒ V_{x_i} ⊆ O`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.wayBelow_mem",
+    "WayBelow",
+    "WayBelow::WayBelow.le",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions — subgoal of Jones Lemma 4.8 / Thm 5.2 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "label": "isSimple_finsetDirac",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1): a finite Dirac combination with finite NNReal weights is simple.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+    "ScottOpen",
+    "WayBelow",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.isSimple_finsetDirac — subgoal of Jones §5.1 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "label": "mu_finsetUnion_le_sum",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1): mass of a finite union of opens is ≤ the sum of masses.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
+    "WayBelow",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.mu_finsetUnion_le_sum — subgoal of Jones §5.1 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "label": "smul_dirac_wayBelow_of_top",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §4.4",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §4.4): if `μ(V_y) = ∞` then every finite multiple `r δ_y` is `≪ μ`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.wayBelow_mem",
+    "WayBelow",
+    "WayBelow::WayBelow.le",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.smul_dirac_wayBelow_of_top — subgoal of Jones §4.4 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+   "label": "smul_diracs_wayBelow",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 4.12",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 4.12): if `y i ≪ x i` then `(1-ε) ∑ α_i η_{y_i} ≪ ∑ α_i η_{x_i}` for `0 < ε < 1` and finite `α`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "ContinuousDcpo::WayBelow.interpolation",
+    "Dcpo",
+    "Dissection",
+    "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.wayBelow_mem",
+    "WayBelow",
+    "WayBelow::WayBelow.le",
+    "WayBelow::WayBelow.le_trans",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.smul_diracs_wayBelow — subgoal of Jones Lemma 4.12 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
@@ -7752,54 +8248,47 @@
    "parentGoal": "IsSimpleValuation",
    "tagged": true,
    "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
-   "sorryCount": 1,
-   "holes": [
-    "IsSimpleValuation.wayBelow_basis"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (Jones Thm 5.2 / Cor 5.4): simple valuations way-below `μ` form a directed basis with lub `μ`. Proof outline: dissect Scott opens `V_b \\ U` (Jones §5.1), then refine each simple by `(1-ε)` point masses on way-below points (Jones §4.4).",
+   "doc": "**Subgoal** (Jones Thm 5.2 / Cor 5.4): simple valuations way-below `μ` form a directed basis with lub `μ`.",
    "axioms": [
     "propext",
     "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "provisional",
    "deps": [
     "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
     "ContinuousDcpo",
     "Dcpo",
     "Dissection",
+    "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+    "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+    "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+    "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
     "ScottOpen",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
+    "ScottOpen::ScottOpen.wayBelow_mem",
     "WayBelow",
+    "WayBelow::WayBelow.le",
+    "WayBelow::WayBelow.trans_le",
     "dirac",
+    "dirac::dirac.apply",
     "openDiff"
    ],
-   "blockers": [],
-   "detail": "sorry: IsSimpleValuation.wayBelow_basis — subgoal of Jones Thm 5.2 / Cor 5.4 (in IsSimpleValuation) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 52.2,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "55 tokens; 2 binders; cites 0; heavy: way-below, simple valuation",
-    "features": {
-     "tokens": 55,
-     "binders": 2,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "way-below",
-      "simple valuation"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: IsSimpleValuation.wayBelow_basis — subgoal of Jones Thm 5.2 / Cor 5.4 (in IsSimpleValuation) · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "Main",
@@ -9120,8 +9609,8 @@
    "holes": [],
    "declKinds": {
     "structure": 1,
-    "def": 7,
-    "theorem": 7
+    "def": 8,
+    "theorem": 8
    },
    "paperGoal": false,
    "verified": true,
@@ -9132,9 +9621,11 @@
     "ContinuousDcpo::WayBelow.interpolation",
     "Dcpo",
     "DirectedHelpers",
+    "DirectedHelpers::directedOn_finset_ub",
     "ScottContinuous",
     "ScottOpen::ScottOpen.compl_finset_Iic",
     "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+    "ScottOpen::ScottOpen.finsetInter_carrier",
     "ScottOpen::ScottOpen.finsetUnion_carrier",
     "ScottOpen::ScottOpen.inter_scott",
     "ScottOpen::ScottOpen.preimage_scott",
@@ -9215,6 +9706,40 @@
    ],
    "blockers": [],
    "detail": "proved: ScottOpen.eq_iUnion_wayBelow — subgoal of Jones §2.1.3 (in ScottOpen) · axioms: propext, Quot.sound"
+  },
+  {
+   "id": "ScottOpen::ScottOpen.finsetInter_carrier",
+   "label": "finsetInter_carrier",
+   "kind": "subgoal",
+   "section": "Core",
+   "sectionTitle": "Domain theory core",
+   "paper": "subgoal of Scott topology",
+   "parentGoal": "ScottOpen",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/ScottOpen.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "ScottContinuous",
+    "WayBelow"
+   ],
+   "blockers": [],
+   "detail": "proved: ScottOpen.finsetInter_carrier — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "ScottOpen::ScottOpen.finsetUnion_carrier",
@@ -21250,7 +21775,62 @@
   },
   {
    "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
    "kind": "hard"
   },
   {
@@ -22005,6 +22585,21 @@
   },
   {
    "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
    "to": "openDiff::openDiff.add_split",
    "kind": "uses"
   },
@@ -22026,6 +22621,11 @@
   {
    "from": "ContValuation::ContValuation.finsetSum_apply",
    "to": "Dissection::Dissection.toValuation_apply",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.finsetSum_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
    "kind": "uses"
   },
   {
@@ -22395,7 +22995,62 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
    "kind": "hard"
   },
   {
@@ -22471,6 +23126,11 @@
   {
    "from": "ContinuousDcpo",
    "to": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "ScottOpen::ScottOpen.finsetInter_carrier",
    "kind": "hard"
   },
   {
@@ -23095,6 +23755,11 @@
   },
   {
    "from": "ContinuousDcpo::WayBelow.interpolation",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+   "kind": "uses"
+  },
+  {
+   "from": "ContinuousDcpo::WayBelow.interpolation",
    "to": "ScottOpen",
    "kind": "uses"
   },
@@ -23420,7 +24085,62 @@
   },
   {
    "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
    "kind": "hard"
   },
   {
@@ -23511,6 +24231,11 @@
   {
    "from": "Dcpo",
    "to": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "ScottOpen::ScottOpen.finsetInter_carrier",
    "kind": "hard"
   },
   {
@@ -24570,6 +25295,11 @@
   },
   {
    "from": "DirectedHelpers",
+   "to": "ScottOpen::ScottOpen.finsetInter_carrier",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
    "to": "ScottOpen::ScottOpen.finsetUnion_carrier",
    "kind": "hard"
   },
@@ -25139,6 +25869,11 @@
    "kind": "uses"
   },
   {
+   "from": "DirectedHelpers::directedOn_finset_ub",
+   "to": "ScottOpen",
+   "kind": "uses"
+  },
+  {
    "from": "DirectedHelpers::directed_finset_cover_cofinal",
    "to": "DirectedHelpers",
    "kind": "subgoal"
@@ -25170,7 +25905,62 @@
   },
   {
    "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
    "kind": "hard"
   },
   {
@@ -25197,6 +25987,11 @@
    "from": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
    "to": "Dissection",
    "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "uses"
   },
   {
    "from": "Dissection::Dissection.exists_telescoping_openDiff_gt",
@@ -25226,6 +26021,11 @@
   {
    "from": "Dissection::Dissection.mkTelescoping_mass",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.mkTelescoping_mass",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
    "kind": "uses"
   },
   {
@@ -25279,6 +26079,11 @@
    "kind": "uses"
   },
   {
+   "from": "Dissection::Dissection.openDiff_eq_sub_of_le",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "uses"
+  },
+  {
    "from": "Dissection::Dissection.openDiff_union_le_left",
    "to": "Dissection",
    "kind": "subgoal"
@@ -25324,6 +26129,11 @@
    "kind": "uses"
   },
   {
+   "from": "Dissection::Dissection.telescopingW_mono",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "uses"
+  },
+  {
    "from": "Dissection::Dissection.telescopingW_succ",
    "to": "Dissection",
    "kind": "subgoal"
@@ -25369,6 +26179,11 @@
    "kind": "uses"
   },
   {
+   "from": "Dissection::Dissection.telescoping_step_mass",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "uses"
+  },
+  {
    "from": "Dissection::Dissection.telescoping_sum_le",
    "to": "Dissection",
    "kind": "subgoal"
@@ -25394,6 +26209,11 @@
    "kind": "uses"
   },
   {
+   "from": "Dissection::Dissection.telescoping_sum_mass",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "uses"
+  },
+  {
    "from": "Dissection::Dissection.toValuation_apply",
    "to": "Dissection",
    "kind": "subgoal"
@@ -25415,6 +26235,11 @@
   },
   {
    "from": "Dissection::Dissection.toValuation_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_apply",
    "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
    "kind": "uses"
   },
@@ -25426,6 +26251,11 @@
   {
    "from": "Dissection::Dissection.toValuation_le_empty",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_le_empty",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
    "kind": "uses"
   },
   {
@@ -28949,9 +29779,139 @@
    "kind": "subgoal"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "uses"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "uses"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
@@ -30940,6 +31900,11 @@
   },
   {
    "from": "ScottContinuous",
+   "to": "ScottOpen::ScottOpen.finsetInter_carrier",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
    "to": "ScottOpen::ScottOpen.finsetUnion_carrier",
    "kind": "hard"
   },
@@ -31885,7 +32850,62 @@
   },
   {
    "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
    "kind": "hard"
   },
   {
@@ -32615,6 +33635,16 @@
   },
   {
    "from": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+   "to": "ScottOpen",
+   "kind": "subgoal"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetInter_carrier",
    "to": "ScottOpen",
    "kind": "subgoal"
   },
@@ -32651,6 +33681,21 @@
   {
    "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
    "to": "Dissection::Dissection.toValuation_le_of_mem",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
    "kind": "uses"
   },
   {
@@ -32696,6 +33741,31 @@
   {
    "from": "ScottOpen::ScottOpen.wayBelow_mem",
    "to": "Dissection::Dissection.wayBelow_subset_of_mem",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.wayBelow_mem",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.wayBelow_mem",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.wayBelow_mem",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.wayBelow_mem",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.wayBelow_mem",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
    "kind": "uses"
   },
   {
@@ -35755,7 +36825,62 @@
   },
   {
    "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
    "kind": "hard"
   },
   {
@@ -35831,6 +36956,11 @@
   {
    "from": "WayBelow",
    "to": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "ScottOpen::ScottOpen.finsetInter_carrier",
    "kind": "hard"
   },
   {
@@ -36480,6 +37610,26 @@
   },
   {
    "from": "WayBelow::WayBelow.le",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
    "to": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
    "kind": "uses"
   },
@@ -36505,12 +37655,27 @@
   },
   {
    "from": "WayBelow::WayBelow.le_trans",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le_trans",
    "to": "WayBelow",
    "kind": "subgoal"
   },
   {
    "from": "WayBelow::WayBelow.trans_le",
    "to": "ContinuousDcpo::WayBelow.interpolation",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.trans_le",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.trans_le",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
    "kind": "uses"
   },
   {
@@ -42320,7 +43485,62 @@
   },
   {
    "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
    "kind": "hard"
   },
   {
@@ -42916,6 +44136,11 @@
   {
    "from": "dirac::dirac.apply",
    "to": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
+   "kind": "uses"
+  },
+  {
+   "from": "dirac::dirac.apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
    "kind": "uses"
   },
   {
@@ -46035,7 +47260,62 @@
   },
   {
    "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
    "kind": "hard"
   },
   {
@@ -54257,6 +55537,10 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "ScottOpen::ScottOpen.finsetInter_carrier"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "ScottOpen::ScottOpen.finsetUnion_carrier"
   },
   {
@@ -54321,6 +55605,10 @@
   },
   {
    "from": "DirectedHelpers",
+   "to": "ScottOpen::ScottOpen.finsetInter_carrier"
+  },
+  {
+   "from": "DirectedHelpers",
    "to": "ScottOpen::ScottOpen.finsetUnion_carrier"
   },
   {
@@ -54353,15 +55641,35 @@
   },
   {
    "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top"
+  },
+  {
+   "from": "Dissection",
    "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple"
   },
   {
    "from": "Dissection",
    "to": "IsSimpleValuation::IsSimpleValuation.total_lt_top"
-  },
-  {
-   "from": "Dissection",
-   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis"
   },
   {
    "from": "Dissection::Dissection.crescent_subset_of_mem",
@@ -54568,8 +55876,64 @@
    "to": "IsSimpleValuation"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
    "to": "IsSimpleValuation"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "to": "IsSimpleValuation"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
@@ -54657,6 +56021,10 @@
   },
   {
    "from": "ScottContinuous",
+   "to": "ScottOpen::ScottOpen.finsetInter_carrier"
+  },
+  {
+   "from": "ScottContinuous",
    "to": "ScottOpen::ScottOpen.finsetUnion_carrier"
   },
   {
@@ -54693,6 +56061,10 @@
   },
   {
    "from": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+   "to": "ScottOpen"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetInter_carrier",
    "to": "ScottOpen"
   },
   {
@@ -55580,7 +56952,7 @@
    "T1": 56,
    "T2": 9,
    "T3": 32,
-   "T4": 9,
+   "T4": 10,
    "T5": 0
   }
  }

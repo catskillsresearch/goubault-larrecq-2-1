@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-04T16:22:21Z  
-**`sorry` occurrences:** 143 · 2 open · 151 blocked · 84 done + 7 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 45, 'provisional': 2, 'done': 15} · subgoals {'open': 2, 'blocked': 106, 'provisional': 5, 'done': 69} · 45 file(s) with `sorry`.
+**Updated:** 2026-12-04T16:44:36Z  
+**`sorry` occurrences:** 144 · 2 open · 152 blocked · 94 done + 8 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 45, 'provisional': 2, 'done': 15} · subgoals {'open': 2, 'blocked': 107, 'provisional': 6, 'done': 79} · 45 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -103,10 +103,21 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `IsFinitelySeparated::IsFinitelySeparated.wayBelow` | subgoal of finitely separated map | 0 |
 | open | `IsSimpleValuation::IsSimpleValuation.basis_interpolation` | subgoal of Jones / Jung–Tix | 1 |
 | done | `IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis` | subgoal of Jones Cor. 5.4 | 0 |
+| done | `IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge` | subgoal of Jones Cor 5.4 / §4.4 | 0 |
+| done | `IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open` | subgoal of Jones §2.1.3 / §5.1 | 0 |
 | done | `IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open` | subgoal of Jones Lemma 5.3 / Thm 5.2 | 0 |
+| open | `IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens` | subgoal of Jones Lemma 5.3 | 1 |
+| done | `IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open` | subgoal of Jones Lemma 5.3 / §4.4 | 0 |
+| blocked | `IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join` | subgoal of Jones Thm 5.2 / Lemma 5.3 | 1 |
+| done | `IsSimpleValuation::IsSimpleValuation.finsetDirac_apply` | subgoal of Jones §5.1 | 0 |
+| done | `IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions` | subgoal of Jones Lemma 4.8 / Thm 5.2 | 0 |
+| done | `IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac` | subgoal of Jones §5.1 | 0 |
+| done | `IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum` | subgoal of Jones §5.1 | 0 |
+| done | `IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top` | subgoal of Jones §4.4 | 0 |
+| done | `IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow` | subgoal of Jones Lemma 4.12 | 0 |
 | done | `IsSimpleValuation::IsSimpleValuation.toValuation_isSimple` | subgoal of Jones §5.1 | 0 |
 | done | `IsSimpleValuation::IsSimpleValuation.total_lt_top` | subgoal of Jones / Jung–Tix | 0 |
-| open | `IsSimpleValuation::IsSimpleValuation.wayBelow_basis` | subgoal of Jones Thm 5.2 / Cor 5.4 | 1 |
+| provisional | `IsSimpleValuation::IsSimpleValuation.wayBelow_basis` | subgoal of Jones Thm 5.2 / Cor 5.4 | 0 |
 | blocked | `Main::V_isFS` | subgoal of Main theorems (V, V_≤1, V_1) (untagged) | 1 |
 | blocked | `Main::V_le_one_isFS` | subgoal of Main theorems (V, V_≤1, V_1) (untagged) | 1 |
 | blocked | `Main::V_one_isFS_of_pointed` | subgoal of Main theorems (V, V_≤1, V_1) (untagged) | 1 |
@@ -116,6 +127,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `ScottContinuous::ScottContinuous.comp` | subgoal of Scott continuity | 0 |
 | done | `ScottOpen::ScottOpen.compl_finset_Iic` | subgoal of Scott topology | 0 |
 | done | `ScottOpen::ScottOpen.eq_iUnion_wayBelow` | subgoal of Jones §2.1.3 | 0 |
+| done | `ScottOpen::ScottOpen.finsetInter_carrier` | subgoal of Scott topology (untagged) | 0 |
 | done | `ScottOpen::ScottOpen.finsetUnion_carrier` | subgoal of Scott topology (untagged) | 0 |
 | done | `ScottOpen::ScottOpen.inter_scott` | subgoal of Scott topology | 0 |
 | done | `ScottOpen::ScottOpen.preimage_scott` | subgoal of Scott topology | 0 |
@@ -236,7 +248,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 |---|---|---|---|---|
 | done | `ContValuation` | continuous valuation V | 0 |  |
 | done | `Dissection` | dissection (Jones §5.1) | 0 |  |
-| blocked | `IsSimpleValuation` | simple valuations | 2 | `IsSimpleValuation::IsSimpleValuation.basis_interpolation`, `IsSimpleValuation::IsSimpleValuation.wayBelow_basis` |
+| blocked | `IsSimpleValuation` | simple valuations | 3 | `IsSimpleValuation::IsSimpleValuation.basis_interpolation`, `IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens`, `IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join`, `IsSimpleValuation::IsSimpleValuation.wayBelow_basis` |
 | done | `ProbValuation` | V_1 | 0 |  |
 | done | `SubprobSet` | subprobability set | 0 |  |
 | blocked | `SubprobValuation` | V_≤1 | 1 | `IsSimpleValuation` |

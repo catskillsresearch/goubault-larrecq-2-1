@@ -303,7 +303,63 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open": [
+   "propext",
+   "Quot.sound"
+  ],
   "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -365,6 +421,11 @@
   ],
   "ScottOpen::ScottOpen.eq_iUnion_wayBelow": [
    "propext",
+   "Quot.sound"
+  ],
+  "ScottOpen::ScottOpen.finsetInter_carrier": [
+   "propext",
+   "Classical.choice",
    "Quot.sound"
   ],
   "ScottOpen::ScottOpen.finsetUnion_carrier": [
@@ -884,5 +945,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-04T16:22:20Z"
+ "generated": "2026-12-04T16:44:35Z"
 }

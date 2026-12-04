@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:22:21Z",
+ "updated": "2026-12-04T16:44:36Z",
  "formula": "Quick heuristic difficulty ranking of unfinished subgoals (no proving, no Lean runs).\n\nEach open or blocked subgoal gets a 0–100 score from cheap static features of its Lean statement\nand docstring, and a tier T1 (trivial) … T5 (major theorem):\n\n  score = 10 (base)\n        + length   min(30, tokens / 6)          statement size\n        + binders  min(15, 1.5 · #∀∃∑∫⨆⨅⋃fun)   quantifier / binder load\n        + uses     min(20, 4 · #cited subgoals)  how many other subgoals it assembles\n        + depth    min(15, 1.5 · #unfinished subgoals reachable only transitively through cited\n                   subgoals)  how much unfinished theory sits underneath it\n        + heavy    30 if it names a big theorem or theory (BDG, Fukushima, Riesz, Hausdorff,\n                   stopping times / first exit times, joint measurability, …),\n                   +10 more if the docstring cites a reference ([AM71], [Fuk93], …) or says\n                   \"standard\"; +10 for an assembly step (\"assembly\", \"proof\")\n        − light    15 if it looks like bookkeeping (coord, mono, congr, measurable, a.e.\n                   transfer, linearity, monotonicity, subsequence, trivial cases) and names no\n                   heavy theory\n  clamped to [0, 100].  Tiers: T1 < 20 ≤ T2 < 35 ≤ T3 < 55 ≤ T4 < 75 ≤ T5.",
  "counts": {
   "open": {
@@ -13,11 +13,29 @@
    "T1": 56,
    "T2": 9,
    "T3": 32,
-   "T4": 9,
+   "T4": 10,
    "T5": 0
   }
  },
  "open": [
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "score": 35.8,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "89 tokens; 2 binders; cites 2",
+   "features": {
+    "tokens": 89,
+    "binders": 2,
+    "uses": 2,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Jones Lemma 5.3"
+  },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
    "score": 48.7,
@@ -39,27 +57,6 @@
     "light": false
    },
    "paper": "subgoal of Jones / Jung–Tix"
-  },
-  {
-   "id": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
-   "score": 52.2,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "55 tokens; 2 binders; cites 0; heavy: way-below, simple valuation",
-   "features": {
-    "tokens": 55,
-    "binders": 2,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "way-below",
-     "simple valuation"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of Jones Thm 5.2 / Cor 5.4"
   }
  ],
  "blocked": [
@@ -2061,6 +2058,26 @@
     "light": false
    },
    "paper": "subgoal of square family {h²}"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "score": 69.8,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "74 tokens; 1 binders; cites 4; heavy: way-below",
+   "features": {
+    "tokens": 74,
+    "binders": 1,
+    "uses": 4,
+    "deep": 0,
+    "heavy": [
+     "way-below"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Jones Thm 5.2 / Lemma 5.3"
   }
  ]
 }
