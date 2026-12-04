@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-04T16:44:36Z  
-**`sorry` occurrences:** 144 · 2 open · 152 blocked · 94 done + 8 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 45, 'provisional': 2, 'done': 15} · subgoals {'open': 2, 'blocked': 107, 'provisional': 6, 'done': 79} · 45 file(s) with `sorry`.
+**Updated:** 2026-12-04T18:00:55Z  
+**`sorry` occurrences:** 144 · 2 open · 152 blocked · 97 done + 8 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 45, 'provisional': 2, 'done': 15} · subgoals {'open': 2, 'blocked': 107, 'provisional': 6, 'done': 82} · 45 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -88,6 +88,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `Dissection::Dissection.toValuation_apply` | subgoal of Jones §5.1 | 0 |
 | done | `Dissection::Dissection.toValuation_le_empty` | subgoal of Jones §5.1 | 0 |
 | done | `Dissection::Dissection.toValuation_le_of_mem` | subgoal of Jones §5.1 | 0 |
+| done | `Dissection::Dissection.toValuation_le_telescoping` | subgoal of Jones §5.1 | 0 |
 | done | `Dissection::Dissection.union_eq_crescent_wayBelow` | subgoal of Jones Lemma 5.3 / errata | 0 |
 | done | `Dissection::Dissection.wayBelow_subset_of_mem` | subgoal of Jones §5.1 | 0 |
 | blocked | `FPlus::FPlus.bound` | subgoal of FPlus (untagged) | 1 |
@@ -106,9 +107,11 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge` | subgoal of Jones Cor 5.4 / §4.4 | 0 |
 | done | `IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open` | subgoal of Jones §2.1.3 / §5.1 | 0 |
 | done | `IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open` | subgoal of Jones Lemma 5.3 / Thm 5.2 | 0 |
-| open | `IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens` | subgoal of Jones Lemma 5.3 | 1 |
+| done | `IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent` | subgoal of Jones Lemma 5.3 crescent step | 0 |
+| open | `IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens` | subgoal of Jones Lemma 5.3, errata note 5 | 1 |
 | done | `IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open` | subgoal of Jones Lemma 5.3 / §4.4 | 0 |
 | blocked | `IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join` | subgoal of Jones Thm 5.2 / Lemma 5.3 | 1 |
+| done | `IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le` | subgoal of Jones §4.4 / Lemma 4.12 | 0 |
 | done | `IsSimpleValuation::IsSimpleValuation.finsetDirac_apply` | subgoal of Jones §5.1 | 0 |
 | done | `IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions` | subgoal of Jones Lemma 4.8 / Thm 5.2 | 0 |
 | done | `IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac` | subgoal of Jones §5.1 | 0 |

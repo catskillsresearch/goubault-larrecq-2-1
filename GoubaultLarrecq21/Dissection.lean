@@ -484,15 +484,15 @@ theorem exists_finsetApprox_gt_on_open (μ : ContValuation D) (O : ScottOpen D)
     Set.empty_subset _
   rwa [openDiff_eq_sub_of_le μ hsub, μ.strict (ScottOpen.empty D) rfl, tsub_zero] at hgt
 
-/-- **Subgoal** (Jones §5.1): `μ(D, r) ≤ μ` for a telescoping dissection of `∅`
-when every `W_k` (`k ≤ n`) has finite mass and `r ≤ 1`. -/
-theorem toValuation_le_empty {n : ℕ} (x : Fin n → D) (μ : ContValuation D)
-    {r : ℝ≥0∞} (hr : r ≤ 1)
-    (hW : ∀ k : Fin (n + 1), μ (telescopingW (ScottOpen.empty D) x k) ≠ ∞) :
-    (mkTelescoping (ScottOpen.empty D) x).toValuation μ r ≤ μ := by
+/-- **Subgoal** (Jones §5.1): `μ(D, r) ≤ μ` for a telescoping dissection relative to
+any open `V` when every `W_k` has finite mass and `r ≤ 1`. -/
+theorem toValuation_le_telescoping {n : ℕ} (V : ScottOpen D) (x : Fin n → D)
+    (μ : ContValuation D) {r : ℝ≥0∞} (hr : r ≤ 1)
+    (hW : ∀ k : Fin (n + 1), μ (telescopingW V x k) ≠ ∞) :
+    (mkTelescoping V x).toValuation μ r ≤ μ := by
   intro O
-  let Δ := mkTelescoping (ScottOpen.empty D) x
-  let W : Fin (n + 1) → ScottOpen D := telescopingW (ScottOpen.empty D) x
+  let Δ := mkTelescoping V x
+  let W : Fin (n + 1) → ScottOpen D := telescopingW V x
   let R : Fin (n + 1) → ScottOpen D := fun k => ScottOpen.inter O (W k)
   have hRfin : ∀ k, μ (R k) ≠ ∞ := fun k h =>
     hW k <| top_unique <| by
@@ -500,21 +500,19 @@ theorem toValuation_le_empty {n : ℕ} (x : Fin n → D) (μ : ContValuation D)
   have hnestR : ∀ i : Fin n, (R i.castSucc).carrier ⊆ (R i.succ).carrier := by
     intro i
     have hWW : (W i.castSucc).carrier ⊆ (W i.succ).carrier :=
-      telescopingW_mono (ScottOpen.empty D) x
+      telescopingW_mono V x
         (show (i.castSucc : ℕ) ≤ (i.succ : ℕ) from by simp [Fin.val_castSucc, Fin.val_succ])
     exact Set.inter_subset_inter_right (u := O.carrier) hWW
   have htelR :
       ∑ i : Fin n, openDiff μ (R i.succ) (R i.castSucc) =
         openDiff μ (R (Fin.last n)) (R 0) :=
     openDiff.telescope_chain μ R hnestR
-  have hR0 : (R 0).carrier = (ScottOpen.empty D).carrier := by
-    simp only [R, W, ScottOpen.inter, telescopingW_zero]
-    ext y; simp [ScottOpen.empty]
+  have hR0_sub : (R 0).carrier ⊆ (R (Fin.last n)).carrier :=
+    openDiff.chain_mono R hnestR (Nat.zero_le _)
   have htelμ :
-      ∑ i : Fin n, openDiff μ (R i.succ) (R i.castSucc) = μ (R (Fin.last n)) := by
-    rw [htelR, openDiff_eq_sub_of_le μ (h := by
-      rw [hR0]; exact Set.empty_subset _), ContValuation.congr_carrier μ hR0,
-      μ.strict (ScottOpen.empty D) rfl, tsub_zero]
+      ∑ i : Fin n, openDiff μ (R i.succ) (R i.castSucc) ≤ μ (R (Fin.last n)) := by
+    rw [htelR, openDiff_eq_sub_of_le μ hR0_sub]
+    exact tsub_le_self
   have hterm : ∀ i : Fin n,
       (if x i ∈ O.carrier then Δ.mass μ i else 0) ≤
         openDiff μ (R i.succ) (R i.castSucc) := by
@@ -532,7 +530,7 @@ theorem toValuation_le_empty {n : ℕ} (x : Fin n → D) (μ : ContValuation D)
         exact tsub_le_tsub_left
           (μ.mono _ _ (Set.inter_subset_inter_right (u := (ScottOpen.wayBelow (x i)).carrier)
             hWsubR)) _
-      have hsucc := telescopingW_succ (ScottOpen.empty D) x i
+      have hsucc := telescopingW_succ V x i
       have hcup :
           (R i.succ).carrier =
             (ScottOpen.union (R i.castSucc) (ScottOpen.wayBelow (x i))).carrier := by
@@ -579,8 +577,16 @@ theorem toValuation_le_empty {n : ℕ} (x : Fin n → D) (μ : ContValuation D)
           · exact le_rfl
     _ ≤ ∑ i : Fin n, openDiff μ (R i.succ) (R i.castSucc) :=
       Finset.sum_le_sum fun i _ => hterm i
-    _ = μ (R (Fin.last n)) := htelμ
+    _ ≤ μ (R (Fin.last n)) := htelμ
     _ ≤ μ O := μ.mono _ _ Set.inter_subset_left
+
+/-- **Subgoal** (Jones §5.1): `μ(D, r) ≤ μ` for a telescoping dissection of `∅`
+when every `W_k` (`k ≤ n`) has finite mass and `r ≤ 1`. -/
+theorem toValuation_le_empty {n : ℕ} (x : Fin n → D) (μ : ContValuation D)
+    {r : ℝ≥0∞} (hr : r ≤ 1)
+    (hW : ∀ k : Fin (n + 1), μ (telescopingW (ScottOpen.empty D) x k) ≠ ∞) :
+    (mkTelescoping (ScottOpen.empty D) x).toValuation μ r ≤ μ :=
+  toValuation_le_telescoping (ScottOpen.empty D) x μ hr hW
 
 end Dissection
 

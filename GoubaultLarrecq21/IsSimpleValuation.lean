@@ -463,6 +463,7 @@ theorem smul_dirac_wayBelow_of_top {D : Type*} [ContinuousDcpo D]
     have hlt : r < ν.1 U := hν.trans_le (ν.1.mono _ _ hVy)
     simpa [dirac, hyU] using hlt.le
   · simp [dirac, hyU]
+
 /-- **Subgoal** (Jones Lemma 4.8 / Thm 5.2): a finite Dirac sum is `≤ ν` once it is
 dominated on all finite unions of `V_{x_i}` (sufficient since `x_i ∈ O ⇒ V_{x_i} ⊆ O`). -/
 theorem finsetDirac_le_of_le_on_wayBelow_unions {D : Type*} [ContinuousDcpo D]
@@ -523,24 +524,179 @@ theorem exists_lt_one_smul_ge {D : Type*} [Dcpo D]
   obtain ⟨t, ht, rfl⟩ := hτS
   exact ⟨t, ht, hντ⟩
 
-/-- **Subgoal** (Jones Lemma 5.3): for opens `O_0..O_{m-1}` and `0 < r < 1`, a simple
-`ν ≤ μ` with `r · μ(⋃_{i∈B} O_i) ≤ ν(⋃_{i∈B} O_i)` for every `B`. -/
+/-- **Subgoal** (Jones §4.4 / Lemma 4.12): refine a simple `ν ≤ μ` to a simple
+`ρ ≪ μ` with the same finite-support shape scaled by `(1-ε)` on lower points.
+(Naive `ν ≤ t·μ` with `t < 1` does **not** imply `ν ≪ μ` — Jones 4.11 needs
+lower support points.) -/
+theorem exists_simple_wayBelow_le {D : Type*} [ContinuousDcpo D]
+    {ν μ : ContValuation D} (hν : IsSimpleValuation ν) (hle : ν ≤ μ)
+    {ε : ℝ≥0∞} (hε0 : 0 < ε) (hε1 : ε < 1) :
+    ∃ ρ : ContValuation D, IsSimpleValuation ρ ∧ ρ ≪ μ ∧
+      ρ ≤ ContValuation.smul (1 - ε) ν := by
+  obtain ⟨n, α, x, hνeq⟩ := hν
+  have hy : ∀ i, ∃ y : D, y ≪ x i := fun i =>
+    Exists.elim (ContinuousDcpo.wayBelow_nonempty (x i)) fun y hy => ⟨y, hy⟩
+  choose y hyx using hy
+  let ρ : ContValuation D :=
+    ContValuation.finsetSum Finset.univ
+      (fun i => ContValuation.smul ((1 - ε) * (α i : ℝ≥0∞)) (dirac (y i)))
+  refine ⟨ρ, ?isSimple, ?wayBelow, ?le⟩
+  · let β : Fin n → NNReal := fun i => ((1 - ε) * (α i : ℝ≥0∞)).toNNReal
+    have hβ : ∀ i, (β i : ℝ≥0∞) = (1 - ε) * (α i : ℝ≥0∞) := fun i =>
+      ENNReal.coe_toNNReal
+        (ENNReal.mul_ne_top (ENNReal.sub_ne_top (by norm_num)) ENNReal.coe_ne_top)
+    have hρβ :
+        ρ = ContValuation.finsetSum Finset.univ
+          (fun i => ContValuation.smul (β i : ℝ≥0∞) (dirac (y i))) := by
+      refine le_antisymm ?_ ?_ <;> intro U <;>
+        (rw [finsetDirac_apply, finsetDirac_apply];
+          exact le_of_eq (Finset.sum_congr rfl fun i _ => by simp [hβ i]))
+    refine ⟨n, β, y, fun U => ?_⟩
+    rw [hρβ, finsetDirac_apply]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    by_cases hyU : y i ∈ U.carrier <;> simp [dirac, hyU]
+  · have hνform :
+        ν = ContValuation.finsetSum Finset.univ
+          (fun i => ContValuation.smul (α i : ℝ≥0∞) (dirac (x i))) := by
+      refine le_antisymm ?_ ?_ <;> intro O <;>
+        (rw [hνeq O, finsetDirac_apply];
+          exact le_of_eq (Finset.sum_congr rfl fun i _ => by
+            by_cases hx : x i ∈ O.carrier <;> simp [dirac, hx]))
+    have hwb : ρ ≪ ν := by
+      rw [hνform]
+      exact smul_diracs_wayBelow α y x hyx hε0 hε1
+    exact WayBelow.trans_le hwb hle
+  · intro O
+    simp only [ContValuation.smul]
+    rw [finsetDirac_apply, hνeq O]
+    have hterm : ∀ i,
+        (if y i ∈ O.carrier then (1 - ε) * (α i : ℝ≥0∞) else 0) ≤
+          (1 - ε) * ((α i : ℝ≥0∞) * dirac (x i) O) := by
+      intro i
+      by_cases hyO : y i ∈ O.carrier
+      · have hxO : x i ∈ O.carrier :=
+          O.isUpper (WayBelow.le (hyx i)) hyO
+        simp [hyO, dirac, hxO]
+      · simp [hyO]
+    calc
+      ∑ i : Fin n, (if y i ∈ O.carrier then (1 - ε) * (α i : ℝ≥0∞) else 0)
+          ≤ ∑ i : Fin n, (1 - ε) * ((α i : ℝ≥0∞) * dirac (x i) O) :=
+            Finset.sum_le_sum fun i _ => hterm i
+      _ = (1 - ε) * ∑ i : Fin n, (α i : ℝ≥0∞) * dirac (x i) O := by
+            rw [← Finset.mul_sum]
+
+/-- **Subgoal** (Jones Lemma 5.3 crescent step): approximate finite crescent mass
+`δ_μ(O, V)` by a telescoping simple `ν ≤ μ` with `r · δ ≤ ν(O ∪ V)`. -/
+theorem exists_simple_le_gt_on_crescent {D : Type*} [ContinuousDcpo D]
+    (μ : ContValuation D) (O V : ScottOpen D)
+    {r : ℝ≥0∞} (_hr0 : 0 < r) (hr1 : r < 1)
+    (hV : μ V ≠ ∞) (hδfin : openDiff μ O V ≠ ∞) :
+    ∃ (ν : ContValuation D) (n : ℕ) (x : Fin n → D),
+      IsSimpleValuation ν ∧ ν ≤ μ ∧
+        (∀ i, x i ∈ O.carrier ∧ x i ∉ V.carrier) ∧
+        r * openDiff μ O V ≤ ν (ScottOpen.union O V) := by
+  by_cases hδ0 : openDiff μ O V = 0
+  · refine ⟨ContValuation.zero, 0, Fin.elim0,
+      ⟨0, Fin.elim0, Fin.elim0, fun U => by simp [ContValuation.zero]⟩,
+      fun U => bot_le, ?_, ?_⟩
+    · intro i; exact nomatch i
+    · simp [hδ0, ContValuation.zero]
+  · have hδpos : 0 < openDiff μ O V := bot_lt_iff_ne_bot.mpr hδ0
+    have hrt : r * openDiff μ O V < openDiff μ O V := by
+      simpa using (ENNReal.mul_lt_mul_iff_left hδpos.ne' hδfin).2 hr1
+    obtain ⟨n, x, hx, hgt⟩ :=
+      Dissection.exists_telescoping_openDiff_gt μ O V hV hrt
+    let Δ := Dissection.mkTelescoping V x
+    have hWlast :
+        μ (Dissection.telescopingW V x (Fin.last n)) ≠ ∞ := by
+      have hVle :
+          V.carrier ⊆ (Dissection.telescopingW V x (Fin.last n)).carrier :=
+        fun _ hy => Or.inl hy
+      have hWn_le_δ :
+          openDiff μ (Dissection.telescopingW V x (Fin.last n)) V ≤
+            openDiff μ O V := by
+        rw [Dissection.openDiff_eq_sub_of_le μ hVle, openDiff.eq_union_sub μ O V hV]
+        refine tsub_le_tsub_right (μ.mono _ _ ?_) _
+        intro z hz
+        simp only [Dissection.telescopingW, ScottOpen.union, ScottOpen.finsetUnion_carrier,
+          Set.mem_union, Set.mem_iUnion] at hz ⊢
+        exact hz.elim Or.inr fun ⟨i, _, hzi⟩ =>
+          Or.inl (O.isUpper (WayBelow.le ((ScottOpen.wayBelow_mem _ _).mp hzi)) (hx i).1)
+      intro htop
+      have hδtop :
+          openDiff μ (Dissection.telescopingW V x (Fin.last n)) V = ∞ := by
+        rw [Dissection.openDiff_eq_sub_of_le μ hVle, htop]
+        exact ENNReal.top_sub hV
+      exact hδfin <| top_unique (hδtop ▸ hWn_le_δ)
+    have hW : ∀ k : Fin (n + 1),
+        μ (Dissection.telescopingW V x k) ≠ ∞ := by
+      intro k htop
+      have hsub :
+          (Dissection.telescopingW V x k).carrier ⊆
+            (Dissection.telescopingW V x (Fin.last n)).carrier :=
+        Dissection.telescopingW_mono V x (Nat.lt_succ_iff.mp k.isLt)
+      exact hWlast <| top_unique (htop ▸ μ.mono _ _ hsub)
+    have hle : Δ.toValuation μ 1 ≤ μ :=
+      Dissection.toValuation_le_telescoping V x μ le_rfl hW
+    have hmass_ne : ∀ i : Fin n, Δ.mass μ i ≠ ∞ := by
+      intro i
+      have hnest :
+          (Dissection.telescopingW V x i.castSucc).carrier ⊆
+            (Dissection.telescopingW V x i.succ).carrier :=
+        Dissection.telescopingW_mono V x (Nat.le_succ _)
+      have hstep :=
+        Dissection.telescoping_step_mass μ V x i (hW i.castSucc)
+      have hform := Dissection.openDiff_eq_sub_of_le μ hnest
+      change openDiff μ (ScottOpen.wayBelow (x i))
+          (Dissection.telescopingW V x i.castSucc) ≠ ∞
+      rw [hstep, hform]
+      exact ENNReal.sub_ne_top (hW i.succ)
+    have hsimple : IsSimpleValuation (Δ.toValuation μ 1) :=
+      toValuation_isSimple Δ μ (1 : NNReal) hmass_ne
+    refine ⟨Δ.toValuation μ 1, n, x, hsimple, hle, hx, ?_⟩
+    have hxUV : ∀ i, Δ.x i ∈ (ScottOpen.union O V).carrier := fun i =>
+      Or.inl (by simpa [Δ, Dissection.mkTelescoping] using (hx i).1)
+    have hW' : ∀ i : Fin n, μ (Dissection.telescopingW V x i.castSucc) ≠ ∞ :=
+      fun i => hW i.castSucc
+    have htel :
+        ∑ i : Fin n, Δ.mass μ i =
+          openDiff μ (Dissection.telescopingW V x (Fin.last n)) V := by
+      have h := Dissection.telescoping_sum_mass μ V x hW'
+      simpa [Δ, Dissection.mkTelescoping_mass] using h
+    have hδW :
+        Δ.toValuation μ 1 (ScottOpen.union O V) =
+          openDiff μ (Dissection.telescopingW V x (Fin.last n)) V := by
+      rw [Dissection.toValuation_apply]
+      change
+          (∑ i : Fin n, if Δ.x i ∈ (ScottOpen.union O V).carrier then
+            (1 : ℝ≥0∞) * Δ.mass μ i else 0) =
+            openDiff μ (Dissection.telescopingW V x (Fin.last n)) V
+      have hsum :
+          (∑ i : Fin n, if Δ.x i ∈ (ScottOpen.union O V).carrier then
+            (1 : ℝ≥0∞) * Δ.mass μ i else 0) =
+            ∑ i : Fin n, Δ.mass μ i :=
+        Finset.sum_congr rfl fun i _ => by simp [hxUV i]
+      rw [hsum, htel]
+    exact hgt.le.trans (le_of_eq hδW.symm)
+
+/-- **Subgoal** (Jones Lemma 5.3, errata note 5): for opens `O_0..O_{m-1}` and
+`0 < r < 1`, a simple `ν ≤ μ` with `r · μ(⋃_{i∈B} O_i) ≤ ν(⋃_{i∈B} O_i)` whenever
+the union has finite mass. (When the mass is `∞`, NNReal-simple valuations cannot
+meet `∞ ≤ ν(U)`; callers use a Dirac-of-top edge as in `wayBelow_basis`.) -/
 theorem exists_simple_le_gt_on_opens {D : Type*} [ContinuousDcpo D]
     (μ : ContValuation D) {m : ℕ} (O : Fin m → ScottOpen D)
     {r : ℝ≥0∞} (hr0 : 0 < r) (hr1 : r < 1) :
     ∃ ν : ContValuation D, IsSimpleValuation ν ∧ ν ≤ μ ∧
       ∀ B : Finset (Fin m),
-        r * μ (ScottOpen.finsetUnion B O) ≤
-          ν (ScottOpen.finsetUnion B O) := by
+        μ (ScottOpen.finsetUnion B O) ≠ ∞ →
+          r * μ (ScottOpen.finsetUnion B O) ≤
+            ν (ScottOpen.finsetUnion B O) := by
   -- Boolean-atom telescoping dissections (Jones pp. 93–94 / errata note 4).
-  -- Each nonempty `J ⊆ Fin m` yields crescent
-  -- `C_J = (⋂_{i∈J} O_i) \ (⋃_{i∉J} O_i)`, approximated by `exists_telescoping_openDiff_gt`;
-  -- concatenate into one `Dissection` and take `μ(D, √r)` (or `r` with non-strict errata).
   induction m with
   | zero =>
     refine ⟨ContValuation.zero, ⟨0, Fin.elim0, Fin.elim0, fun U => by simp [ContValuation.zero]⟩,
       fun U => bot_le, ?_⟩
-    intro B
+    intro B _
     have hB : B = ∅ := Subsingleton.elim _ _
     have hempty :
         (ScottOpen.finsetUnion B O).carrier = (ScottOpen.empty D).carrier := by
@@ -549,11 +705,89 @@ theorem exists_simple_le_gt_on_opens {D : Type*} [ContinuousDcpo D]
       μ.strict (ScottOpen.empty D) rfl]
     simp
   | succ m ih =>
-    -- Boolean atoms `C_J = (⋂_{i∈J} O_i) \ (⋃_{i∉J} O_i)` for `J ≠ ∅`, each
-    -- approximated by telescoping `openDiff` (Jones pp. 93–94 / errata note 4), then
-    -- concatenated into one dissection `μ(D,s)` with `s ≥ r` (non-strict errata note 5).
-    clear ih
-    sorry
+    cases m with
+    | zero =>
+      -- One open: reduce to `exists_simple_gt_on_open` on finite-mass `O 0`.
+      clear ih
+      let O0 : ScottOpen D := O 0
+      have hB_dichotomy (B : Finset (Fin 1)) : B = ∅ ∨ B = Finset.univ := by
+        cases Finset.eq_empty_or_nonempty B with
+        | inl h => exact Or.inl h
+        | inr hne =>
+          refine Or.inr (Finset.eq_univ_of_forall fun i => ?_)
+          obtain ⟨j, hj⟩ := hne
+          rwa [Fin.eq_zero i, ← Fin.eq_zero j]
+      have hU_univ :
+          (ScottOpen.finsetUnion (Finset.univ : Finset (Fin 1)) O).carrier = O0.carrier := by
+        ext y
+        constructor
+        · intro hy
+          obtain ⟨i, _, hyi⟩ := (Set.mem_iUnion₂).1 hy
+          rwa [Fin.eq_zero i] at hyi
+        · intro hy
+          exact (Set.mem_iUnion₂).2 ⟨0, Finset.mem_univ _, hy⟩
+      have hU_empty :
+          (ScottOpen.finsetUnion (∅ : Finset (Fin 1)) O).carrier =
+            (ScottOpen.empty D).carrier := by
+        simp [ScottOpen.finsetUnion_carrier, ScottOpen.empty]
+      by_cases h0 : μ O0 = 0
+      · refine ⟨ContValuation.zero,
+          ⟨0, Fin.elim0, Fin.elim0, fun U => by simp [ContValuation.zero]⟩,
+          fun U => bot_le, ?_⟩
+        intro B _hfin
+        rcases hB_dichotomy B with rfl | rfl
+        · rw [ContValuation.zero, ContValuation.congr_carrier μ hU_empty,
+            μ.strict (ScottOpen.empty D) rfl]
+          simp
+        · rw [ContValuation.zero, ContValuation.congr_carrier μ hU_univ, h0]
+          simp
+      · by_cases htop : μ O0 = ∞
+        · refine ⟨ContValuation.zero,
+            ⟨0, Fin.elim0, Fin.elim0, fun U => by simp [ContValuation.zero]⟩,
+            fun U => bot_le, ?_⟩
+          intro B hfin
+          rcases hB_dichotomy B with rfl | rfl
+          · rw [ContValuation.zero, ContValuation.congr_carrier μ hU_empty,
+              μ.strict (ScottOpen.empty D) rfl]
+            simp
+          · rw [ContValuation.congr_carrier μ hU_univ] at hfin
+            exact (hfin htop).elim
+        · have hμpos : 0 < μ O0 := bot_lt_iff_ne_bot.mpr h0
+          have hrt : r * μ O0 < μ O0 := by
+            simpa using (ENNReal.mul_lt_mul_iff_left hμpos.ne' htop).2 hr1
+          obtain ⟨n, x, hxO, hgt⟩ :=
+            Dissection.exists_finsetApprox_gt_on_open μ O0 hrt
+          have hLast :
+              μ (Dissection.telescopingW (ScottOpen.empty D) x (Fin.last n)) ≠ ∞ := by
+            intro hTop
+            have hsub :
+                (Dissection.telescopingW (ScottOpen.empty D) x (Fin.last n)).carrier ⊆
+                  O0.carrier := by
+              intro z hz
+              simp only [Dissection.telescopingW, ScottOpen.union, ScottOpen.finsetUnion_carrier,
+                Set.mem_union, Set.mem_iUnion, ScottOpen.empty] at hz
+              rcases hz with hE | ⟨i, _, hzi⟩
+              · exact hE.elim
+              · exact O0.isUpper (WayBelow.le ((ScottOpen.wayBelow_mem (x i) z).mp hzi))
+                  (hxO i)
+            exact htop <| top_unique (hTop ▸ μ.mono _ _ hsub)
+          obtain ⟨ν, hsimple, hleν, hνgt⟩ :=
+            exists_simple_gt_on_open μ O0 hrt hxO hgt hLast
+          refine ⟨ν, hsimple, hleν, ?_⟩
+          intro B _hfin
+          rcases hB_dichotomy B with rfl | rfl
+          · rw [ContValuation.congr_carrier μ hU_empty, ContValuation.congr_carrier ν hU_empty,
+              μ.strict (ScottOpen.empty D) rfl, ν.strict (ScottOpen.empty D) rfl]
+            simp
+          · rw [ContValuation.congr_carrier μ hU_univ, ContValuation.congr_carrier ν hU_univ]
+            exact hνgt.le
+    | succ m' =>
+      -- Boolean atoms for `m ≥ 2` (Jones pp. 93–94 / errata note 4):
+      -- for each nonempty `J`, approximate crescent
+      -- `C_J = (⋂_{i∈J} O_i) \ (⋃_{i∉J} O_i)` by `mkTelescoping` / `toValuation_le_telescoping`,
+      -- then `finsetSum` the atom valuations (scale so the sum stays `≤ μ`).
+      clear ih
+      sorry
 
 /-- **Subgoal** (Jones Thm 5.2 / Lemma 5.3): join two simples way-below `μ` under a
 common simple still way-below `μ`. -/
@@ -562,13 +796,16 @@ theorem exists_simple_wayBelow_join {D : Type*} [ContinuousDcpo D]
     (haS : IsSimpleValuation a) (ha : a ≪ μ)
     (hbS : IsSimpleValuation b) (hb : b ≪ μ) :
     ∃ c : ContValuation D, (IsSimpleValuation c ∧ c ≪ μ) ∧ a ≤ c ∧ b ≤ c := by
-  have := @exists_lt_one_smul_ge D _ a μ ha
-  have := @exists_lt_one_smul_ge D _ b μ hb
+  obtain ⟨t1, ht1, ha1⟩ := exists_lt_one_smul_ge ha
+  obtain ⟨t2, ht2, hb1⟩ := exists_lt_one_smul_ge hb
+  -- Plan: apply Lemma 5.3 to the merged support opens `V_{x_i}`, `V_{y_j}` with
+  -- `r > max t1 t2`, get `ν ≤ μ` dominating both; refine by
+  -- `exists_simple_wayBelow_le` (Lemma 4.12) to a common `c ≪ μ` still above `a,b`
+  -- (parameter choice `t < r(1-ε)` keeps the finite `V`-union test).
   have := @exists_simple_le_gt_on_opens D _ μ
   have := @finsetDirac_le_of_le_on_wayBelow_unions D _
-  have := @smul_diracs_wayBelow D _
-  -- From `a,b ≪ μ` get `a,b ≤ tμ` (`t < 1`); apply Lemma 5.3 to merged `V`-opens;
-  -- conclude `a,b ≤ ν` by the finite `V`-union test; refine by Lemma 4.12.
+  have := @exists_simple_wayBelow_le D _ a μ haS
+  have := ht1; have := ht2; have := ha1; have := hb1
   sorry
 
 /-- **Subgoal** (Jones Thm 5.2 / Cor 5.4): simple valuations way-below `μ` form a

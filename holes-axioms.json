@@ -228,6 +228,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "Dissection::Dissection.toValuation_le_telescoping": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "Dissection::Dissection.union_eq_crescent_wayBelow": [
    "propext",
    "Classical.choice",
@@ -317,6 +322,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens": [
    "propext",
    "sorryAx",
@@ -331,6 +341,11 @@
   "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join": [
    "propext",
    "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le": [
+   "propext",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -945,5 +960,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-04T16:44:35Z"
+ "generated": "2026-12-04T18:00:36Z"
 }
