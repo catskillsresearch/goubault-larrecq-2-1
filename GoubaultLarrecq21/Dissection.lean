@@ -184,6 +184,50 @@ theorem telescoping_step_mass {n : ℕ} (μ : ContValuation D) (V : ScottOpen D)
     simpa [ScottOpen.union, Set.union_comm] using hcar.symm
   rw [hL, hR, ContValuation.congr_carrier μ hcup]
 
+/-- **Subgoal** (Jones Lemma 5.3 / §5.1 note): telescoping crescent masses sum to
+`δ_μ(W_n, V)` when each intermediate `μ(W_i)` (`i < n`) is finite. -/
+theorem telescoping_sum_mass {n : ℕ} (μ : ContValuation D) (V : ScottOpen D)
+    (x : Fin n → D)
+    (hW : ∀ i : Fin n, μ (telescopingW V x i.castSucc) ≠ ∞) :
+    ∑ i : Fin n,
+        openDiff μ (ScottOpen.wayBelow (x i)) (telescopingW V x i.castSucc) =
+      openDiff μ (telescopingW V x (Fin.last n)) V := by
+  have hstep :
+      ∑ i : Fin n,
+          openDiff μ (telescopingW V x i.succ) (telescopingW V x i.castSucc) =
+        ∑ i : Fin n,
+          openDiff μ (ScottOpen.wayBelow (x i)) (telescopingW V x i.castSucc) :=
+    Finset.sum_congr rfl fun i _ => (telescoping_step_mass μ V x i (hW i)).symm
+  rw [← hstep]
+  have hnest : ∀ i : Fin n,
+      (telescopingW V x i.castSucc).carrier ⊆ (telescopingW V x i.succ).carrier :=
+    fun i => telescopingW_mono V x (Nat.le_succ _)
+  have hchain := openDiff.telescope_chain μ (telescopingW V x) hnest
+  refine hchain.trans ?_
+  -- `openDiff W_last W_0 = openDiff W_last V` via `W_0 = V`
+  have hc := telescopingW_zero (n := n) V x
+  have hinter :
+      (ScottOpen.inter (telescopingW V x (Fin.last n)) (telescopingW V x 0)).carrier =
+        (ScottOpen.inter (telescopingW V x (Fin.last n)) V).carrier := by
+    ext y; simp [ScottOpen.inter, hc]
+  change
+      μ (telescopingW V x (Fin.last n)) -
+          μ (ScottOpen.inter (telescopingW V x (Fin.last n)) (telescopingW V x 0)) =
+        μ (telescopingW V x (Fin.last n)) -
+          μ (ScottOpen.inter (telescopingW V x (Fin.last n)) V)
+  rw [ContValuation.congr_carrier μ hinter]
+
+/-- **Subgoal** (Jones §5.1): packing for a telescoping dissection —
+`∑ δ_μ(V_{x_i}, W_i) ≤ μ(W_n)`. -/
+theorem telescoping_sum_le {n : ℕ} (μ : ContValuation D) (V : ScottOpen D)
+    (x : Fin n → D)
+    (hW : ∀ i : Fin n, μ (telescopingW V x i.castSucc) ≠ ∞) :
+    ∑ i : Fin n,
+        openDiff μ (ScottOpen.wayBelow (x i)) (telescopingW V x i.castSucc) ≤
+      μ (telescopingW V x (Fin.last n)) := by
+  rw [telescoping_sum_mass μ V x hW]
+  exact openDiff.le_left μ _ _
+
 end Dissection
 
 end GoubaultLarrecq21

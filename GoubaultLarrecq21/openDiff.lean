@@ -89,6 +89,86 @@ theorem telescope_pair {D : Type*} [Dcpo D] (μ : ContValuation D)
   exact add_comm (μ W₁ - μ W₀) _ ▸
     tsub_add_tsub_cancel (μ.mono _ _ h12) (μ.mono _ _ h01)
 
+/-- **Subgoal** (Jones §5.1 note): nesting is transitive along a Fin-indexed chain. -/
+theorem chain_mono {D : Type*} [Dcpo D] {n : ℕ}
+    (W : Fin (n + 1) → ScottOpen D)
+    (hnest : ∀ i : Fin n, (W i.castSucc).carrier ⊆ (W i.succ).carrier)
+    {a b : Fin (n + 1)} (hab : (a : ℕ) ≤ b) :
+    (W a).carrier ⊆ (W b).carrier := by
+  have key :
+      ∀ t : ℕ, ∀ (a b : Fin (n + 1)),
+        (b : ℕ) = (a : ℕ) + t → (W a).carrier ⊆ (W b).carrier := by
+    intro t
+    induction t with
+    | zero =>
+      intro a b ht
+      have : a = b := Fin.ext (by omega)
+      subst this; exact subset_rfl
+    | succ t ih =>
+      intro a b ht
+      have hb_le : (b : ℕ) ≤ n := Nat.lt_succ_iff.mp b.isLt
+      have hc_lt : (a : ℕ) + t < n + 1 := by
+        have := congrArg Nat.succ ht.symm
+        omega
+      let c : Fin (n + 1) := ⟨(a : ℕ) + t, hc_lt⟩
+      have hac : (W a).carrier ⊆ (W c).carrier := ih a c rfl
+      have hc_n : (c : ℕ) < n := by
+        change (a : ℕ) + t < n
+        have : (b : ℕ) = (a : ℕ) + t + 1 := by
+          simpa [Nat.succ_eq_add_one, add_assoc] using ht
+        omega
+      let i : Fin n := ⟨c.val, hc_n⟩
+      have hcast : i.castSucc = c := Fin.ext rfl
+      have hsucc : i.succ = b := by
+        apply Fin.ext
+        change (c : ℕ) + 1 = (b : ℕ)
+        have : (b : ℕ) = (a : ℕ) + t + 1 := by
+          simpa [Nat.succ_eq_add_one, add_assoc] using ht
+        simp [c, this]
+      have hcb : (W c).carrier ⊆ (W b).carrier := by
+        simpa [hcast, hsucc] using hnest i
+      exact hac.trans hcb
+  exact key ((b : ℕ) - (a : ℕ)) a b (by omega)
+
+/-- **Subgoal** (Jones §5.1 note): nested chain telescope
+`∑_i δ_μ(W_{i+1}, W_i) = δ_μ(W_n, W_0)`. -/
+theorem telescope_chain {D : Type*} [Dcpo D] {n : ℕ} (μ : ContValuation D)
+    (W : Fin (n + 1) → ScottOpen D)
+    (hnest : ∀ i : Fin n, (W i.castSucc).carrier ⊆ (W i.succ).carrier) :
+    ∑ i : Fin n, openDiff μ (W i.succ) (W i.castSucc) =
+      openDiff μ (W (Fin.last n)) (W 0) := by
+  induction n with
+  | zero =>
+    simp [eq_zero_of_subset μ (subset_rfl : (W 0).carrier ⊆ (W 0).carrier)]
+  | succ n ih =>
+    rw [Fin.sum_univ_castSucc]
+    have hnest' : ∀ i : Fin n,
+        ((fun j : Fin (n + 1) => W j.castSucc) i.castSucc).carrier ⊆
+          ((fun j : Fin (n + 1) => W j.castSucc) i.succ).carrier := by
+      intro i
+      have := hnest i.castSucc
+      rwa [Fin.succ_castSucc] at this
+    have hprefix := ih (fun j : Fin (n + 1) => W j.castSucc) hnest'
+    have h01 : (W 0).carrier ⊆ (W (Fin.last n).castSucc).carrier :=
+      chain_mono W hnest (Nat.zero_le _)
+    have h12 : (W (Fin.last n).castSucc).carrier ⊆ (W (Fin.last (n + 1))).carrier := by
+      have := hnest (Fin.last n)
+      rwa [Fin.succ_last] at this
+    have htel := telescope_pair μ (W 0) (W (Fin.last n).castSucc) (W (Fin.last (n + 1)))
+      h01 h12
+    have hL :
+        ∑ i : Fin n, openDiff μ (W i.castSucc.succ) (W i.castSucc.castSucc) =
+          openDiff μ (W (Fin.last n).castSucc) (W 0) := by
+      refine Eq.trans ?_ (hprefix.trans ?_)
+      · refine Finset.sum_congr rfl fun i _ => ?_
+        rw [Fin.succ_castSucc]
+      · rfl
+    have hR :
+        openDiff μ (W (Fin.last n).succ) (W (Fin.last n).castSucc) =
+          openDiff μ (W (Fin.last (n + 1))) (W (Fin.last n).castSucc) := by
+      rw [Fin.succ_last]
+    rw [hL, hR, htel]
+
 /-- **Subgoal** (Jones §5.1 note): Boolean-atom step
 `δ_μ(O₁ ∪ O₂, V) = δ_μ(O₁, V) + δ_μ(O₂, V ∪ O₁)` when `μ(V ∪ O₁)` is finite. -/
 theorem add_split {D : Type*} [Dcpo D] (μ : ContValuation D)
