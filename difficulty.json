@@ -1,0 +1,2354 @@
+{
+ "updated": "2026-12-04T14:05:22Z",
+ "formula": "Quick heuristic difficulty ranking of unfinished subgoals (no proving, no Lean runs).\n\nEach open or blocked subgoal gets a 0–100 score from cheap static features of its Lean statement\nand docstring, and a tier T1 (trivial) … T5 (major theorem):\n\n  score = 10 (base)\n        + length   min(30, tokens / 6)          statement size\n        + binders  min(15, 1.5 · #∀∃∑∫⨆⨅⋃fun)   quantifier / binder load\n        + uses     min(20, 4 · #cited subgoals)  how many other subgoals it assembles\n        + depth    min(15, 1.5 · #unfinished subgoals reachable only transitively through cited\n                   subgoals)  how much unfinished theory sits underneath it\n        + heavy    30 if it names a big theorem or theory (BDG, Fukushima, Riesz, Hausdorff,\n                   stopping times / first exit times, joint measurability, …),\n                   +10 more if the docstring cites a reference ([AM71], [Fuk93], …) or says\n                   \"standard\"; +10 for an assembly step (\"assembly\", \"proof\")\n        − light    15 if it looks like bookkeeping (coord, mono, congr, measurable, a.e.\n                   transfer, linearity, monotonicity, subsequence, trivial cases) and names no\n                   heavy theory\n  clamped to [0, 100].  Tiers: T1 < 20 ≤ T2 < 35 ≤ T3 < 55 ≤ T4 < 75 ≤ T5.",
+ "counts": {
+  "open": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 0,
+   "T4": 0,
+   "T5": 0
+  },
+  "blocked": {
+   "T1": 61,
+   "T2": 18,
+   "T3": 36,
+   "T4": 9,
+   "T5": 0
+  }
+ },
+ "open": [],
+ "blocked": [
+  {
+   "id": "Component3::upper_erase_minimal_props",
+   "score": 0.0,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "14 tokens; 0 binders; cites 0; looks like bookkeeping",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": true
+   },
+   "paper": "subgoal of Component 3: cell valuations"
+  },
+  {
+   "id": "Component5::active_upperClosure_props",
+   "score": 0.0,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "14 tokens; 0 binders; cites 0; looks like bookkeeping",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": true
+   },
+   "paper": "subgoal of Component 5: capacity & separation"
+  },
+  {
+   "id": "diffVal::diffVal.mono",
+   "score": 0.0,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "27 tokens; 0 binders; cites 0; looks like bookkeeping",
+   "features": {
+    "tokens": 27,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": true
+   },
+   "paper": "subgoal of diffVal"
+  },
+  {
+   "id": "dirac::dirac.apply",
+   "score": 2.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "45 tokens; 0 binders; cites 0; looks like bookkeeping",
+   "features": {
+    "tokens": 45,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": true
+   },
+   "paper": "subgoal of Dirac δ_x"
+  },
+  {
+   "id": "FPlus::FPlus.mono",
+   "score": 4.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "9 tokens; 0 binders; cites 2; looks like bookkeeping",
+   "features": {
+    "tokens": 9,
+    "binders": 0,
+    "uses": 2,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": true
+   },
+   "paper": "subgoal of FPlus"
+  },
+  {
+   "id": "psiBuf::psiBuf.mono",
+   "score": 9.2,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "13 tokens; 0 binders; cites 3; looks like bookkeeping",
+   "features": {
+    "tokens": 13,
+    "binders": 0,
+    "uses": 3,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": true
+   },
+   "paper": "subgoal of psiBuf"
+  },
+  {
+   "id": "Component3::ennreal_eq_add_tsub_of_add_eq",
+   "score": 10.7,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "4 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 4,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 3: cell valuations"
+  },
+  {
+   "id": "Component5::roundGrid_spec",
+   "score": 10.7,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "4 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 4,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 5: capacity & separation"
+  },
+  {
+   "id": "Component6::directed_subtype_atTop_neBot",
+   "score": 10.7,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "4 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 4,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 6: Scott continuity of Q"
+  },
+  {
+   "id": "Main::V_one_twoPoint_not_FS",
+   "score": 10.7,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "4 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 4,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
+  },
+  {
+   "id": "Misc::mul_log_div_le_sub",
+   "score": 10.7,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "4 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 4,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Misc"
+  },
+  {
+   "id": "Component6::cell_self_taper_le",
+   "score": 11.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "9 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 9,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 6: Scott continuity of Q"
+  },
+  {
+   "id": "FPlus::FPlus.cross_transport_comp",
+   "score": 11.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "9 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 9,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of FPlus"
+  },
+  {
+   "id": "psiBuf::psiBuf.self_taper_comp",
+   "score": 11.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "9 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 9,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of psiBuf"
+  },
+  {
+   "id": "Component3::finset_exists_minimal_subset",
+   "score": 11.7,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "10 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 10,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 3: cell valuations"
+  },
+  {
+   "id": "TentParams::TentParams.K0_lt_K",
+   "score": 11.8,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "11 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 11,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of log-tent parameters (Component 4)"
+  },
+  {
+   "id": "TentParams::TentParams.a_lt_a1",
+   "score": 11.8,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "11 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 11,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of log-tent parameters (Component 4)"
+  },
+  {
+   "id": "clamp::clamp.continuous",
+   "score": 12.2,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "13 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 13,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of clamp"
+  },
+  {
+   "id": "Component1::batch_reaching_list",
+   "score": 12.3,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "14 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 1: square saturation"
+  },
+  {
+   "id": "Component2::cell_dom_aux",
+   "score": 12.3,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "14 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 2: profiles"
+  },
+  {
+   "id": "Component2::upper_dom_aux",
+   "score": 12.3,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "14 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 2: profiles"
+  },
+  {
+   "id": "Component6::atom_add_updates",
+   "score": 12.3,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "14 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 6: Scott continuity of Q"
+  },
+  {
+   "id": "Component6::splitting_lemma_simple",
+   "score": 12.3,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "14 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 6: Scott continuity of Q"
+  },
+  {
+   "id": "Component6::upward_move_updates_eq",
+   "score": 12.3,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "14 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 6: Scott continuity of Q"
+  },
+  {
+   "id": "Component6::upward_move_updates_ssubset",
+   "score": 12.3,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "14 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 6: Scott continuity of Q"
+  },
+  {
+   "id": "Component7::fin_batch_fs_pushforward_reach",
+   "score": 12.3,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "14 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 7: batch reaching"
+  },
+  {
+   "id": "Component7::finset_pos_min_and_max",
+   "score": 12.3,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "14 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 7: batch reaching"
+  },
+  {
+   "id": "Component7::single_fs_pushforward_reach",
+   "score": 12.3,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "14 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 7: batch reaching"
+  },
+  {
+   "id": "clamp::clamp.ofReal_le",
+   "score": 12.7,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "16 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 16,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of clamp"
+  },
+  {
+   "id": "FPlus::FPlus.bound",
+   "score": 12.8,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "17 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 17,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of FPlus"
+  },
+  {
+   "id": "wPlus::wPlus.le_one",
+   "score": 13.2,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "19 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 19,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of wPlus"
+  },
+  {
+   "id": "wPlus::wPlus.nonneg",
+   "score": 13.2,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "19 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 19,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of wPlus"
+  },
+  {
+   "id": "Main::V_isFS",
+   "score": 14.0,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "24 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 24,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
+  },
+  {
+   "id": "Main::V_le_one_isFS",
+   "score": 14.0,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "24 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 24,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
+  },
+  {
+   "id": "Component3::ScottOpen.upper_preimage",
+   "score": 14.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "27 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 27,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 3: cell valuations"
+  },
+  {
+   "id": "Component7::TentParams.choose",
+   "score": 14.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "27 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 27,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 7: batch reaching"
+  },
+  {
+   "id": "diffVal::diffVal.modular",
+   "score": 14.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "27 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 27,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of diffVal"
+  },
+  {
+   "id": "diffVal::diffVal.strict",
+   "score": 14.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "27 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 27,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of diffVal"
+  },
+  {
+   "id": "diffVal::diffVal.telescoping_inter",
+   "score": 14.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "27 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 27,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of diffVal"
+  },
+  {
+   "id": "Main::V_one_isFS_of_pointed",
+   "score": 14.7,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "28 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 28,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
+  },
+  {
+   "id": "WayBelow::WayBelow.le",
+   "score": 14.8,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "29 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 29,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of way-below ≪"
+  },
+  {
+   "id": "eta::eta.one_sub_pos",
+   "score": 15.3,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "32 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 32,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of eta"
+  },
+  {
+   "id": "eta::eta.one_sub_sq_pos",
+   "score": 15.3,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "32 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 32,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of eta"
+  },
+  {
+   "id": "eta::eta.pos_of_nonempty",
+   "score": 15.3,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "32 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 32,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of eta"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
+   "score": 15.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "33 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 33,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of simple valuations"
+  },
+  {
+   "id": "openA::openA.antitone",
+   "score": 15.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "33 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 33,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of openA"
+  },
+  {
+   "id": "openA::openA.preimage_insert_union",
+   "score": 15.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "33 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 33,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of openA"
+  },
+  {
+   "id": "openA::openA.preimage_inter_eq_B",
+   "score": 15.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "33 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 33,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of openA"
+  },
+  {
+   "id": "openA::openA.subset_B_of_ssubset",
+   "score": 15.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "33 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 33,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of openA"
+  },
+  {
+   "id": "wPlusReal::wPlusReal.continuous",
+   "score": 16.2,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "13 tokens; 0 binders; cites 1",
+   "features": {
+    "tokens": 13,
+    "binders": 0,
+    "uses": 1,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of wPlusReal"
+  },
+  {
+   "id": "cellVal::cellVal.le_A",
+   "score": 16.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "39 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 39,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of cellVal"
+  },
+  {
+   "id": "cellVal::cellVal.univ",
+   "score": 16.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "39 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 39,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of cellVal"
+  },
+  {
+   "id": "openA::openA.sdiff_B_eq_C",
+   "score": 16.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "39 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 39,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of openA"
+  },
+  {
+   "id": "psiBuf::psiBuf.bound",
+   "score": 16.7,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "16 tokens; 0 binders; cites 1",
+   "features": {
+    "tokens": 16,
+    "binders": 0,
+    "uses": 1,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of psiBuf"
+  },
+  {
+   "id": "wTent::wTent.le_one",
+   "score": 17.2,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "19 tokens; 0 binders; cites 1",
+   "features": {
+    "tokens": 19,
+    "binders": 0,
+    "uses": 1,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of wTent"
+  },
+  {
+   "id": "wTent::wTent.nonneg",
+   "score": 17.2,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "19 tokens; 0 binders; cites 1",
+   "features": {
+    "tokens": 19,
+    "binders": 0,
+    "uses": 1,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of wTent"
+  },
+  {
+   "id": "psiBuf::TentParams.zero_le_a_vanishes",
+   "score": 17.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "45 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 45,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of psiBuf"
+  },
+  {
+   "id": "diffVal::diffVal.scott",
+   "score": 18.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "27 tokens; 0 binders; cites 1",
+   "features": {
+    "tokens": 27,
+    "binders": 0,
+    "uses": 1,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of diffVal"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
+   "score": 18.7,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "43 tokens; 1 binders; cites 0",
+   "features": {
+    "tokens": 43,
+    "binders": 1,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of simple valuations"
+  },
+  {
+   "id": "ScottContinuous::ScottContinuous.comp",
+   "score": 19.2,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "55 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 55,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Scott continuity"
+  },
+  {
+   "id": "openB::openB.subset_A",
+   "score": 19.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "57 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 57,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of openB"
+  },
+  {
+   "id": "wTentReal::wTentReal.continuous",
+   "score": 20.2,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "13 tokens; 0 binders; cites 2",
+   "features": {
+    "tokens": 13,
+    "binders": 0,
+    "uses": 2,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of wTentReal"
+  },
+  {
+   "id": "dirac::dirac.is_valuation",
+   "score": 21.2,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "49 tokens; 2 binders; cites 0",
+   "features": {
+    "tokens": 49,
+    "binders": 2,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Dirac δ_x"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "score": 21.8,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "53 tokens; 2 binders; cites 0",
+   "features": {
+    "tokens": 53,
+    "binders": 2,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of simple valuations"
+  },
+  {
+   "id": "ScottOpen::ScottOpen.compl_finset_Iic",
+   "score": 22.8,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "59 tokens; 2 binders; cites 0",
+   "features": {
+    "tokens": 59,
+    "binders": 2,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Scott topology"
+  },
+  {
+   "id": "eta::eta.nonneg",
+   "score": 23.8,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "35 tokens; 0 binders; cites 2",
+   "features": {
+    "tokens": 35,
+    "binders": 0,
+    "uses": 2,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of eta"
+  },
+  {
+   "id": "ScottOpen::ScottOpen.inter_scott",
+   "score": 24.2,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "67 tokens; 2 binders; cites 0",
+   "features": {
+    "tokens": 67,
+    "binders": 2,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Scott topology"
+  },
+  {
+   "id": "WPlusReal::WPlusReal.continuous",
+   "score": 24.2,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "13 tokens; 0 binders; cites 3",
+   "features": {
+    "tokens": 13,
+    "binders": 0,
+    "uses": 3,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of WPlusReal"
+  },
+  {
+   "id": "DirectedHelpers::directedOn_finset_ub",
+   "score": 25.5,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "66 tokens; 3 binders; cites 0",
+   "features": {
+    "tokens": 66,
+    "binders": 3,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of DirectedHelpers"
+  },
+  {
+   "id": "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet",
+   "score": 26.3,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "89 tokens; 1 binders; cites 0",
+   "features": {
+    "tokens": 89,
+    "binders": 1,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of FS-domain"
+  },
+  {
+   "id": "ScottOpen::ScottOpen.preimage_scott",
+   "score": 27.7,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "88 tokens; 2 binders; cites 0",
+   "features": {
+    "tokens": 88,
+    "binders": 2,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Scott topology"
+  },
+  {
+   "id": "FPlusReal::FPlusReal.continuous",
+   "score": 28.2,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "13 tokens; 0 binders; cites 4",
+   "features": {
+    "tokens": 13,
+    "binders": 0,
+    "uses": 4,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of FPlusReal"
+  },
+  {
+   "id": "FPlus::FPlus.continuous",
+   "score": 31.5,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "9 tokens; 0 binders; cites 8",
+   "features": {
+    "tokens": 9,
+    "binders": 0,
+    "uses": 8,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of FPlus"
+  },
+  {
+   "id": "psiBuf::psiBuf.continuous",
+   "score": 31.5,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "9 tokens; 0 binders; cites 9",
+   "features": {
+    "tokens": 9,
+    "binders": 0,
+    "uses": 9,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of psiBuf"
+  },
+  {
+   "id": "wPlus::wPlus.continuous",
+   "score": 31.5,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "9 tokens; 0 binders; cites 6",
+   "features": {
+    "tokens": 9,
+    "binders": 0,
+    "uses": 6,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of wPlus"
+  },
+  {
+   "id": "wTent::wTent.continuous",
+   "score": 31.5,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "9 tokens; 0 binders; cites 7",
+   "features": {
+    "tokens": 9,
+    "binders": 0,
+    "uses": 7,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of wTent"
+  },
+  {
+   "id": "psiReal::psiReal.continuous",
+   "score": 32.2,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "13 tokens; 0 binders; cites 5",
+   "features": {
+    "tokens": 13,
+    "binders": 0,
+    "uses": 5,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of psiReal"
+  },
+  {
+   "id": "DirectedHelpers::directed_finset_cover_cofinal",
+   "score": 32.5,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "90 tokens; 5 binders; cites 0",
+   "features": {
+    "tokens": 90,
+    "binders": 5,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of DirectedHelpers"
+  },
+  {
+   "id": "pushforward::pushforward.scott",
+   "score": 34.2,
+   "tier": "T2",
+   "tierName": "easy",
+   "reason": "118 tokens; 3 binders; cites 0",
+   "features": {
+    "tokens": 118,
+    "binders": 3,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of pushforward g_*μ"
+  },
+  {
+   "id": "wPlus::wPlus.eq_one_on_plateau",
+   "score": 41.5,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "9 tokens; 0 binders; cites 0; heavy: plateau",
+   "features": {
+    "tokens": 9,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "plateau"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of wPlus"
+  },
+  {
+   "id": "Component2::upper_union_A_subset_of_anchors_mem",
+   "score": 42.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "14 tokens; 0 binders; cites 0; heavy: anchor",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "anchor"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 2: profiles"
+  },
+  {
+   "id": "Component3::component3_anchor_dom",
+   "score": 42.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "14 tokens; 0 binders; cites 0; heavy: anchor, component",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "anchor",
+     "component"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 3: cell valuations"
+  },
+  {
+   "id": "Component3::component3_pushforward_sum",
+   "score": 42.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "14 tokens; 0 binders; cites 0; heavy: component",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "component"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 3: cell valuations"
+  },
+  {
+   "id": "Component3::component3_telescoping",
+   "score": 42.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "14 tokens; 0 binders; cites 0; heavy: component",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "component"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 3: cell valuations"
+  },
+  {
+   "id": "Component6::component6_elementary_transport",
+   "score": 42.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "14 tokens; 0 binders; cites 0; heavy: component",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "component"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 6: Scott continuity of Q"
+  },
+  {
+   "id": "Component6::eval_tendsto_of_dSup",
+   "score": 42.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "14 tokens; 0 binders; cites 0; heavy: dSup",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "dSup"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 6: Scott continuity of Q"
+  },
+  {
+   "id": "sqFamily::sqFamily.dominated_pair",
+   "score": 42.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "14 tokens; 0 binders; cites 0; heavy: sqFamily",
+   "features": {
+    "tokens": 14,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "sqFamily"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of square family {h²}"
+  },
+  {
+   "id": "approxOp::approxOp.eq_ofReal_of_finite",
+   "score": 45.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "32 tokens; 0 binders; cites 0; heavy: approxOp",
+   "features": {
+    "tokens": 32,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "approxOp::approxOp.ge_on_plateau",
+   "score": 45.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "32 tokens; 0 binders; cites 0; heavy: approxOp, plateau",
+   "features": {
+    "tokens": 32,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "approxOp",
+     "plateau"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "approxOp::approxOp.ge_sum_rawTerm",
+   "score": 45.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "32 tokens; 0 binders; cites 0; heavy: approxOp",
+   "features": {
+    "tokens": 32,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "approxOp::approxOp.le_anchorBound",
+   "score": 45.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "32 tokens; 0 binders; cites 0; heavy: approxOp, anchor",
+   "features": {
+    "tokens": 32,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "approxOp",
+     "anchor"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "approxOp::approxOp.le_capacity",
+   "score": 45.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "32 tokens; 0 binders; cites 0; heavy: approxOp, capacity",
+   "features": {
+    "tokens": 32,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "approxOp",
+     "capacity"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "approxOp::approxOp.mono_atom_add",
+   "score": 45.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "32 tokens; 0 binders; cites 0; heavy: approxOp",
+   "features": {
+    "tokens": 32,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "approxOp::approxOp.mono_of_simple_wayBelow",
+   "score": 45.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "32 tokens; 0 binders; cites 0; heavy: approxOp",
+   "features": {
+    "tokens": 32,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "approxOp::approxOp.mono_simple",
+   "score": 45.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "32 tokens; 0 binders; cites 0; heavy: approxOp",
+   "features": {
+    "tokens": 32,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "approxOp::approxOp.mono_upward_move",
+   "score": 45.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "32 tokens; 0 binders; cites 0; heavy: approxOp",
+   "features": {
+    "tokens": 32,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "approxOp::approxOp.tendsto_along_directed",
+   "score": 45.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "32 tokens; 0 binders; cites 0; heavy: approxOp",
+   "features": {
+    "tokens": 32,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "anchor::anchor.mem_scottOpen_imp_A_sub",
+   "score": 45.5,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "33 tokens; 0 binders; cites 0; heavy: anchor",
+   "features": {
+    "tokens": 33,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "anchor"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of anchor"
+  },
+  {
+   "id": "anchor::anchor.not_mem_scottOpen_imp_C_disjoint",
+   "score": 45.5,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "33 tokens; 0 binders; cites 0; heavy: anchor",
+   "features": {
+    "tokens": 33,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "anchor"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of anchor"
+  },
+  {
+   "id": "wTent::wTent.eq_one_on_plateau",
+   "score": 45.5,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "9 tokens; 0 binders; cites 1; heavy: plateau",
+   "features": {
+    "tokens": 9,
+    "binders": 0,
+    "uses": 1,
+    "deep": 0,
+    "heavy": [
+     "plateau"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of wTent"
+  },
+  {
+   "id": "profile::profile.subset_sep",
+   "score": 46.2,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "37 tokens; 0 binders; cites 0; heavy: profile",
+   "features": {
+    "tokens": 37,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "profile"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of profile"
+  },
+  {
+   "id": "ContinuousDcpo::WayBelow.interpolation",
+   "score": 47.8,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "38 tokens; 1 binders; cites 0; heavy: ≪",
+   "features": {
+    "tokens": 38,
+    "binders": 1,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "≪"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of continuous dcpo"
+  },
+  {
+   "id": "profile::profile.mem_iff",
+   "score": 48.0,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "48 tokens; 0 binders; cites 0; heavy: profile",
+   "features": {
+    "tokens": 48,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "profile"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of profile"
+  },
+  {
+   "id": "profileRep::profileRep.spec",
+   "score": 48.8,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "53 tokens; 0 binders; cites 0; heavy: profile",
+   "features": {
+    "tokens": 53,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "profile"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of profileRep"
+  },
+  {
+   "id": "profile::profile.not_mem_iff",
+   "score": 49.0,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "54 tokens; 0 binders; cites 0; heavy: profile",
+   "features": {
+    "tokens": 54,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "profile"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of profile"
+  },
+  {
+   "id": "Component6::component6_scott_continuous",
+   "score": 49.5,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "57 tokens; 0 binders; cites 0; heavy: component",
+   "features": {
+    "tokens": 57,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "component"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 6: Scott continuity of Q"
+  },
+  {
+   "id": "sqFamily::sqFamily.fs",
+   "score": 50.0,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "42 tokens; 2 binders; cites 0; heavy: sqFamily",
+   "features": {
+    "tokens": 42,
+    "binders": 2,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "sqFamily"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of square family {h²}"
+  },
+  {
+   "id": "profile::profile.mono",
+   "score": 50.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "38 tokens; 0 binders; cites 1; heavy: profile",
+   "features": {
+    "tokens": 38,
+    "binders": 0,
+    "uses": 1,
+    "deep": 0,
+    "heavy": [
+     "profile"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of profile"
+  },
+  {
+   "id": "approxOp::approxOp.apply",
+   "score": 51.0,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "42 tokens; 0 binders; cites 1; heavy: approxOp",
+   "features": {
+    "tokens": 42,
+    "binders": 0,
+    "uses": 1,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "Main::prob_retract_of_subprob",
+   "score": 51.8,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "53 tokens; 2 binders; cites 0; heavy: retract",
+   "features": {
+    "tokens": 53,
+    "binders": 2,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "retract"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
+  },
+  {
+   "id": "ContValuation::ContValuation.finsetSum_exists",
+   "score": 52.0,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "45 tokens; 3 binders; cites 0; heavy: ContValuation",
+   "features": {
+    "tokens": 45,
+    "binders": 3,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "ContValuation"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of continuous valuation V"
+  },
+  {
+   "id": "IsFSDomain::IsFSDomain.closed_under_retract",
+   "score": 52.5,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "66 tokens; 1 binders; cites 0; heavy: retract",
+   "features": {
+    "tokens": 66,
+    "binders": 1,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "retract"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of FS-domain"
+  },
+  {
+   "id": "profile::profile.attains_dSup",
+   "score": 53.7,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "73 tokens; 1 binders; cites 0; heavy: profile, dSup",
+   "features": {
+    "tokens": 73,
+    "binders": 1,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "profile",
+     "dSup"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of profile"
+  },
+  {
+   "id": "profileRange::profileRange.mem_iff",
+   "score": 53.7,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "49 tokens; 1 binders; cites 1; heavy: profile",
+   "features": {
+    "tokens": 49,
+    "binders": 1,
+    "uses": 1,
+    "deep": 0,
+    "heavy": [
+     "profile"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of profileRange"
+  },
+  {
+   "id": "ScottOpen::ScottOpen.union_scott",
+   "score": 54.2,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "67 tokens; 2 binders; cites 0; heavy: Scott-continuous",
+   "features": {
+    "tokens": 67,
+    "binders": 2,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "Scott-continuous"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Scott topology"
+  },
+  {
+   "id": "profile::profile.exists_mem_of_dSup",
+   "score": 55.7,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "85 tokens; 1 binders; cites 0; heavy: profile, dSup",
+   "features": {
+    "tokens": 85,
+    "binders": 1,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "profile",
+     "dSup"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of profile"
+  },
+  {
+   "id": "anchor::anchor.upper_dom",
+   "score": 57.2,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "85 tokens; 2 binders; cites 0; heavy: anchor",
+   "features": {
+    "tokens": 85,
+    "binders": 2,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "anchor"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of anchor"
+  },
+  {
+   "id": "Component5::component5_capacity_and_separation",
+   "score": 57.5,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "78 tokens; 3 binders; cites 0; heavy: capacity, separation, component",
+   "features": {
+    "tokens": 78,
+    "binders": 3,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "capacity",
+     "separation",
+     "component"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 5: capacity & separation"
+  },
+  {
+   "id": "Component5::component5_finite_separation",
+   "score": 58.0,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "81 tokens; 3 binders; cites 0; heavy: separation, component",
+   "features": {
+    "tokens": 81,
+    "binders": 3,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "separation",
+     "component"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 5: capacity & separation"
+  },
+  {
+   "id": "anchor::anchor.cell_dom",
+   "score": 58.8,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "95 tokens; 2 binders; cites 0; heavy: anchor",
+   "features": {
+    "tokens": 95,
+    "binders": 2,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "anchor"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of anchor"
+  },
+  {
+   "id": "sqFamily::sqFamily.directed",
+   "score": 62.7,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "91 tokens; 5 binders; cites 0; heavy: sqFamily",
+   "features": {
+    "tokens": 91,
+    "binders": 5,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "sqFamily"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of square family {h²}"
+  },
+  {
+   "id": "approxOp::approxOp.mono",
+   "score": 64.0,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "48 tokens; 0 binders; cites 4; heavy: approxOp",
+   "features": {
+    "tokens": 48,
+    "binders": 0,
+    "uses": 4,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "Component7::component7_batch_reaching",
+   "score": 65.0,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "99 tokens; 3 binders; cites 1; heavy: component",
+   "features": {
+    "tokens": 99,
+    "binders": 3,
+    "uses": 1,
+    "deep": 0,
+    "heavy": [
+     "component"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 7: batch reaching"
+  },
+  {
+   "id": "sqFamily::sqFamily.isLUB",
+   "score": 68.2,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "106 tokens; 7 binders; cites 0; heavy: sqFamily",
+   "features": {
+    "tokens": 106,
+    "binders": 7,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "sqFamily"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of square family {h²}"
+  }
+ ]
+}

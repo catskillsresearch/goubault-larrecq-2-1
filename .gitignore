@@ -11,8 +11,12 @@
 *~
 *.swp
 
-# Local agent / tool noise
-.cursor/
+# Local agent / tool noise (keep project skills/rules trackable)
+.cursor/*
+!.cursor/skills/
+!.cursor/skills/**
+!.cursor/rules/
+!.cursor/rules/**
 scripts/__pycache__/
 .cache
 .venv-editorial
