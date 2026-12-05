@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T06:18:00Z  
-**`sorry` occurrences:** 48 · 3 open · 58 blocked · 276 done + 8 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 15, 'provisional': 5, 'done': 43} · subgoals {'open': 3, 'blocked': 43, 'provisional': 3, 'done': 233} · 15 file(s) with `sorry`.
+**Updated:** 2026-12-05T06:37:24Z  
+**`sorry` occurrences:** 46 · 1 open · 56 blocked · 287 done + 6 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 13, 'provisional': 2, 'done': 49} · subgoals {'open': 1, 'blocked': 43, 'provisional': 4, 'done': 238} · 13 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -145,6 +145,8 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | blocked | `Main::prob_retract_of_subprob` | subgoal of Main theorems (V, V_≤1, V_1) (untagged) | 1 |
 | blocked | `Misc::mul_log_div_le_sub` | subgoal of Misc (untagged) | 1 |
 | done | `ProfileData::ProfileData.B_sub_A` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
+| done | `ProfileData::ProfileData.k_eq_profile` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
+| done | `ProfileData::ProfileData.mem_R` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
 | done | `ScottContinuous::ScottContinuous.comp` | subgoal of Scott continuity | 0 |
 | done | `ScottOpen::ScottOpen.compl_finset_Iic` | subgoal of Scott topology | 0 |
 | done | `ScottOpen::ScottOpen.eq_iUnion_wayBelow` | subgoal of Jones §2.1.3 | 0 |
@@ -177,7 +179,8 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `WayBelow::WayBelow.le` | subgoal of way-below ≪ | 0 |
 | done | `WayBelow::WayBelow.le_trans` | subgoal of way-below ≪ | 0 |
 | done | `WayBelow::WayBelow.trans_le` | subgoal of way-below ≪ | 0 |
-| open | `activeProfiles::activeProfiles.upperClosure_props` | subgoal of activeProfiles | 1 |
+| done | `activeProfiles::activeProfiles.mem_iff` | subgoal of activeProfiles (untagged) | 0 |
+| done | `activeProfiles::activeProfiles.upperClosure_props` | subgoal of activeProfiles | 0 |
 | done | `anchor::anchor.cell_dom` | subgoal of anchor | 0 |
 | done | `anchor::anchor.mem_scottOpen_imp_A_sub` | subgoal of anchor | 0 |
 | done | `anchor::anchor.not_mem_scottOpen_imp_C_disjoint` | subgoal of anchor | 0 |
@@ -234,7 +237,8 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `eta::eta.one_sub_pos` | subgoal of eta | 0 |
 | done | `eta::eta.one_sub_sq_pos` | subgoal of eta | 0 |
 | done | `eta::eta.pos_of_nonempty` | subgoal of eta | 0 |
-| open | `kappa::kappa.le_linear` | subgoal of kappa | 1 |
+| provisional | `finsetExistsMinimalSubset::finset_exists_minimal_subset` | subgoal of Component 3 | 0 |
+| done | `kappa::kappa.le_linear` | subgoal of kappa | 0 |
 | done | `kappa::kappa.nonneg` | subgoal of kappa | 0 |
 | done | `openB::openB.subset_A` | subgoal of openB | 0 |
 | done | `openDiff::openDiff.add_split` | subgoal of Jones §5.1 note | 0 |
@@ -380,42 +384,42 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `activeProfiles` |  | 1 | `activeProfiles::activeProfiles.upperClosure_props` |
-| blocked | `anchorBound` |  | 1 | `activeProfiles`, `anchorBound::anchorBound.apply_eq_sum_active`, `anchorBound::anchorBound.le_capacity`, `anchorCoeff`, `coeffMax`, `component3Telescoping`, `kappa` |
-| provisional | `anchorCoeff` |  | 0 | `kappa`, `rawCoeff`, `rawTerm` |
-| blocked | `approxOp` | approximating operator Q (Component 5) | 8 | `anchorBound`, `anchorCoeff`, `approxOp::approxOp.eq_ofReal_of_finite`, `approxOp::approxOp.ge_on_plateau`, `approxOp::approxOp.le_capacity`, `approxOp::approxOp.mono`, `approxOp::approxOp.mono_atom_add`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.mono_upward_move`, `approxOp::approxOp.tendsto_along_directed`, `coeffMax`, `kappa`, `rawCoeff`, `rawTerm` |
+| done | `activeProfiles` |  | 0 |  |
+| blocked | `anchorBound` |  | 1 | `anchorBound::anchorBound.apply_eq_sum_active`, `anchorBound::anchorBound.le_capacity`, `component3Telescoping` |
+| done | `anchorCoeff` |  | 0 |  |
+| blocked | `approxOp` | approximating operator Q (Component 5) | 8 | `anchorBound`, `approxOp::approxOp.eq_ofReal_of_finite`, `approxOp::approxOp.ge_on_plateau`, `approxOp::approxOp.le_capacity`, `approxOp::approxOp.mono`, `approxOp::approxOp.mono_atom_add`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.mono_upward_move`, `approxOp::approxOp.tendsto_along_directed` |
 | done | `approxOpReal` |  | 0 |  |
 | done | `cellPushReal` |  | 0 |  |
-| provisional | `coeffMax` |  | 0 | `anchorCoeff`, `kappa`, `rawCoeff`, `rawTerm` |
+| done | `coeffMax` |  | 0 |  |
 | done | `eta` |  | 0 |  |
-| blocked | `gridMesh` |  | 1 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `kappa`, `rawCoeff`, `rawTerm` |
-| blocked | `gridVal` |  | 1 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `gridMesh`, `kappa`, `rawCoeff`, `rawTerm` |
+| blocked | `gridMesh` |  | 1 | `anchorBound`, `approxOp` |
+| blocked | `gridVal` |  | 1 | `anchorBound`, `approxOp`, `gridMesh` |
 | done | `indReal` |  | 0 |  |
-| blocked | `kappa` |  | 1 | `kappa::kappa.le_linear` |
-| provisional | `rawCoeff` |  | 0 | `kappa` |
-| provisional | `rawTerm` |  | 0 | `kappa`, `rawCoeff` |
-| blocked | `sqFamily` | square family {h²} | 4 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `gridMesh`, `gridVal`, `kappa`, `rawCoeff`, `rawTerm`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB` |
+| done | `kappa` |  | 0 |  |
+| done | `rawCoeff` |  | 0 |  |
+| done | `rawTerm` |  | 0 |  |
+| blocked | `sqFamily` | square family {h²} | 4 | `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB` |
 
 ### Proof components 1–7
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Component1` | Component 1: square saturation | 1 | `Component1::batch_reaching_list`, `Component1::component1_square_saturation`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `gridMesh`, `gridVal`, `kappa`, `rawCoeff`, `rawTerm`, `sqFamily` |
-| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `gridMesh`, `gridVal`, `kappa`, `rawCoeff`, `rawTerm`, `sqFamily` |
-| blocked | `Component3` | Component 3: cell valuations | 5 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Component3::component3_pushforward_sum`, `Component3::ennreal_eq_add_tsub_of_add_eq`, `Component3::finset_exists_minimal_subset`, `Component3::upper_erase_minimal_props`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `component3Telescoping`, `gridMesh`, `gridVal`, `kappa`, `rawCoeff`, `rawTerm`, `sqFamily` |
-| blocked | `Component5` | Component 5: capacity & separation | 4 | `Component1`, `Component2`, `Component3`, `Component5::active_upperClosure_props`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Component5::roundGrid_spec`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `gridMesh`, `gridVal`, `kappa`, `rawCoeff`, `rawTerm`, `sqFamily` |
-| blocked | `Component6` | Component 6: Scott continuity of Q | 9 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::atom_add_updates`, `Component6::cell_self_taper_le`, `Component6::component6_elementary_transport`, `Component6::component6_scott_continuous`, `Component6::directed_subtype_atTop_neBot`, `Component6::eval_tendsto_of_dSup`, `Component6::splitting_lemma_simple`, `Component6::upward_move_updates_eq`, `Component6::upward_move_updates_ssubset`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `gridMesh`, `gridVal`, `kappa`, `rawCoeff`, `rawTerm`, `sqFamily` |
-| blocked | `Component7` | Component 7: batch reaching | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::TentParams.choose`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::finset_pos_min_and_max`, `Component7::single_fs_pushforward_reach`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `gridMesh`, `gridVal`, `kappa`, `rawCoeff`, `rawTerm`, `sqFamily` |
+| blocked | `Component1` | Component 1: square saturation | 1 | `Component1::batch_reaching_list`, `Component1::component1_square_saturation`, `Misc`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| blocked | `Component3` | Component 3: cell valuations | 5 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Component3::component3_pushforward_sum`, `Component3::ennreal_eq_add_tsub_of_add_eq`, `Component3::finset_exists_minimal_subset`, `Component3::upper_erase_minimal_props`, `Misc`, `anchorBound`, `approxOp`, `component3Telescoping`, `gridMesh`, `gridVal`, `sqFamily` |
+| blocked | `Component5` | Component 5: capacity & separation | 4 | `Component1`, `Component2`, `Component3`, `Component5::active_upperClosure_props`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Component5::roundGrid_spec`, `Misc`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| blocked | `Component6` | Component 6: Scott continuity of Q | 9 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::atom_add_updates`, `Component6::cell_self_taper_le`, `Component6::component6_elementary_transport`, `Component6::component6_scott_continuous`, `Component6::directed_subtype_atTop_neBot`, `Component6::eval_tendsto_of_dSup`, `Component6::splitting_lemma_simple`, `Component6::upward_move_updates_eq`, `Component6::upward_move_updates_ssubset`, `Misc`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| blocked | `Component7` | Component 7: batch reaching | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::TentParams.choose`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::finset_pos_min_and_max`, `Component7::single_fs_pushforward_reach`, `Misc`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 
 ### Main theorems
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7`, `Main::V_isFS`, `Main::V_le_one_isFS`, `Main::V_one_isFS_of_pointed`, `Main::V_one_twoPoint_not_FS`, `Main::prob_retract_of_subprob`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `gridMesh`, `gridVal`, `kappa`, `rawCoeff`, `rawTerm`, `sqFamily` |
+| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7`, `Main::V_isFS`, `Main::V_le_one_isFS`, `Main::V_one_isFS_of_pointed`, `Main::V_one_twoPoint_not_FS`, `Main::prob_retract_of_subprob`, `Misc`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 
 ### Auxiliary
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Misc` |  | 1 | `Misc::mul_log_div_le_sub`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `gridMesh`, `gridVal`, `kappa`, `rawCoeff`, `rawTerm`, `sqFamily` |
+| blocked | `Misc` |  | 1 | `Misc::mul_log_div_le_sub`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 

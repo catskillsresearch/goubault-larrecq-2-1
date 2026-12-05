@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T06:18:00Z",
+ "updated": "2026-12-05T06:37:24Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 48,
+ "sorryCount": 46,
  "counts": {
-  "open": 3,
-  "blocked": 58,
-  "provisional": 8,
-  "done": 276
+  "open": 1,
+  "blocked": 56,
+  "provisional": 6,
+  "done": 287
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 15,
-  "provisional": 5,
-  "done": 43
+  "blocked": 13,
+  "provisional": 2,
+  "done": 49
  },
  "subgoalCounts": {
-  "open": 3,
+  "open": 1,
   "blocked": 43,
-  "provisional": 3,
-  "done": 233
+  "provisional": 4,
+  "done": 238
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -64,6 +64,8 @@
   "Main::prob_retract_of_subprob",
   "Misc::mul_log_div_le_sub",
   "ProfileData::ProfileData.B_sub_A",
+  "ProfileData::ProfileData.k_eq_profile",
+  "ProfileData::ProfileData.mem_R",
   "ScottOpen::ScottOpen.finsetInter_carrier",
   "ScottOpen::ScottOpen.finsetUnion_carrier",
   "ScottOpen::ScottOpen.wayBelow_mem",
@@ -83,6 +85,7 @@
   "WPlusReal::WPlusReal.eq_of_mem_frontier_Iic",
   "WPlusReal::WPlusReal.eq_zero_of_le_a",
   "WPlusReal::WPlusReal.mul_log_div_le_sub",
+  "activeProfiles::activeProfiles.mem_iff",
   "anchor::cell_dom_aux",
   "anchor::upper_dom_aux",
   "approxOp::approxOp.mono",
@@ -231,16 +234,10 @@
     "Component1::batch_reaching_list",
     "Component1::component1_square_saturation",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "1 sorry: batch_reaching_list"
@@ -326,16 +323,10 @@
    ],
    "blockers": [
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: batch_reaching_list — subgoal of Component 1: square saturation (in Component1) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -442,16 +433,10 @@
    ],
    "blockers": [
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily",
     "sqFamily::sqFamily.directed",
     "sqFamily::sqFamily.fs",
@@ -543,16 +528,10 @@
    "blockers": [
     "Component1",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
@@ -906,17 +885,11 @@
     "Component3::finset_exists_minimal_subset",
     "Component3::upper_erase_minimal_props",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "component3Telescoping",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "5 sorry: component3_pushforward_sum, finset_exists_minimal_subset, upper_erase_minimal_props, ennreal_eq_add_tsub_of_add_eq, upper_preimage"
@@ -1010,17 +983,11 @@
     "Component1",
     "Component2",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "component3Telescoping",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: ScottOpen.upper_preimage — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -1213,17 +1180,11 @@
     "Component1",
     "Component2",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "component3Telescoping",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: component3_pushforward_sum — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -1332,17 +1293,11 @@
     "Component1",
     "Component2",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "component3Telescoping",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: ennreal_eq_add_tsub_of_add_eq — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -1449,17 +1404,11 @@
     "Component1",
     "Component2",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "component3Telescoping",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: finset_exists_minimal_subset — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -1566,17 +1515,11 @@
     "Component1",
     "Component2",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "component3Telescoping",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: upper_erase_minimal_props — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -1689,16 +1632,10 @@
     "Component5::component5_finite_separation",
     "Component5::roundGrid_spec",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "4 sorry: component5_capacity_and_separation, component5_finite_separation, active_upperClosure_props, roundGrid_spec"
@@ -1790,16 +1727,10 @@
     "Component2",
     "Component3",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: active_upperClosure_props — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -1910,16 +1841,10 @@
     "Component2",
     "Component3",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: component5_capacity_and_separation — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -2034,16 +1959,10 @@
     "Component2",
     "Component3",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: component5_finite_separation — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -2154,16 +2073,10 @@
     "Component2",
     "Component3",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: roundGrid_spec — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -2293,16 +2206,10 @@
     "Component6::upward_move_updates_eq",
     "Component6::upward_move_updates_ssubset",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "9 sorry: component6_elementary_transport, component6_scott_continuous, splitting_lemma_simple, cell_self_taper_le, atom_add_updates, upward_move_updates_eq, upward_move_updates_ssubset, directed_subtype_atTop_neBot, eval_tendsto_of_dSup"
@@ -2396,16 +2303,10 @@
     "Component3",
     "Component5",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: atom_add_updates — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -2518,16 +2419,10 @@
     "Component3",
     "Component5",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: cell_self_taper_le — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -2637,16 +2532,10 @@
     "Component3",
     "Component5",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: component6_elementary_transport — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -2761,16 +2650,10 @@
     "Component3",
     "Component5",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: component6_scott_continuous — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -2882,16 +2765,10 @@
     "Component3",
     "Component5",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: directed_subtype_atTop_neBot — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -3001,16 +2878,10 @@
     "Component3",
     "Component5",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: eval_tendsto_of_dSup — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -3122,16 +2993,10 @@
     "Component3",
     "Component5",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: splitting_lemma_simple — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -3241,16 +3106,10 @@
     "Component3",
     "Component5",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: upward_move_updates_eq — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -3360,16 +3219,10 @@
     "Component3",
     "Component5",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: upward_move_updates_ssubset — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -3489,16 +3342,10 @@
     "Component7::finset_pos_min_and_max",
     "Component7::single_fs_pushforward_reach",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "5 sorry: component7_batch_reaching, single_fs_pushforward_reach, fin_batch_fs_pushforward_reach, finset_pos_min_and_max, choose"
@@ -3597,16 +3444,10 @@
     "Component5",
     "Component6",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: TentParams.choose — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -3722,16 +3563,10 @@
     "Component5",
     "Component6",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: component7_batch_reaching — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -3845,16 +3680,10 @@
     "Component5",
     "Component6",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: fin_batch_fs_pushforward_reach — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -3966,16 +3795,10 @@
     "Component5",
     "Component6",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: finset_pos_min_and_max — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -4087,16 +3910,10 @@
     "Component5",
     "Component6",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: single_fs_pushforward_reach — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -7431,16 +7248,10 @@
     "Main::V_one_twoPoint_not_FS",
     "Main::prob_retract_of_subprob",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "5 sorry: V_isFS, V_le_one_isFS, prob_retract_of_subprob, V_one_isFS_of_pointed, V_one_twoPoint_not_FS"
@@ -7541,16 +7352,10 @@
     "Component6",
     "Component7",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: V_isFS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -7667,16 +7472,10 @@
     "Component6",
     "Component7",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: V_le_one_isFS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -7793,16 +7592,10 @@
     "Component6",
     "Component7",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: V_one_isFS_of_pointed — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -7916,16 +7709,10 @@
     "Component6",
     "Component7",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: V_one_twoPoint_not_FS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -8042,16 +7829,10 @@
     "Component6",
     "Component7",
     "Misc",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: prob_retract_of_subprob — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -8149,16 +7930,10 @@
    ],
    "blockers": [
     "Misc::mul_log_div_le_sub",
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "1 sorry: mul_log_div_le_sub"
@@ -8243,16 +8018,10 @@
     "wTentReal"
    ],
    "blockers": [
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily"
    ],
    "detail": "sorry: mul_log_div_le_sub — subgoal of Misc (in Misc) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
@@ -8311,7 +8080,7 @@
    "holes": [],
    "declKinds": {
     "structure": 1,
-    "theorem": 1
+    "theorem": 3
    },
    "paperGoal": false,
    "verified": true,
@@ -8327,6 +8096,8 @@
     "IsSimpleValuation",
     "ProbValuation",
     "ProfileData::ProfileData.B_sub_A",
+    "ProfileData::ProfileData.k_eq_profile",
+    "ProfileData::ProfileData.mem_R",
     "ScottContinuous",
     "ScottOpen",
     "SubprobSet",
@@ -8401,6 +8172,113 @@
    ],
    "blockers": [],
    "detail": "proved: ProfileData.B_sub_A — subgoal of profile–anchor data (Component 2) (in ProfileData) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "ProfileData::ProfileData.k_eq_profile",
+   "label": "k_eq_profile",
+   "kind": "subgoal",
+   "section": "Profile",
+   "sectionTitle": "Profile–anchor decomposition",
+   "paper": "subgoal of profile–anchor data (Component 2)",
+   "parentGoal": "ProfileData",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/ProfileData.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "WayBelow",
+    "anchor",
+    "cellC",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profile::profile.mem_iff",
+    "profileRange",
+    "profileRep",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: ProfileData.k_eq_profile — subgoal of profile–anchor data (Component 2) (in ProfileData) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "ProfileData::ProfileData.mem_R",
+   "label": "mem_R",
+   "kind": "subgoal",
+   "section": "Profile",
+   "sectionTitle": "Profile–anchor decomposition",
+   "paper": "subgoal of profile–anchor data (Component 2)",
+   "parentGoal": "ProfileData",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/ProfileData.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "WayBelow",
+    "anchor",
+    "cellC",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "profileRep",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: ProfileData.mem_R — subgoal of profile–anchor data (Component 2) (in ProfileData) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "ScottContinuous",
@@ -9819,28 +9697,61 @@
    "sectionTitle": "Approximating operator Q",
    "paper": null,
    "file": "GoubaultLarrecq21/activeProfiles.lean",
-   "sorryCount": 1,
-   "holes": [
-    "upperClosure_props"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 1
+    "theorem": 2
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "Dcpo",
     "ProfileData",
     "ScottOpen",
-    "activeProfiles::activeProfiles.upperClosure_props"
+    "activeProfiles::activeProfiles.mem_iff",
+    "activeProfiles::activeProfiles.upperClosure_props",
+    "profile"
    ],
-   "blockers": [
-    "activeProfiles::activeProfiles.upperClosure_props"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "activeProfiles::activeProfiles.mem_iff",
+   "label": "mem_iff",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of activeProfiles",
+   "parentGoal": "activeProfiles",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/activeProfiles.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "detail": "1 sorry: upperClosure_props"
+   "status": "done",
+   "deps": [
+    "Dcpo",
+    "ProfileData",
+    "ScottOpen",
+    "profile",
+    "profile::profile.mem_iff",
+    "profileRange::profileRange.mem_iff"
+   ],
+   "blockers": [],
+   "detail": "proved: activeProfiles.mem_iff — subgoal of activeProfiles (in activeProfiles) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "activeProfiles::activeProfiles.upperClosure_props",
@@ -9852,10 +9763,8 @@
    "parentGoal": "activeProfiles",
    "tagged": true,
    "file": "GoubaultLarrecq21/activeProfiles.lean",
-   "sorryCount": 1,
-   "holes": [
-    "activeProfiles.upperClosure_props"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
@@ -9864,36 +9773,24 @@
    "doc": "**Subgoal** (activeProfiles): upward closure data (passs1 `active_upperClosure_props`).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "Dcpo",
     "ProfileData",
-    "ScottOpen"
+    "ProfileData::ProfileData.k_eq_profile",
+    "ScottOpen",
+    "WayBelow::WayBelow.le",
+    "activeProfiles::activeProfiles.mem_iff",
+    "diffVal::diffVal.scott",
+    "profile",
+    "profile::profile.attains_dSup",
+    "pushforward::pushforward.scott"
    ],
    "blockers": [],
-   "detail": "sorry: activeProfiles.upperClosure_props — subgoal of activeProfiles (in activeProfiles) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 68.8,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "137 tokens; 4 binders; cites 0; heavy: profile",
-    "features": {
-     "tokens": 137,
-     "binders": 4,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "profile"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: activeProfiles.upperClosure_props — subgoal of activeProfiles (in activeProfiles) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "anchor",
@@ -10334,13 +10231,9 @@
     "wTentReal"
    ],
    "blockers": [
-    "activeProfiles",
     "anchorBound::anchorBound.apply_eq_sum_active",
     "anchorBound::anchorBound.le_capacity",
-    "anchorCoeff",
-    "coeffMax",
-    "component3Telescoping",
-    "kappa"
+    "component3Telescoping"
    ],
    "detail": "1 sorry: apply_eq_sum_active"
   },
@@ -10491,11 +10384,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "activeProfiles",
-    "anchorCoeff",
-    "coeffMax",
-    "component3Telescoping",
-    "kappa"
+    "component3Telescoping"
    ],
    "detail": "sorry: anchorBound.apply_eq_sum_active — subgoal of anchorBound (in anchorBound) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -10600,15 +10489,9 @@
     "wTentReal"
    ],
    "blockers": [
-    "activeProfiles",
-    "activeProfiles::activeProfiles.upperClosure_props",
     "anchorBound::anchorBound.apply_eq_sum_active",
-    "anchorCoeff",
-    "coeffMax",
     "component3Telescoping",
-    "component3Telescoping::component3_telescoping",
-    "kappa",
-    "kappa::kappa.le_linear"
+    "component3Telescoping::component3_telescoping"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: anchorBound.le_capacity — subgoal of anchorBound (in anchorBound) · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
@@ -10628,7 +10511,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10673,12 +10556,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "anchorCoeff::anchorCoeff.nonneg",
@@ -10849,7 +10728,6 @@
    ],
    "blockers": [
     "anchorBound",
-    "anchorCoeff",
     "approxOp::approxOp.eq_ofReal_of_finite",
     "approxOp::approxOp.ge_on_plateau",
     "approxOp::approxOp.le_capacity",
@@ -10858,11 +10736,7 @@
     "approxOp::approxOp.mono_of_simple_wayBelow",
     "approxOp::approxOp.mono_simple",
     "approxOp::approxOp.mono_upward_move",
-    "approxOp::approxOp.tendsto_along_directed",
-    "coeffMax",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "approxOp::approxOp.tendsto_along_directed"
    ],
    "detail": "8 sorry: eq_ofReal_of_finite, ge_on_plateau, mono, mono_simple, mono_atom_add, mono_upward_move, mono_of_simple_wayBelow, tendsto_along_directed"
   },
@@ -11092,12 +10966,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
-    "anchorCoeff",
-    "coeffMax",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "anchorBound"
    ],
    "detail": "sorry: approxOp.eq_ofReal_of_finite — subgoal of approxOp (in approxOp) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11194,12 +11063,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
-    "anchorCoeff",
-    "coeffMax",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "anchorBound"
    ],
    "detail": "sorry: approxOp.ge_on_plateau — subgoal of approxOp (in approxOp) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11452,12 +11316,7 @@
    ],
    "blockers": [
     "anchorBound",
-    "anchorBound::anchorBound.le_capacity",
-    "anchorCoeff",
-    "coeffMax",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "anchorBound::anchorBound.le_capacity"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.le_capacity — subgoal of approxOp (in approxOp) · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
@@ -11543,12 +11402,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
-    "anchorCoeff",
-    "coeffMax",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "anchorBound"
    ],
    "detail": "sorry: approxOp.mono — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11645,12 +11499,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
-    "anchorCoeff",
-    "coeffMax",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "anchorBound"
    ],
    "detail": "sorry: approxOp.mono_atom_add — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11747,12 +11596,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
-    "anchorCoeff",
-    "coeffMax",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "anchorBound"
    ],
    "detail": "sorry: approxOp.mono_of_simple_wayBelow — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11849,12 +11693,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
-    "anchorCoeff",
-    "coeffMax",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "anchorBound"
    ],
    "detail": "sorry: approxOp.mono_simple — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11951,12 +11790,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
-    "anchorCoeff",
-    "coeffMax",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "anchorBound"
    ],
    "detail": "sorry: approxOp.mono_upward_move — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -12053,12 +11887,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
-    "anchorCoeff",
-    "coeffMax",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "anchorBound"
    ],
    "detail": "sorry: approxOp.tendsto_along_directed — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -13177,7 +13006,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13222,13 +13051,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorCoeff",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "component3Telescoping",
@@ -14128,6 +13952,56 @@
    "detail": "proved: eta.pos_of_nonempty — subgoal of eta (in eta) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
+   "id": "finsetExistsMinimalSubset",
+   "label": "finsetExistsMinimalSubset",
+   "section": "finsetExistsMinimalSubset",
+   "sectionTitle": "finsetExistsMinimalSubset",
+   "paper": null,
+   "file": "GoubaultLarrecq21/finsetExistsMinimalSubset.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "kind": "goal",
+   "status": "provisional",
+   "deps": [
+    "finsetExistsMinimalSubset::finset_exists_minimal_subset"
+   ],
+   "blockers": [
+    "finsetExistsMinimalSubset::finset_exists_minimal_subset"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+  },
+  {
+   "id": "finsetExistsMinimalSubset::finset_exists_minimal_subset",
+   "label": "finset_exists_minimal_subset",
+   "kind": "subgoal",
+   "section": "finsetExistsMinimalSubset",
+   "sectionTitle": "finsetExistsMinimalSubset",
+   "paper": "subgoal of Component 3",
+   "parentGoal": "finsetExistsMinimalSubset",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/finsetExistsMinimalSubset.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 3): a `⊆`-minimal element of a nonempty finite set of finsets.",
+   "axioms": [
+    "sorryAx"
+   ],
+   "status": "provisional",
+   "deps": [],
+   "blockers": [],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: finset_exists_minimal_subset — subgoal of Component 3 (in finsetExistsMinimalSubset) · axioms: sorryAx"
+  },
+  {
    "id": "gridMesh",
    "label": "gridMesh",
    "section": "Operator",
@@ -14194,14 +14068,8 @@
     "wTentReal"
    ],
    "blockers": [
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "coeffMax",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "approxOp"
    ],
    "detail": "1 sorry: gridMesh"
   },
@@ -14273,15 +14141,9 @@
     "wTentReal"
    ],
    "blockers": [
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
-    "gridMesh",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "gridMesh"
    ],
    "detail": "1 sorry: gridVal"
   },
@@ -14315,10 +14177,8 @@
    "sectionTitle": "Approximating operator Q",
    "paper": null,
    "file": "GoubaultLarrecq21/kappa.lean",
-   "sorryCount": 1,
-   "holes": [
-    "le_linear"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
     "theorem": 2
@@ -14326,7 +14186,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -14369,10 +14229,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "kappa::kappa.le_linear"
-   ],
-   "detail": "1 sorry: le_linear"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "kappa::kappa.le_linear",
@@ -14384,10 +14242,8 @@
    "parentGoal": "kappa",
    "tagged": true,
    "file": "GoubaultLarrecq21/kappa.lean",
-   "sorryCount": 1,
-   "holes": [
-    "kappa.le_linear"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
@@ -14396,17 +14252,17 @@
    "doc": "**Subgoal** (kappa): linear mass bound (passs1 `kappa_le_linear`).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
     "DirectedHelpers",
     "FPlus",
+    "FPlus::FPlus.bound",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -14420,6 +14276,7 @@
     "TentParams",
     "WPlusReal",
     "WayBelow",
+    "WayBelow::WayBelow.le",
     "anchor",
     "cellC",
     "cellVal",
@@ -14427,6 +14284,7 @@
     "diffVal",
     "dirac",
     "eta",
+    "eta::eta.one_sub_pos",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -14434,6 +14292,7 @@
     "profileRange",
     "profileRep",
     "psiBuf",
+    "psiBuf::psiBuf.bound",
     "psiReal",
     "pushforward",
     "wPlus",
@@ -14442,23 +14301,7 @@
     "wTentReal"
    ],
    "blockers": [],
-   "detail": "sorry: kappa.le_linear — subgoal of kappa (in kappa) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 25.2,
-    "tier": "T2",
-    "tierName": "easy",
-    "reason": "91 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 91,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: kappa.le_linear — subgoal of kappa (in kappa) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "kappa::kappa.nonneg",
@@ -16471,7 +16314,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16515,10 +16358,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "kappa"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "rawCoeff::rawCoeff.le_beta",
@@ -16686,7 +16527,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16730,11 +16571,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "kappa",
-    "rawCoeff"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "rawTerm::rawTerm.le_anchor",
@@ -16891,16 +16729,10 @@
     "wTentReal"
    ],
    "blockers": [
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily::sqFamily.directed",
     "sqFamily::sqFamily.dominated_pair",
     "sqFamily::sqFamily.fs",
@@ -16989,16 +16821,10 @@
     "wTentReal"
    ],
    "blockers": [
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
-    "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "gridVal"
    ],
    "detail": "sorry: sqFamily.directed — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -17098,16 +16924,10 @@
     "wTentReal"
    ],
    "blockers": [
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
-    "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "gridVal"
    ],
    "detail": "sorry: sqFamily.dominated_pair — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -17210,16 +17030,10 @@
     "wTentReal"
    ],
    "blockers": [
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
-    "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "gridVal"
    ],
    "detail": "sorry: sqFamily.fs — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -17322,16 +17136,10 @@
     "wTentReal"
    ],
    "blockers": [
-    "activeProfiles",
     "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "coeffMax",
     "gridMesh",
-    "gridVal",
-    "kappa",
-    "rawCoeff",
-    "rawTerm"
+    "gridVal"
    ],
    "detail": "sorry: sqFamily.isLUB — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -20014,6 +19822,16 @@
   },
   {
    "from": "ContValuation",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "SubprobSet",
    "kind": "hard"
   },
@@ -21324,6 +21142,16 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "ScottOpen",
    "kind": "hard"
   },
@@ -22404,6 +22232,16 @@
   },
   {
    "from": "Dcpo",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "ScottContinuous",
    "kind": "hard"
   },
@@ -22550,6 +22388,11 @@
   {
    "from": "Dcpo",
    "to": "activeProfiles",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "activeProfiles::activeProfiles.mem_iff",
    "kind": "hard"
   },
   {
@@ -23495,6 +23338,16 @@
   {
    "from": "DirectedHelpers",
    "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "ProfileData::ProfileData.mem_R",
    "kind": "hard"
   },
   {
@@ -25044,6 +24897,11 @@
   },
   {
    "from": "FPlus::FPlus.bound",
+   "to": "kappa::kappa.le_linear",
+   "kind": "uses"
+  },
+  {
+   "from": "FPlus::FPlus.bound",
    "to": "kappa::kappa.nonneg",
    "kind": "uses"
   },
@@ -25944,6 +25802,16 @@
   },
   {
    "from": "IsFSDomain",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
    "to": "SubprobSet",
    "kind": "hard"
   },
@@ -26729,6 +26597,16 @@
   },
   {
    "from": "IsFinitelySeparated",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
    "to": "SubprobSet",
    "kind": "hard"
   },
@@ -27465,6 +27343,16 @@
   {
    "from": "IsSimpleValuation",
    "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "ProfileData::ProfileData.mem_R",
    "kind": "hard"
   },
   {
@@ -28749,6 +28637,16 @@
   },
   {
    "from": "ProbValuation",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -29484,6 +29382,11 @@
   },
   {
    "from": "ProfileData",
+   "to": "activeProfiles::activeProfiles.mem_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
    "to": "activeProfiles::activeProfiles.upperClosure_props",
    "kind": "hard"
   },
@@ -29838,6 +29741,21 @@
    "kind": "uses"
   },
   {
+   "from": "ProfileData::ProfileData.k_eq_profile",
+   "to": "ProfileData",
+   "kind": "subgoal"
+  },
+  {
+   "from": "ProfileData::ProfileData.k_eq_profile",
+   "to": "activeProfiles::activeProfiles.upperClosure_props",
+   "kind": "uses"
+  },
+  {
+   "from": "ProfileData::ProfileData.mem_R",
+   "to": "ProfileData",
+   "kind": "subgoal"
+  },
+  {
    "from": "ScottContinuous",
    "to": "Component1",
    "kind": "hard"
@@ -30100,6 +30018,16 @@
   {
    "from": "ScottContinuous",
    "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "ProfileData::ProfileData.mem_R",
    "kind": "hard"
   },
   {
@@ -31179,6 +31107,16 @@
   },
   {
    "from": "ScottOpen",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "SubprobSet",
    "kind": "hard"
   },
@@ -31250,6 +31188,11 @@
   {
    "from": "ScottOpen",
    "to": "activeProfiles",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "activeProfiles::activeProfiles.mem_iff",
    "kind": "hard"
   },
   {
@@ -32309,6 +32252,16 @@
   },
   {
    "from": "SubprobSet",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
    "to": "SubprobValuation",
    "kind": "hard"
   },
@@ -33045,6 +32998,16 @@
   {
    "from": "SubprobValuation",
    "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
+   "to": "ProfileData::ProfileData.mem_R",
    "kind": "hard"
   },
   {
@@ -35704,6 +35667,16 @@
   },
   {
    "from": "WayBelow",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "ScottOpen",
    "kind": "hard"
   },
@@ -36424,7 +36397,17 @@
   },
   {
    "from": "WayBelow::WayBelow.le",
+   "to": "activeProfiles::activeProfiles.upperClosure_props",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
    "to": "dirac::dirac.smul_wayBelow_of_wayBelow",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
+   "to": "kappa::kappa.le_linear",
    "kind": "uses"
   },
   {
@@ -36778,6 +36761,16 @@
    "kind": "hard"
   },
   {
+   "from": "activeProfiles::activeProfiles.mem_iff",
+   "to": "activeProfiles",
+   "kind": "subgoal"
+  },
+  {
+   "from": "activeProfiles::activeProfiles.mem_iff",
+   "to": "activeProfiles::activeProfiles.upperClosure_props",
+   "kind": "uses"
+  },
+  {
    "from": "activeProfiles::activeProfiles.upperClosure_props",
    "to": "activeProfiles",
    "kind": "subgoal"
@@ -37010,6 +37003,16 @@
   {
    "from": "anchor",
    "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "anchor",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "anchor",
+   "to": "ProfileData::ProfileData.mem_R",
    "kind": "hard"
   },
   {
@@ -39025,6 +39028,16 @@
   {
    "from": "cellC",
    "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "cellC",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "cellC",
+   "to": "ProfileData::ProfileData.mem_R",
    "kind": "hard"
   },
   {
@@ -41599,6 +41612,16 @@
   },
   {
    "from": "diffVal",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -42129,6 +42152,11 @@
   },
   {
    "from": "diffVal::diffVal.scott",
+   "to": "activeProfiles::activeProfiles.upperClosure_props",
+   "kind": "uses"
+  },
+  {
+   "from": "diffVal::diffVal.scott",
    "to": "diffVal",
    "kind": "subgoal"
   },
@@ -42615,6 +42643,16 @@
   {
    "from": "dirac",
    "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "ProfileData::ProfileData.mem_R",
    "kind": "hard"
   },
   {
@@ -43654,6 +43692,11 @@
   },
   {
    "from": "eta::eta.one_sub_pos",
+   "to": "kappa::kappa.le_linear",
+   "kind": "uses"
+  },
+  {
+   "from": "eta::eta.one_sub_pos",
    "to": "kappa::kappa.nonneg",
    "kind": "uses"
   },
@@ -43685,6 +43728,11 @@
   {
    "from": "eta::eta.pos_of_nonempty",
    "to": "eta",
+   "kind": "subgoal"
+  },
+  {
+   "from": "finsetExistsMinimalSubset::finset_exists_minimal_subset",
+   "to": "finsetExistsMinimalSubset",
    "kind": "subgoal"
   },
   {
@@ -45079,6 +45127,16 @@
   },
   {
    "from": "openA",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -45725,6 +45783,16 @@
   {
    "from": "openB",
    "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "ProfileData::ProfileData.mem_R",
    "kind": "hard"
   },
   {
@@ -46789,6 +46857,16 @@
   },
   {
    "from": "preimageUpperScottOpen",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -47444,6 +47522,16 @@
   },
   {
    "from": "profile",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -47475,6 +47563,21 @@
   {
    "from": "profile",
    "to": "TentParams::TentParams.a_lt_a1",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "activeProfiles",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "activeProfiles::activeProfiles.mem_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "activeProfiles::activeProfiles.upperClosure_props",
    "kind": "hard"
   },
   {
@@ -47889,6 +47992,11 @@
   },
   {
    "from": "profile::profile.attains_dSup",
+   "to": "activeProfiles::activeProfiles.upperClosure_props",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.attains_dSup",
    "to": "preimageUpperScottOpen",
    "kind": "uses"
   },
@@ -47910,6 +48018,16 @@
   {
    "from": "profile::profile.mem_iff",
    "to": "Component2",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.mem_iff",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.mem_iff",
+   "to": "activeProfiles::activeProfiles.mem_iff",
    "kind": "uses"
   },
   {
@@ -48259,6 +48377,16 @@
   },
   {
    "from": "profileRange",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -48699,6 +48827,11 @@
   },
   {
    "from": "profileRange::profileRange.mem_iff",
+   "to": "activeProfiles::activeProfiles.mem_iff",
+   "kind": "uses"
+  },
+  {
+   "from": "profileRange::profileRange.mem_iff",
    "to": "cellC::openA.preimage_insert_union",
    "kind": "uses"
   },
@@ -48945,6 +49078,16 @@
   {
    "from": "profileRep",
    "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRep",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRep",
+   "to": "ProfileData::ProfileData.mem_R",
    "kind": "hard"
   },
   {
@@ -49771,6 +49914,11 @@
    "from": "psiBuf::TentParams.zero_le_a_vanishes",
    "to": "psiBuf",
    "kind": "subgoal"
+  },
+  {
+   "from": "psiBuf::psiBuf.bound",
+   "to": "kappa::kappa.le_linear",
+   "kind": "uses"
   },
   {
    "from": "psiBuf::psiBuf.bound",
@@ -50629,6 +50777,16 @@
   },
   {
    "from": "pushforward",
+   "to": "ProfileData::ProfileData.k_eq_profile",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "ProfileData::ProfileData.mem_R",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -51111,6 +51269,11 @@
    "from": "pushforward",
    "to": "sqFamily::sqFamily.nonempty",
    "kind": "hard"
+  },
+  {
+   "from": "pushforward::pushforward.scott",
+   "to": "activeProfiles::activeProfiles.upperClosure_props",
+   "kind": "uses"
   },
   {
    "from": "pushforward::pushforward.scott",
@@ -56010,7 +56173,7 @@
   },
   {
    "from": "ProfileData",
-   "to": "activeProfiles::activeProfiles.upperClosure_props"
+   "to": "activeProfiles::activeProfiles.mem_iff"
   },
   {
    "from": "ProfileData",
@@ -56026,6 +56189,14 @@
   },
   {
    "from": "ProfileData::ProfileData.B_sub_A",
+   "to": "ProfileData"
+  },
+  {
+   "from": "ProfileData::ProfileData.k_eq_profile",
+   "to": "ProfileData"
+  },
+  {
+   "from": "ProfileData::ProfileData.mem_R",
    "to": "ProfileData"
   },
   {
@@ -56341,12 +56512,24 @@
    "to": "anchorBound::anchorBound.apply_eq_sum_active"
   },
   {
+   "from": "activeProfiles::activeProfiles.mem_iff",
+   "to": "activeProfiles::activeProfiles.upperClosure_props"
+  },
+  {
    "from": "activeProfiles::activeProfiles.upperClosure_props",
    "to": "activeProfiles"
   },
   {
    "from": "anchor",
    "to": "ProfileData::ProfileData.B_sub_A"
+  },
+  {
+   "from": "anchor",
+   "to": "ProfileData::ProfileData.k_eq_profile"
+  },
+  {
+   "from": "anchor",
+   "to": "ProfileData::ProfileData.mem_R"
   },
   {
    "from": "anchor::anchor.cell_dom",
@@ -56819,6 +57002,10 @@
   {
    "from": "eta::eta.pos_of_nonempty",
    "to": "eta"
+  },
+  {
+   "from": "finsetExistsMinimalSubset::finset_exists_minimal_subset",
+   "to": "finsetExistsMinimalSubset"
   },
   {
    "from": "gridMesh",
@@ -57564,9 +57751,9 @@
  "difficultyCounts": {
   "open": {
    "T1": 0,
-   "T2": 1,
+   "T2": 0,
    "T3": 0,
-   "T4": 2,
+   "T4": 1,
    "T5": 0
   },
   "blocked": {

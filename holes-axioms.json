@@ -506,6 +506,16 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "ProfileData::ProfileData.k_eq_profile": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ProfileData::ProfileData.mem_R": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "ScottContinuous::ScottContinuous.comp": [
    "propext",
    "Quot.sound"
@@ -616,9 +626,13 @@
   "WayBelow::WayBelow.le": [],
   "WayBelow::WayBelow.le_trans": [],
   "WayBelow::WayBelow.trans_le": [],
+  "activeProfiles::activeProfiles.mem_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "activeProfiles::activeProfiles.upperClosure_props": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -889,6 +903,9 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq": [
+   "sorryAx"
+  ],
   "eta::eta.nonneg": [
    "propext",
    "Classical.choice",
@@ -909,9 +926,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "finsetExistsMinimalSubset::finset_exists_minimal_subset": [
+   "sorryAx"
+  ],
   "kappa::kappa.le_linear": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1288,5 +1307,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T06:17:59Z"
+ "generated": "2026-12-05T06:37:23Z"
 }
