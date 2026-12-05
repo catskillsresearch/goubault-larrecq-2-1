@@ -84,6 +84,14 @@ theorem le_mass_mul_ind {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     dsimp [indReal]
     split_ifs <;> exact mul_nonneg ENNReal.toReal_nonneg (by norm_num)
 
+/-- **Subgoal** (cellPushReal): nonnegativity and mass bound (passs1 `cellPushReal_bounds`). -/
+theorem bounds {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (hg : ScottContinuous (f ∘ f)) {μ : ContValuation D}
+    (hfin : μ (ScottOpen.univ D) < ⊤) {V : Finset D} (hV : V ∈ P.R) (U : ScottOpen D) :
+    0 ≤ cellPushReal P hg μ V U ∧
+      cellPushReal P hg μ V U ≤ (μ (P.A V)).toReal * indReal (P.h V hV) U :=
+  And.intro (nonneg P hg hfin V U) (le_mass_mul_ind P hg hfin V hV U)
+
 end cellPushReal
 
 end GoubaultLarrecq21

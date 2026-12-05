@@ -63,6 +63,7 @@ public import GoubaultLarrecq21.Component2
 public import GoubaultLarrecq21.Component3
 public import GoubaultLarrecq21.Component5
 public import GoubaultLarrecq21.cellSelfTaperLe
+public import GoubaultLarrecq21.atomAddUpdates
 
 @[expose] public section
 
@@ -79,7 +80,6 @@ theorem component6_scott_continuous {D : Type*} [ContinuousDcpo D] {f : D → D}
   sorry
 
 theorem splitting_lemma_simple {D : Type*} [Dcpo D] : True := sorry
-theorem atom_add_updates {D : Type*} [Dcpo D] : True := sorry
 theorem upward_move_updates_eq {D : Type*} [Dcpo D] : True := sorry
 theorem upward_move_updates_ssubset {D : Type*} [Dcpo D] : True := sorry
 theorem directed_subtype_atTop_neBot : True := sorry

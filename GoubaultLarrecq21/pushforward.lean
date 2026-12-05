@@ -46,6 +46,13 @@ noncomputable def pushforward {D E : Type u} [Dcpo D] [Dcpo E]
 
 namespace pushforward
 
+/-- Pointwise domination of valuations lifts to pushforward. -/
+theorem le_apply_of_forall_le {D E : Type u} [Dcpo D] [Dcpo E]
+    (g : D → E) (hg : ScottContinuous g) {ν ρ : ContValuation D}
+    (hle : ∀ U, ν U ≤ ρ U) (U : ScottOpen E) :
+    pushforward g hg ν U ≤ pushforward g hg ρ U :=
+  hle (ScottOpen.preimage g hg U)
+
 /-- **Subgoal** (pushforward): Scott continuity of `U ↦ g_*μ(U)` in the open argument. -/
 theorem scott {D E : Type u} [Dcpo D] [Dcpo E]
     (g : D → E) (hg : ScottContinuous g) (μ : ContValuation D)
