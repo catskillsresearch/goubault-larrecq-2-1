@@ -5788,6 +5788,8 @@ profile -hard-> wTentReal::wTentReal.continuous
 profile::profile.attains_dSup -hard-> profile
 profile::profile.exists_mem_of_dSup -hard-> profile
 profile::profile.mem_iff -hard-> profile
+profile::profile.mem_iff -uses-> profile::profile.not_mem_iff
+profile::profile.mem_iff -uses-> profile::profile.subset_sep
 profile::profile.mem_iff -uses-> profileRange::profileRange.mem_iff
 profile::profile.mono -uses-> FPlus::FPlus.mono
 profile::profile.mono -uses-> approxOp::approxOp.mono

@@ -843,6 +843,7 @@
   "profile::profile.attains_dSup": [
    "propext",
    "sorryAx",
+   "Classical.choice",
    "Quot.sound"
   ],
   "profile::profile.exists_mem_of_dSup": [
@@ -853,7 +854,6 @@
   ],
   "profile::profile.mem_iff": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -865,13 +865,11 @@
   ],
   "profile::profile.not_mem_iff": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "profile::profile.subset_sep": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1011,5 +1009,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T04:34:34Z"
+ "generated": "2026-12-05T04:35:00Z"
 }

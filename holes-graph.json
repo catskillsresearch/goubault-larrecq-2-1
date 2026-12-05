@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T04:34:35Z",
+ "updated": "2026-12-05T04:35:01Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 134,
+ "sorryCount": 130,
  "counts": {
-  "open": 6,
+  "open": 3,
   "blocked": 137,
   "provisional": 7,
-  "done": 121
+  "done": 124
  },
  "goalCounts": {
   "open": 0,
@@ -15,10 +15,10 @@
   "done": 18
  },
  "subgoalCounts": {
-  "open": 6,
+  "open": 3,
   "blocked": 95,
   "provisional": 5,
-  "done": 103
+  "done": 106
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -114,10 +114,7 @@
   "openB::openB.subset_A",
   "profile::profile.attains_dSup",
   "profile::profile.exists_mem_of_dSup",
-  "profile::profile.mem_iff",
   "profile::profile.mono",
-  "profile::profile.not_mem_iff",
-  "profile::profile.subset_sep",
   "profileRange::profileRange.mem_iff",
   "profileRep::profileRep.spec",
   "psiBuf::TentParams.zero_le_a_vanishes",
@@ -16624,12 +16621,8 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": null,
    "file": "GoubaultLarrecq21/profile.lean",
-   "sorryCount": 7,
+   "sorryCount": 3,
    "holes": [
-    "profile",
-    "mem_iff",
-    "not_mem_iff",
-    "subset_sep",
     "mono",
     "exists_mem_of_dSup",
     "attains_dSup"
@@ -16669,12 +16662,9 @@
    "blockers": [
     "profile::profile.attains_dSup",
     "profile::profile.exists_mem_of_dSup",
-    "profile::profile.mem_iff",
-    "profile::profile.mono",
-    "profile::profile.not_mem_iff",
-    "profile::profile.subset_sep"
+    "profile::profile.mono"
    ],
-   "detail": "7 sorry: profile, mem_iff, not_mem_iff, subset_sep, mono, exists_mem_of_dSup, attains_dSup"
+   "detail": "3 sorry: mono, exists_mem_of_dSup, attains_dSup"
   },
   {
    "id": "profile::profile.attains_dSup",
@@ -16699,6 +16689,7 @@
    "axioms": [
     "propext",
     "sorryAx",
+    "Classical.choice",
     "Quot.sound"
    ],
    "status": "open",
@@ -16721,7 +16712,7 @@
     "pushforward"
    ],
    "blockers": [],
-   "detail": "sorry: profile.attains_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
+   "detail": "sorry: profile.attains_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 53.7,
     "tier": "T3",
@@ -16817,25 +16808,22 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": "subgoal of profile",
    "parentGoal": "profile",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/profile.lean",
-   "sorryCount": 1,
-   "holes": [
-    "profile.mem_iff"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (profile): membership characterization.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16855,25 +16843,7 @@
     "pushforward"
    ],
    "blockers": [],
-   "detail": "sorry: profile.mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 48.0,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "48 tokens; 0 binders; cites 0; heavy: profile",
-    "features": {
-     "tokens": 48,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "profile"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: profile.mem_iff — subgoal of profile (in profile) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "profile::profile.mono",
@@ -16950,25 +16920,22 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": "subgoal of profile",
    "parentGoal": "profile",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/profile.lean",
-   "sorryCount": 1,
-   "holes": [
-    "profile.not_mem_iff"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (profile): non-membership when `m ∈ M`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16985,28 +16952,11 @@
     "WayBelow",
     "diffVal",
     "dirac",
+    "profile::profile.mem_iff",
     "pushforward"
    ],
    "blockers": [],
-   "detail": "sorry: profile.not_mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 49.0,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "54 tokens; 0 binders; cites 0; heavy: profile",
-    "features": {
-     "tokens": 54,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "profile"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: profile.not_mem_iff — subgoal of profile (in profile) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "profile::profile.subset_sep",
@@ -17016,25 +16966,22 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": "subgoal of profile",
    "parentGoal": "profile",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/profile.lean",
-   "sorryCount": 1,
-   "holes": [
-    "profile.subset_sep"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (profile): `profile M f x ⊆ M`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -17051,28 +16998,11 @@
     "WayBelow",
     "diffVal",
     "dirac",
+    "profile::profile.mem_iff",
     "pushforward"
    ],
    "blockers": [],
-   "detail": "sorry: profile.subset_sep — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 46.2,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "37 tokens; 0 binders; cites 0; heavy: profile",
-    "features": {
-     "tokens": 37,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "profile"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: profile.subset_sep — subgoal of profile (in profile) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "profileRange",
@@ -17168,8 +17098,7 @@
     "pushforward"
    ],
    "blockers": [
-    "profile",
-    "profile::profile.mem_iff"
+    "profile"
    ],
    "detail": "sorry: profileRange.mem_iff — subgoal of profileRange (in profileRange) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -49418,6 +49347,16 @@
   },
   {
    "from": "profile::profile.mem_iff",
+   "to": "profile::profile.not_mem_iff",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.mem_iff",
+   "to": "profile::profile.subset_sep",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.mem_iff",
    "to": "profileRange::profileRange.mem_iff",
    "kind": "uses"
   },
@@ -56580,14 +56519,6 @@
    "to": "profile::profile.mono"
   },
   {
-   "from": "ProbValuation",
-   "to": "profile::profile.not_mem_iff"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "profile::profile.subset_sep"
-  },
-  {
    "from": "ProfileData",
    "to": "cellVal::cellVal.le_A"
   },
@@ -56706,14 +56637,6 @@
   {
    "from": "SubprobValuation",
    "to": "profile::profile.mono"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "profile::profile.not_mem_iff"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "profile::profile.subset_sep"
   },
   {
    "from": "SubprobValuation::SubprobSet.closed_dSup",
@@ -56998,14 +56921,6 @@
   {
    "from": "diffVal",
    "to": "profile::profile.mono"
-  },
-  {
-   "from": "diffVal",
-   "to": "profile::profile.not_mem_iff"
-  },
-  {
-   "from": "diffVal",
-   "to": "profile::profile.subset_sep"
   },
   {
    "from": "diffVal::diffVal.modular",
@@ -57321,7 +57236,11 @@
   },
   {
    "from": "profile::profile.mem_iff",
-   "to": "profile"
+   "to": "profile::profile.not_mem_iff"
+  },
+  {
+   "from": "profile::profile.mem_iff",
+   "to": "profile::profile.subset_sep"
   },
   {
    "from": "profile::profile.mono",
@@ -57434,14 +57353,6 @@
   {
    "from": "pushforward",
    "to": "profile::profile.mono"
-  },
-  {
-   "from": "pushforward",
-   "to": "profile::profile.not_mem_iff"
-  },
-  {
-   "from": "pushforward",
-   "to": "profile::profile.subset_sep"
   },
   {
    "from": "pushforward::pushforward.scott",
@@ -57564,7 +57475,7 @@
   "open": {
    "T1": 0,
    "T2": 0,
-   "T3": 5,
+   "T3": 2,
    "T4": 1,
    "T5": 0
   },

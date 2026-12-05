@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T04:34:35Z  
-**`sorry` occurrences:** 134 · 6 open · 137 blocked · 121 done + 7 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 42, 'provisional': 2, 'done': 18} · subgoals {'open': 6, 'blocked': 95, 'provisional': 5, 'done': 103} · 42 file(s) with `sorry`.
+**Updated:** 2026-12-05T04:35:01Z  
+**`sorry` occurrences:** 130 · 3 open · 137 blocked · 124 done + 7 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 42, 'provisional': 2, 'done': 18} · subgoals {'open': 3, 'blocked': 95, 'provisional': 5, 'done': 106} · 42 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -213,10 +213,10 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `openDiff::openDiff.telescope_pair` | subgoal of Jones §5.1 note | 0 |
 | open | `profile::profile.attains_dSup` | subgoal of profile (untagged) | 1 |
 | open | `profile::profile.exists_mem_of_dSup` | subgoal of profile (untagged) | 1 |
-| open | `profile::profile.mem_iff` | subgoal of profile (untagged) | 1 |
+| done | `profile::profile.mem_iff` | subgoal of profile | 0 |
 | open | `profile::profile.mono` | subgoal of profile (untagged) | 1 |
-| open | `profile::profile.not_mem_iff` | subgoal of profile (untagged) | 1 |
-| open | `profile::profile.subset_sep` | subgoal of profile (untagged) | 1 |
+| done | `profile::profile.not_mem_iff` | subgoal of profile | 0 |
+| done | `profile::profile.subset_sep` | subgoal of profile | 0 |
 | blocked | `profileRange::profileRange.mem_iff` | subgoal of profileRange (untagged) | 1 |
 | blocked | `profileRep::profileRep.spec` | subgoal of profileRep (untagged) | 1 |
 | blocked | `psiBuf::TentParams.zero_le_a_vanishes` | subgoal of psiBuf (untagged) | 1 |
@@ -283,7 +283,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | blocked | `openA` |  | 6 | `openA::openA.antitone`, `openA::openA.preimage_insert_union`, `openA::openA.preimage_inter_eq_B`, `openA::openA.sdiff_B_eq_C`, `openA::openA.subset_B_of_ssubset`, `preimageUpperScottOpen`, `profile`, `profileRange` |
 | blocked | `openB` |  | 2 | `openA`, `openB::openB.subset_A`, `preimageUpperScottOpen`, `profile`, `profileRange` |
 | blocked | `preimageUpperScottOpen` |  | 1 | `profile`, `profileRange` |
-| blocked | `profile` |  | 7 | `profile::profile.attains_dSup`, `profile::profile.exists_mem_of_dSup`, `profile::profile.mem_iff`, `profile::profile.mono`, `profile::profile.not_mem_iff`, `profile::profile.subset_sep` |
+| blocked | `profile` |  | 3 | `profile::profile.attains_dSup`, `profile::profile.exists_mem_of_dSup`, `profile::profile.mono` |
 | blocked | `profileRange` |  | 2 | `profile`, `profileRange::profileRange.mem_iff` |
 | blocked | `profileRep` |  | 2 | `cellC`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep::profileRep.spec` |
 
