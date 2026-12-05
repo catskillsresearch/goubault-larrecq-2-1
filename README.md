@@ -1,3 +1,6 @@
+[![Lean 4](https://img.shields.io/github/actions/workflow/status/catskillsresearch/goubault-larrecq-2-1/build.yml?label=Lean%204)](https://github.com/catskillsresearch/goubault-larrecq-2-1/actions/workflows/build.yml)
+[![Palomar](https://img.shields.io/badge/Palomar-2026--12--05--000089-0f766e.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000089&version=1)
+
 # GoubaultLarrecq21
 
 Lean 4 / Mathlib formalization of answers to Jean Goubault-Larrecq's
