@@ -116,6 +116,9 @@ VERIFIED: set[str] = {
     "rawCoeff",
     "anchorCoeff",
     "coeffMax",
+    "anchorBound",
+    "indReal",
+    "approxOpReal",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

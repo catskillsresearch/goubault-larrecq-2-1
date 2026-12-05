@@ -6,63 +6,35 @@ module
 
 public import Mathlib
 public import GoubaultLarrecq21.Dcpo
-public import GoubaultLarrecq21.DirectedHelpers
 public import GoubaultLarrecq21.ScottContinuous
-public import GoubaultLarrecq21.WayBelow
-public import GoubaultLarrecq21.ContinuousDcpo
-public import GoubaultLarrecq21.IsFinitelySeparated
-public import GoubaultLarrecq21.IsFSDomain
 public import GoubaultLarrecq21.ScottOpen
 public import GoubaultLarrecq21.ContValuation
-public import GoubaultLarrecq21.SubprobSet
-public import GoubaultLarrecq21.SubprobValuation
-public import GoubaultLarrecq21.ProbValuation
-public import GoubaultLarrecq21.dirac
-public import GoubaultLarrecq21.IsSimpleValuation
-public import GoubaultLarrecq21.pushforward
-public import GoubaultLarrecq21.diffVal
-public import GoubaultLarrecq21.profile
-public import GoubaultLarrecq21.profileRange
-public import GoubaultLarrecq21.preimageUpperScottOpen
-public import GoubaultLarrecq21.openA
-public import GoubaultLarrecq21.openB
-public import GoubaultLarrecq21.cellC
-public import GoubaultLarrecq21.profileRep
-public import GoubaultLarrecq21.anchor
 public import GoubaultLarrecq21.ProfileData
-public import GoubaultLarrecq21.cellVal
 public import GoubaultLarrecq21.TentParams
-public import GoubaultLarrecq21.clamp
-public import GoubaultLarrecq21.wPlusReal
-public import GoubaultLarrecq21.wTentReal
-public import GoubaultLarrecq21.WPlusReal
-public import GoubaultLarrecq21.FPlusReal
-public import GoubaultLarrecq21.psiReal
-public import GoubaultLarrecq21.wPlus
 public import GoubaultLarrecq21.wTent
 public import GoubaultLarrecq21.FPlus
 public import GoubaultLarrecq21.psiBuf
-public import GoubaultLarrecq21.eta
-public import GoubaultLarrecq21.kappa
-public import GoubaultLarrecq21.rawTerm
-public import GoubaultLarrecq21.rawCoeff
-public import GoubaultLarrecq21.anchorCoeff
-public import GoubaultLarrecq21.coeffMax
-public import GoubaultLarrecq21.approxOp
-public import GoubaultLarrecq21.anchorBound
-public import GoubaultLarrecq21.activeProfiles
-public import GoubaultLarrecq21.gridMesh
-public import GoubaultLarrecq21.gridVal
+public import GoubaultLarrecq21.indReal
+public import GoubaultLarrecq21.cellPushReal
 
 @[expose] public section
 
-open scoped ENNReal BigOperators
+open scoped BigOperators
 
 namespace GoubaultLarrecq21
 
-noncomputable def approxOpReal {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) : True := sorry
+/-- Real-valued `(1 - η)⁻¹`-normalized formula for `Q(μ)(U)` (passs1 Layer 6.2). -/
+noncomputable def approxOpReal {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (p : TentParams) (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D) (U : ScottOpen D) : ℝ := by
+  classical
+  exact ∑ V ∈ P.R.attach,
+    (wTent p (μ (P.A V.1)) * cellPushReal P hg μ V.1 U +
+      psiBuf p (μ (P.A V.1)) * indReal (P.h V.1 V.2) U +
+      (∑ W ∈ P.R.filter (fun W => V.1 ⊂ W), FPlus p (μ (P.A V.1)) (μ (P.A W))) *
+        indReal (P.h V.1 V.2) U)
+
 namespace approxOpReal
--- associated lemmas postponed
+
 end approxOpReal
 
 end GoubaultLarrecq21

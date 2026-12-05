@@ -293,6 +293,7 @@ ContValuation -hard-> anchorBound
 ContValuation -hard-> anchorCoeff
 ContValuation -hard-> approxOp
 ContValuation -hard-> approxOp::approxOp.apply
+ContValuation -hard-> approxOp::approxOp.dirac_apply_nonneg
 ContValuation -hard-> approxOp::approxOp.eq_ofReal_of_finite
 ContValuation -hard-> approxOp::approxOp.ge_on_plateau
 ContValuation -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -345,7 +346,6 @@ ContValuation -hard-> eta::eta.one_sub_sq_pos
 ContValuation -hard-> eta::eta.pos_of_nonempty
 ContValuation -hard-> gridMesh
 ContValuation -hard-> gridVal
-ContValuation -hard-> indReal
 ContValuation -hard-> kappa
 ContValuation -hard-> openA
 ContValuation -hard-> openB
@@ -413,6 +413,7 @@ ContValuation::ContValuation.finsetSum_apply -uses-> IsSimpleValuation::IsSimple
 ContValuation::ContValuation.finsetSum_apply -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests
 ContValuation::ContValuation.finsetSum_apply -uses-> IsSimpleValuation::IsSimpleValuation.finsetDirac_apply
 ContValuation::ContValuation.finsetSum_apply -uses-> IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum
+ContValuation::ContValuation.finsetSum_apply -uses-> approxOp::approxOp.apply
 ContValuation::ContValuation.finsetSum_exists -hard-> ContValuation
 ContValuation::ContValuation.finsetSum_exists -uses-> ContValuation::ContValuation.finsetSum_apply
 ContinuousDcpo -hard-> Component1
@@ -550,6 +551,7 @@ ContinuousDcpo -hard-> anchorBound
 ContinuousDcpo -hard-> anchorCoeff
 ContinuousDcpo -hard-> approxOp
 ContinuousDcpo -hard-> approxOp::approxOp.apply
+ContinuousDcpo -hard-> approxOp::approxOp.dirac_apply_nonneg
 ContinuousDcpo -hard-> approxOp::approxOp.eq_ofReal_of_finite
 ContinuousDcpo -hard-> approxOp::approxOp.ge_on_plateau
 ContinuousDcpo -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -561,14 +563,12 @@ ContinuousDcpo -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 ContinuousDcpo -hard-> approxOp::approxOp.mono_simple
 ContinuousDcpo -hard-> approxOp::approxOp.mono_upward_move
 ContinuousDcpo -hard-> approxOp::approxOp.tendsto_along_directed
-ContinuousDcpo -hard-> approxOpReal
 ContinuousDcpo -hard-> cellC
 ContinuousDcpo -hard-> cellC::openA.antitone
 ContinuousDcpo -hard-> cellC::openA.preimage_insert_union
 ContinuousDcpo -hard-> cellC::openA.preimage_inter_eq_B
 ContinuousDcpo -hard-> cellC::openA.sdiff_B_eq_C
 ContinuousDcpo -hard-> cellC::openA.subset_B_of_ssubset
-ContinuousDcpo -hard-> cellPushReal
 ContinuousDcpo -hard-> cellVal
 ContinuousDcpo -hard-> cellVal::cellVal.le_A
 ContinuousDcpo -hard-> cellVal::cellVal.univ
@@ -597,7 +597,6 @@ ContinuousDcpo -hard-> eta::eta.one_sub_sq_pos
 ContinuousDcpo -hard-> eta::eta.pos_of_nonempty
 ContinuousDcpo -hard-> gridMesh
 ContinuousDcpo -hard-> gridVal
-ContinuousDcpo -hard-> indReal
 ContinuousDcpo -hard-> kappa
 ContinuousDcpo -hard-> openA
 ContinuousDcpo -hard-> openB
@@ -765,6 +764,7 @@ Dcpo -hard-> anchorBound
 Dcpo -hard-> anchorCoeff
 Dcpo -hard-> approxOp
 Dcpo -hard-> approxOp::approxOp.apply
+Dcpo -hard-> approxOp::approxOp.dirac_apply_nonneg
 Dcpo -hard-> approxOp::approxOp.eq_ofReal_of_finite
 Dcpo -hard-> approxOp::approxOp.ge_on_plateau
 Dcpo -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -959,6 +959,7 @@ DirectedHelpers -hard-> anchorBound
 DirectedHelpers -hard-> anchorCoeff
 DirectedHelpers -hard-> approxOp
 DirectedHelpers -hard-> approxOp::approxOp.apply
+DirectedHelpers -hard-> approxOp::approxOp.dirac_apply_nonneg
 DirectedHelpers -hard-> approxOp::approxOp.eq_ofReal_of_finite
 DirectedHelpers -hard-> approxOp::approxOp.ge_on_plateau
 DirectedHelpers -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -970,14 +971,12 @@ DirectedHelpers -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 DirectedHelpers -hard-> approxOp::approxOp.mono_simple
 DirectedHelpers -hard-> approxOp::approxOp.mono_upward_move
 DirectedHelpers -hard-> approxOp::approxOp.tendsto_along_directed
-DirectedHelpers -hard-> approxOpReal
 DirectedHelpers -hard-> cellC
 DirectedHelpers -hard-> cellC::openA.antitone
 DirectedHelpers -hard-> cellC::openA.preimage_insert_union
 DirectedHelpers -hard-> cellC::openA.preimage_inter_eq_B
 DirectedHelpers -hard-> cellC::openA.sdiff_B_eq_C
 DirectedHelpers -hard-> cellC::openA.subset_B_of_ssubset
-DirectedHelpers -hard-> cellPushReal
 DirectedHelpers -hard-> cellVal
 DirectedHelpers -hard-> cellVal::cellVal.le_A
 DirectedHelpers -hard-> cellVal::cellVal.univ
@@ -998,7 +997,6 @@ DirectedHelpers -hard-> eta::eta.one_sub_sq_pos
 DirectedHelpers -hard-> eta::eta.pos_of_nonempty
 DirectedHelpers -hard-> gridMesh
 DirectedHelpers -hard-> gridVal
-DirectedHelpers -hard-> indReal
 DirectedHelpers -hard-> kappa
 DirectedHelpers -hard-> openA
 DirectedHelpers -hard-> openB
@@ -1187,6 +1185,7 @@ FPlus -hard-> anchorBound
 FPlus -hard-> anchorCoeff
 FPlus -hard-> approxOp
 FPlus -hard-> approxOp::approxOp.apply
+FPlus -hard-> approxOp::approxOp.dirac_apply_nonneg
 FPlus -hard-> approxOp::approxOp.eq_ofReal_of_finite
 FPlus -hard-> approxOp::approxOp.ge_on_plateau
 FPlus -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -1199,7 +1198,6 @@ FPlus -hard-> approxOp::approxOp.mono_simple
 FPlus -hard-> approxOp::approxOp.mono_upward_move
 FPlus -hard-> approxOp::approxOp.tendsto_along_directed
 FPlus -hard-> approxOpReal
-FPlus -hard-> cellPushReal
 FPlus -hard-> coeffMax
 FPlus -hard-> eta
 FPlus -hard-> eta::eta.nonneg
@@ -1208,7 +1206,6 @@ FPlus -hard-> eta::eta.one_sub_sq_pos
 FPlus -hard-> eta::eta.pos_of_nonempty
 FPlus -hard-> gridMesh
 FPlus -hard-> gridVal
-FPlus -hard-> indReal
 FPlus -hard-> kappa
 FPlus -hard-> psiBuf
 FPlus -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -1286,6 +1283,7 @@ FPlusReal -hard-> anchorBound
 FPlusReal -hard-> anchorCoeff
 FPlusReal -hard-> approxOp
 FPlusReal -hard-> approxOp::approxOp.apply
+FPlusReal -hard-> approxOp::approxOp.dirac_apply_nonneg
 FPlusReal -hard-> approxOp::approxOp.eq_ofReal_of_finite
 FPlusReal -hard-> approxOp::approxOp.ge_on_plateau
 FPlusReal -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -1297,8 +1295,6 @@ FPlusReal -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 FPlusReal -hard-> approxOp::approxOp.mono_simple
 FPlusReal -hard-> approxOp::approxOp.mono_upward_move
 FPlusReal -hard-> approxOp::approxOp.tendsto_along_directed
-FPlusReal -hard-> approxOpReal
-FPlusReal -hard-> cellPushReal
 FPlusReal -hard-> coeffMax
 FPlusReal -hard-> eta
 FPlusReal -hard-> eta::eta.nonneg
@@ -1307,7 +1303,6 @@ FPlusReal -hard-> eta::eta.one_sub_sq_pos
 FPlusReal -hard-> eta::eta.pos_of_nonempty
 FPlusReal -hard-> gridMesh
 FPlusReal -hard-> gridVal
-FPlusReal -hard-> indReal
 FPlusReal -hard-> kappa
 FPlusReal -hard-> psiBuf
 FPlusReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -1423,6 +1418,7 @@ IsFSDomain -hard-> anchorBound
 IsFSDomain -hard-> anchorCoeff
 IsFSDomain -hard-> approxOp
 IsFSDomain -hard-> approxOp::approxOp.apply
+IsFSDomain -hard-> approxOp::approxOp.dirac_apply_nonneg
 IsFSDomain -hard-> approxOp::approxOp.eq_ofReal_of_finite
 IsFSDomain -hard-> approxOp::approxOp.ge_on_plateau
 IsFSDomain -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -1434,14 +1430,12 @@ IsFSDomain -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 IsFSDomain -hard-> approxOp::approxOp.mono_simple
 IsFSDomain -hard-> approxOp::approxOp.mono_upward_move
 IsFSDomain -hard-> approxOp::approxOp.tendsto_along_directed
-IsFSDomain -hard-> approxOpReal
 IsFSDomain -hard-> cellC
 IsFSDomain -hard-> cellC::openA.antitone
 IsFSDomain -hard-> cellC::openA.preimage_insert_union
 IsFSDomain -hard-> cellC::openA.preimage_inter_eq_B
 IsFSDomain -hard-> cellC::openA.sdiff_B_eq_C
 IsFSDomain -hard-> cellC::openA.subset_B_of_ssubset
-IsFSDomain -hard-> cellPushReal
 IsFSDomain -hard-> cellVal
 IsFSDomain -hard-> cellVal::cellVal.le_A
 IsFSDomain -hard-> cellVal::cellVal.univ
@@ -1462,7 +1456,6 @@ IsFSDomain -hard-> eta::eta.one_sub_sq_pos
 IsFSDomain -hard-> eta::eta.pos_of_nonempty
 IsFSDomain -hard-> gridMesh
 IsFSDomain -hard-> gridVal
-IsFSDomain -hard-> indReal
 IsFSDomain -hard-> kappa
 IsFSDomain -hard-> openA
 IsFSDomain -hard-> openB
@@ -1569,6 +1562,7 @@ IsFinitelySeparated -hard-> anchorBound
 IsFinitelySeparated -hard-> anchorCoeff
 IsFinitelySeparated -hard-> approxOp
 IsFinitelySeparated -hard-> approxOp::approxOp.apply
+IsFinitelySeparated -hard-> approxOp::approxOp.dirac_apply_nonneg
 IsFinitelySeparated -hard-> approxOp::approxOp.eq_ofReal_of_finite
 IsFinitelySeparated -hard-> approxOp::approxOp.ge_on_plateau
 IsFinitelySeparated -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -1580,14 +1574,12 @@ IsFinitelySeparated -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 IsFinitelySeparated -hard-> approxOp::approxOp.mono_simple
 IsFinitelySeparated -hard-> approxOp::approxOp.mono_upward_move
 IsFinitelySeparated -hard-> approxOp::approxOp.tendsto_along_directed
-IsFinitelySeparated -hard-> approxOpReal
 IsFinitelySeparated -hard-> cellC
 IsFinitelySeparated -hard-> cellC::openA.antitone
 IsFinitelySeparated -hard-> cellC::openA.preimage_insert_union
 IsFinitelySeparated -hard-> cellC::openA.preimage_inter_eq_B
 IsFinitelySeparated -hard-> cellC::openA.sdiff_B_eq_C
 IsFinitelySeparated -hard-> cellC::openA.subset_B_of_ssubset
-IsFinitelySeparated -hard-> cellPushReal
 IsFinitelySeparated -hard-> cellVal
 IsFinitelySeparated -hard-> cellVal::cellVal.le_A
 IsFinitelySeparated -hard-> cellVal::cellVal.univ
@@ -1608,7 +1600,6 @@ IsFinitelySeparated -hard-> eta::eta.one_sub_sq_pos
 IsFinitelySeparated -hard-> eta::eta.pos_of_nonempty
 IsFinitelySeparated -hard-> gridMesh
 IsFinitelySeparated -hard-> gridVal
-IsFinitelySeparated -hard-> indReal
 IsFinitelySeparated -hard-> kappa
 IsFinitelySeparated -hard-> openA
 IsFinitelySeparated -hard-> openB
@@ -1714,6 +1705,7 @@ IsSimpleValuation -hard-> anchorBound
 IsSimpleValuation -hard-> anchorCoeff
 IsSimpleValuation -hard-> approxOp
 IsSimpleValuation -hard-> approxOp::approxOp.apply
+IsSimpleValuation -hard-> approxOp::approxOp.dirac_apply_nonneg
 IsSimpleValuation -hard-> approxOp::approxOp.eq_ofReal_of_finite
 IsSimpleValuation -hard-> approxOp::approxOp.ge_on_plateau
 IsSimpleValuation -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -1725,14 +1717,12 @@ IsSimpleValuation -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 IsSimpleValuation -hard-> approxOp::approxOp.mono_simple
 IsSimpleValuation -hard-> approxOp::approxOp.mono_upward_move
 IsSimpleValuation -hard-> approxOp::approxOp.tendsto_along_directed
-IsSimpleValuation -hard-> approxOpReal
 IsSimpleValuation -hard-> cellC
 IsSimpleValuation -hard-> cellC::openA.antitone
 IsSimpleValuation -hard-> cellC::openA.preimage_insert_union
 IsSimpleValuation -hard-> cellC::openA.preimage_inter_eq_B
 IsSimpleValuation -hard-> cellC::openA.sdiff_B_eq_C
 IsSimpleValuation -hard-> cellC::openA.subset_B_of_ssubset
-IsSimpleValuation -hard-> cellPushReal
 IsSimpleValuation -hard-> cellVal
 IsSimpleValuation -hard-> cellVal::cellVal.le_A
 IsSimpleValuation -hard-> cellVal::cellVal.univ
@@ -1753,7 +1743,6 @@ IsSimpleValuation -hard-> eta::eta.one_sub_sq_pos
 IsSimpleValuation -hard-> eta::eta.pos_of_nonempty
 IsSimpleValuation -hard-> gridMesh
 IsSimpleValuation -hard-> gridVal
-IsSimpleValuation -hard-> indReal
 IsSimpleValuation -hard-> kappa
 IsSimpleValuation -hard-> openA
 IsSimpleValuation -hard-> openB
@@ -1960,6 +1949,7 @@ ProbValuation -hard-> anchorBound
 ProbValuation -hard-> anchorCoeff
 ProbValuation -hard-> approxOp
 ProbValuation -hard-> approxOp::approxOp.apply
+ProbValuation -hard-> approxOp::approxOp.dirac_apply_nonneg
 ProbValuation -hard-> approxOp::approxOp.eq_ofReal_of_finite
 ProbValuation -hard-> approxOp::approxOp.ge_on_plateau
 ProbValuation -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -1971,14 +1961,12 @@ ProbValuation -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 ProbValuation -hard-> approxOp::approxOp.mono_simple
 ProbValuation -hard-> approxOp::approxOp.mono_upward_move
 ProbValuation -hard-> approxOp::approxOp.tendsto_along_directed
-ProbValuation -hard-> approxOpReal
 ProbValuation -hard-> cellC
 ProbValuation -hard-> cellC::openA.antitone
 ProbValuation -hard-> cellC::openA.preimage_insert_union
 ProbValuation -hard-> cellC::openA.preimage_inter_eq_B
 ProbValuation -hard-> cellC::openA.sdiff_B_eq_C
 ProbValuation -hard-> cellC::openA.subset_B_of_ssubset
-ProbValuation -hard-> cellPushReal
 ProbValuation -hard-> cellVal
 ProbValuation -hard-> cellVal::cellVal.le_A
 ProbValuation -hard-> cellVal::cellVal.univ
@@ -1999,7 +1987,6 @@ ProbValuation -hard-> eta::eta.one_sub_sq_pos
 ProbValuation -hard-> eta::eta.pos_of_nonempty
 ProbValuation -hard-> gridMesh
 ProbValuation -hard-> gridVal
-ProbValuation -hard-> indReal
 ProbValuation -hard-> kappa
 ProbValuation -hard-> openA
 ProbValuation -hard-> openB
@@ -2086,6 +2073,7 @@ ProfileData -hard-> anchorBound
 ProfileData -hard-> anchorCoeff
 ProfileData -hard-> approxOp
 ProfileData -hard-> approxOp::approxOp.apply
+ProfileData -hard-> approxOp::approxOp.dirac_apply_nonneg
 ProfileData -hard-> approxOp::approxOp.eq_ofReal_of_finite
 ProfileData -hard-> approxOp::approxOp.ge_on_plateau
 ProfileData -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -2119,7 +2107,6 @@ ProfileData -hard-> eta::eta.one_sub_sq_pos
 ProfileData -hard-> eta::eta.pos_of_nonempty
 ProfileData -hard-> gridMesh
 ProfileData -hard-> gridVal
-ProfileData -hard-> indReal
 ProfileData -hard-> kappa
 ProfileData -hard-> psiBuf
 ProfileData -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -2221,6 +2208,7 @@ ScottContinuous -hard-> anchorBound
 ScottContinuous -hard-> anchorCoeff
 ScottContinuous -hard-> approxOp
 ScottContinuous -hard-> approxOp::approxOp.apply
+ScottContinuous -hard-> approxOp::approxOp.dirac_apply_nonneg
 ScottContinuous -hard-> approxOp::approxOp.eq_ofReal_of_finite
 ScottContinuous -hard-> approxOp::approxOp.ge_on_plateau
 ScottContinuous -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -2260,7 +2248,6 @@ ScottContinuous -hard-> eta::eta.one_sub_sq_pos
 ScottContinuous -hard-> eta::eta.pos_of_nonempty
 ScottContinuous -hard-> gridMesh
 ScottContinuous -hard-> gridVal
-ScottContinuous -hard-> indReal
 ScottContinuous -hard-> kappa
 ScottContinuous -hard-> openA
 ScottContinuous -hard-> openB
@@ -2424,6 +2411,7 @@ ScottOpen -hard-> anchorBound
 ScottOpen -hard-> anchorCoeff
 ScottOpen -hard-> approxOp
 ScottOpen -hard-> approxOp::approxOp.apply
+ScottOpen -hard-> approxOp::approxOp.dirac_apply_nonneg
 ScottOpen -hard-> approxOp::approxOp.eq_ofReal_of_finite
 ScottOpen -hard-> approxOp::approxOp.ge_on_plateau
 ScottOpen -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -2634,6 +2622,7 @@ SubprobSet -hard-> anchorBound
 SubprobSet -hard-> anchorCoeff
 SubprobSet -hard-> approxOp
 SubprobSet -hard-> approxOp::approxOp.apply
+SubprobSet -hard-> approxOp::approxOp.dirac_apply_nonneg
 SubprobSet -hard-> approxOp::approxOp.eq_ofReal_of_finite
 SubprobSet -hard-> approxOp::approxOp.ge_on_plateau
 SubprobSet -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -2645,14 +2634,12 @@ SubprobSet -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 SubprobSet -hard-> approxOp::approxOp.mono_simple
 SubprobSet -hard-> approxOp::approxOp.mono_upward_move
 SubprobSet -hard-> approxOp::approxOp.tendsto_along_directed
-SubprobSet -hard-> approxOpReal
 SubprobSet -hard-> cellC
 SubprobSet -hard-> cellC::openA.antitone
 SubprobSet -hard-> cellC::openA.preimage_insert_union
 SubprobSet -hard-> cellC::openA.preimage_inter_eq_B
 SubprobSet -hard-> cellC::openA.sdiff_B_eq_C
 SubprobSet -hard-> cellC::openA.subset_B_of_ssubset
-SubprobSet -hard-> cellPushReal
 SubprobSet -hard-> cellVal
 SubprobSet -hard-> cellVal::cellVal.le_A
 SubprobSet -hard-> cellVal::cellVal.univ
@@ -2673,7 +2660,6 @@ SubprobSet -hard-> eta::eta.one_sub_sq_pos
 SubprobSet -hard-> eta::eta.pos_of_nonempty
 SubprobSet -hard-> gridMesh
 SubprobSet -hard-> gridVal
-SubprobSet -hard-> indReal
 SubprobSet -hard-> kappa
 SubprobSet -hard-> openA
 SubprobSet -hard-> openB
@@ -2771,6 +2757,7 @@ SubprobValuation -hard-> anchorBound
 SubprobValuation -hard-> anchorCoeff
 SubprobValuation -hard-> approxOp
 SubprobValuation -hard-> approxOp::approxOp.apply
+SubprobValuation -hard-> approxOp::approxOp.dirac_apply_nonneg
 SubprobValuation -hard-> approxOp::approxOp.eq_ofReal_of_finite
 SubprobValuation -hard-> approxOp::approxOp.ge_on_plateau
 SubprobValuation -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -2782,14 +2769,12 @@ SubprobValuation -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 SubprobValuation -hard-> approxOp::approxOp.mono_simple
 SubprobValuation -hard-> approxOp::approxOp.mono_upward_move
 SubprobValuation -hard-> approxOp::approxOp.tendsto_along_directed
-SubprobValuation -hard-> approxOpReal
 SubprobValuation -hard-> cellC
 SubprobValuation -hard-> cellC::openA.antitone
 SubprobValuation -hard-> cellC::openA.preimage_insert_union
 SubprobValuation -hard-> cellC::openA.preimage_inter_eq_B
 SubprobValuation -hard-> cellC::openA.sdiff_B_eq_C
 SubprobValuation -hard-> cellC::openA.subset_B_of_ssubset
-SubprobValuation -hard-> cellPushReal
 SubprobValuation -hard-> cellVal
 SubprobValuation -hard-> cellVal::cellVal.le_A
 SubprobValuation -hard-> cellVal::cellVal.univ
@@ -2810,7 +2795,6 @@ SubprobValuation -hard-> eta::eta.one_sub_sq_pos
 SubprobValuation -hard-> eta::eta.pos_of_nonempty
 SubprobValuation -hard-> gridMesh
 SubprobValuation -hard-> gridVal
-SubprobValuation -hard-> indReal
 SubprobValuation -hard-> kappa
 SubprobValuation -hard-> openA
 SubprobValuation -hard-> openB
@@ -2922,6 +2906,7 @@ TentParams -hard-> anchorBound
 TentParams -hard-> anchorCoeff
 TentParams -hard-> approxOp
 TentParams -hard-> approxOp::approxOp.apply
+TentParams -hard-> approxOp::approxOp.dirac_apply_nonneg
 TentParams -hard-> approxOp::approxOp.eq_ofReal_of_finite
 TentParams -hard-> approxOp::approxOp.ge_on_plateau
 TentParams -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -2934,7 +2919,6 @@ TentParams -hard-> approxOp::approxOp.mono_simple
 TentParams -hard-> approxOp::approxOp.mono_upward_move
 TentParams -hard-> approxOp::approxOp.tendsto_along_directed
 TentParams -hard-> approxOpReal
-TentParams -hard-> cellPushReal
 TentParams -hard-> clamp
 TentParams -hard-> clamp::clamp.clamp_eq_of_ofReal_le
 TentParams -hard-> clamp::clamp.continuous
@@ -2952,7 +2936,6 @@ TentParams -hard-> eta::eta.one_sub_sq_pos
 TentParams -hard-> eta::eta.pos_of_nonempty
 TentParams -hard-> gridMesh
 TentParams -hard-> gridVal
-TentParams -hard-> indReal
 TentParams -hard-> kappa
 TentParams -hard-> psiBuf
 TentParams -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -3107,6 +3090,7 @@ WPlusReal -hard-> anchorBound
 WPlusReal -hard-> anchorCoeff
 WPlusReal -hard-> approxOp
 WPlusReal -hard-> approxOp::approxOp.apply
+WPlusReal -hard-> approxOp::approxOp.dirac_apply_nonneg
 WPlusReal -hard-> approxOp::approxOp.eq_ofReal_of_finite
 WPlusReal -hard-> approxOp::approxOp.ge_on_plateau
 WPlusReal -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -3118,8 +3102,6 @@ WPlusReal -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 WPlusReal -hard-> approxOp::approxOp.mono_simple
 WPlusReal -hard-> approxOp::approxOp.mono_upward_move
 WPlusReal -hard-> approxOp::approxOp.tendsto_along_directed
-WPlusReal -hard-> approxOpReal
-WPlusReal -hard-> cellPushReal
 WPlusReal -hard-> coeffMax
 WPlusReal -hard-> eta
 WPlusReal -hard-> eta::eta.nonneg
@@ -3128,7 +3110,6 @@ WPlusReal -hard-> eta::eta.one_sub_sq_pos
 WPlusReal -hard-> eta::eta.pos_of_nonempty
 WPlusReal -hard-> gridMesh
 WPlusReal -hard-> gridVal
-WPlusReal -hard-> indReal
 WPlusReal -hard-> kappa
 WPlusReal -hard-> psiBuf
 WPlusReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -3301,6 +3282,7 @@ WayBelow -hard-> anchorBound
 WayBelow -hard-> anchorCoeff
 WayBelow -hard-> approxOp
 WayBelow -hard-> approxOp::approxOp.apply
+WayBelow -hard-> approxOp::approxOp.dirac_apply_nonneg
 WayBelow -hard-> approxOp::approxOp.eq_ofReal_of_finite
 WayBelow -hard-> approxOp::approxOp.ge_on_plateau
 WayBelow -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -3312,14 +3294,12 @@ WayBelow -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 WayBelow -hard-> approxOp::approxOp.mono_simple
 WayBelow -hard-> approxOp::approxOp.mono_upward_move
 WayBelow -hard-> approxOp::approxOp.tendsto_along_directed
-WayBelow -hard-> approxOpReal
 WayBelow -hard-> cellC
 WayBelow -hard-> cellC::openA.antitone
 WayBelow -hard-> cellC::openA.preimage_insert_union
 WayBelow -hard-> cellC::openA.preimage_inter_eq_B
 WayBelow -hard-> cellC::openA.sdiff_B_eq_C
 WayBelow -hard-> cellC::openA.subset_B_of_ssubset
-WayBelow -hard-> cellPushReal
 WayBelow -hard-> cellVal
 WayBelow -hard-> cellVal::cellVal.le_A
 WayBelow -hard-> cellVal::cellVal.univ
@@ -3348,7 +3328,6 @@ WayBelow -hard-> eta::eta.one_sub_sq_pos
 WayBelow -hard-> eta::eta.pos_of_nonempty
 WayBelow -hard-> gridMesh
 WayBelow -hard-> gridVal
-WayBelow -hard-> indReal
 WayBelow -hard-> kappa
 WayBelow -hard-> openA
 WayBelow -hard-> openB
@@ -3461,11 +3440,8 @@ activeProfiles -hard-> Main::V_one_twoPoint_not_FS
 activeProfiles -hard-> Main::prob_retract_of_subprob
 activeProfiles -hard-> Misc
 activeProfiles -hard-> Misc::mul_log_div_le_sub
-activeProfiles -hard-> approxOpReal
-activeProfiles -hard-> cellPushReal
 activeProfiles -hard-> gridMesh
 activeProfiles -hard-> gridVal
-activeProfiles -hard-> indReal
 activeProfiles -hard-> sqFamily
 activeProfiles -hard-> sqFamily::sqFamily.directed
 activeProfiles -hard-> sqFamily::sqFamily.dominated_pair
@@ -3530,6 +3506,7 @@ anchor -hard-> anchorBound
 anchor -hard-> anchorCoeff
 anchor -hard-> approxOp
 anchor -hard-> approxOp::approxOp.apply
+anchor -hard-> approxOp::approxOp.dirac_apply_nonneg
 anchor -hard-> approxOp::approxOp.eq_ofReal_of_finite
 anchor -hard-> approxOp::approxOp.ge_on_plateau
 anchor -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -3541,8 +3518,6 @@ anchor -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 anchor -hard-> approxOp::approxOp.mono_simple
 anchor -hard-> approxOp::approxOp.mono_upward_move
 anchor -hard-> approxOp::approxOp.tendsto_along_directed
-anchor -hard-> approxOpReal
-anchor -hard-> cellPushReal
 anchor -hard-> cellVal
 anchor -hard-> cellVal::cellVal.le_A
 anchor -hard-> cellVal::cellVal.univ
@@ -3563,7 +3538,6 @@ anchor -hard-> eta::eta.one_sub_sq_pos
 anchor -hard-> eta::eta.pos_of_nonempty
 anchor -hard-> gridMesh
 anchor -hard-> gridVal
-anchor -hard-> indReal
 anchor -hard-> kappa
 anchor -hard-> psiBuf
 anchor -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -3641,11 +3615,22 @@ anchorBound -hard-> Main::prob_retract_of_subprob
 anchorBound -hard-> Misc
 anchorBound -hard-> Misc::mul_log_div_le_sub
 anchorBound -hard-> activeProfiles
-anchorBound -hard-> approxOpReal
-anchorBound -hard-> cellPushReal
+anchorBound -hard-> approxOp
+anchorBound -hard-> approxOp::approxOp.apply
+anchorBound -hard-> approxOp::approxOp.dirac_apply_nonneg
+anchorBound -hard-> approxOp::approxOp.eq_ofReal_of_finite
+anchorBound -hard-> approxOp::approxOp.ge_on_plateau
+anchorBound -hard-> approxOp::approxOp.ge_sum_rawTerm
+anchorBound -hard-> approxOp::approxOp.le_anchorBound
+anchorBound -hard-> approxOp::approxOp.le_capacity
+anchorBound -hard-> approxOp::approxOp.mono
+anchorBound -hard-> approxOp::approxOp.mono_atom_add
+anchorBound -hard-> approxOp::approxOp.mono_of_simple_wayBelow
+anchorBound -hard-> approxOp::approxOp.mono_simple
+anchorBound -hard-> approxOp::approxOp.mono_upward_move
+anchorBound -hard-> approxOp::approxOp.tendsto_along_directed
 anchorBound -hard-> gridMesh
 anchorBound -hard-> gridVal
-anchorBound -hard-> indReal
 anchorBound -hard-> sqFamily
 anchorBound -hard-> sqFamily::sqFamily.directed
 anchorBound -hard-> sqFamily::sqFamily.dominated_pair
@@ -3700,6 +3685,7 @@ anchorCoeff -hard-> activeProfiles
 anchorCoeff -hard-> anchorBound
 anchorCoeff -hard-> approxOp
 anchorCoeff -hard-> approxOp::approxOp.apply
+anchorCoeff -hard-> approxOp::approxOp.dirac_apply_nonneg
 anchorCoeff -hard-> approxOp::approxOp.eq_ofReal_of_finite
 anchorCoeff -hard-> approxOp::approxOp.ge_on_plateau
 anchorCoeff -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -3711,12 +3697,9 @@ anchorCoeff -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 anchorCoeff -hard-> approxOp::approxOp.mono_simple
 anchorCoeff -hard-> approxOp::approxOp.mono_upward_move
 anchorCoeff -hard-> approxOp::approxOp.tendsto_along_directed
-anchorCoeff -hard-> approxOpReal
-anchorCoeff -hard-> cellPushReal
 anchorCoeff -hard-> coeffMax
 anchorCoeff -hard-> gridMesh
 anchorCoeff -hard-> gridVal
-anchorCoeff -hard-> indReal
 anchorCoeff -hard-> sqFamily
 anchorCoeff -hard-> sqFamily::sqFamily.directed
 anchorCoeff -hard-> sqFamily::sqFamily.dominated_pair
@@ -3768,12 +3751,8 @@ approxOp -hard-> Main::prob_retract_of_subprob
 approxOp -hard-> Misc
 approxOp -hard-> Misc::mul_log_div_le_sub
 approxOp -hard-> activeProfiles
-approxOp -hard-> anchorBound
-approxOp -hard-> approxOpReal
-approxOp -hard-> cellPushReal
 approxOp -hard-> gridMesh
 approxOp -hard-> gridVal
-approxOp -hard-> indReal
 approxOp -hard-> sqFamily
 approxOp -hard-> sqFamily::sqFamily.directed
 approxOp -hard-> sqFamily::sqFamily.dominated_pair
@@ -3781,6 +3760,9 @@ approxOp -hard-> sqFamily::sqFamily.fs
 approxOp -hard-> sqFamily::sqFamily.isLUB
 approxOp -hard-> sqFamily::sqFamily.nonempty
 approxOp::approxOp.apply -hard-> approxOp
+approxOp::approxOp.apply -uses-> approxOp::approxOp.ge_sum_rawTerm
+approxOp::approxOp.dirac_apply_nonneg -hard-> approxOp
+approxOp::approxOp.dirac_apply_nonneg -uses-> approxOp::approxOp.ge_sum_rawTerm
 approxOp::approxOp.eq_ofReal_of_finite -hard-> approxOp
 approxOp::approxOp.ge_on_plateau -hard-> approxOp
 approxOp::approxOp.ge_sum_rawTerm -hard-> approxOp
@@ -3836,8 +3818,20 @@ approxOpReal -hard-> Main::V_one_twoPoint_not_FS
 approxOpReal -hard-> Main::prob_retract_of_subprob
 approxOpReal -hard-> Misc
 approxOpReal -hard-> Misc::mul_log_div_le_sub
-approxOpReal -hard-> cellPushReal
-approxOpReal -hard-> indReal
+approxOpReal -hard-> approxOp
+approxOpReal -hard-> approxOp::approxOp.apply
+approxOpReal -hard-> approxOp::approxOp.dirac_apply_nonneg
+approxOpReal -hard-> approxOp::approxOp.eq_ofReal_of_finite
+approxOpReal -hard-> approxOp::approxOp.ge_on_plateau
+approxOpReal -hard-> approxOp::approxOp.ge_sum_rawTerm
+approxOpReal -hard-> approxOp::approxOp.le_anchorBound
+approxOpReal -hard-> approxOp::approxOp.le_capacity
+approxOpReal -hard-> approxOp::approxOp.mono
+approxOpReal -hard-> approxOp::approxOp.mono_atom_add
+approxOpReal -hard-> approxOp::approxOp.mono_of_simple_wayBelow
+approxOpReal -hard-> approxOp::approxOp.mono_simple
+approxOpReal -hard-> approxOp::approxOp.mono_upward_move
+approxOpReal -hard-> approxOp::approxOp.tendsto_along_directed
 approxOpReal -hard-> sqFamily
 approxOpReal -hard-> sqFamily::sqFamily.directed
 approxOpReal -hard-> sqFamily::sqFamily.dominated_pair
@@ -3909,6 +3903,7 @@ cellC -hard-> anchorBound
 cellC -hard-> anchorCoeff
 cellC -hard-> approxOp
 cellC -hard-> approxOp::approxOp.apply
+cellC -hard-> approxOp::approxOp.dirac_apply_nonneg
 cellC -hard-> approxOp::approxOp.eq_ofReal_of_finite
 cellC -hard-> approxOp::approxOp.ge_on_plateau
 cellC -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -3920,8 +3915,6 @@ cellC -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 cellC -hard-> approxOp::approxOp.mono_simple
 cellC -hard-> approxOp::approxOp.mono_upward_move
 cellC -hard-> approxOp::approxOp.tendsto_along_directed
-cellC -hard-> approxOpReal
-cellC -hard-> cellPushReal
 cellC -hard-> cellVal
 cellC -hard-> cellVal::cellVal.le_A
 cellC -hard-> cellVal::cellVal.univ
@@ -3942,7 +3935,6 @@ cellC -hard-> eta::eta.one_sub_sq_pos
 cellC -hard-> eta::eta.pos_of_nonempty
 cellC -hard-> gridMesh
 cellC -hard-> gridVal
-cellC -hard-> indReal
 cellC -hard-> kappa
 cellC -hard-> profileRep
 cellC -hard-> profileRep::profileRep.spec
@@ -4009,7 +4001,7 @@ cellPushReal -hard-> Main::V_one_twoPoint_not_FS
 cellPushReal -hard-> Main::prob_retract_of_subprob
 cellPushReal -hard-> Misc
 cellPushReal -hard-> Misc::mul_log_div_le_sub
-cellPushReal -hard-> indReal
+cellPushReal -hard-> approxOpReal
 cellPushReal -hard-> sqFamily
 cellPushReal -hard-> sqFamily::sqFamily.directed
 cellPushReal -hard-> sqFamily::sqFamily.dominated_pair
@@ -4072,6 +4064,7 @@ cellVal -hard-> anchorBound
 cellVal -hard-> anchorCoeff
 cellVal -hard-> approxOp
 cellVal -hard-> approxOp::approxOp.apply
+cellVal -hard-> approxOp::approxOp.dirac_apply_nonneg
 cellVal -hard-> approxOp::approxOp.eq_ofReal_of_finite
 cellVal -hard-> approxOp::approxOp.ge_on_plateau
 cellVal -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -4083,7 +4076,6 @@ cellVal -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 cellVal -hard-> approxOp::approxOp.mono_simple
 cellVal -hard-> approxOp::approxOp.mono_upward_move
 cellVal -hard-> approxOp::approxOp.tendsto_along_directed
-cellVal -hard-> approxOpReal
 cellVal -hard-> cellPushReal
 cellVal -hard-> clamp
 cellVal -hard-> clamp::clamp.clamp_eq_of_ofReal_le
@@ -4102,7 +4094,6 @@ cellVal -hard-> eta::eta.one_sub_sq_pos
 cellVal -hard-> eta::eta.pos_of_nonempty
 cellVal -hard-> gridMesh
 cellVal -hard-> gridVal
-cellVal -hard-> indReal
 cellVal -hard-> kappa
 cellVal -hard-> psiBuf
 cellVal -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -4174,6 +4165,7 @@ clamp -hard-> anchorBound
 clamp -hard-> anchorCoeff
 clamp -hard-> approxOp
 clamp -hard-> approxOp::approxOp.apply
+clamp -hard-> approxOp::approxOp.dirac_apply_nonneg
 clamp -hard-> approxOp::approxOp.eq_ofReal_of_finite
 clamp -hard-> approxOp::approxOp.ge_on_plateau
 clamp -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -4185,8 +4177,6 @@ clamp -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 clamp -hard-> approxOp::approxOp.mono_simple
 clamp -hard-> approxOp::approxOp.mono_upward_move
 clamp -hard-> approxOp::approxOp.tendsto_along_directed
-clamp -hard-> approxOpReal
-clamp -hard-> cellPushReal
 clamp -hard-> coeffMax
 clamp -hard-> eta
 clamp -hard-> eta::eta.nonneg
@@ -4195,7 +4185,6 @@ clamp -hard-> eta::eta.one_sub_sq_pos
 clamp -hard-> eta::eta.pos_of_nonempty
 clamp -hard-> gridMesh
 clamp -hard-> gridVal
-clamp -hard-> indReal
 clamp -hard-> kappa
 clamp -hard-> psiBuf
 clamp -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -4301,6 +4290,7 @@ coeffMax -hard-> activeProfiles
 coeffMax -hard-> anchorBound
 coeffMax -hard-> approxOp
 coeffMax -hard-> approxOp::approxOp.apply
+coeffMax -hard-> approxOp::approxOp.dirac_apply_nonneg
 coeffMax -hard-> approxOp::approxOp.eq_ofReal_of_finite
 coeffMax -hard-> approxOp::approxOp.ge_on_plateau
 coeffMax -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -4312,11 +4302,8 @@ coeffMax -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 coeffMax -hard-> approxOp::approxOp.mono_simple
 coeffMax -hard-> approxOp::approxOp.mono_upward_move
 coeffMax -hard-> approxOp::approxOp.tendsto_along_directed
-coeffMax -hard-> approxOpReal
-coeffMax -hard-> cellPushReal
 coeffMax -hard-> gridMesh
 coeffMax -hard-> gridVal
-coeffMax -hard-> indReal
 coeffMax -hard-> sqFamily
 coeffMax -hard-> sqFamily::sqFamily.directed
 coeffMax -hard-> sqFamily::sqFamily.dominated_pair
@@ -4388,6 +4375,7 @@ diffVal -hard-> anchorBound
 diffVal -hard-> anchorCoeff
 diffVal -hard-> approxOp
 diffVal -hard-> approxOp::approxOp.apply
+diffVal -hard-> approxOp::approxOp.dirac_apply_nonneg
 diffVal -hard-> approxOp::approxOp.eq_ofReal_of_finite
 diffVal -hard-> approxOp::approxOp.ge_on_plateau
 diffVal -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -4399,14 +4387,12 @@ diffVal -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 diffVal -hard-> approxOp::approxOp.mono_simple
 diffVal -hard-> approxOp::approxOp.mono_upward_move
 diffVal -hard-> approxOp::approxOp.tendsto_along_directed
-diffVal -hard-> approxOpReal
 diffVal -hard-> cellC
 diffVal -hard-> cellC::openA.antitone
 diffVal -hard-> cellC::openA.preimage_insert_union
 diffVal -hard-> cellC::openA.preimage_inter_eq_B
 diffVal -hard-> cellC::openA.sdiff_B_eq_C
 diffVal -hard-> cellC::openA.subset_B_of_ssubset
-diffVal -hard-> cellPushReal
 diffVal -hard-> cellVal
 diffVal -hard-> cellVal::cellVal.le_A
 diffVal -hard-> cellVal::cellVal.univ
@@ -4427,7 +4413,6 @@ diffVal -hard-> eta::eta.one_sub_sq_pos
 diffVal -hard-> eta::eta.pos_of_nonempty
 diffVal -hard-> gridMesh
 diffVal -hard-> gridVal
-diffVal -hard-> indReal
 diffVal -hard-> kappa
 diffVal -hard-> openA
 diffVal -hard-> openB
@@ -4586,6 +4571,7 @@ dirac -hard-> anchorBound
 dirac -hard-> anchorCoeff
 dirac -hard-> approxOp
 dirac -hard-> approxOp::approxOp.apply
+dirac -hard-> approxOp::approxOp.dirac_apply_nonneg
 dirac -hard-> approxOp::approxOp.eq_ofReal_of_finite
 dirac -hard-> approxOp::approxOp.ge_on_plateau
 dirac -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -4597,14 +4583,12 @@ dirac -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 dirac -hard-> approxOp::approxOp.mono_simple
 dirac -hard-> approxOp::approxOp.mono_upward_move
 dirac -hard-> approxOp::approxOp.tendsto_along_directed
-dirac -hard-> approxOpReal
 dirac -hard-> cellC
 dirac -hard-> cellC::openA.antitone
 dirac -hard-> cellC::openA.preimage_insert_union
 dirac -hard-> cellC::openA.preimage_inter_eq_B
 dirac -hard-> cellC::openA.sdiff_B_eq_C
 dirac -hard-> cellC::openA.subset_B_of_ssubset
-dirac -hard-> cellPushReal
 dirac -hard-> cellVal
 dirac -hard-> cellVal::cellVal.le_A
 dirac -hard-> cellVal::cellVal.univ
@@ -4625,7 +4609,6 @@ dirac -hard-> eta::eta.one_sub_sq_pos
 dirac -hard-> eta::eta.pos_of_nonempty
 dirac -hard-> gridMesh
 dirac -hard-> gridVal
-dirac -hard-> indReal
 dirac -hard-> kappa
 dirac -hard-> openA
 dirac -hard-> openB
@@ -4723,6 +4706,7 @@ eta -hard-> anchorBound
 eta -hard-> anchorCoeff
 eta -hard-> approxOp
 eta -hard-> approxOp::approxOp.apply
+eta -hard-> approxOp::approxOp.dirac_apply_nonneg
 eta -hard-> approxOp::approxOp.eq_ofReal_of_finite
 eta -hard-> approxOp::approxOp.ge_on_plateau
 eta -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -4734,12 +4718,9 @@ eta -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 eta -hard-> approxOp::approxOp.mono_simple
 eta -hard-> approxOp::approxOp.mono_upward_move
 eta -hard-> approxOp::approxOp.tendsto_along_directed
-eta -hard-> approxOpReal
-eta -hard-> cellPushReal
 eta -hard-> coeffMax
 eta -hard-> gridMesh
 eta -hard-> gridVal
-eta -hard-> indReal
 eta -hard-> kappa
 eta -hard-> rawCoeff
 eta -hard-> rawTerm
@@ -4798,10 +4779,7 @@ gridMesh -hard-> Main::V_one_twoPoint_not_FS
 gridMesh -hard-> Main::prob_retract_of_subprob
 gridMesh -hard-> Misc
 gridMesh -hard-> Misc::mul_log_div_le_sub
-gridMesh -hard-> approxOpReal
-gridMesh -hard-> cellPushReal
 gridMesh -hard-> gridVal
-gridMesh -hard-> indReal
 gridMesh -hard-> sqFamily
 gridMesh -hard-> sqFamily::sqFamily.directed
 gridMesh -hard-> sqFamily::sqFamily.dominated_pair
@@ -4852,9 +4830,6 @@ gridVal -hard-> Main::V_one_twoPoint_not_FS
 gridVal -hard-> Main::prob_retract_of_subprob
 gridVal -hard-> Misc
 gridVal -hard-> Misc::mul_log_div_le_sub
-gridVal -hard-> approxOpReal
-gridVal -hard-> cellPushReal
-gridVal -hard-> indReal
 gridVal -hard-> sqFamily
 gridVal -hard-> sqFamily::sqFamily.directed
 gridVal -hard-> sqFamily::sqFamily.dominated_pair
@@ -4905,6 +4880,7 @@ indReal -hard-> Main::V_one_twoPoint_not_FS
 indReal -hard-> Main::prob_retract_of_subprob
 indReal -hard-> Misc
 indReal -hard-> Misc::mul_log_div_le_sub
+indReal -hard-> approxOpReal
 indReal -hard-> sqFamily
 indReal -hard-> sqFamily::sqFamily.directed
 indReal -hard-> sqFamily::sqFamily.dominated_pair
@@ -4960,6 +4936,7 @@ kappa -hard-> anchorBound
 kappa -hard-> anchorCoeff
 kappa -hard-> approxOp
 kappa -hard-> approxOp::approxOp.apply
+kappa -hard-> approxOp::approxOp.dirac_apply_nonneg
 kappa -hard-> approxOp::approxOp.eq_ofReal_of_finite
 kappa -hard-> approxOp::approxOp.ge_on_plateau
 kappa -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -4971,12 +4948,9 @@ kappa -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 kappa -hard-> approxOp::approxOp.mono_simple
 kappa -hard-> approxOp::approxOp.mono_upward_move
 kappa -hard-> approxOp::approxOp.tendsto_along_directed
-kappa -hard-> approxOpReal
-kappa -hard-> cellPushReal
 kappa -hard-> coeffMax
 kappa -hard-> gridMesh
 kappa -hard-> gridVal
-kappa -hard-> indReal
 kappa -hard-> rawCoeff
 kappa -hard-> rawTerm
 kappa -hard-> sqFamily
@@ -5050,6 +5024,7 @@ openA -hard-> anchorBound
 openA -hard-> anchorCoeff
 openA -hard-> approxOp
 openA -hard-> approxOp::approxOp.apply
+openA -hard-> approxOp::approxOp.dirac_apply_nonneg
 openA -hard-> approxOp::approxOp.eq_ofReal_of_finite
 openA -hard-> approxOp::approxOp.ge_on_plateau
 openA -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -5061,14 +5036,12 @@ openA -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 openA -hard-> approxOp::approxOp.mono_simple
 openA -hard-> approxOp::approxOp.mono_upward_move
 openA -hard-> approxOp::approxOp.tendsto_along_directed
-openA -hard-> approxOpReal
 openA -hard-> cellC
 openA -hard-> cellC::openA.antitone
 openA -hard-> cellC::openA.preimage_insert_union
 openA -hard-> cellC::openA.preimage_inter_eq_B
 openA -hard-> cellC::openA.sdiff_B_eq_C
 openA -hard-> cellC::openA.subset_B_of_ssubset
-openA -hard-> cellPushReal
 openA -hard-> cellVal
 openA -hard-> cellVal::cellVal.le_A
 openA -hard-> cellVal::cellVal.univ
@@ -5089,7 +5062,6 @@ openA -hard-> eta::eta.one_sub_sq_pos
 openA -hard-> eta::eta.pos_of_nonempty
 openA -hard-> gridMesh
 openA -hard-> gridVal
-openA -hard-> indReal
 openA -hard-> kappa
 openA -hard-> openB
 openA -hard-> openB::openB.subset_A
@@ -5174,6 +5146,7 @@ openB -hard-> anchorBound
 openB -hard-> anchorCoeff
 openB -hard-> approxOp
 openB -hard-> approxOp::approxOp.apply
+openB -hard-> approxOp::approxOp.dirac_apply_nonneg
 openB -hard-> approxOp::approxOp.eq_ofReal_of_finite
 openB -hard-> approxOp::approxOp.ge_on_plateau
 openB -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -5185,14 +5158,12 @@ openB -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 openB -hard-> approxOp::approxOp.mono_simple
 openB -hard-> approxOp::approxOp.mono_upward_move
 openB -hard-> approxOp::approxOp.tendsto_along_directed
-openB -hard-> approxOpReal
 openB -hard-> cellC
 openB -hard-> cellC::openA.antitone
 openB -hard-> cellC::openA.preimage_insert_union
 openB -hard-> cellC::openA.preimage_inter_eq_B
 openB -hard-> cellC::openA.sdiff_B_eq_C
 openB -hard-> cellC::openA.subset_B_of_ssubset
-openB -hard-> cellPushReal
 openB -hard-> cellVal
 openB -hard-> cellVal::cellVal.le_A
 openB -hard-> cellVal::cellVal.univ
@@ -5213,7 +5184,6 @@ openB -hard-> eta::eta.one_sub_sq_pos
 openB -hard-> eta::eta.pos_of_nonempty
 openB -hard-> gridMesh
 openB -hard-> gridVal
-openB -hard-> indReal
 openB -hard-> kappa
 openB -hard-> profileRep
 openB -hard-> profileRep::profileRep.spec
@@ -5380,6 +5350,7 @@ preimageUpperScottOpen -hard-> anchorBound
 preimageUpperScottOpen -hard-> anchorCoeff
 preimageUpperScottOpen -hard-> approxOp
 preimageUpperScottOpen -hard-> approxOp::approxOp.apply
+preimageUpperScottOpen -hard-> approxOp::approxOp.dirac_apply_nonneg
 preimageUpperScottOpen -hard-> approxOp::approxOp.eq_ofReal_of_finite
 preimageUpperScottOpen -hard-> approxOp::approxOp.ge_on_plateau
 preimageUpperScottOpen -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -5391,14 +5362,12 @@ preimageUpperScottOpen -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 preimageUpperScottOpen -hard-> approxOp::approxOp.mono_simple
 preimageUpperScottOpen -hard-> approxOp::approxOp.mono_upward_move
 preimageUpperScottOpen -hard-> approxOp::approxOp.tendsto_along_directed
-preimageUpperScottOpen -hard-> approxOpReal
 preimageUpperScottOpen -hard-> cellC
 preimageUpperScottOpen -hard-> cellC::openA.antitone
 preimageUpperScottOpen -hard-> cellC::openA.preimage_insert_union
 preimageUpperScottOpen -hard-> cellC::openA.preimage_inter_eq_B
 preimageUpperScottOpen -hard-> cellC::openA.sdiff_B_eq_C
 preimageUpperScottOpen -hard-> cellC::openA.subset_B_of_ssubset
-preimageUpperScottOpen -hard-> cellPushReal
 preimageUpperScottOpen -hard-> cellVal
 preimageUpperScottOpen -hard-> cellVal::cellVal.le_A
 preimageUpperScottOpen -hard-> cellVal::cellVal.univ
@@ -5419,7 +5388,6 @@ preimageUpperScottOpen -hard-> eta::eta.one_sub_sq_pos
 preimageUpperScottOpen -hard-> eta::eta.pos_of_nonempty
 preimageUpperScottOpen -hard-> gridMesh
 preimageUpperScottOpen -hard-> gridVal
-preimageUpperScottOpen -hard-> indReal
 preimageUpperScottOpen -hard-> kappa
 preimageUpperScottOpen -hard-> openA
 preimageUpperScottOpen -hard-> openB
@@ -5505,6 +5473,7 @@ profile -hard-> anchorBound
 profile -hard-> anchorCoeff
 profile -hard-> approxOp
 profile -hard-> approxOp::approxOp.apply
+profile -hard-> approxOp::approxOp.dirac_apply_nonneg
 profile -hard-> approxOp::approxOp.eq_ofReal_of_finite
 profile -hard-> approxOp::approxOp.ge_on_plateau
 profile -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -5516,14 +5485,12 @@ profile -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 profile -hard-> approxOp::approxOp.mono_simple
 profile -hard-> approxOp::approxOp.mono_upward_move
 profile -hard-> approxOp::approxOp.tendsto_along_directed
-profile -hard-> approxOpReal
 profile -hard-> cellC
 profile -hard-> cellC::openA.antitone
 profile -hard-> cellC::openA.preimage_insert_union
 profile -hard-> cellC::openA.preimage_inter_eq_B
 profile -hard-> cellC::openA.sdiff_B_eq_C
 profile -hard-> cellC::openA.subset_B_of_ssubset
-profile -hard-> cellPushReal
 profile -hard-> cellVal
 profile -hard-> cellVal::cellVal.le_A
 profile -hard-> cellVal::cellVal.univ
@@ -5544,7 +5511,6 @@ profile -hard-> eta::eta.one_sub_sq_pos
 profile -hard-> eta::eta.pos_of_nonempty
 profile -hard-> gridMesh
 profile -hard-> gridVal
-profile -hard-> indReal
 profile -hard-> kappa
 profile -hard-> openA
 profile -hard-> openB
@@ -5662,6 +5628,7 @@ profileRange -hard-> anchorBound
 profileRange -hard-> anchorCoeff
 profileRange -hard-> approxOp
 profileRange -hard-> approxOp::approxOp.apply
+profileRange -hard-> approxOp::approxOp.dirac_apply_nonneg
 profileRange -hard-> approxOp::approxOp.eq_ofReal_of_finite
 profileRange -hard-> approxOp::approxOp.ge_on_plateau
 profileRange -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -5673,14 +5640,12 @@ profileRange -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 profileRange -hard-> approxOp::approxOp.mono_simple
 profileRange -hard-> approxOp::approxOp.mono_upward_move
 profileRange -hard-> approxOp::approxOp.tendsto_along_directed
-profileRange -hard-> approxOpReal
 profileRange -hard-> cellC
 profileRange -hard-> cellC::openA.antitone
 profileRange -hard-> cellC::openA.preimage_insert_union
 profileRange -hard-> cellC::openA.preimage_inter_eq_B
 profileRange -hard-> cellC::openA.sdiff_B_eq_C
 profileRange -hard-> cellC::openA.subset_B_of_ssubset
-profileRange -hard-> cellPushReal
 profileRange -hard-> cellVal
 profileRange -hard-> cellVal::cellVal.le_A
 profileRange -hard-> cellVal::cellVal.univ
@@ -5701,7 +5666,6 @@ profileRange -hard-> eta::eta.one_sub_sq_pos
 profileRange -hard-> eta::eta.pos_of_nonempty
 profileRange -hard-> gridMesh
 profileRange -hard-> gridVal
-profileRange -hard-> indReal
 profileRange -hard-> kappa
 profileRange -hard-> openA
 profileRange -hard-> openB
@@ -5794,6 +5758,7 @@ profileRep -hard-> anchorBound
 profileRep -hard-> anchorCoeff
 profileRep -hard-> approxOp
 profileRep -hard-> approxOp::approxOp.apply
+profileRep -hard-> approxOp::approxOp.dirac_apply_nonneg
 profileRep -hard-> approxOp::approxOp.eq_ofReal_of_finite
 profileRep -hard-> approxOp::approxOp.ge_on_plateau
 profileRep -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -5805,8 +5770,6 @@ profileRep -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 profileRep -hard-> approxOp::approxOp.mono_simple
 profileRep -hard-> approxOp::approxOp.mono_upward_move
 profileRep -hard-> approxOp::approxOp.tendsto_along_directed
-profileRep -hard-> approxOpReal
-profileRep -hard-> cellPushReal
 profileRep -hard-> cellVal
 profileRep -hard-> cellVal::cellVal.le_A
 profileRep -hard-> cellVal::cellVal.univ
@@ -5827,7 +5790,6 @@ profileRep -hard-> eta::eta.one_sub_sq_pos
 profileRep -hard-> eta::eta.pos_of_nonempty
 profileRep -hard-> gridMesh
 profileRep -hard-> gridVal
-profileRep -hard-> indReal
 profileRep -hard-> kappa
 profileRep -hard-> psiBuf
 profileRep -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -5895,6 +5857,7 @@ psiBuf -hard-> anchorBound
 psiBuf -hard-> anchorCoeff
 psiBuf -hard-> approxOp
 psiBuf -hard-> approxOp::approxOp.apply
+psiBuf -hard-> approxOp::approxOp.dirac_apply_nonneg
 psiBuf -hard-> approxOp::approxOp.eq_ofReal_of_finite
 psiBuf -hard-> approxOp::approxOp.ge_on_plateau
 psiBuf -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -5907,7 +5870,6 @@ psiBuf -hard-> approxOp::approxOp.mono_simple
 psiBuf -hard-> approxOp::approxOp.mono_upward_move
 psiBuf -hard-> approxOp::approxOp.tendsto_along_directed
 psiBuf -hard-> approxOpReal
-psiBuf -hard-> cellPushReal
 psiBuf -hard-> coeffMax
 psiBuf -hard-> eta
 psiBuf -hard-> eta::eta.nonneg
@@ -5916,7 +5878,6 @@ psiBuf -hard-> eta::eta.one_sub_sq_pos
 psiBuf -hard-> eta::eta.pos_of_nonempty
 psiBuf -hard-> gridMesh
 psiBuf -hard-> gridVal
-psiBuf -hard-> indReal
 psiBuf -hard-> kappa
 psiBuf -hard-> rawCoeff
 psiBuf -hard-> rawTerm
@@ -5981,6 +5942,7 @@ psiReal -hard-> anchorBound
 psiReal -hard-> anchorCoeff
 psiReal -hard-> approxOp
 psiReal -hard-> approxOp::approxOp.apply
+psiReal -hard-> approxOp::approxOp.dirac_apply_nonneg
 psiReal -hard-> approxOp::approxOp.eq_ofReal_of_finite
 psiReal -hard-> approxOp::approxOp.ge_on_plateau
 psiReal -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -5992,8 +5954,6 @@ psiReal -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 psiReal -hard-> approxOp::approxOp.mono_simple
 psiReal -hard-> approxOp::approxOp.mono_upward_move
 psiReal -hard-> approxOp::approxOp.tendsto_along_directed
-psiReal -hard-> approxOpReal
-psiReal -hard-> cellPushReal
 psiReal -hard-> coeffMax
 psiReal -hard-> eta
 psiReal -hard-> eta::eta.nonneg
@@ -6002,7 +5962,6 @@ psiReal -hard-> eta::eta.one_sub_sq_pos
 psiReal -hard-> eta::eta.pos_of_nonempty
 psiReal -hard-> gridMesh
 psiReal -hard-> gridVal
-psiReal -hard-> indReal
 psiReal -hard-> kappa
 psiReal -hard-> psiBuf
 psiReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -6109,6 +6068,7 @@ pushforward -hard-> anchorBound
 pushforward -hard-> anchorCoeff
 pushforward -hard-> approxOp
 pushforward -hard-> approxOp::approxOp.apply
+pushforward -hard-> approxOp::approxOp.dirac_apply_nonneg
 pushforward -hard-> approxOp::approxOp.eq_ofReal_of_finite
 pushforward -hard-> approxOp::approxOp.ge_on_plateau
 pushforward -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -6120,7 +6080,6 @@ pushforward -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 pushforward -hard-> approxOp::approxOp.mono_simple
 pushforward -hard-> approxOp::approxOp.mono_upward_move
 pushforward -hard-> approxOp::approxOp.tendsto_along_directed
-pushforward -hard-> approxOpReal
 pushforward -hard-> cellC
 pushforward -hard-> cellC::openA.antitone
 pushforward -hard-> cellC::openA.preimage_insert_union
@@ -6148,7 +6107,6 @@ pushforward -hard-> eta::eta.one_sub_sq_pos
 pushforward -hard-> eta::eta.pos_of_nonempty
 pushforward -hard-> gridMesh
 pushforward -hard-> gridVal
-pushforward -hard-> indReal
 pushforward -hard-> kappa
 pushforward -hard-> openA
 pushforward -hard-> openB
@@ -6230,6 +6188,7 @@ rawCoeff -hard-> anchorBound
 rawCoeff -hard-> anchorCoeff
 rawCoeff -hard-> approxOp
 rawCoeff -hard-> approxOp::approxOp.apply
+rawCoeff -hard-> approxOp::approxOp.dirac_apply_nonneg
 rawCoeff -hard-> approxOp::approxOp.eq_ofReal_of_finite
 rawCoeff -hard-> approxOp::approxOp.ge_on_plateau
 rawCoeff -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -6241,12 +6200,9 @@ rawCoeff -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 rawCoeff -hard-> approxOp::approxOp.mono_simple
 rawCoeff -hard-> approxOp::approxOp.mono_upward_move
 rawCoeff -hard-> approxOp::approxOp.tendsto_along_directed
-rawCoeff -hard-> approxOpReal
-rawCoeff -hard-> cellPushReal
 rawCoeff -hard-> coeffMax
 rawCoeff -hard-> gridMesh
 rawCoeff -hard-> gridVal
-rawCoeff -hard-> indReal
 rawCoeff -hard-> sqFamily
 rawCoeff -hard-> sqFamily::sqFamily.directed
 rawCoeff -hard-> sqFamily::sqFamily.dominated_pair
@@ -6298,10 +6254,10 @@ rawTerm -hard-> Main::prob_retract_of_subprob
 rawTerm -hard-> Misc
 rawTerm -hard-> Misc::mul_log_div_le_sub
 rawTerm -hard-> activeProfiles
-rawTerm -hard-> anchorBound
 rawTerm -hard-> anchorCoeff
 rawTerm -hard-> approxOp
 rawTerm -hard-> approxOp::approxOp.apply
+rawTerm -hard-> approxOp::approxOp.dirac_apply_nonneg
 rawTerm -hard-> approxOp::approxOp.eq_ofReal_of_finite
 rawTerm -hard-> approxOp::approxOp.ge_on_plateau
 rawTerm -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -6313,12 +6269,9 @@ rawTerm -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 rawTerm -hard-> approxOp::approxOp.mono_simple
 rawTerm -hard-> approxOp::approxOp.mono_upward_move
 rawTerm -hard-> approxOp::approxOp.tendsto_along_directed
-rawTerm -hard-> approxOpReal
-rawTerm -hard-> cellPushReal
 rawTerm -hard-> coeffMax
 rawTerm -hard-> gridMesh
 rawTerm -hard-> gridVal
-rawTerm -hard-> indReal
 rawTerm -hard-> rawCoeff
 rawTerm -hard-> sqFamily
 rawTerm -hard-> sqFamily::sqFamily.directed
@@ -6428,6 +6381,7 @@ wPlus -hard-> anchorBound
 wPlus -hard-> anchorCoeff
 wPlus -hard-> approxOp
 wPlus -hard-> approxOp::approxOp.apply
+wPlus -hard-> approxOp::approxOp.dirac_apply_nonneg
 wPlus -hard-> approxOp::approxOp.eq_ofReal_of_finite
 wPlus -hard-> approxOp::approxOp.ge_on_plateau
 wPlus -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -6439,8 +6393,6 @@ wPlus -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 wPlus -hard-> approxOp::approxOp.mono_simple
 wPlus -hard-> approxOp::approxOp.mono_upward_move
 wPlus -hard-> approxOp::approxOp.tendsto_along_directed
-wPlus -hard-> approxOpReal
-wPlus -hard-> cellPushReal
 wPlus -hard-> coeffMax
 wPlus -hard-> eta
 wPlus -hard-> eta::eta.nonneg
@@ -6449,7 +6401,6 @@ wPlus -hard-> eta::eta.one_sub_sq_pos
 wPlus -hard-> eta::eta.pos_of_nonempty
 wPlus -hard-> gridMesh
 wPlus -hard-> gridVal
-wPlus -hard-> indReal
 wPlus -hard-> kappa
 wPlus -hard-> psiBuf
 wPlus -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -6542,6 +6493,7 @@ wPlusReal -hard-> anchorBound
 wPlusReal -hard-> anchorCoeff
 wPlusReal -hard-> approxOp
 wPlusReal -hard-> approxOp::approxOp.apply
+wPlusReal -hard-> approxOp::approxOp.dirac_apply_nonneg
 wPlusReal -hard-> approxOp::approxOp.eq_ofReal_of_finite
 wPlusReal -hard-> approxOp::approxOp.ge_on_plateau
 wPlusReal -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -6553,8 +6505,6 @@ wPlusReal -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 wPlusReal -hard-> approxOp::approxOp.mono_simple
 wPlusReal -hard-> approxOp::approxOp.mono_upward_move
 wPlusReal -hard-> approxOp::approxOp.tendsto_along_directed
-wPlusReal -hard-> approxOpReal
-wPlusReal -hard-> cellPushReal
 wPlusReal -hard-> coeffMax
 wPlusReal -hard-> eta
 wPlusReal -hard-> eta::eta.nonneg
@@ -6563,7 +6513,6 @@ wPlusReal -hard-> eta::eta.one_sub_sq_pos
 wPlusReal -hard-> eta::eta.pos_of_nonempty
 wPlusReal -hard-> gridMesh
 wPlusReal -hard-> gridVal
-wPlusReal -hard-> indReal
 wPlusReal -hard-> kappa
 wPlusReal -hard-> psiBuf
 wPlusReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -6723,6 +6672,7 @@ wTent -hard-> anchorBound
 wTent -hard-> anchorCoeff
 wTent -hard-> approxOp
 wTent -hard-> approxOp::approxOp.apply
+wTent -hard-> approxOp::approxOp.dirac_apply_nonneg
 wTent -hard-> approxOp::approxOp.eq_ofReal_of_finite
 wTent -hard-> approxOp::approxOp.ge_on_plateau
 wTent -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -6735,7 +6685,6 @@ wTent -hard-> approxOp::approxOp.mono_simple
 wTent -hard-> approxOp::approxOp.mono_upward_move
 wTent -hard-> approxOp::approxOp.tendsto_along_directed
 wTent -hard-> approxOpReal
-wTent -hard-> cellPushReal
 wTent -hard-> coeffMax
 wTent -hard-> eta
 wTent -hard-> eta::eta.nonneg
@@ -6744,7 +6693,6 @@ wTent -hard-> eta::eta.one_sub_sq_pos
 wTent -hard-> eta::eta.pos_of_nonempty
 wTent -hard-> gridMesh
 wTent -hard-> gridVal
-wTent -hard-> indReal
 wTent -hard-> kappa
 wTent -hard-> psiBuf
 wTent -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -6835,6 +6783,7 @@ wTentReal -hard-> anchorBound
 wTentReal -hard-> anchorCoeff
 wTentReal -hard-> approxOp
 wTentReal -hard-> approxOp::approxOp.apply
+wTentReal -hard-> approxOp::approxOp.dirac_apply_nonneg
 wTentReal -hard-> approxOp::approxOp.eq_ofReal_of_finite
 wTentReal -hard-> approxOp::approxOp.ge_on_plateau
 wTentReal -hard-> approxOp::approxOp.ge_sum_rawTerm
@@ -6846,8 +6795,6 @@ wTentReal -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 wTentReal -hard-> approxOp::approxOp.mono_simple
 wTentReal -hard-> approxOp::approxOp.mono_upward_move
 wTentReal -hard-> approxOp::approxOp.tendsto_along_directed
-wTentReal -hard-> approxOpReal
-wTentReal -hard-> cellPushReal
 wTentReal -hard-> coeffMax
 wTentReal -hard-> eta
 wTentReal -hard-> eta::eta.nonneg
@@ -6856,7 +6803,6 @@ wTentReal -hard-> eta::eta.one_sub_sq_pos
 wTentReal -hard-> eta::eta.pos_of_nonempty
 wTentReal -hard-> gridMesh
 wTentReal -hard-> gridVal
-wTentReal -hard-> indReal
 wTentReal -hard-> kappa
 wTentReal -hard-> psiBuf
 wTentReal -hard-> psiBuf::TentParams.zero_le_a_vanishes

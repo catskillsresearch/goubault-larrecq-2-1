@@ -649,7 +649,6 @@
   ],
   "approxOp::approxOp.apply": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -667,7 +666,6 @@
   ],
   "approxOp::approxOp.ge_sum_rawTerm": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1217,5 +1215,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T05:51:10Z"
+ "generated": "2026-12-05T05:54:55Z"
 }
