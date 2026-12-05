@@ -113,6 +113,7 @@ VERIFIED: set[str] = {
     "eta",
     "kappa",
     "rawTerm",
+    "rawCoeff",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

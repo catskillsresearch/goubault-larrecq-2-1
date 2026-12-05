@@ -52,9 +52,16 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
-noncomputable def rawCoeff {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) : True := sorry
+/-- Raw anchor mass coefficient `(1 - η) w(r_S) β_S` (passs1 Layer 5.2). -/
+noncomputable def rawCoeff {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (μ : ContValuation D) (S : Finset D) : ℝ := by
+  classical
+  exact if μ (P.A S) < ENNReal.ofReal p.K then
+    (1 - eta P p) * wTent p (μ (P.A S)) * (μ (P.A S) - μ (P.B S)).toReal
+  else 0
+
 namespace rawCoeff
--- associated lemmas postponed
+
 end rawCoeff
 
 end GoubaultLarrecq21
