@@ -295,6 +295,8 @@ ContValuation -hard-> anchor::anchor.cell_dom
 ContValuation -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 ContValuation -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 ContValuation -hard-> anchor::anchor.upper_dom
+ContValuation -hard-> anchor::cell_dom_aux
+ContValuation -hard-> anchor::upper_dom_aux
 ContValuation -hard-> anchorBound
 ContValuation -hard-> anchorCoeff
 ContValuation -hard-> approxOp
@@ -568,6 +570,8 @@ ContinuousDcpo -hard-> anchor::anchor.cell_dom
 ContinuousDcpo -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 ContinuousDcpo -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 ContinuousDcpo -hard-> anchor::anchor.upper_dom
+ContinuousDcpo -hard-> anchor::cell_dom_aux
+ContinuousDcpo -hard-> anchor::upper_dom_aux
 ContinuousDcpo -hard-> anchorBound
 ContinuousDcpo -hard-> anchorCoeff
 ContinuousDcpo -hard-> approxOp
@@ -799,6 +803,8 @@ Dcpo -hard-> anchor::anchor.cell_dom
 Dcpo -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 Dcpo -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 Dcpo -hard-> anchor::anchor.upper_dom
+Dcpo -hard-> anchor::cell_dom_aux
+Dcpo -hard-> anchor::upper_dom_aux
 Dcpo -hard-> anchorBound
 Dcpo -hard-> anchorCoeff
 Dcpo -hard-> approxOp
@@ -1009,6 +1015,8 @@ DirectedHelpers -hard-> anchor::anchor.cell_dom
 DirectedHelpers -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 DirectedHelpers -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 DirectedHelpers -hard-> anchor::anchor.upper_dom
+DirectedHelpers -hard-> anchor::cell_dom_aux
+DirectedHelpers -hard-> anchor::upper_dom_aux
 DirectedHelpers -hard-> anchorBound
 DirectedHelpers -hard-> anchorCoeff
 DirectedHelpers -hard-> approxOp
@@ -1479,6 +1487,8 @@ IsFSDomain -hard-> anchor::anchor.cell_dom
 IsFSDomain -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 IsFSDomain -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 IsFSDomain -hard-> anchor::anchor.upper_dom
+IsFSDomain -hard-> anchor::cell_dom_aux
+IsFSDomain -hard-> anchor::upper_dom_aux
 IsFSDomain -hard-> anchorBound
 IsFSDomain -hard-> anchorCoeff
 IsFSDomain -hard-> approxOp
@@ -1641,6 +1651,8 @@ IsFinitelySeparated -hard-> anchor::anchor.cell_dom
 IsFinitelySeparated -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 IsFinitelySeparated -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 IsFinitelySeparated -hard-> anchor::anchor.upper_dom
+IsFinitelySeparated -hard-> anchor::cell_dom_aux
+IsFinitelySeparated -hard-> anchor::upper_dom_aux
 IsFinitelySeparated -hard-> anchorBound
 IsFinitelySeparated -hard-> anchorCoeff
 IsFinitelySeparated -hard-> approxOp
@@ -1802,6 +1814,8 @@ IsSimpleValuation -hard-> anchor::anchor.cell_dom
 IsSimpleValuation -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 IsSimpleValuation -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 IsSimpleValuation -hard-> anchor::anchor.upper_dom
+IsSimpleValuation -hard-> anchor::cell_dom_aux
+IsSimpleValuation -hard-> anchor::upper_dom_aux
 IsSimpleValuation -hard-> anchorBound
 IsSimpleValuation -hard-> anchorCoeff
 IsSimpleValuation -hard-> approxOp
@@ -2064,6 +2078,8 @@ ProbValuation -hard-> anchor::anchor.cell_dom
 ProbValuation -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 ProbValuation -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 ProbValuation -hard-> anchor::anchor.upper_dom
+ProbValuation -hard-> anchor::cell_dom_aux
+ProbValuation -hard-> anchor::upper_dom_aux
 ProbValuation -hard-> anchorBound
 ProbValuation -hard-> anchorCoeff
 ProbValuation -hard-> approxOp
@@ -2358,6 +2374,8 @@ ScottContinuous -hard-> anchor::anchor.cell_dom
 ScottContinuous -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 ScottContinuous -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 ScottContinuous -hard-> anchor::anchor.upper_dom
+ScottContinuous -hard-> anchor::cell_dom_aux
+ScottContinuous -hard-> anchor::upper_dom_aux
 ScottContinuous -hard-> anchorBound
 ScottContinuous -hard-> anchorCoeff
 ScottContinuous -hard-> approxOp
@@ -2577,6 +2595,8 @@ ScottOpen -hard-> anchor::anchor.cell_dom
 ScottOpen -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 ScottOpen -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 ScottOpen -hard-> anchor::anchor.upper_dom
+ScottOpen -hard-> anchor::cell_dom_aux
+ScottOpen -hard-> anchor::upper_dom_aux
 ScottOpen -hard-> anchorBound
 ScottOpen -hard-> anchorCoeff
 ScottOpen -hard-> approxOp
@@ -2803,6 +2823,8 @@ SubprobSet -hard-> anchor::anchor.cell_dom
 SubprobSet -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 SubprobSet -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 SubprobSet -hard-> anchor::anchor.upper_dom
+SubprobSet -hard-> anchor::cell_dom_aux
+SubprobSet -hard-> anchor::upper_dom_aux
 SubprobSet -hard-> anchorBound
 SubprobSet -hard-> anchorCoeff
 SubprobSet -hard-> approxOp
@@ -2956,6 +2978,8 @@ SubprobValuation -hard-> anchor::anchor.cell_dom
 SubprobValuation -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 SubprobValuation -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 SubprobValuation -hard-> anchor::anchor.upper_dom
+SubprobValuation -hard-> anchor::cell_dom_aux
+SubprobValuation -hard-> anchor::upper_dom_aux
 SubprobValuation -hard-> anchorBound
 SubprobValuation -hard-> anchorCoeff
 SubprobValuation -hard-> approxOp
@@ -3397,6 +3421,8 @@ WayBelow -hard-> anchor::anchor.cell_dom
 WayBelow -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 WayBelow -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 WayBelow -hard-> anchor::anchor.upper_dom
+WayBelow -hard-> anchor::cell_dom_aux
+WayBelow -hard-> anchor::upper_dom_aux
 WayBelow -hard-> anchorBound
 WayBelow -hard-> anchorCoeff
 WayBelow -hard-> approxOp
@@ -3705,12 +3731,23 @@ anchor -hard-> wTent::wTent.le_one
 anchor -hard-> wTent::wTent.nonneg
 anchor -hard-> wTentReal
 anchor -hard-> wTentReal::wTentReal.continuous
+anchor::anchor.cell_dom -uses-> Component2
 anchor::anchor.cell_dom -uses-> ProfileData
 anchor::anchor.cell_dom -hard-> anchor
+anchor::anchor.cell_dom -uses-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
+anchor::anchor.mem_scottOpen_imp_A_sub -uses-> Component2::upper_union_A_subset_of_anchors_mem
 anchor::anchor.mem_scottOpen_imp_A_sub -hard-> anchor
 anchor::anchor.not_mem_scottOpen_imp_C_disjoint -hard-> anchor
+anchor::anchor.upper_dom -uses-> Component2
 anchor::anchor.upper_dom -uses-> ProfileData
 anchor::anchor.upper_dom -hard-> anchor
+anchor::anchor.upper_dom -uses-> anchor::anchor.mem_scottOpen_imp_A_sub
+anchor::cell_dom_aux -uses-> Component2::cell_dom_aux
+anchor::cell_dom_aux -hard-> anchor
+anchor::cell_dom_aux -uses-> anchor::anchor.cell_dom
+anchor::upper_dom_aux -uses-> Component2::upper_dom_aux
+anchor::upper_dom_aux -hard-> anchor
+anchor::upper_dom_aux -uses-> anchor::anchor.upper_dom
 anchorBound -hard-> Component1
 anchorBound -hard-> Component1::batch_reaching_list
 anchorBound -hard-> Component1::component1_square_saturation
@@ -4026,6 +4063,8 @@ cellC -hard-> anchor::anchor.cell_dom
 cellC -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 cellC -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 cellC -hard-> anchor::anchor.upper_dom
+cellC -hard-> anchor::cell_dom_aux
+cellC -hard-> anchor::upper_dom_aux
 cellC -hard-> anchorBound
 cellC -hard-> anchorCoeff
 cellC -hard-> approxOp
@@ -4529,6 +4568,8 @@ diffVal -hard-> anchor::anchor.cell_dom
 diffVal -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 diffVal -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 diffVal -hard-> anchor::anchor.upper_dom
+diffVal -hard-> anchor::cell_dom_aux
+diffVal -hard-> anchor::upper_dom_aux
 diffVal -hard-> anchorBound
 diffVal -hard-> anchorCoeff
 diffVal -hard-> approxOp
@@ -4740,6 +4781,8 @@ dirac -hard-> anchor::anchor.cell_dom
 dirac -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 dirac -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 dirac -hard-> anchor::anchor.upper_dom
+dirac -hard-> anchor::cell_dom_aux
+dirac -hard-> anchor::upper_dom_aux
 dirac -hard-> anchorBound
 dirac -hard-> anchorCoeff
 dirac -hard-> approxOp
@@ -5219,6 +5262,8 @@ openA -hard-> anchor::anchor.cell_dom
 openA -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 openA -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 openA -hard-> anchor::anchor.upper_dom
+openA -hard-> anchor::cell_dom_aux
+openA -hard-> anchor::upper_dom_aux
 openA -hard-> anchorBound
 openA -hard-> anchorCoeff
 openA -hard-> approxOp
@@ -5359,6 +5404,8 @@ openB -hard-> anchor::anchor.cell_dom
 openB -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 openB -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 openB -hard-> anchor::anchor.upper_dom
+openB -hard-> anchor::cell_dom_aux
+openB -hard-> anchor::upper_dom_aux
 openB -hard-> anchorBound
 openB -hard-> anchorCoeff
 openB -hard-> approxOp
@@ -5580,6 +5627,8 @@ preimageUpperScottOpen -hard-> anchor::anchor.cell_dom
 preimageUpperScottOpen -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 preimageUpperScottOpen -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 preimageUpperScottOpen -hard-> anchor::anchor.upper_dom
+preimageUpperScottOpen -hard-> anchor::cell_dom_aux
+preimageUpperScottOpen -hard-> anchor::upper_dom_aux
 preimageUpperScottOpen -hard-> anchorBound
 preimageUpperScottOpen -hard-> anchorCoeff
 preimageUpperScottOpen -hard-> approxOp
@@ -5721,6 +5770,8 @@ profile -hard-> anchor::anchor.cell_dom
 profile -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 profile -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 profile -hard-> anchor::anchor.upper_dom
+profile -hard-> anchor::cell_dom_aux
+profile -hard-> anchor::upper_dom_aux
 profile -hard-> anchorBound
 profile -hard-> anchorCoeff
 profile -hard-> approxOp
@@ -5802,18 +5853,24 @@ profile::profile.attains_dSup -uses-> preimageUpperScottOpen
 profile::profile.attains_dSup -hard-> profile
 profile::profile.exists_mem_of_dSup -hard-> profile
 profile::profile.exists_mem_of_dSup -uses-> profile::profile.attains_dSup
+profile::profile.mem_iff -uses-> Component2
 profile::profile.mem_iff -hard-> profile
 profile::profile.mem_iff -uses-> profile::profile.exists_mem_of_dSup
 profile::profile.mem_iff -uses-> profile::profile.mono
 profile::profile.mem_iff -uses-> profile::profile.not_mem_iff
 profile::profile.mem_iff -uses-> profile::profile.subset_sep
 profile::profile.mem_iff -uses-> profileRange::profileRange.mem_iff
+profile::profile.mono -uses-> Component2
 profile::profile.mono -uses-> FPlus::FPlus.mono
 profile::profile.mono -uses-> approxOp::approxOp.mono
 profile::profile.mono -uses-> preimageUpperScottOpen
 profile::profile.mono -hard-> profile
 profile::profile.mono -uses-> profile::profile.attains_dSup
 profile::profile.mono -uses-> psiBuf::psiBuf.mono
+profile::profile.not_mem_iff -uses-> Component2::cell_dom_aux
+profile::profile.not_mem_iff -uses-> Component2::upper_dom_aux
+profile::profile.not_mem_iff -uses-> anchor::cell_dom_aux
+profile::profile.not_mem_iff -uses-> anchor::upper_dom_aux
 profile::profile.not_mem_iff -hard-> profile
 profile::profile.not_mem_iff -uses-> profile::profile.exists_mem_of_dSup
 profile::profile.subset_sep -hard-> profile
@@ -5885,6 +5942,8 @@ profileRange -hard-> anchor::anchor.cell_dom
 profileRange -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 profileRange -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 profileRange -hard-> anchor::anchor.upper_dom
+profileRange -hard-> anchor::cell_dom_aux
+profileRange -hard-> anchor::upper_dom_aux
 profileRange -hard-> anchorBound
 profileRange -hard-> anchorCoeff
 profileRange -hard-> approxOp
@@ -5960,9 +6019,12 @@ profileRange -hard-> wTent::wTent.le_one
 profileRange -hard-> wTent::wTent.nonneg
 profileRange -hard-> wTentReal
 profileRange -hard-> wTentReal::wTentReal.continuous
+profileRange::profileRange.mem_iff -uses-> Component2
 profileRange::profileRange.mem_iff -uses-> cellC::openA.preimage_insert_union
 profileRange::profileRange.mem_iff -uses-> cellC::openA.preimage_inter_eq_B
 profileRange::profileRange.mem_iff -hard-> profileRange
+profileRange::profileRange.mem_iff -uses-> profileRep
+profileRange::profileRange.mem_iff -uses-> profileRep::profileRep.spec
 profileRep -hard-> Component1
 profileRep -hard-> Component1::batch_reaching_list
 profileRep -hard-> Component1::component1_square_saturation
@@ -6030,6 +6092,8 @@ profileRep -hard-> anchor::anchor.cell_dom
 profileRep -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 profileRep -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 profileRep -hard-> anchor::anchor.upper_dom
+profileRep -hard-> anchor::cell_dom_aux
+profileRep -hard-> anchor::upper_dom_aux
 profileRep -hard-> anchorBound
 profileRep -hard-> anchorCoeff
 profileRep -hard-> approxOp
@@ -6093,6 +6157,8 @@ profileRep -hard-> wTent::wTent.le_one
 profileRep -hard-> wTent::wTent.nonneg
 profileRep -hard-> wTentReal
 profileRep -hard-> wTentReal::wTentReal.continuous
+profileRep::profileRep.spec -uses-> anchor::anchor.cell_dom
+profileRep::profileRep.spec -uses-> anchor::anchor.upper_dom
 profileRep::profileRep.spec -hard-> profileRep
 psiBuf -hard-> Component1
 psiBuf -hard-> Component1::batch_reaching_list
@@ -6353,6 +6419,8 @@ pushforward -hard-> anchor::anchor.cell_dom
 pushforward -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 pushforward -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 pushforward -hard-> anchor::anchor.upper_dom
+pushforward -hard-> anchor::cell_dom_aux
+pushforward -hard-> anchor::upper_dom_aux
 pushforward -hard-> anchorBound
 pushforward -hard-> anchorCoeff
 pushforward -hard-> approxOp

@@ -1,31 +1,28 @@
 {
- "updated": "2026-12-05T04:40:36Z",
+ "updated": "2026-12-05T04:45:12Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 116,
+ "sorryCount": 105,
  "counts": {
-  "open": 1,
-  "blocked": 124,
+  "open": 2,
+  "blocked": 112,
   "provisional": 6,
-  "done": 140
+  "done": 153
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 37,
+  "blocked": 34,
   "provisional": 1,
-  "done": 24
+  "done": 27
  },
  "subgoalCounts": {
-  "open": 1,
-  "blocked": 87,
+  "open": 2,
+  "blocked": 78,
   "provisional": 5,
-  "done": 116
+  "done": 126
  },
  "untagged": [
   "Component1::batch_reaching_list",
   "Component1::component1_square_saturation",
-  "Component2::cell_dom_aux",
-  "Component2::upper_dom_aux",
-  "Component2::upper_union_A_subset_of_anchors_mem",
   "Component3::ScottOpen.upper_preimage",
   "Component3::component3_anchor_dom",
   "Component3::component3_pushforward_sum",
@@ -82,10 +79,8 @@
   "TentParams::TentParams.a_lt_K0",
   "TentParams::TentParams.a_lt_a1",
   "WPlusReal::WPlusReal.continuous",
-  "anchor::anchor.cell_dom",
-  "anchor::anchor.mem_scottOpen_imp_A_sub",
-  "anchor::anchor.not_mem_scottOpen_imp_C_disjoint",
-  "anchor::anchor.upper_dom",
+  "anchor::cell_dom_aux",
+  "anchor::upper_dom_aux",
   "approxOp::approxOp.apply",
   "approxOp::approxOp.eq_ofReal_of_finite",
   "approxOp::approxOp.ge_on_plateau",
@@ -106,7 +101,6 @@
   "eta::eta.one_sub_pos",
   "eta::eta.one_sub_sq_pos",
   "eta::eta.pos_of_nonempty",
-  "profileRep::profileRep.spec",
   "psiBuf::TentParams.zero_le_a_vanishes",
   "psiBuf::psiBuf.bound",
   "psiBuf::psiBuf.continuous",
@@ -230,11 +224,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -248,7 +240,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -344,11 +335,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -362,7 +351,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -479,11 +467,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -497,7 +483,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -520,21 +505,16 @@
    "sectionTitle": "Proof components 1–7",
    "paper": "Component 2: profiles",
    "file": "GoubaultLarrecq21/Component2.lean",
-   "sorryCount": 4,
-   "holes": [
-    "component2_profile_anchor",
-    "cell_dom_aux",
-    "upper_dom_aux",
-    "upper_union_A_subset_of_anchors_mem"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
     "theorem": 3
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "provisional",
    "deps": [
     "Component1",
     "Component2::cell_dom_aux",
@@ -561,6 +541,8 @@
     "WayBelow",
     "activeProfiles",
     "anchor",
+    "anchor::anchor.cell_dom",
+    "anchor::anchor.upper_dom",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -581,7 +563,10 @@
     "openB",
     "preimageUpperScottOpen",
     "profile",
+    "profile::profile.mem_iff",
+    "profile::profile.mono",
     "profileRange",
+    "profileRange::profileRange.mem_iff",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -596,17 +581,12 @@
    ],
    "blockers": [
     "Component1",
-    "Component2::cell_dom_aux",
-    "Component2::upper_dom_aux",
-    "Component2::upper_union_A_subset_of_anchors_mem",
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -620,7 +600,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -631,7 +610,7 @@
     "wTent",
     "wTentReal"
    ],
-   "detail": "4 sorry: component2_profile_anchor, cell_dom_aux, upper_dom_aux, upper_union_A_subset_of_anchors_mem"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
   },
   {
    "id": "Component2::cell_dom_aux",
@@ -639,24 +618,24 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of Component 2: profiles",
+   "paper": "subgoal of Component 2",
    "parentGoal": "Component2",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/Component2.lean",
-   "sorryCount": 1,
-   "holes": [
-    "cell_dom_aux"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (Component 2): cell domination from equal profiles.",
    "axioms": [
-    "sorryAx"
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "Component1",
     "ContValuation",
@@ -680,6 +659,7 @@
     "WayBelow",
     "activeProfiles",
     "anchor",
+    "anchor::cell_dom_aux",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -700,6 +680,7 @@
     "openB",
     "preimageUpperScottOpen",
     "profile",
+    "profile::profile.not_mem_iff",
     "profileRange",
     "profileRep",
     "psiBuf",
@@ -713,57 +694,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "Component1",
-    "FPlus",
-    "FPlusReal",
-    "Misc",
-    "ProfileData",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "sorry: cell_dom_aux — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
-   "difficulty": {
-    "score": 12.3,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "14 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: cell_dom_aux — subgoal of Component 2 (in Component2) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component2::upper_dom_aux",
@@ -771,24 +703,24 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of Component 2: profiles",
+   "paper": "subgoal of Component 2",
    "parentGoal": "Component2",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/Component2.lean",
-   "sorryCount": 1,
-   "holes": [
-    "upper_dom_aux"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (Component 2): upper domination from profile inclusion.",
    "axioms": [
-    "sorryAx"
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "Component1",
     "ContValuation",
@@ -812,6 +744,7 @@
     "WayBelow",
     "activeProfiles",
     "anchor",
+    "anchor::upper_dom_aux",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -832,6 +765,7 @@
     "openB",
     "preimageUpperScottOpen",
     "profile",
+    "profile::profile.not_mem_iff",
     "profileRange",
     "profileRep",
     "psiBuf",
@@ -845,57 +779,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "Component1",
-    "FPlus",
-    "FPlusReal",
-    "Misc",
-    "ProfileData",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "sorry: upper_dom_aux — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
-   "difficulty": {
-    "score": 12.3,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "14 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: upper_dom_aux — subgoal of Component 2 (in Component2) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component2::upper_union_A_subset_of_anchors_mem",
@@ -903,24 +788,24 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of Component 2: profiles",
+   "paper": "subgoal of Component 2",
    "parentGoal": "Component2",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/Component2.lean",
-   "sorryCount": 1,
-   "holes": [
-    "upper_union_A_subset_of_anchors_mem"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (Component 2): capacity interface — anchors in `U` force `⋃ A_S ⊆ U`.",
    "axioms": [
-    "sorryAx"
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "Component1",
     "ContValuation",
@@ -944,6 +829,7 @@
     "WayBelow",
     "activeProfiles",
     "anchor",
+    "anchor::anchor.mem_scottOpen_imp_A_sub",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -977,59 +863,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "Component1",
-    "FPlus",
-    "FPlusReal",
-    "Misc",
-    "ProfileData",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "sorry: upper_union_A_subset_of_anchors_mem — subgoal of Component 2: profiles (in Component2) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
-   "difficulty": {
-    "score": 42.3,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "14 tokens; 0 binders; cites 0; heavy: anchor",
-    "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "anchor"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: upper_union_A_subset_of_anchors_mem — subgoal of Component 2 (in Component2) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component3",
@@ -1132,11 +967,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -1150,7 +983,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -1253,11 +1085,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -1271,7 +1101,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -1387,11 +1216,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -1405,7 +1232,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -1524,11 +1350,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -1542,7 +1366,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -1660,11 +1483,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -1678,7 +1499,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -1796,11 +1616,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -1814,7 +1632,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -1930,11 +1747,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -1948,7 +1763,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -2064,11 +1878,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -2082,7 +1894,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -2205,11 +2016,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -2223,7 +2032,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -2325,11 +2133,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -2343,7 +2149,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -2464,11 +2269,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -2482,7 +2285,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -2607,11 +2409,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -2625,7 +2425,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -2746,11 +2545,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -2764,7 +2561,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -2904,11 +2700,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -2922,7 +2716,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -3026,11 +2819,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -3044,7 +2835,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -3167,11 +2957,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -3185,7 +2973,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -3305,11 +3092,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -3323,7 +3108,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -3448,11 +3232,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -3466,7 +3248,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -3588,11 +3369,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -3606,7 +3385,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -3726,11 +3504,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -3744,7 +3520,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -3866,11 +3641,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -3884,7 +3657,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -4004,11 +3776,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -4022,7 +3792,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -4142,11 +3911,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -4160,7 +3927,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -4290,11 +4056,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -4308,7 +4072,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -4417,11 +4180,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -4435,7 +4196,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -4561,11 +4321,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -4579,7 +4337,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -4703,11 +4460,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -4721,7 +4476,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -4843,11 +4597,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -4861,7 +4613,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -4983,11 +4734,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -5001,7 +4750,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -6289,13 +6037,10 @@
     "FPlus::FPlus.cross_transport_comp",
     "FPlus::FPlus.mono",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -6370,13 +6115,10 @@
    ],
    "blockers": [
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -6476,15 +6218,12 @@
    "blockers": [
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "anchor",
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "profileRep",
     "psiReal",
     "psiReal::psiReal.continuous",
     "wPlus",
@@ -6580,13 +6319,10 @@
    ],
    "blockers": [
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -6679,13 +6415,10 @@
    ],
    "blockers": [
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -6766,13 +6499,10 @@
    ],
    "blockers": [
     "FPlusReal::FPlusReal.continuous",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "wPlusReal",
     "wTentReal"
    ],
@@ -6843,15 +6573,12 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "anchor",
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "profileRep",
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous",
     "wTentReal",
@@ -8384,11 +8111,9 @@
     "Main::V_one_twoPoint_not_FS",
     "Main::prob_retract_of_subprob",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -8402,7 +8127,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -8513,11 +8237,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -8531,7 +8253,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -8658,11 +8379,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -8676,7 +8395,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -8803,11 +8521,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -8821,7 +8537,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -8945,11 +8660,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -8963,7 +8676,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -9090,11 +8802,9 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -9108,7 +8818,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -9216,11 +8925,9 @@
     "FPlus",
     "FPlusReal",
     "Misc::mul_log_div_le_sub",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -9234,7 +8941,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -9328,11 +9034,9 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -9346,7 +9050,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -9415,9 +9118,9 @@
     "structure": 1
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -9446,13 +9149,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "anchor",
-    "anchor::anchor.cell_dom",
-    "anchor::anchor.upper_dom",
-    "profileRep"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · No sorry; not yet in VERIFIED (build + review, then add)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "ScottContinuous",
@@ -10122,16 +9820,13 @@
     "pushforward"
    ],
    "blockers": [
-    "ProfileData",
     "TentParams::TentParams.K0_lt_K",
     "TentParams::TentParams.K0_pos",
     "TentParams::TentParams.K_pos",
     "TentParams::TentParams.a1_pos",
     "TentParams::TentParams.a_lt_K0",
     "TentParams::TentParams.a_lt_a1",
-    "anchor",
-    "cellVal",
-    "profileRep"
+    "cellVal"
    ],
    "detail": "2 sorry: a_lt_a1, K0_lt_K"
   },
@@ -10191,10 +9886,7 @@
     "pushforward"
    ],
    "blockers": [
-    "ProfileData",
-    "anchor",
-    "cellVal",
-    "profileRep"
+    "cellVal"
    ],
    "detail": "sorry: TentParams.K0_lt_K — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -10268,10 +9960,7 @@
     "pushforward"
    ],
    "blockers": [
-    "ProfileData",
-    "anchor",
-    "cellVal",
-    "profileRep"
+    "cellVal"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K0_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
@@ -10329,10 +10018,7 @@
     "pushforward"
    ],
    "blockers": [
-    "ProfileData",
-    "anchor",
-    "cellVal",
-    "profileRep"
+    "cellVal"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
@@ -10390,10 +10076,7 @@
     "pushforward"
    ],
    "blockers": [
-    "ProfileData",
-    "anchor",
-    "cellVal",
-    "profileRep"
+    "cellVal"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a1_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
@@ -10451,10 +10134,7 @@
     "pushforward"
    ],
    "blockers": [
-    "ProfileData",
-    "anchor",
-    "cellVal",
-    "profileRep"
+    "cellVal"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a_lt_K0 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
@@ -10514,10 +10194,7 @@
     "pushforward"
    ],
    "blockers": [
-    "ProfileData",
-    "anchor",
-    "cellVal",
-    "profileRep"
+    "cellVal"
    ],
    "detail": "sorry: TentParams.a_lt_a1 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -10591,13 +10268,10 @@
     "wTentReal"
    ],
    "blockers": [
-    "ProfileData",
     "TentParams",
     "WPlusReal::WPlusReal.continuous",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "wPlusReal",
     "wTentReal"
    ],
@@ -10666,13 +10340,10 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "ProfileData",
     "TentParams",
-    "anchor",
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "profileRep",
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous",
     "wTentReal",
@@ -10869,10 +10540,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -10881,7 +10550,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -10900,22 +10568,16 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": null,
    "file": "GoubaultLarrecq21/anchor.lean",
-   "sorryCount": 5,
-   "holes": [
-    "anchor",
-    "cell_dom",
-    "upper_dom",
-    "mem_scottOpen_imp_A_sub",
-    "not_mem_scottOpen_imp_C_disjoint"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
-    "def": 1,
-    "theorem": 4
+    "theorem": 6,
+    "def": 1
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10934,6 +10596,8 @@
     "anchor::anchor.mem_scottOpen_imp_A_sub",
     "anchor::anchor.not_mem_scottOpen_imp_C_disjoint",
     "anchor::anchor.upper_dom",
+    "anchor::cell_dom_aux",
+    "anchor::upper_dom_aux",
     "cellC",
     "diffVal",
     "dirac",
@@ -10945,14 +10609,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "anchor::anchor.cell_dom",
-    "anchor::anchor.mem_scottOpen_imp_A_sub",
-    "anchor::anchor.not_mem_scottOpen_imp_C_disjoint",
-    "anchor::anchor.upper_dom",
-    "profileRep"
-   ],
-   "detail": "5 sorry: anchor, cell_dom, upper_dom, mem_scottOpen_imp_A_sub, not_mem_scottOpen_imp_C_disjoint"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "anchor::anchor.cell_dom",
@@ -10962,25 +10620,22 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": "subgoal of anchor",
    "parentGoal": "anchor",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/anchor.lean",
-   "sorryCount": 1,
-   "holes": [
-    "anchor.cell_dom"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (anchor): cell domination at the anchor.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10995,6 +10650,7 @@
     "SubprobSet",
     "SubprobValuation",
     "WayBelow",
+    "anchor::cell_dom_aux",
     "cellC",
     "diffVal",
     "dirac",
@@ -11004,30 +10660,11 @@
     "profile",
     "profileRange",
     "profileRep",
+    "profileRep::profileRep.spec",
     "pushforward"
    ],
-   "blockers": [
-    "profileRep"
-   ],
-   "detail": "sorry: anchor.cell_dom — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 58.8,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "95 tokens; 2 binders; cites 0; heavy: anchor",
-    "features": {
-     "tokens": 95,
-     "binders": 2,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "anchor"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: anchor.cell_dom — subgoal of anchor (in anchor) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "anchor::anchor.mem_scottOpen_imp_A_sub",
@@ -11037,24 +10674,22 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": "subgoal of anchor",
    "parentGoal": "anchor",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/anchor.lean",
-   "sorryCount": 1,
-   "holes": [
-    "anchor.mem_scottOpen_imp_A_sub"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (anchor): Scott-open interface `h_S ∈ U → A_S ⊆ U`.",
    "axioms": [
     "propext",
-    "sorryAx",
+    "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11069,6 +10704,7 @@
     "SubprobSet",
     "SubprobValuation",
     "WayBelow",
+    "anchor::anchor.upper_dom",
     "cellC",
     "diffVal",
     "dirac",
@@ -11080,28 +10716,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "profileRep"
-   ],
-   "detail": "sorry: anchor.mem_scottOpen_imp_A_sub — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
-   "difficulty": {
-    "score": 45.5,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "33 tokens; 0 binders; cites 0; heavy: anchor",
-    "features": {
-     "tokens": 33,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "anchor"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: anchor.mem_scottOpen_imp_A_sub — subgoal of anchor (in anchor) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "anchor::anchor.not_mem_scottOpen_imp_C_disjoint",
@@ -11111,24 +10727,22 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": "subgoal of anchor",
    "parentGoal": "anchor",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/anchor.lean",
-   "sorryCount": 1,
-   "holes": [
-    "anchor.not_mem_scottOpen_imp_C_disjoint"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (anchor): if `h_S ∉ U` then `f (f x) ∉ U` on the cell `C_S`.",
    "axioms": [
     "propext",
-    "sorryAx",
+    "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11143,6 +10757,7 @@
     "SubprobSet",
     "SubprobValuation",
     "WayBelow",
+    "anchor::anchor.cell_dom",
     "cellC",
     "diffVal",
     "dirac",
@@ -11154,28 +10769,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "profileRep"
-   ],
-   "detail": "sorry: anchor.not_mem_scottOpen_imp_C_disjoint — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
-   "difficulty": {
-    "score": 45.5,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "33 tokens; 0 binders; cites 0; heavy: anchor",
-    "features": {
-     "tokens": 33,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "anchor"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: anchor.not_mem_scottOpen_imp_C_disjoint — subgoal of anchor (in anchor) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "anchor::anchor.upper_dom",
@@ -11185,12 +10780,64 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": "subgoal of anchor",
    "parentGoal": "anchor",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/anchor.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (anchor): upper domination at the anchor.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "WayBelow",
+    "anchor::upper_dom_aux",
+    "cellC",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "profileRep",
+    "profileRep::profileRep.spec",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: anchor.upper_dom — subgoal of anchor (in anchor) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "anchor::cell_dom_aux",
+   "label": "cell_dom_aux",
+   "kind": "subgoal",
+   "section": "Profile",
+   "sectionTitle": "Profile–anchor decomposition",
+   "paper": "subgoal of anchor",
+   "parentGoal": "anchor",
    "tagged": false,
    "file": "GoubaultLarrecq21/anchor.lean",
-   "sorryCount": 1,
-   "holes": [
-    "anchor.upper_dom"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
@@ -11199,11 +10846,10 @@
    "doc": "",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11225,32 +10871,66 @@
     "openB",
     "preimageUpperScottOpen",
     "profile",
+    "profile::profile.not_mem_iff",
     "profileRange",
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "profileRep"
+   "blockers": [],
+   "detail": "proved: cell_dom_aux — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "anchor::upper_dom_aux",
+   "label": "upper_dom_aux",
+   "kind": "subgoal",
+   "section": "Profile",
+   "sectionTitle": "Profile–anchor decomposition",
+   "paper": "subgoal of anchor",
+   "parentGoal": "anchor",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/anchor.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "detail": "sorry: anchor.upper_dom — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 57.2,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "85 tokens; 2 binders; cites 0; heavy: anchor",
-    "features": {
-     "tokens": 85,
-     "binders": 2,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "anchor"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "WayBelow",
+    "cellC",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profile::profile.not_mem_iff",
+    "profileRange",
+    "profileRep",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: upper_dom_aux — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "anchorBound",
@@ -11319,10 +10999,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "approxOp",
     "cellVal",
@@ -11330,7 +11008,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -11406,15 +11083,12 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -11517,10 +11191,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "approxOp::approxOp.apply",
     "approxOp::approxOp.eq_ofReal_of_finite",
@@ -11539,7 +11211,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -11627,17 +11298,14 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "cellVal",
     "clamp",
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -11742,17 +11410,14 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "cellVal",
     "clamp",
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -11857,17 +11522,14 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "cellVal",
     "clamp",
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -11973,17 +11635,14 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "cellVal",
     "clamp",
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -12088,17 +11747,14 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "cellVal",
     "clamp",
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -12204,17 +11860,14 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "cellVal",
     "clamp",
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -12325,17 +11978,14 @@
     "FPlus",
     "FPlus::FPlus.mono",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "cellVal",
     "clamp",
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiBuf::psiBuf.mono",
     "psiReal",
@@ -12441,17 +12091,14 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "cellVal",
     "clamp",
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -12556,17 +12203,14 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "cellVal",
     "clamp",
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -12671,17 +12315,14 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "cellVal",
     "clamp",
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -12786,17 +12427,14 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "cellVal",
     "clamp",
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -12901,17 +12539,14 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "cellVal",
     "clamp",
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -13012,11 +12647,9 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -13027,7 +12660,6 @@
     "gridMesh",
     "gridVal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -13411,11 +13043,9 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -13427,7 +13057,6 @@
     "gridMesh",
     "gridVal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -13490,11 +13119,8 @@
     "pushforward"
    ],
    "blockers": [
-    "ProfileData",
-    "anchor",
     "cellVal::cellVal.le_A",
-    "cellVal::cellVal.univ",
-    "profileRep"
+    "cellVal::cellVal.univ"
    ],
    "detail": "3 sorry: cellVal, univ, le_A"
   },
@@ -13524,7 +13150,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13552,11 +13178,7 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "ProfileData",
-    "anchor",
-    "profileRep"
-   ],
+   "blockers": [],
    "detail": "sorry: cellVal.le_A — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 16.5,
@@ -13601,7 +13223,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13629,11 +13251,7 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "ProfileData",
-    "anchor",
-    "profileRep"
-   ],
+   "blockers": [],
    "detail": "sorry: cellVal.univ — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 16.5,
@@ -13705,13 +13323,10 @@
     "pushforward"
    ],
    "blockers": [
-    "ProfileData",
     "TentParams",
-    "anchor",
     "cellVal",
     "clamp::clamp.continuous",
-    "clamp::clamp.ofReal_le",
-    "profileRep"
+    "clamp::clamp.ofReal_le"
    ],
    "detail": "3 sorry: clamp, continuous, ofReal_le"
   },
@@ -13772,11 +13387,8 @@
     "pushforward"
    ],
    "blockers": [
-    "ProfileData",
     "TentParams",
-    "anchor",
-    "cellVal",
-    "profileRep"
+    "cellVal"
    ],
    "detail": "sorry: clamp.continuous — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -13853,11 +13465,8 @@
     "pushforward"
    ],
    "blockers": [
-    "ProfileData",
     "TentParams",
-    "anchor",
-    "cellVal",
-    "profileRep"
+    "cellVal"
    ],
    "detail": "sorry: clamp.ofReal_le — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -13942,16 +13551,13 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "anchorCoeff",
     "cellVal",
     "clamp",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -14475,17 +14081,14 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
     "eta::eta.nonneg",
     "eta::eta.one_sub_pos",
     "eta::eta.one_sub_sq_pos",
     "eta::eta.pos_of_nonempty",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -14566,13 +14169,10 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -14669,13 +14269,10 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -14770,13 +14367,10 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -14871,13 +14465,10 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -14972,11 +14563,9 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -14985,7 +14574,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -15067,11 +14655,9 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -15081,7 +14667,6 @@
     "eta",
     "gridMesh",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -15166,11 +14751,9 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -15183,7 +14766,6 @@
     "gridMesh",
     "gridVal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -15256,14 +14838,11 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
     "eta",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -16268,19 +15847,16 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": null,
    "file": "GoubaultLarrecq21/profileRep.lean",
-   "sorryCount": 2,
-   "holes": [
-    "profileRep",
-    "spec"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
     "theorem": 1
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16303,13 +15879,12 @@
     "preimageUpperScottOpen",
     "profile",
     "profileRange",
+    "profileRange::profileRange.mem_iff",
     "profileRep::profileRep.spec",
     "pushforward"
    ],
-   "blockers": [
-    "profileRep::profileRep.spec"
-   ],
-   "detail": "2 sorry: profileRep, spec"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "profileRep::profileRep.spec",
@@ -16319,25 +15894,22 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": "subgoal of profileRep",
    "parentGoal": "profileRep",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/profileRep.lean",
-   "sorryCount": 1,
-   "holes": [
-    "profileRep.spec"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (profileRep): the representative realizes the profile `S`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16360,28 +15932,11 @@
     "preimageUpperScottOpen",
     "profile",
     "profileRange",
+    "profileRange::profileRange.mem_iff",
     "pushforward"
    ],
    "blockers": [],
-   "detail": "sorry: profileRep.spec — subgoal of profileRep (in profileRep) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 48.8,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "53 tokens; 0 binders; cites 0; heavy: profile",
-    "features": {
-     "tokens": 53,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "profile"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: profileRep.spec — subgoal of profileRep (in profileRep) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "psiBuf",
@@ -16453,13 +16008,10 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiBuf::TentParams.zero_le_a_vanishes",
     "psiBuf::psiBuf.bound",
     "psiBuf::psiBuf.continuous",
@@ -16541,13 +16093,10 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -16642,13 +16191,10 @@
     "FPlus",
     "FPlus::FPlus.bound",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -16752,15 +16298,12 @@
     "FPlus::FPlus.continuous",
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "anchor",
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "profileRep",
     "psiReal",
     "psiReal::psiReal.continuous",
     "wPlus",
@@ -16862,13 +16405,10 @@
     "FPlus",
     "FPlus::FPlus.mono",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -16961,13 +16501,10 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -17049,13 +16586,10 @@
    ],
    "blockers": [
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal::psiReal.continuous",
     "wPlusReal",
     "wTentReal"
@@ -17131,15 +16665,12 @@
    "blockers": [
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "anchor",
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "profileRep",
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous",
     "wTentReal",
@@ -17286,15 +16817,12 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawTerm",
@@ -17367,15 +16895,12 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
     "eta",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -17468,11 +16993,9 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -17486,7 +17009,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -17585,11 +17107,9 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -17603,7 +17123,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -17713,11 +17232,9 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -17731,7 +17248,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -17844,11 +17360,9 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -17862,7 +17376,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -17975,11 +17488,9 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
-    "anchor",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -17993,7 +17504,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "profileRep",
     "psiBuf",
     "psiReal",
     "rawCoeff",
@@ -18163,13 +17673,10 @@
    ],
    "blockers": [
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlus::wPlus.continuous",
     "wPlus::wPlus.eq_one_on_plateau",
@@ -18251,15 +17758,12 @@
    "blockers": [
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "anchor",
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "profileRep",
     "psiReal",
     "psiReal::psiReal.continuous",
     "wPlusReal",
@@ -18349,13 +17853,10 @@
    ],
    "blockers": [
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlusReal",
     "wTentReal"
@@ -18444,13 +17945,10 @@
    ],
    "blockers": [
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlusReal",
     "wTentReal"
@@ -18537,13 +18035,10 @@
    ],
    "blockers": [
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlusReal",
     "wTentReal"
@@ -18618,12 +18113,9 @@
     "wPlusReal::wPlusReal.continuous"
    ],
    "blockers": [
-    "ProfileData",
     "TentParams",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "wPlusReal::wPlusReal.continuous"
    ],
    "detail": "2 sorry: wPlusReal, continuous"
@@ -18687,13 +18179,10 @@
     "pushforward"
    ],
    "blockers": [
-    "ProfileData",
     "TentParams",
-    "anchor",
     "cellVal",
     "clamp",
-    "clamp::clamp.continuous",
-    "profileRep"
+    "clamp::clamp.continuous"
    ],
    "detail": "sorry: wPlusReal.continuous — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -18778,13 +18267,10 @@
    ],
    "blockers": [
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -18869,15 +18355,12 @@
    "blockers": [
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "anchor",
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "profileRep",
     "psiReal",
     "psiReal::psiReal.continuous",
     "wPlus",
@@ -18971,13 +18454,10 @@
    ],
    "blockers": [
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlus",
     "wPlus::wPlus.eq_one_on_plateau",
@@ -19070,13 +18550,10 @@
    ],
    "blockers": [
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlus",
     "wPlus::wPlus.le_one",
@@ -19167,13 +18644,10 @@
    ],
    "blockers": [
     "FPlusReal",
-    "ProfileData",
     "TentParams",
     "WPlusReal",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "psiReal",
     "wPlus",
     "wPlus::wPlus.nonneg",
@@ -19251,12 +18725,9 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "ProfileData",
     "TentParams",
-    "anchor",
     "cellVal",
     "clamp",
-    "profileRep",
     "wPlusReal",
     "wTentReal::wTentReal.continuous"
    ],
@@ -19323,13 +18794,10 @@
     "wPlusReal::wPlusReal.continuous"
    ],
    "blockers": [
-    "ProfileData",
     "TentParams",
-    "anchor",
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "profileRep",
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous"
    ],
@@ -20835,6 +20303,16 @@
   },
   {
    "from": "ContValuation",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "anchor::upper_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -22200,6 +21678,16 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "anchor::upper_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -23355,6 +22843,16 @@
   },
   {
    "from": "Dcpo",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "anchor::upper_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -24401,6 +23899,16 @@
   {
    "from": "DirectedHelpers",
    "to": "anchor::anchor.upper_dom",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "anchor::upper_dom_aux",
    "kind": "hard"
   },
   {
@@ -26755,6 +26263,16 @@
   },
   {
    "from": "IsFSDomain",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
+   "to": "anchor::upper_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -27565,6 +27083,16 @@
   },
   {
    "from": "IsFinitelySeparated",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
+   "to": "anchor::upper_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -28366,6 +27894,16 @@
   {
    "from": "IsSimpleValuation",
    "to": "anchor::anchor.upper_dom",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "anchor::upper_dom_aux",
    "kind": "hard"
   },
   {
@@ -29676,6 +29214,16 @@
   {
    "from": "ProbValuation",
    "to": "anchor::anchor.upper_dom",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
+   "to": "anchor::upper_dom_aux",
    "kind": "hard"
   },
   {
@@ -31150,6 +30698,16 @@
   },
   {
    "from": "ScottContinuous",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "anchor::upper_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -32241,6 +31799,16 @@
   {
    "from": "ScottOpen",
    "to": "anchor::anchor.upper_dom",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "anchor::upper_dom_aux",
    "kind": "hard"
   },
   {
@@ -33375,6 +32943,16 @@
   },
   {
    "from": "SubprobSet",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
+   "to": "anchor::upper_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -34136,6 +33714,16 @@
   {
    "from": "SubprobValuation",
    "to": "anchor::anchor.upper_dom",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
+   "to": "anchor::upper_dom_aux",
    "kind": "hard"
   },
   {
@@ -36345,6 +35933,16 @@
   },
   {
    "from": "WayBelow",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "anchor::upper_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -37885,6 +37483,11 @@
   },
   {
    "from": "anchor::anchor.cell_dom",
+   "to": "Component2",
+   "kind": "uses"
+  },
+  {
+   "from": "anchor::anchor.cell_dom",
    "to": "ProfileData",
    "kind": "uses"
   },
@@ -37892,6 +37495,16 @@
    "from": "anchor::anchor.cell_dom",
    "to": "anchor",
    "kind": "subgoal"
+  },
+  {
+   "from": "anchor::anchor.cell_dom",
+   "to": "anchor::anchor.not_mem_scottOpen_imp_C_disjoint",
+   "kind": "uses"
+  },
+  {
+   "from": "anchor::anchor.mem_scottOpen_imp_A_sub",
+   "to": "Component2::upper_union_A_subset_of_anchors_mem",
+   "kind": "uses"
   },
   {
    "from": "anchor::anchor.mem_scottOpen_imp_A_sub",
@@ -37905,6 +37518,11 @@
   },
   {
    "from": "anchor::anchor.upper_dom",
+   "to": "Component2",
+   "kind": "uses"
+  },
+  {
+   "from": "anchor::anchor.upper_dom",
    "to": "ProfileData",
    "kind": "uses"
   },
@@ -37912,6 +37530,41 @@
    "from": "anchor::anchor.upper_dom",
    "to": "anchor",
    "kind": "subgoal"
+  },
+  {
+   "from": "anchor::anchor.upper_dom",
+   "to": "anchor::anchor.mem_scottOpen_imp_A_sub",
+   "kind": "uses"
+  },
+  {
+   "from": "anchor::cell_dom_aux",
+   "to": "Component2::cell_dom_aux",
+   "kind": "uses"
+  },
+  {
+   "from": "anchor::cell_dom_aux",
+   "to": "anchor",
+   "kind": "subgoal"
+  },
+  {
+   "from": "anchor::cell_dom_aux",
+   "to": "anchor::anchor.cell_dom",
+   "kind": "uses"
+  },
+  {
+   "from": "anchor::upper_dom_aux",
+   "to": "Component2::upper_dom_aux",
+   "kind": "uses"
+  },
+  {
+   "from": "anchor::upper_dom_aux",
+   "to": "anchor",
+   "kind": "subgoal"
+  },
+  {
+   "from": "anchor::upper_dom_aux",
+   "to": "anchor::anchor.upper_dom",
+   "kind": "uses"
   },
   {
    "from": "anchorBound",
@@ -39486,6 +39139,16 @@
   {
    "from": "cellC",
    "to": "anchor::anchor.upper_dom",
+   "kind": "hard"
+  },
+  {
+   "from": "cellC",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "cellC",
+   "to": "anchor::upper_dom_aux",
    "kind": "hard"
   },
   {
@@ -42005,6 +41668,16 @@
   },
   {
    "from": "diffVal",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "anchor::upper_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -43056,6 +42729,16 @@
   {
    "from": "dirac",
    "to": "anchor::anchor.upper_dom",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "anchor::upper_dom_aux",
    "kind": "hard"
   },
   {
@@ -45455,6 +45138,16 @@
   },
   {
    "from": "openA",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
+   "to": "anchor::upper_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -46151,6 +45844,16 @@
   {
    "from": "openB",
    "to": "anchor::anchor.upper_dom",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "anchor::upper_dom_aux",
    "kind": "hard"
   },
   {
@@ -47260,6 +46963,16 @@
   },
   {
    "from": "preimageUpperScottOpen",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
+   "to": "anchor::upper_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -47965,6 +47678,16 @@
   },
   {
    "from": "profile",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "anchor::upper_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -48366,6 +48089,11 @@
   {
    "from": "profile::profile.exists_mem_of_dSup",
    "to": "profile::profile.attains_dSup",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.mem_iff",
+   "to": "Component2",
    "kind": "uses"
   },
   {
@@ -48400,6 +48128,11 @@
   },
   {
    "from": "profile::profile.mono",
+   "to": "Component2",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.mono",
    "to": "FPlus::FPlus.mono",
    "kind": "uses"
   },
@@ -48426,6 +48159,26 @@
   {
    "from": "profile::profile.mono",
    "to": "psiBuf::psiBuf.mono",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.not_mem_iff",
+   "to": "Component2::cell_dom_aux",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.not_mem_iff",
+   "to": "Component2::upper_dom_aux",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.not_mem_iff",
+   "to": "anchor::cell_dom_aux",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.not_mem_iff",
+   "to": "anchor::upper_dom_aux",
    "kind": "uses"
   },
   {
@@ -48781,6 +48534,16 @@
   {
    "from": "profileRange",
    "to": "anchor::anchor.upper_dom",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
+   "to": "anchor::upper_dom_aux",
    "kind": "hard"
   },
   {
@@ -49160,6 +48923,11 @@
   },
   {
    "from": "profileRange::profileRange.mem_iff",
+   "to": "Component2",
+   "kind": "uses"
+  },
+  {
+   "from": "profileRange::profileRange.mem_iff",
    "to": "cellC::openA.preimage_insert_union",
    "kind": "uses"
   },
@@ -49172,6 +48940,16 @@
    "from": "profileRange::profileRange.mem_iff",
    "to": "profileRange",
    "kind": "subgoal"
+  },
+  {
+   "from": "profileRange::profileRange.mem_iff",
+   "to": "profileRep",
+   "kind": "uses"
+  },
+  {
+   "from": "profileRange::profileRange.mem_iff",
+   "to": "profileRep::profileRep.spec",
+   "kind": "uses"
   },
   {
    "from": "profileRep",
@@ -49510,6 +49288,16 @@
   },
   {
    "from": "profileRep",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRep",
+   "to": "anchor::upper_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRep",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -49822,6 +49610,16 @@
    "from": "profileRep",
    "to": "wTentReal::wTentReal.continuous",
    "kind": "hard"
+  },
+  {
+   "from": "profileRep::profileRep.spec",
+   "to": "anchor::anchor.cell_dom",
+   "kind": "uses"
+  },
+  {
+   "from": "profileRep::profileRep.spec",
+   "to": "anchor::anchor.upper_dom",
+   "kind": "uses"
   },
   {
    "from": "profileRep::profileRep.spec",
@@ -51121,6 +50919,16 @@
   {
    "from": "pushforward",
    "to": "anchor::anchor.upper_dom",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "anchor::cell_dom_aux",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "anchor::upper_dom_aux",
    "kind": "hard"
   },
   {
@@ -55777,7 +55585,7 @@
   },
   {
    "from": "anchor::anchor.cell_dom",
-   "to": "anchor"
+   "to": "anchor::anchor.not_mem_scottOpen_imp_C_disjoint"
   },
   {
    "from": "anchor::anchor.mem_scottOpen_imp_A_sub",
@@ -55789,7 +55597,15 @@
   },
   {
    "from": "anchor::anchor.upper_dom",
-   "to": "anchor"
+   "to": "anchor::anchor.mem_scottOpen_imp_A_sub"
+  },
+  {
+   "from": "anchor::cell_dom_aux",
+   "to": "anchor::anchor.cell_dom"
+  },
+  {
+   "from": "anchor::upper_dom_aux",
+   "to": "anchor::anchor.upper_dom"
   },
   {
    "from": "anchorBound",
@@ -56305,19 +56121,11 @@
   },
   {
    "from": "profileRep",
-   "to": "anchor::anchor.cell_dom"
+   "to": "anchor::cell_dom_aux"
   },
   {
    "from": "profileRep",
-   "to": "anchor::anchor.mem_scottOpen_imp_A_sub"
-  },
-  {
-   "from": "profileRep",
-   "to": "anchor::anchor.not_mem_scottOpen_imp_C_disjoint"
-  },
-  {
-   "from": "profileRep",
-   "to": "anchor::anchor.upper_dom"
+   "to": "anchor::upper_dom_aux"
   },
   {
    "from": "profileRep::profileRep.spec",
@@ -56502,17 +56310,17 @@
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 0,
+   "T1": 2,
    "T2": 0,
-   "T3": 1,
+   "T3": 0,
    "T4": 0,
    "T5": 0
   },
   "blocked": {
-   "T1": 45,
+   "T1": 41,
    "T2": 9,
-   "T3": 25,
-   "T4": 8,
+   "T3": 22,
+   "T4": 6,
    "T5": 0
   }
  }

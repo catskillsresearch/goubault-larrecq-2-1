@@ -34,16 +34,18 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
+/-- Chosen representative `x_S ∈ C_S` for each realized profile `S ∈ R`. -/
 noncomputable def profileRep {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
     (S : Finset D) (hS : S ∈ profileRange M f) : D :=
-  sorry
+  Classical.choose ((profileRange.mem_iff M f S).mp hS)
 
 namespace profileRep
 
+/-- **Subgoal** (profileRep): the representative realizes the profile `S`. -/
 theorem spec {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
     (S : Finset D) (hS : S ∈ profileRange M f) :
     profile M f (profileRep M f S hS) = S :=
-  sorry
+  Classical.choose_spec ((profileRange.mem_iff M f S).mp hS)
 
 end profileRep
 

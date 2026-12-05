@@ -94,6 +94,10 @@ VERIFIED: set[str] = {
     "openA",
     "openB",
     "cellC",
+    "profileRep",
+    "anchor",
+    "Component2",
+    "ProfileData",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

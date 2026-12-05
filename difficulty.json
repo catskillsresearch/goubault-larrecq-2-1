@@ -1,42 +1,58 @@
 {
- "updated": "2026-12-05T04:40:36Z",
+ "updated": "2026-12-05T04:45:12Z",
  "formula": "Quick heuristic difficulty ranking of unfinished subgoals (no proving, no Lean runs).\n\nEach open or blocked subgoal gets a 0–100 score from cheap static features of its Lean statement\nand docstring, and a tier T1 (trivial) … T5 (major theorem):\n\n  score = 10 (base)\n        + length   min(30, tokens / 6)          statement size\n        + binders  min(15, 1.5 · #∀∃∑∫⨆⨅⋃fun)   quantifier / binder load\n        + uses     min(20, 4 · #cited subgoals)  how many other subgoals it assembles\n        + depth    min(15, 1.5 · #unfinished subgoals reachable only transitively through cited\n                   subgoals)  how much unfinished theory sits underneath it\n        + heavy    30 if it names a big theorem or theory (BDG, Fukushima, Riesz, Hausdorff,\n                   stopping times / first exit times, joint measurability, …),\n                   +10 more if the docstring cites a reference ([AM71], [Fuk93], …) or says\n                   \"standard\"; +10 for an assembly step (\"assembly\", \"proof\")\n        − light    15 if it looks like bookkeeping (coord, mono, congr, measurable, a.e.\n                   transfer, linearity, monotonicity, subsequence, trivial cases) and names no\n                   heavy theory\n  clamped to [0, 100].  Tiers: T1 < 20 ≤ T2 < 35 ≤ T3 < 55 ≤ T4 < 75 ≤ T5.",
  "counts": {
   "open": {
-   "T1": 0,
+   "T1": 2,
    "T2": 0,
-   "T3": 1,
+   "T3": 0,
    "T4": 0,
    "T5": 0
   },
   "blocked": {
-   "T1": 45,
+   "T1": 41,
    "T2": 9,
-   "T3": 25,
-   "T4": 8,
+   "T3": 22,
+   "T4": 6,
    "T5": 0
   }
  },
  "open": [
   {
-   "id": "profileRep::profileRep.spec",
-   "score": 48.8,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "53 tokens; 0 binders; cites 0; heavy: profile",
+   "id": "cellVal::cellVal.le_A",
+   "score": 16.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "39 tokens; 0 binders; cites 0",
    "features": {
-    "tokens": 53,
+    "tokens": 39,
     "binders": 0,
     "uses": 0,
     "deep": 0,
-    "heavy": [
-     "profile"
-    ],
+    "heavy": [],
     "cite": false,
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of profileRep"
+   "paper": "subgoal of cellVal"
+  },
+  {
+   "id": "cellVal::cellVal.univ",
+   "score": 16.5,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "39 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 39,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of cellVal"
   }
  ],
  "blocked": [
@@ -345,42 +361,6 @@
     "light": false
    },
    "paper": "subgoal of Component 1: square saturation"
-  },
-  {
-   "id": "Component2::cell_dom_aux",
-   "score": 12.3,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "14 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 14,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of Component 2: profiles"
-  },
-  {
-   "id": "Component2::upper_dom_aux",
-   "score": 12.3,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "14 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 14,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of Component 2: profiles"
   },
   {
    "id": "Component6::atom_add_updates",
@@ -743,42 +723,6 @@
    "paper": "subgoal of wPlusReal"
   },
   {
-   "id": "cellVal::cellVal.le_A",
-   "score": 16.5,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "39 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 39,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of cellVal"
-  },
-  {
-   "id": "cellVal::cellVal.univ",
-   "score": 16.5,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "39 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 39,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of cellVal"
-  },
-  {
    "id": "psiBuf::psiBuf.bound",
    "score": 16.7,
    "tier": "T1",
@@ -1031,26 +975,6 @@
     "light": false
    },
    "paper": "subgoal of wPlus"
-  },
-  {
-   "id": "Component2::upper_union_A_subset_of_anchors_mem",
-   "score": 42.3,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "14 tokens; 0 binders; cites 0; heavy: anchor",
-   "features": {
-    "tokens": 14,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "anchor"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of Component 2: profiles"
   },
   {
    "id": "Component3::component3_anchor_dom",
@@ -1377,46 +1301,6 @@
    "paper": "subgoal of approximating operator Q (Component 5)"
   },
   {
-   "id": "anchor::anchor.mem_scottOpen_imp_A_sub",
-   "score": 45.5,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "33 tokens; 0 binders; cites 0; heavy: anchor",
-   "features": {
-    "tokens": 33,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "anchor"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of anchor"
-  },
-  {
-   "id": "anchor::anchor.not_mem_scottOpen_imp_C_disjoint",
-   "score": 45.5,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "33 tokens; 0 binders; cites 0; heavy: anchor",
-   "features": {
-    "tokens": 33,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "anchor"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of anchor"
-  },
-  {
    "id": "wTent::wTent.eq_one_on_plateau",
    "score": 45.5,
    "tier": "T3",
@@ -1517,26 +1401,6 @@
    "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
   },
   {
-   "id": "anchor::anchor.upper_dom",
-   "score": 57.2,
-   "tier": "T4",
-   "tierName": "hard",
-   "reason": "85 tokens; 2 binders; cites 0; heavy: anchor",
-   "features": {
-    "tokens": 85,
-    "binders": 2,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "anchor"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of anchor"
-  },
-  {
    "id": "Component5::component5_capacity_and_separation",
    "score": 57.5,
    "tier": "T4",
@@ -1578,26 +1442,6 @@
     "light": false
    },
    "paper": "subgoal of Component 5: capacity & separation"
-  },
-  {
-   "id": "anchor::anchor.cell_dom",
-   "score": 58.8,
-   "tier": "T4",
-   "tierName": "hard",
-   "reason": "95 tokens; 2 binders; cites 0; heavy: anchor",
-   "features": {
-    "tokens": 95,
-    "binders": 2,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "anchor"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of anchor"
   },
   {
    "id": "sqFamily::sqFamily.directed",

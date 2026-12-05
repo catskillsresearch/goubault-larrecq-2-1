@@ -10,13 +10,19 @@
    "Quot.sound"
   ],
   "Component2::cell_dom_aux": [
-   "sorryAx"
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
   ],
   "Component2::upper_dom_aux": [
-   "sorryAx"
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
   ],
   "Component2::upper_union_A_subset_of_anchors_mem": [
-   "sorryAx"
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
   ],
   "Component3::ScottOpen.upper_preimage": [
    "propext",
@@ -560,23 +566,31 @@
   "WayBelow::WayBelow.trans_le": [],
   "anchor::anchor.cell_dom": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "anchor::anchor.mem_scottOpen_imp_A_sub": [
    "propext",
-   "sorryAx",
+   "Classical.choice",
    "Quot.sound"
   ],
   "anchor::anchor.not_mem_scottOpen_imp_C_disjoint": [
    "propext",
-   "sorryAx",
+   "Classical.choice",
    "Quot.sound"
   ],
   "anchor::anchor.upper_dom": [
    "propext",
-   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchor::cell_dom_aux": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchor::upper_dom_aux": [
+   "propext",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -877,7 +891,6 @@
   ],
   "profileRep::profileRep.spec": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1005,5 +1018,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T04:40:34Z"
+ "generated": "2026-12-05T04:45:11Z"
 }
