@@ -36,7 +36,21 @@ theorem mono (p : TentParams) {R₁ R₂ t₁ t₂ : ℝ≥0∞}
 theorem bound (p : TentParams) (R t : ℝ≥0∞) :
     0 ≤ FPlus p R t ∧
     FPlus p R t ≤ p.b * (p.a1 - p.a) ∧
-    ENNReal.ofReal (FPlus p R t) ≤ ENNReal.ofReal p.b * R := sorry
+    ENNReal.ofReal (FPlus p R t) ≤ ENNReal.ofReal p.b * R := by
+  refine ⟨?_, ?_, ?_⟩
+  · unfold FPlus
+    exact FPlusReal.nonneg p (clamp.nonneg p.a1 R) (clamp.nonneg p.a1 t)
+  · unfold FPlus
+    exact FPlusReal.le_cap p (clamp.nonneg p.a1 R) (clamp.nonneg p.a1 t)
+  · unfold FPlus
+    have hle := FPlusReal.le_b_mul_R p (clamp.nonneg p.a1 R) (clamp.nonneg p.a1 t)
+    calc ENNReal.ofReal (FPlusReal p (clamp p.a1 R) (clamp p.a1 t))
+        ≤ ENNReal.ofReal (p.b * clamp p.a1 R) := ENNReal.ofReal_le_ofReal hle
+      _ = ENNReal.ofReal p.b * ENNReal.ofReal (clamp p.a1 R) :=
+          ENNReal.ofReal_mul (le_of_lt p.hb)
+      _ ≤ ENNReal.ofReal p.b * R := by
+          gcongr
+          exact clamp.ofReal_le p.a1 R
 
 /-- **Subgoal** (FPlus): cross-profile transport (passs1 `component4_cross_transport_comp`). -/
 theorem cross_transport_comp (p : TentParams) {t q R : ℝ}

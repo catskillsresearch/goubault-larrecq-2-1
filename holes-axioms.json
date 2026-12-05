@@ -252,7 +252,6 @@
   "Dissection::Dissection.wayBelow_subset_of_mem": [],
   "FPlus::FPlus.bound": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -279,13 +278,11 @@
   ],
   "FPlusReal::FPlusReal.le_b_mul_R": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "FPlusReal::FPlusReal.le_cap": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1130,5 +1127,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T05:37:56Z"
+ "generated": "2026-12-05T05:40:40Z"
 }

@@ -79,13 +79,78 @@ theorem le_diag (p : TentParams) {R t : ℝ} (hR : 0 ≤ R) (ht : 0 ≤ t) :
   · push_neg at h
     simp [FPlusReal, min_eq_right (le_of_lt h)]
 
+private theorem diagonal_le_cap (p : TentParams) {R : ℝ} :
+    FPlusReal p R R ≤ p.b * (p.a1 - p.a) := by
+  have hF :
+      FPlusReal p R R = min R p.a1 * wPlusReal p R - WPlusReal p (min R p.a1) := by
+    dsimp [FPlusReal]
+    simp only [min_self]
+  by_cases hRa : R ≤ p.a
+  · have hmin : min R p.a1 ≤ p.a := by
+      rw [min_eq_left (hRa.trans (le_of_lt p.a_lt_a1))]
+      exact hRa
+    rw [hF, wPlusReal.eq_zero_of_le_a (p := p) (x := R) hRa,
+      WPlusReal.eq_zero_of_le_a (p := p) (x := min R p.a1) hmin]
+    simp
+    exact mul_nonneg p.hb.le (sub_nonneg.mpr (le_of_lt (TentParams.a_lt_a1 p)))
+  · by_cases hRa1 : R ≤ p.a1
+    · have hta : p.a < R := lt_of_not_ge hRa
+      have hu : min R p.a1 = R := min_eq_left hRa1
+      have hw := wPlusReal.eq_log_of_mem_Ioo (p := p) (x := R) hta hRa1
+      have hW : WPlusReal p R = p.b * (R * Real.log (R / p.a) - R + p.a) := by
+        dsimp [WPlusReal]
+        simp [not_le.mpr hta, hRa1]
+      rw [hF, hu, hw, hW]
+      have hle : R - p.a ≤ p.a1 - p.a := by linarith [hRa1, hta, p.ha.le]
+      ring_nf
+      nlinarith [hle, p.hb.le]
+    · have ha1lt : p.a1 < R := lt_of_not_ge hRa1
+      have hu : min R p.a1 = p.a1 := min_eq_right (le_of_lt ha1lt)
+      rw [hF, hu, wPlusReal.eq_one_of_gt_a1 (p := p) (x := R) ha1lt, WPlusReal.WPlusReal_at_a1 p]
+      ring_nf
+      exact le_rfl
+
 /-- **Subgoal** (FPlusReal): uniform cap bound (passs1 `FPlusReal_le_cap`). -/
 theorem le_cap (p : TentParams) {R t : ℝ} (hR : 0 ≤ R) (ht : 0 ≤ t) :
-    FPlusReal p R t ≤ p.b * (p.a1 - p.a) := sorry
+    FPlusReal p R t ≤ p.b * (p.a1 - p.a) :=
+  (le_diag p hR ht).trans (diagonal_le_cap (p := p) (R := R))
+
+private theorem diagonal_le_b_mul_R (p : TentParams) {R : ℝ} (hR : 0 ≤ R) :
+    FPlusReal p R R ≤ p.b * R := by
+  have hF :
+      FPlusReal p R R = min R p.a1 * wPlusReal p R - WPlusReal p (min R p.a1) := by
+    dsimp [FPlusReal]
+    simp only [min_self]
+  by_cases hRa : R ≤ p.a
+  · have hmin : min R p.a1 ≤ p.a := by
+      rw [min_eq_left (hRa.trans (le_of_lt p.a_lt_a1))]
+      exact hRa
+    rw [hF, wPlusReal.eq_zero_of_le_a (p := p) (x := R) hRa,
+      WPlusReal.eq_zero_of_le_a (p := p) (x := min R p.a1) hmin]
+    simp
+    exact mul_nonneg p.hb.le hR
+  · by_cases hRa1 : R ≤ p.a1
+    · have hta : p.a < R := lt_of_not_ge hRa
+      have hu : min R p.a1 = R := min_eq_left hRa1
+      have hw := wPlusReal.eq_log_of_mem_Ioo (p := p) (x := R) hta hRa1
+      have hW : WPlusReal p R = p.b * (R * Real.log (R / p.a) - R + p.a) := by
+        dsimp [WPlusReal]
+        simp [not_le.mpr hta, hRa1]
+      rw [hF, hu, hw, hW]
+      ring_nf
+      nlinarith [p.hb.le, p.ha.le, hta]
+    · have hta : p.a < R := lt_of_not_ge hRa
+      have ha1lt : p.a1 < R := lt_of_not_ge hRa1
+      have hu : min R p.a1 = p.a1 := min_eq_right (le_of_lt ha1lt)
+      rw [hF, hu, wPlusReal.eq_one_of_gt_a1 (p := p) (x := R) ha1lt, WPlusReal.WPlusReal_at_a1 p]
+      have hcap : p.a1 - p.a ≤ R := by linarith [hta, ha1lt, p.ha.le]
+      ring_nf
+      nlinarith [p.hb.le, hcap]
 
 /-- **Subgoal** (FPlusReal): linear-in-`R` bound (passs1 `FPlusReal_le_b_mul_R`). -/
 theorem le_b_mul_R (p : TentParams) {R t : ℝ} (hR : 0 ≤ R) (ht : 0 ≤ t) :
-    FPlusReal p R t ≤ p.b * R := sorry
+    FPlusReal p R t ≤ p.b * R :=
+  (le_diag p hR ht).trans (diagonal_le_b_mul_R p hR)
 
 end FPlusReal
 
