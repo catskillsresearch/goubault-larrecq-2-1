@@ -401,8 +401,6 @@ ContValuation -hard-> wPlus::wPlus.continuous
 ContValuation -hard-> wPlus::wPlus.eq_one_on_plateau
 ContValuation -hard-> wPlus::wPlus.le_one
 ContValuation -hard-> wPlus::wPlus.nonneg
-ContValuation -hard-> wPlusReal
-ContValuation -hard-> wPlusReal::wPlusReal.continuous
 ContValuation -hard-> wTent
 ContValuation -hard-> wTent::wTent.continuous
 ContValuation -hard-> wTent::wTent.eq_one_on_plateau
@@ -659,8 +657,6 @@ ContinuousDcpo -hard-> wPlus::wPlus.continuous
 ContinuousDcpo -hard-> wPlus::wPlus.eq_one_on_plateau
 ContinuousDcpo -hard-> wPlus::wPlus.le_one
 ContinuousDcpo -hard-> wPlus::wPlus.nonneg
-ContinuousDcpo -hard-> wPlusReal
-ContinuousDcpo -hard-> wPlusReal::wPlusReal.continuous
 ContinuousDcpo -hard-> wTent
 ContinuousDcpo -hard-> wTent::wTent.continuous
 ContinuousDcpo -hard-> wTent::wTent.eq_one_on_plateau
@@ -913,8 +909,6 @@ Dcpo -hard-> wPlus::wPlus.continuous
 Dcpo -hard-> wPlus::wPlus.eq_one_on_plateau
 Dcpo -hard-> wPlus::wPlus.le_one
 Dcpo -hard-> wPlus::wPlus.nonneg
-Dcpo -hard-> wPlusReal
-Dcpo -hard-> wPlusReal::wPlusReal.continuous
 Dcpo -hard-> wTent
 Dcpo -hard-> wTent::wTent.continuous
 Dcpo -hard-> wTent::wTent.eq_one_on_plateau
@@ -1100,8 +1094,6 @@ DirectedHelpers -hard-> wPlus::wPlus.continuous
 DirectedHelpers -hard-> wPlus::wPlus.eq_one_on_plateau
 DirectedHelpers -hard-> wPlus::wPlus.le_one
 DirectedHelpers -hard-> wPlus::wPlus.nonneg
-DirectedHelpers -hard-> wPlusReal
-DirectedHelpers -hard-> wPlusReal::wPlusReal.continuous
 DirectedHelpers -hard-> wTent
 DirectedHelpers -hard-> wTent::wTent.continuous
 DirectedHelpers -hard-> wTent::wTent.eq_one_on_plateau
@@ -1574,8 +1566,6 @@ IsFSDomain -hard-> wPlus::wPlus.continuous
 IsFSDomain -hard-> wPlus::wPlus.eq_one_on_plateau
 IsFSDomain -hard-> wPlus::wPlus.le_one
 IsFSDomain -hard-> wPlus::wPlus.nonneg
-IsFSDomain -hard-> wPlusReal
-IsFSDomain -hard-> wPlusReal::wPlusReal.continuous
 IsFSDomain -hard-> wTent
 IsFSDomain -hard-> wTent::wTent.continuous
 IsFSDomain -hard-> wTent::wTent.eq_one_on_plateau
@@ -1740,8 +1730,6 @@ IsFinitelySeparated -hard-> wPlus::wPlus.continuous
 IsFinitelySeparated -hard-> wPlus::wPlus.eq_one_on_plateau
 IsFinitelySeparated -hard-> wPlus::wPlus.le_one
 IsFinitelySeparated -hard-> wPlus::wPlus.nonneg
-IsFinitelySeparated -hard-> wPlusReal
-IsFinitelySeparated -hard-> wPlusReal::wPlusReal.continuous
 IsFinitelySeparated -hard-> wTent
 IsFinitelySeparated -hard-> wTent::wTent.continuous
 IsFinitelySeparated -hard-> wTent::wTent.eq_one_on_plateau
@@ -1905,8 +1893,6 @@ IsSimpleValuation -hard-> wPlus::wPlus.continuous
 IsSimpleValuation -hard-> wPlus::wPlus.eq_one_on_plateau
 IsSimpleValuation -hard-> wPlus::wPlus.le_one
 IsSimpleValuation -hard-> wPlus::wPlus.nonneg
-IsSimpleValuation -hard-> wPlusReal
-IsSimpleValuation -hard-> wPlusReal::wPlusReal.continuous
 IsSimpleValuation -hard-> wTent
 IsSimpleValuation -hard-> wTent::wTent.continuous
 IsSimpleValuation -hard-> wTent::wTent.eq_one_on_plateau
@@ -2171,8 +2157,6 @@ ProbValuation -hard-> wPlus::wPlus.continuous
 ProbValuation -hard-> wPlus::wPlus.eq_one_on_plateau
 ProbValuation -hard-> wPlus::wPlus.le_one
 ProbValuation -hard-> wPlus::wPlus.nonneg
-ProbValuation -hard-> wPlusReal
-ProbValuation -hard-> wPlusReal::wPlusReal.continuous
 ProbValuation -hard-> wTent
 ProbValuation -hard-> wTent::wTent.continuous
 ProbValuation -hard-> wTent::wTent.eq_one_on_plateau
@@ -2296,8 +2280,6 @@ ProfileData -hard-> wPlus::wPlus.continuous
 ProfileData -hard-> wPlus::wPlus.eq_one_on_plateau
 ProfileData -hard-> wPlus::wPlus.le_one
 ProfileData -hard-> wPlus::wPlus.nonneg
-ProfileData -hard-> wPlusReal
-ProfileData -hard-> wPlusReal::wPlusReal.continuous
 ProfileData -hard-> wTent
 ProfileData -hard-> wTent::wTent.continuous
 ProfileData -hard-> wTent::wTent.eq_one_on_plateau
@@ -2474,8 +2456,6 @@ ScottContinuous -hard-> wPlus::wPlus.continuous
 ScottContinuous -hard-> wPlus::wPlus.eq_one_on_plateau
 ScottContinuous -hard-> wPlus::wPlus.le_one
 ScottContinuous -hard-> wPlus::wPlus.nonneg
-ScottContinuous -hard-> wPlusReal
-ScottContinuous -hard-> wPlusReal::wPlusReal.continuous
 ScottContinuous -hard-> wTent
 ScottContinuous -hard-> wTent::wTent.continuous
 ScottContinuous -hard-> wTent::wTent.eq_one_on_plateau
@@ -2722,8 +2702,6 @@ ScottOpen -hard-> wPlus::wPlus.continuous
 ScottOpen -hard-> wPlus::wPlus.eq_one_on_plateau
 ScottOpen -hard-> wPlus::wPlus.le_one
 ScottOpen -hard-> wPlus::wPlus.nonneg
-ScottOpen -hard-> wPlusReal
-ScottOpen -hard-> wPlusReal::wPlusReal.continuous
 ScottOpen -hard-> wTent
 ScottOpen -hard-> wTent::wTent.continuous
 ScottOpen -hard-> wTent::wTent.eq_one_on_plateau
@@ -2925,8 +2903,6 @@ SubprobSet -hard-> wPlus::wPlus.continuous
 SubprobSet -hard-> wPlus::wPlus.eq_one_on_plateau
 SubprobSet -hard-> wPlus::wPlus.le_one
 SubprobSet -hard-> wPlus::wPlus.nonneg
-SubprobSet -hard-> wPlusReal
-SubprobSet -hard-> wPlusReal::wPlusReal.continuous
 SubprobSet -hard-> wTent
 SubprobSet -hard-> wTent::wTent.continuous
 SubprobSet -hard-> wTent::wTent.eq_one_on_plateau
@@ -3082,8 +3058,6 @@ SubprobValuation -hard-> wPlus::wPlus.continuous
 SubprobValuation -hard-> wPlus::wPlus.eq_one_on_plateau
 SubprobValuation -hard-> wPlus::wPlus.le_one
 SubprobValuation -hard-> wPlus::wPlus.nonneg
-SubprobValuation -hard-> wPlusReal
-SubprobValuation -hard-> wPlusReal::wPlusReal.continuous
 SubprobValuation -hard-> wTent
 SubprobValuation -hard-> wTent::wTent.continuous
 SubprobValuation -hard-> wTent::wTent.eq_one_on_plateau
@@ -3203,7 +3177,9 @@ TentParams -hard-> wPlus::wPlus.eq_one_on_plateau
 TentParams -hard-> wPlus::wPlus.le_one
 TentParams -hard-> wPlus::wPlus.nonneg
 TentParams -hard-> wPlusReal
+TentParams -hard-> wPlusReal::wPlusReal.b_mul_log_a1_a
 TentParams -hard-> wPlusReal::wPlusReal.continuous
+TentParams -hard-> wPlusReal::wPlusReal.eq_of_mem_frontier_Iic
 TentParams -hard-> wTent
 TentParams -hard-> wTent::wTent.continuous
 TentParams -hard-> wTent::wTent.eq_one_on_plateau
@@ -3218,6 +3194,7 @@ TentParams::TentParams.K_pos -hard-> TentParams
 TentParams::TentParams.a1_pos -hard-> TentParams
 TentParams::TentParams.a_lt_K0 -hard-> TentParams
 TentParams::TentParams.a_lt_a1 -hard-> TentParams
+TentParams::TentParams.a_lt_a1 -uses-> wPlusReal::wPlusReal.continuous
 WPlusReal -hard-> Component1
 WPlusReal -hard-> Component1::batch_reaching_list
 WPlusReal -hard-> Component1::component1_square_saturation
@@ -3537,8 +3514,6 @@ WayBelow -hard-> wPlus::wPlus.continuous
 WayBelow -hard-> wPlus::wPlus.eq_one_on_plateau
 WayBelow -hard-> wPlus::wPlus.le_one
 WayBelow -hard-> wPlus::wPlus.nonneg
-WayBelow -hard-> wPlusReal
-WayBelow -hard-> wPlusReal::wPlusReal.continuous
 WayBelow -hard-> wTent
 WayBelow -hard-> wTent::wTent.continuous
 WayBelow -hard-> wTent::wTent.eq_one_on_plateau
@@ -3755,8 +3730,6 @@ anchor -hard-> wPlus::wPlus.continuous
 anchor -hard-> wPlus::wPlus.eq_one_on_plateau
 anchor -hard-> wPlus::wPlus.le_one
 anchor -hard-> wPlus::wPlus.nonneg
-anchor -hard-> wPlusReal
-anchor -hard-> wPlusReal::wPlusReal.continuous
 anchor -hard-> wTent
 anchor -hard-> wTent::wTent.continuous
 anchor -hard-> wTent::wTent.eq_one_on_plateau
@@ -4156,8 +4129,6 @@ cellC -hard-> wPlus::wPlus.continuous
 cellC -hard-> wPlus::wPlus.eq_one_on_plateau
 cellC -hard-> wPlus::wPlus.le_one
 cellC -hard-> wPlus::wPlus.nonneg
-cellC -hard-> wPlusReal
-cellC -hard-> wPlusReal::wPlusReal.continuous
 cellC -hard-> wTent
 cellC -hard-> wTent::wTent.continuous
 cellC -hard-> wTent::wTent.eq_one_on_plateau
@@ -4334,8 +4305,6 @@ cellVal -hard-> wPlus::wPlus.continuous
 cellVal -hard-> wPlus::wPlus.eq_one_on_plateau
 cellVal -hard-> wPlus::wPlus.le_one
 cellVal -hard-> wPlus::wPlus.nonneg
-cellVal -hard-> wPlusReal
-cellVal -hard-> wPlusReal::wPlusReal.continuous
 cellVal -hard-> wTent
 cellVal -hard-> wTent::wTent.continuous
 cellVal -hard-> wTent::wTent.eq_one_on_plateau
@@ -4447,8 +4416,6 @@ clamp -hard-> wPlus::wPlus.continuous
 clamp -hard-> wPlus::wPlus.eq_one_on_plateau
 clamp -hard-> wPlus::wPlus.le_one
 clamp -hard-> wPlus::wPlus.nonneg
-clamp -hard-> wPlusReal
-clamp -hard-> wPlusReal::wPlusReal.continuous
 clamp -hard-> wTent
 clamp -hard-> wTent::wTent.continuous
 clamp -hard-> wTent::wTent.eq_one_on_plateau
@@ -4463,7 +4430,6 @@ clamp::clamp.continuous -hard-> clamp
 clamp::clamp.continuous -uses-> psiBuf::psiBuf.continuous
 clamp::clamp.continuous -uses-> psiReal::psiReal.continuous
 clamp::clamp.continuous -uses-> wPlus::wPlus.continuous
-clamp::clamp.continuous -uses-> wPlusReal::wPlusReal.continuous
 clamp::clamp.continuous -uses-> wTent::wTent.continuous
 clamp::clamp.continuous -uses-> wTentReal::wTentReal.continuous
 clamp::clamp.min_ofReal_ne_top -hard-> clamp
@@ -4686,8 +4652,6 @@ diffVal -hard-> wPlus::wPlus.continuous
 diffVal -hard-> wPlus::wPlus.eq_one_on_plateau
 diffVal -hard-> wPlus::wPlus.le_one
 diffVal -hard-> wPlus::wPlus.nonneg
-diffVal -hard-> wPlusReal
-diffVal -hard-> wPlusReal::wPlusReal.continuous
 diffVal -hard-> wTent
 diffVal -hard-> wTent::wTent.continuous
 diffVal -hard-> wTent::wTent.eq_one_on_plateau
@@ -4901,8 +4865,6 @@ dirac -hard-> wPlus::wPlus.continuous
 dirac -hard-> wPlus::wPlus.eq_one_on_plateau
 dirac -hard-> wPlus::wPlus.le_one
 dirac -hard-> wPlus::wPlus.nonneg
-dirac -hard-> wPlusReal
-dirac -hard-> wPlusReal::wPlusReal.continuous
 dirac -hard-> wTent
 dirac -hard-> wTent::wTent.continuous
 dirac -hard-> wTent::wTent.eq_one_on_plateau
@@ -5373,8 +5335,6 @@ openA -hard-> wPlus::wPlus.continuous
 openA -hard-> wPlus::wPlus.eq_one_on_plateau
 openA -hard-> wPlus::wPlus.le_one
 openA -hard-> wPlus::wPlus.nonneg
-openA -hard-> wPlusReal
-openA -hard-> wPlusReal::wPlusReal.continuous
 openA -hard-> wTent
 openA -hard-> wTent::wTent.continuous
 openA -hard-> wTent::wTent.eq_one_on_plateau
@@ -5515,8 +5475,6 @@ openB -hard-> wPlus::wPlus.continuous
 openB -hard-> wPlus::wPlus.eq_one_on_plateau
 openB -hard-> wPlus::wPlus.le_one
 openB -hard-> wPlus::wPlus.nonneg
-openB -hard-> wPlusReal
-openB -hard-> wPlusReal::wPlusReal.continuous
 openB -hard-> wTent
 openB -hard-> wTent::wTent.continuous
 openB -hard-> wTent::wTent.eq_one_on_plateau
@@ -5743,8 +5701,6 @@ preimageUpperScottOpen -hard-> wPlus::wPlus.continuous
 preimageUpperScottOpen -hard-> wPlus::wPlus.eq_one_on_plateau
 preimageUpperScottOpen -hard-> wPlus::wPlus.le_one
 preimageUpperScottOpen -hard-> wPlus::wPlus.nonneg
-preimageUpperScottOpen -hard-> wPlusReal
-preimageUpperScottOpen -hard-> wPlusReal::wPlusReal.continuous
 preimageUpperScottOpen -hard-> wTent
 preimageUpperScottOpen -hard-> wTent::wTent.continuous
 preimageUpperScottOpen -hard-> wTent::wTent.eq_one_on_plateau
@@ -5891,8 +5847,6 @@ profile -hard-> wPlus::wPlus.continuous
 profile -hard-> wPlus::wPlus.eq_one_on_plateau
 profile -hard-> wPlus::wPlus.le_one
 profile -hard-> wPlus::wPlus.nonneg
-profile -hard-> wPlusReal
-profile -hard-> wPlusReal::wPlusReal.continuous
 profile -hard-> wTent
 profile -hard-> wTent::wTent.continuous
 profile -hard-> wTent::wTent.eq_one_on_plateau
@@ -6063,8 +6017,6 @@ profileRange -hard-> wPlus::wPlus.continuous
 profileRange -hard-> wPlus::wPlus.eq_one_on_plateau
 profileRange -hard-> wPlus::wPlus.le_one
 profileRange -hard-> wPlus::wPlus.nonneg
-profileRange -hard-> wPlusReal
-profileRange -hard-> wPlusReal::wPlusReal.continuous
 profileRange -hard-> wTent
 profileRange -hard-> wTent::wTent.continuous
 profileRange -hard-> wTent::wTent.eq_one_on_plateau
@@ -6203,8 +6155,6 @@ profileRep -hard-> wPlus::wPlus.continuous
 profileRep -hard-> wPlus::wPlus.eq_one_on_plateau
 profileRep -hard-> wPlus::wPlus.le_one
 profileRep -hard-> wPlus::wPlus.nonneg
-profileRep -hard-> wPlusReal
-profileRep -hard-> wPlusReal::wPlusReal.continuous
 profileRep -hard-> wTent
 profileRep -hard-> wTent::wTent.continuous
 profileRep -hard-> wTent::wTent.eq_one_on_plateau
@@ -6553,8 +6503,6 @@ pushforward -hard-> wPlus::wPlus.continuous
 pushforward -hard-> wPlus::wPlus.eq_one_on_plateau
 pushforward -hard-> wPlus::wPlus.le_one
 pushforward -hard-> wPlus::wPlus.nonneg
-pushforward -hard-> wPlusReal
-pushforward -hard-> wPlusReal::wPlusReal.continuous
 pushforward -hard-> wTent
 pushforward -hard-> wTent::wTent.continuous
 pushforward -hard-> wTent::wTent.eq_one_on_plateau
@@ -6978,6 +6926,8 @@ wPlusReal -hard-> wTent::wTent.le_one
 wPlusReal -hard-> wTent::wTent.nonneg
 wPlusReal -hard-> wTentReal
 wPlusReal -hard-> wTentReal::wTentReal.continuous
+wPlusReal::wPlusReal.b_mul_log_a1_a -hard-> wPlusReal
+wPlusReal::wPlusReal.b_mul_log_a1_a -uses-> wPlusReal::wPlusReal.continuous
 wPlusReal::wPlusReal.continuous -uses-> FPlus::FPlus.continuous
 wPlusReal::wPlusReal.continuous -uses-> FPlusReal::FPlusReal.continuous
 wPlusReal::wPlusReal.continuous -uses-> WPlusReal::WPlusReal.continuous
@@ -6987,6 +6937,8 @@ wPlusReal::wPlusReal.continuous -uses-> wPlus::wPlus.continuous
 wPlusReal::wPlusReal.continuous -hard-> wPlusReal
 wPlusReal::wPlusReal.continuous -uses-> wTent::wTent.continuous
 wPlusReal::wPlusReal.continuous -uses-> wTentReal::wTentReal.continuous
+wPlusReal::wPlusReal.eq_of_mem_frontier_Iic -hard-> wPlusReal
+wPlusReal::wPlusReal.eq_of_mem_frontier_Iic -uses-> wPlusReal::wPlusReal.continuous
 wTent -hard-> Component1
 wTent -hard-> Component1::batch_reaching_list
 wTent -hard-> Component1::component1_square_saturation

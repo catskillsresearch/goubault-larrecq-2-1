@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T04:55:42Z",
+ "updated": "2026-12-05T05:01:22Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 97,
+ "sorryCount": 95,
  "counts": {
   "open": 1,
-  "blocked": 104,
+  "blocked": 102,
   "provisional": 2,
-  "done": 168
+  "done": 172
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 31,
+  "blocked": 30,
   "provisional": 1,
-  "done": 30
+  "done": 31
  },
  "subgoalCounts": {
   "open": 1,
-  "blocked": 73,
+  "blocked": 72,
   "provisional": 1,
-  "done": 138
+  "done": 141
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -112,7 +112,8 @@
   "wPlus::wPlus.eq_one_on_plateau",
   "wPlus::wPlus.le_one",
   "wPlus::wPlus.nonneg",
-  "wPlusReal::wPlusReal.continuous",
+  "wPlusReal::wPlusReal.b_mul_log_a1_a",
+  "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic",
   "wTent::wTent.continuous",
   "wTent::wTent.eq_one_on_plateau",
   "wTent::wTent.le_one",
@@ -239,7 +240,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -347,7 +347,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -479,7 +478,6 @@
     "sqFamily::sqFamily.fs",
     "sqFamily::sqFamily.isLUB",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -590,7 +588,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -970,7 +967,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -1085,7 +1081,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -1213,7 +1208,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -1344,7 +1338,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -1474,7 +1467,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -1604,7 +1596,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -1732,7 +1723,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -1860,7 +1850,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -1995,7 +1984,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -2109,7 +2097,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -2242,7 +2229,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -2379,7 +2365,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -2512,7 +2497,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -2664,7 +2648,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -2780,7 +2763,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -2915,7 +2897,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -3047,7 +3028,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -3184,7 +3164,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -3318,7 +3297,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -3450,7 +3428,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -3584,7 +3561,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -3716,7 +3692,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -3848,7 +3823,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -3990,7 +3964,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -4111,7 +4084,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -4249,7 +4221,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -4385,7 +4356,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -4519,7 +4489,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -4653,7 +4622,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -5937,7 +5905,6 @@
     "WPlusReal",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -6012,7 +5979,6 @@
     "WPlusReal",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -6115,8 +6081,6 @@
     "psiReal::psiReal.continuous",
     "wPlus",
     "wPlus::wPlus.continuous",
-    "wPlusReal",
-    "wPlusReal::wPlusReal.continuous",
     "wTent",
     "wTent::wTent.continuous",
     "wTentReal",
@@ -6209,7 +6173,6 @@
     "WPlusReal",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -6302,7 +6265,6 @@
     "WPlusReal",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -6381,7 +6343,6 @@
    "blockers": [
     "FPlusReal::FPlusReal.continuous",
     "WPlusReal",
-    "wPlusReal",
     "wTentReal"
    ],
    "detail": "2 sorry: FPlusReal, continuous"
@@ -6453,8 +6414,6 @@
    "blockers": [
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "wPlusReal",
-    "wPlusReal::wPlusReal.continuous",
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
@@ -8004,7 +7963,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -8127,7 +8085,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -8266,7 +8223,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -8405,7 +8361,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -8541,7 +8496,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -8680,7 +8634,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -8800,7 +8753,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -8906,7 +8858,6 @@
     "rawTerm",
     "sqFamily",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -10110,7 +10061,6 @@
    ],
    "blockers": [
     "WPlusReal::WPlusReal.continuous",
-    "wPlusReal",
     "wTentReal"
    ],
    "detail": "2 sorry: WPlusReal, continuous"
@@ -10178,8 +10128,6 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "wPlusReal",
-    "wPlusReal::wPlusReal.continuous",
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
@@ -10386,7 +10334,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -10841,7 +10788,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -10919,7 +10865,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -11038,7 +10983,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -11130,7 +11074,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -11239,7 +11182,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -11348,7 +11290,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -11458,7 +11399,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -11567,7 +11507,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -11677,7 +11616,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -11793,7 +11731,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -11902,7 +11839,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -12011,7 +11947,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -12120,7 +12055,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -12229,7 +12163,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -12338,7 +12271,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -12448,7 +12380,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -12842,7 +12773,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -13297,7 +13227,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -13823,7 +13752,6 @@
     "psiBuf",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -13905,7 +13833,6 @@
     "psiReal",
     "wPlus",
     "wPlus::wPlus.nonneg",
-    "wPlusReal",
     "wTent",
     "wTent::wTent.nonneg",
     "wTentReal"
@@ -14001,7 +13928,6 @@
     "psiBuf",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -14096,7 +14022,6 @@
     "psiBuf",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -14191,7 +14116,6 @@
     "psiBuf",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -14295,7 +14219,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -14385,7 +14308,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -14481,7 +14403,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -14553,7 +14474,6 @@
     "psiBuf",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -15723,7 +15643,6 @@
     "psiBuf::psiBuf.self_taper_comp",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -15800,7 +15719,6 @@
     "WPlusReal",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -15895,7 +15813,6 @@
     "WPlusReal",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -16002,8 +15919,6 @@
     "psiReal::psiReal.continuous",
     "wPlus",
     "wPlus::wPlus.continuous",
-    "wPlusReal",
-    "wPlusReal::wPlusReal.continuous",
     "wTent",
     "wTent::wTent.continuous",
     "wTentReal",
@@ -16102,7 +16017,6 @@
     "WPlusReal",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -16195,7 +16109,6 @@
     "WPlusReal",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -16276,7 +16189,6 @@
     "FPlusReal",
     "WPlusReal",
     "psiReal::psiReal.continuous",
-    "wPlusReal",
     "wTentReal"
    ],
    "detail": "2 sorry: psiReal, continuous"
@@ -16352,8 +16264,6 @@
     "FPlusReal::FPlusReal.continuous",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "wPlusReal",
-    "wPlusReal::wPlusReal.continuous",
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
@@ -16505,7 +16415,6 @@
     "psiReal",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -16579,7 +16488,6 @@
     "psiBuf",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -16690,7 +16598,6 @@
     "sqFamily::sqFamily.fs",
     "sqFamily::sqFamily.isLUB",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -16797,7 +16704,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -16919,7 +16825,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -17044,7 +16949,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -17169,7 +17073,6 @@
     "rawCoeff",
     "rawTerm",
     "wPlus",
-    "wPlusReal",
     "wTent",
     "wTentReal"
    ],
@@ -17339,7 +17242,6 @@
     "wPlus::wPlus.eq_one_on_plateau",
     "wPlus::wPlus.le_one",
     "wPlus::wPlus.nonneg",
-    "wPlusReal",
     "wTentReal"
    ],
    "detail": "5 sorry: wPlus, nonneg, le_one, continuous, eq_one_on_plateau"
@@ -17419,8 +17321,6 @@
     "WPlusReal::WPlusReal.continuous",
     "psiReal",
     "psiReal::psiReal.continuous",
-    "wPlusReal",
-    "wPlusReal::wPlusReal.continuous",
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
@@ -17508,7 +17408,6 @@
     "FPlusReal",
     "WPlusReal",
     "psiReal",
-    "wPlusReal",
     "wTentReal"
    ],
    "detail": "sorry: wPlus.eq_one_on_plateau — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -17597,7 +17496,6 @@
     "FPlusReal",
     "WPlusReal",
     "psiReal",
-    "wPlusReal",
     "wTentReal"
    ],
    "detail": "sorry: wPlus.le_one — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -17684,7 +17582,6 @@
     "FPlusReal",
     "WPlusReal",
     "psiReal",
-    "wPlusReal",
     "wTentReal"
    ],
    "detail": "sorry: wPlus.nonneg — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -17712,54 +17609,54 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": null,
    "file": "GoubaultLarrecq21/wPlusReal.lean",
-   "sorryCount": 2,
-   "holes": [
-    "wPlusReal",
-    "continuous"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
+    "theorem": 3
+   },
+   "paperGoal": false,
+   "verified": true,
+   "kind": "goal",
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "wPlusReal::wPlusReal.b_mul_log_a1_a",
+    "wPlusReal::wPlusReal.continuous",
+    "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic"
+   ],
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "wPlusReal::wPlusReal.b_mul_log_a1_a",
+   "label": "b_mul_log_a1_a",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wPlusReal",
+   "parentGoal": "wPlusReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/wPlusReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
-   "verified": false,
-   "kind": "goal",
-   "status": "blocked",
+   "verified": true,
+   "doc": "Log-height identity `b · log(a₁/a) = 1` (passs1 `wPlusReal_at_a1`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward",
-    "wPlusReal::wPlusReal.continuous"
+    "TentParams"
    ],
-   "blockers": [
-    "wPlusReal::wPlusReal.continuous"
-   ],
-   "detail": "2 sorry: wPlusReal, continuous"
+   "blockers": [],
+   "detail": "proved: wPlusReal.b_mul_log_a1_a — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "wPlusReal::wPlusReal.continuous",
@@ -17769,74 +17666,55 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "subgoal of wPlusReal",
    "parentGoal": "wPlusReal",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/wPlusReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (wPlusReal): continuity on `ℝ` (passs1 `continuous_wPlusReal`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "TentParams::TentParams.a_lt_a1",
+    "wPlusReal::wPlusReal.b_mul_log_a1_a",
+    "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic"
+   ],
+   "blockers": [],
+   "detail": "proved: wPlusReal.continuous — subgoal of wPlusReal (in wPlusReal) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic",
+   "label": "eq_of_mem_frontier_Iic",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wPlusReal",
+   "parentGoal": "wPlusReal",
    "tagged": false,
    "file": "GoubaultLarrecq21/wPlusReal.lean",
-   "sorryCount": 1,
-   "holes": [
-    "wPlusReal.continuous"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "status": "open",
+   "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "clamp::clamp.continuous",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward"
+    "TentParams"
    ],
    "blockers": [],
-   "detail": "sorry: wPlusReal.continuous — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 16.2,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "13 tokens; 0 binders; cites 1",
-    "features": {
-     "tokens": 13,
-     "binders": 0,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: wPlusReal.eq_of_mem_frontier_Iic — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "wTent",
@@ -17906,7 +17784,6 @@
     "WPlusReal",
     "psiReal",
     "wPlus",
-    "wPlusReal",
     "wTent::wTent.continuous",
     "wTent::wTent.eq_one_on_plateau",
     "wTent::wTent.le_one",
@@ -17994,8 +17871,6 @@
     "psiReal::psiReal.continuous",
     "wPlus",
     "wPlus::wPlus.continuous",
-    "wPlusReal",
-    "wPlusReal::wPlusReal.continuous",
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
@@ -18087,7 +17962,6 @@
     "psiReal",
     "wPlus",
     "wPlus::wPlus.eq_one_on_plateau",
-    "wPlusReal",
     "wTentReal"
    ],
    "detail": "sorry: wTent.eq_one_on_plateau — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -18180,7 +18054,6 @@
     "psiReal",
     "wPlus",
     "wPlus::wPlus.le_one",
-    "wPlusReal",
     "wTentReal"
    ],
    "detail": "sorry: wTent.le_one — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -18271,7 +18144,6 @@
     "psiReal",
     "wPlus",
     "wPlus::wPlus.nonneg",
-    "wPlusReal",
     "wTentReal"
    ],
    "detail": "sorry: wTent.nonneg — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -18345,7 +18217,6 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "wPlusReal",
     "wTentReal::wTentReal.continuous"
    ],
    "detail": "2 sorry: wTentReal, continuous"
@@ -18376,7 +18247,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -18410,10 +18281,7 @@
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous"
    ],
-   "blockers": [
-    "wPlusReal",
-    "wPlusReal::wPlusReal.continuous"
-   ],
+   "blockers": [],
    "detail": "sorry: wTentReal.continuous — subgoal of wTentReal (in wTentReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 20.2,
@@ -20446,16 +20314,6 @@
   },
   {
    "from": "ContValuation",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "wTent",
    "kind": "hard"
   },
@@ -21736,16 +21594,6 @@
   },
   {
    "from": "ContinuousDcpo",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
    "to": "wTent",
    "kind": "hard"
   },
@@ -23006,16 +22854,6 @@
   },
   {
    "from": "Dcpo",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
    "to": "wTent",
    "kind": "hard"
   },
@@ -23937,16 +23775,6 @@
   {
    "from": "DirectedHelpers",
    "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "wPlusReal::wPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -26311,16 +26139,6 @@
   },
   {
    "from": "IsFSDomain",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
    "to": "wTent",
    "kind": "hard"
   },
@@ -27141,16 +26959,6 @@
   },
   {
    "from": "IsFinitelySeparated",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
    "to": "wTent",
    "kind": "hard"
   },
@@ -27962,16 +27770,6 @@
   {
    "from": "IsSimpleValuation",
    "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "wPlusReal::wPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -29296,16 +29094,6 @@
   },
   {
    "from": "ProbValuation",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
    "to": "wTent",
    "kind": "hard"
   },
@@ -29917,16 +29705,6 @@
   {
    "from": "ProfileData",
    "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "wPlusReal::wPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -30807,16 +30585,6 @@
   {
    "from": "ScottContinuous",
    "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "wPlusReal::wPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -32051,16 +31819,6 @@
   },
   {
    "from": "ScottOpen",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
    "to": "wTent",
    "kind": "hard"
   },
@@ -33066,16 +32824,6 @@
   },
   {
    "from": "SubprobSet",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
    "to": "wTent",
    "kind": "hard"
   },
@@ -33851,16 +33599,6 @@
   },
   {
    "from": "SubprobValuation",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
    "to": "wTent",
    "kind": "hard"
   },
@@ -34456,7 +34194,17 @@
   },
   {
    "from": "TentParams",
+   "to": "wPlusReal::wPlusReal.b_mul_log_a1_a",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
    "to": "wPlusReal::wPlusReal.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic",
    "kind": "hard"
   },
   {
@@ -34528,6 +34276,11 @@
    "from": "TentParams::TentParams.a_lt_a1",
    "to": "TentParams",
    "kind": "subgoal"
+  },
+  {
+   "from": "TentParams::TentParams.a_lt_a1",
+   "to": "wPlusReal::wPlusReal.continuous",
+   "kind": "uses"
   },
   {
    "from": "WPlusReal",
@@ -36126,16 +35879,6 @@
   },
   {
    "from": "WayBelow",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
    "to": "wTent",
    "kind": "hard"
   },
@@ -37212,16 +36955,6 @@
   {
    "from": "anchor",
    "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "wPlusReal::wPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -39221,16 +38954,6 @@
   },
   {
    "from": "cellC",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
    "to": "wTent",
    "kind": "hard"
   },
@@ -40111,16 +39834,6 @@
   },
   {
    "from": "cellVal",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
    "to": "wTent",
    "kind": "hard"
   },
@@ -40676,16 +40389,6 @@
   },
   {
    "from": "clamp",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
    "to": "wTent",
    "kind": "hard"
   },
@@ -40752,11 +40455,6 @@
   {
    "from": "clamp::clamp.continuous",
    "to": "wPlus::wPlus.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "clamp::clamp.continuous",
-   "to": "wPlusReal::wPlusReal.continuous",
    "kind": "uses"
   },
   {
@@ -41871,16 +41569,6 @@
   },
   {
    "from": "diffVal",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
    "to": "wTent",
    "kind": "hard"
   },
@@ -42942,16 +42630,6 @@
   {
    "from": "dirac",
    "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "wPlusReal::wPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -45306,16 +44984,6 @@
   },
   {
    "from": "openA",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
    "to": "wTent",
    "kind": "hard"
   },
@@ -46012,16 +45680,6 @@
   {
    "from": "openB",
    "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "wPlusReal::wPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -47156,16 +46814,6 @@
   },
   {
    "from": "preimageUpperScottOpen",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
    "to": "wTent",
    "kind": "hard"
   },
@@ -47892,16 +47540,6 @@
   {
    "from": "profile",
    "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "wPlusReal::wPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -48756,16 +48394,6 @@
   },
   {
    "from": "profileRange",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "wPlusReal::wPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
    "to": "wTent",
    "kind": "hard"
   },
@@ -49452,16 +49080,6 @@
   {
    "from": "profileRep",
    "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "wPlusReal::wPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -51202,16 +50820,6 @@
   {
    "from": "pushforward",
    "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "wPlusReal::wPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -53330,6 +52938,16 @@
    "kind": "hard"
   },
   {
+   "from": "wPlusReal::wPlusReal.b_mul_log_a1_a",
+   "to": "wPlusReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.b_mul_log_a1_a",
+   "to": "wPlusReal::wPlusReal.continuous",
+   "kind": "uses"
+  },
+  {
    "from": "wPlusReal::wPlusReal.continuous",
    "to": "FPlus::FPlus.continuous",
    "kind": "uses"
@@ -53372,6 +52990,16 @@
   {
    "from": "wPlusReal::wPlusReal.continuous",
    "to": "wTentReal::wTentReal.continuous",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic",
+   "to": "wPlusReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic",
+   "to": "wPlusReal::wPlusReal.continuous",
    "kind": "uses"
   },
   {
@@ -55418,6 +55046,14 @@
    "to": "clamp::clamp.min_ofReal_ne_top"
   },
   {
+   "from": "TentParams",
+   "to": "wPlusReal::wPlusReal.b_mul_log_a1_a"
+  },
+  {
+   "from": "TentParams",
+   "to": "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic"
+  },
+  {
    "from": "TentParams::TentParams.K0_lt_K",
    "to": "TentParams"
   },
@@ -55627,7 +55263,7 @@
   },
   {
    "from": "clamp",
-   "to": "wPlusReal::wPlusReal.continuous"
+   "to": "wTentReal::wTentReal.continuous"
   },
   {
    "from": "clamp::clamp.continuous",
@@ -56166,8 +55802,16 @@
    "to": "wTentReal::wTentReal.continuous"
   },
   {
+   "from": "wPlusReal::wPlusReal.b_mul_log_a1_a",
+   "to": "wPlusReal::wPlusReal.continuous"
+  },
+  {
    "from": "wPlusReal::wPlusReal.continuous",
    "to": "wPlusReal"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic",
+   "to": "wPlusReal::wPlusReal.continuous"
   },
   {
    "from": "wTent",
@@ -56212,15 +55856,15 @@
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 1,
-   "T2": 0,
+   "T1": 0,
+   "T2": 1,
    "T3": 0,
    "T4": 0,
    "T5": 0
   },
   "blocked": {
    "T1": 36,
-   "T2": 9,
+   "T2": 8,
    "T3": 22,
    "T4": 6,
    "T5": 0

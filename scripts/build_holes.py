@@ -101,6 +101,7 @@ VERIFIED: set[str] = {
     "cellVal",
     "TentParams",
     "clamp",
+    "wPlusReal",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

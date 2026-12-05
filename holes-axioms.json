@@ -976,9 +976,13 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "wPlusReal::wPlusReal.b_mul_log_a1_a": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "wPlusReal::wPlusReal.continuous": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1013,5 +1017,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T04:55:41Z"
+ "generated": "2026-12-05T05:01:21Z"
 }
