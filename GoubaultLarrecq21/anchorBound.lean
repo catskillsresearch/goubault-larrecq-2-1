@@ -44,7 +44,6 @@ public import GoubaultLarrecq21.FPlus
 public import GoubaultLarrecq21.psiBuf
 public import GoubaultLarrecq21.eta
 public import GoubaultLarrecq21.kappa
-public import GoubaultLarrecq21.rawCoeff
 public import GoubaultLarrecq21.anchorCoeff
 public import GoubaultLarrecq21.coeffMax
 
@@ -61,6 +60,15 @@ noncomputable def anchorBound {D : Type*} [Dcpo D] {f : D → D} (P : ProfileDat
     ContValuation.smul (ENNReal.ofReal (anchorCoeff P p μ S.1)) (dirac (P.h S.1 S.2))
 
 namespace anchorBound
+
+/-- **Subgoal** (anchorBound): evaluation formula (passs1 finset-sum specialization). -/
+theorem apply {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (μ : ContValuation D) (U : ScottOpen D) :
+    anchorBound P p μ U =
+      ∑ S ∈ P.R.attach,
+        ENNReal.ofReal (anchorCoeff P p μ S.1) * dirac (P.h S.1 S.2) U := by
+  dsimp [anchorBound]
+  exact ContValuation.finsetSum_apply _ _ U
 
 end anchorBound
 
