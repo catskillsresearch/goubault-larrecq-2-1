@@ -330,6 +330,8 @@ ContValuation -hard-> clamp::clamp.nonneg
 ContValuation -hard-> clamp::clamp.ofReal
 ContValuation -hard-> clamp::clamp.ofReal_le
 ContValuation -hard-> coeffMax
+ContValuation -hard-> component3PushforwardSum
+ContValuation -hard-> component3PushforwardSum::component3_pushforward_sum
 ContValuation -hard-> component3Telescoping
 ContValuation -hard-> component3Telescoping::component3_telescoping
 ContValuation -hard-> diffVal
@@ -395,6 +397,7 @@ ContValuation -hard-> rawCoeff
 ContValuation -hard-> rawCoeff::rawCoeff.le_beta
 ContValuation -hard-> rawCoeff::rawCoeff.nonneg
 ContValuation -hard-> rawTerm
+ContValuation -hard-> rawTerm::rawTerm.apply_of_lt_K
 ContValuation -hard-> rawTerm::rawTerm.le_anchor
 ContValuation -hard-> sqFamily
 ContValuation -hard-> sqFamily::sqFamily.directed
@@ -649,6 +652,7 @@ ContinuousDcpo -hard-> rawCoeff
 ContinuousDcpo -hard-> rawCoeff::rawCoeff.le_beta
 ContinuousDcpo -hard-> rawCoeff::rawCoeff.nonneg
 ContinuousDcpo -hard-> rawTerm
+ContinuousDcpo -hard-> rawTerm::rawTerm.apply_of_lt_K
 ContinuousDcpo -hard-> rawTerm::rawTerm.le_anchor
 ContinuousDcpo -hard-> sqFamily
 ContinuousDcpo -hard-> sqFamily::sqFamily.directed
@@ -836,6 +840,8 @@ Dcpo -hard-> clamp::clamp.nonneg
 Dcpo -hard-> clamp::clamp.ofReal
 Dcpo -hard-> clamp::clamp.ofReal_le
 Dcpo -hard-> coeffMax
+Dcpo -hard-> component3PushforwardSum
+Dcpo -hard-> component3PushforwardSum::component3_pushforward_sum
 Dcpo -hard-> component3Telescoping
 Dcpo -hard-> component3Telescoping::component3_telescoping
 Dcpo -hard-> diffVal
@@ -902,6 +908,7 @@ Dcpo -hard-> rawCoeff
 Dcpo -hard-> rawCoeff::rawCoeff.le_beta
 Dcpo -hard-> rawCoeff::rawCoeff.nonneg
 Dcpo -hard-> rawTerm
+Dcpo -hard-> rawTerm::rawTerm.apply_of_lt_K
 Dcpo -hard-> rawTerm::rawTerm.le_anchor
 Dcpo -hard-> sqFamily
 Dcpo -hard-> sqFamily::sqFamily.directed
@@ -1085,6 +1092,7 @@ DirectedHelpers -hard-> rawCoeff
 DirectedHelpers -hard-> rawCoeff::rawCoeff.le_beta
 DirectedHelpers -hard-> rawCoeff::rawCoeff.nonneg
 DirectedHelpers -hard-> rawTerm
+DirectedHelpers -hard-> rawTerm::rawTerm.apply_of_lt_K
 DirectedHelpers -hard-> rawTerm::rawTerm.le_anchor
 DirectedHelpers -hard-> sqFamily
 DirectedHelpers -hard-> sqFamily::sqFamily.directed
@@ -1286,6 +1294,7 @@ FPlus -hard-> rawCoeff
 FPlus -hard-> rawCoeff::rawCoeff.le_beta
 FPlus -hard-> rawCoeff::rawCoeff.nonneg
 FPlus -hard-> rawTerm
+FPlus -hard-> rawTerm::rawTerm.apply_of_lt_K
 FPlus -hard-> rawTerm::rawTerm.le_anchor
 FPlus -hard-> sqFamily
 FPlus -hard-> sqFamily::sqFamily.directed
@@ -1392,6 +1401,7 @@ FPlusReal -hard-> rawCoeff
 FPlusReal -hard-> rawCoeff::rawCoeff.le_beta
 FPlusReal -hard-> rawCoeff::rawCoeff.nonneg
 FPlusReal -hard-> rawTerm
+FPlusReal -hard-> rawTerm::rawTerm.apply_of_lt_K
 FPlusReal -hard-> rawTerm::rawTerm.le_anchor
 FPlusReal -hard-> sqFamily
 FPlusReal -hard-> sqFamily::sqFamily.directed
@@ -1575,6 +1585,7 @@ IsFSDomain -hard-> rawCoeff
 IsFSDomain -hard-> rawCoeff::rawCoeff.le_beta
 IsFSDomain -hard-> rawCoeff::rawCoeff.nonneg
 IsFSDomain -hard-> rawTerm
+IsFSDomain -hard-> rawTerm::rawTerm.apply_of_lt_K
 IsFSDomain -hard-> rawTerm::rawTerm.le_anchor
 IsFSDomain -hard-> sqFamily
 IsFSDomain -hard-> sqFamily::sqFamily.directed
@@ -1731,6 +1742,7 @@ IsFinitelySeparated -hard-> rawCoeff
 IsFinitelySeparated -hard-> rawCoeff::rawCoeff.le_beta
 IsFinitelySeparated -hard-> rawCoeff::rawCoeff.nonneg
 IsFinitelySeparated -hard-> rawTerm
+IsFinitelySeparated -hard-> rawTerm::rawTerm.apply_of_lt_K
 IsFinitelySeparated -hard-> rawTerm::rawTerm.le_anchor
 IsFinitelySeparated -hard-> sqFamily
 IsFinitelySeparated -hard-> sqFamily::sqFamily.directed
@@ -1886,6 +1898,7 @@ IsSimpleValuation -hard-> rawCoeff
 IsSimpleValuation -hard-> rawCoeff::rawCoeff.le_beta
 IsSimpleValuation -hard-> rawCoeff::rawCoeff.nonneg
 IsSimpleValuation -hard-> rawTerm
+IsSimpleValuation -hard-> rawTerm::rawTerm.apply_of_lt_K
 IsSimpleValuation -hard-> rawTerm::rawTerm.le_anchor
 IsSimpleValuation -hard-> sqFamily
 IsSimpleValuation -hard-> sqFamily::sqFamily.directed
@@ -2141,6 +2154,7 @@ ProbValuation -hard-> rawCoeff
 ProbValuation -hard-> rawCoeff::rawCoeff.le_beta
 ProbValuation -hard-> rawCoeff::rawCoeff.nonneg
 ProbValuation -hard-> rawTerm
+ProbValuation -hard-> rawTerm::rawTerm.apply_of_lt_K
 ProbValuation -hard-> rawTerm::rawTerm.le_anchor
 ProbValuation -hard-> sqFamily
 ProbValuation -hard-> sqFamily::sqFamily.directed
@@ -2237,6 +2251,8 @@ ProfileData -hard-> clamp::clamp.nonneg
 ProfileData -hard-> clamp::clamp.ofReal
 ProfileData -hard-> clamp::clamp.ofReal_le
 ProfileData -hard-> coeffMax
+ProfileData -hard-> component3PushforwardSum
+ProfileData -hard-> component3PushforwardSum::component3_pushforward_sum
 ProfileData -hard-> component3Telescoping
 ProfileData -hard-> component3Telescoping::component3_telescoping
 ProfileData -hard-> eta
@@ -2259,6 +2275,7 @@ ProfileData -hard-> rawCoeff
 ProfileData -hard-> rawCoeff::rawCoeff.le_beta
 ProfileData -hard-> rawCoeff::rawCoeff.nonneg
 ProfileData -hard-> rawTerm
+ProfileData -hard-> rawTerm::rawTerm.apply_of_lt_K
 ProfileData -hard-> rawTerm::rawTerm.le_anchor
 ProfileData -hard-> sqFamily
 ProfileData -hard-> sqFamily::sqFamily.directed
@@ -2282,6 +2299,7 @@ ProfileData::ProfileData.k_eq_profile -hard-> ProfileData
 ProfileData::ProfileData.k_eq_profile -uses-> activeProfiles::activeProfiles.upperClosure_props
 ProfileData::ProfileData.k_eq_profile -uses-> upperPreimageScottOpen::upper_preimage_scottOpen
 ProfileData::ProfileData.mem_R -hard-> ProfileData
+ProfileData::ProfileData.mem_R -uses-> component3PushforwardSum::component3_pushforward_sum
 ProfileData::ProfileData.mem_R -uses-> upperPreimageScottOpen::upper_preimage_scottOpen
 ProfileData::ProfileData.preimage_insert_union_A -hard-> ProfileData
 ProfileData::ProfileData.preimage_insert_union_A -uses-> telescopingInter::telescoping_inter
@@ -2448,6 +2466,7 @@ ScottContinuous -hard-> rawCoeff
 ScottContinuous -hard-> rawCoeff::rawCoeff.le_beta
 ScottContinuous -hard-> rawCoeff::rawCoeff.nonneg
 ScottContinuous -hard-> rawTerm
+ScottContinuous -hard-> rawTerm::rawTerm.apply_of_lt_K
 ScottContinuous -hard-> rawTerm::rawTerm.le_anchor
 ScottContinuous -hard-> sqFamily
 ScottContinuous -hard-> sqFamily::sqFamily.directed
@@ -2629,6 +2648,8 @@ ScottOpen -hard-> clamp::clamp.nonneg
 ScottOpen -hard-> clamp::clamp.ofReal
 ScottOpen -hard-> clamp::clamp.ofReal_le
 ScottOpen -hard-> coeffMax
+ScottOpen -hard-> component3PushforwardSum
+ScottOpen -hard-> component3PushforwardSum::component3_pushforward_sum
 ScottOpen -hard-> component3Telescoping
 ScottOpen -hard-> component3Telescoping::component3_telescoping
 ScottOpen -hard-> diffVal
@@ -2695,6 +2716,7 @@ ScottOpen -hard-> rawCoeff
 ScottOpen -hard-> rawCoeff::rawCoeff.le_beta
 ScottOpen -hard-> rawCoeff::rawCoeff.nonneg
 ScottOpen -hard-> rawTerm
+ScottOpen -hard-> rawTerm::rawTerm.apply_of_lt_K
 ScottOpen -hard-> rawTerm::rawTerm.le_anchor
 ScottOpen -hard-> sqFamily
 ScottOpen -hard-> sqFamily::sqFamily.directed
@@ -2892,6 +2914,7 @@ SubprobSet -hard-> rawCoeff
 SubprobSet -hard-> rawCoeff::rawCoeff.le_beta
 SubprobSet -hard-> rawCoeff::rawCoeff.nonneg
 SubprobSet -hard-> rawTerm
+SubprobSet -hard-> rawTerm::rawTerm.apply_of_lt_K
 SubprobSet -hard-> rawTerm::rawTerm.le_anchor
 SubprobSet -hard-> sqFamily
 SubprobSet -hard-> sqFamily::sqFamily.directed
@@ -3039,6 +3062,7 @@ SubprobValuation -hard-> rawCoeff
 SubprobValuation -hard-> rawCoeff::rawCoeff.le_beta
 SubprobValuation -hard-> rawCoeff::rawCoeff.nonneg
 SubprobValuation -hard-> rawTerm
+SubprobValuation -hard-> rawTerm::rawTerm.apply_of_lt_K
 SubprobValuation -hard-> rawTerm::rawTerm.le_anchor
 SubprobValuation -hard-> sqFamily
 SubprobValuation -hard-> sqFamily::sqFamily.directed
@@ -3182,6 +3206,7 @@ TentParams -hard-> rawCoeff
 TentParams -hard-> rawCoeff::rawCoeff.le_beta
 TentParams -hard-> rawCoeff::rawCoeff.nonneg
 TentParams -hard-> rawTerm
+TentParams -hard-> rawTerm::rawTerm.apply_of_lt_K
 TentParams -hard-> rawTerm::rawTerm.le_anchor
 TentParams -hard-> sqFamily
 TentParams -hard-> sqFamily::sqFamily.directed
@@ -3363,6 +3388,7 @@ WPlusReal -hard-> rawCoeff
 WPlusReal -hard-> rawCoeff::rawCoeff.le_beta
 WPlusReal -hard-> rawCoeff::rawCoeff.nonneg
 WPlusReal -hard-> rawTerm
+WPlusReal -hard-> rawTerm::rawTerm.apply_of_lt_K
 WPlusReal -hard-> rawTerm::rawTerm.le_anchor
 WPlusReal -hard-> sqFamily
 WPlusReal -hard-> sqFamily::sqFamily.directed
@@ -3599,6 +3625,7 @@ WayBelow -hard-> rawCoeff
 WayBelow -hard-> rawCoeff::rawCoeff.le_beta
 WayBelow -hard-> rawCoeff::rawCoeff.nonneg
 WayBelow -hard-> rawTerm
+WayBelow -hard-> rawTerm::rawTerm.apply_of_lt_K
 WayBelow -hard-> rawTerm::rawTerm.le_anchor
 WayBelow -hard-> sqFamily
 WayBelow -hard-> sqFamily::sqFamily.directed
@@ -3816,6 +3843,7 @@ anchor -hard-> rawCoeff
 anchor -hard-> rawCoeff::rawCoeff.le_beta
 anchor -hard-> rawCoeff::rawCoeff.nonneg
 anchor -hard-> rawTerm
+anchor -hard-> rawTerm::rawTerm.apply_of_lt_K
 anchor -hard-> rawTerm::rawTerm.le_anchor
 anchor -hard-> sqFamily
 anchor -hard-> sqFamily::sqFamily.directed
@@ -4036,12 +4064,14 @@ approxOp -hard-> sqFamily::sqFamily.fs
 approxOp -hard-> sqFamily::sqFamily.isLUB
 approxOp -hard-> sqFamily::sqFamily.nonempty
 approxOp::approxOp.apply -hard-> approxOp
+approxOp::approxOp.apply -uses-> approxOp::approxOp.ge_on_plateau
 approxOp::approxOp.apply -uses-> approxOp::approxOp.ge_sum_rawTerm
 approxOp::approxOp.dirac_apply_nonneg -hard-> approxOp
 approxOp::approxOp.dirac_apply_nonneg -uses-> approxOp::approxOp.ge_sum_rawTerm
 approxOp::approxOp.eq_ofReal_of_finite -hard-> approxOp
 approxOp::approxOp.ge_on_plateau -hard-> approxOp
 approxOp::approxOp.ge_sum_rawTerm -hard-> approxOp
+approxOp::approxOp.ge_sum_rawTerm -uses-> approxOp::approxOp.ge_on_plateau
 approxOp::approxOp.le_anchorBound -hard-> approxOp
 approxOp::approxOp.le_anchorBound -uses-> approxOp::approxOp.le_capacity
 approxOp::approxOp.le_capacity -hard-> approxOp
@@ -4233,6 +4263,7 @@ cellC -hard-> rawCoeff
 cellC -hard-> rawCoeff::rawCoeff.le_beta
 cellC -hard-> rawCoeff::rawCoeff.nonneg
 cellC -hard-> rawTerm
+cellC -hard-> rawTerm::rawTerm.apply_of_lt_K
 cellC -hard-> rawTerm::rawTerm.le_anchor
 cellC -hard-> sqFamily
 cellC -hard-> sqFamily::sqFamily.directed
@@ -4376,6 +4407,8 @@ cellVal -hard-> clamp::clamp.nonneg
 cellVal -hard-> clamp::clamp.ofReal
 cellVal -hard-> clamp::clamp.ofReal_le
 cellVal -hard-> coeffMax
+cellVal -hard-> component3PushforwardSum
+cellVal -hard-> component3PushforwardSum::component3_pushforward_sum
 cellVal -hard-> eta
 cellVal -hard-> eta::eta.nonneg
 cellVal -hard-> eta::eta.one_sub_pos
@@ -4396,6 +4429,7 @@ cellVal -hard-> rawCoeff
 cellVal -hard-> rawCoeff::rawCoeff.le_beta
 cellVal -hard-> rawCoeff::rawCoeff.nonneg
 cellVal -hard-> rawTerm
+cellVal -hard-> rawTerm::rawTerm.apply_of_lt_K
 cellVal -hard-> rawTerm::rawTerm.le_anchor
 cellVal -hard-> sqFamily
 cellVal -hard-> sqFamily::sqFamily.directed
@@ -4406,6 +4440,7 @@ cellVal -hard-> sqFamily::sqFamily.nonempty
 cellVal::anchor_dom -uses-> Component3::component3_anchor_dom
 cellVal::anchor_dom -hard-> cellVal
 cellVal::anchor_dom -uses-> rawTerm::rawTerm.le_anchor
+cellVal::cellVal.le_A -uses-> approxOp::approxOp.ge_on_plateau
 cellVal::cellVal.le_A -hard-> cellVal
 cellVal::cellVal.univ -hard-> cellVal
 cellVal::cellVal.univ -uses-> cellVal::anchor_dom
@@ -4498,6 +4533,7 @@ clamp -hard-> rawCoeff
 clamp -hard-> rawCoeff::rawCoeff.le_beta
 clamp -hard-> rawCoeff::rawCoeff.nonneg
 clamp -hard-> rawTerm
+clamp -hard-> rawTerm::rawTerm.apply_of_lt_K
 clamp -hard-> rawTerm::rawTerm.le_anchor
 clamp -hard-> sqFamily
 clamp -hard-> sqFamily::sqFamily.directed
@@ -4619,6 +4655,30 @@ coeffMax -hard-> sqFamily::sqFamily.dominated_pair
 coeffMax -hard-> sqFamily::sqFamily.fs
 coeffMax -hard-> sqFamily::sqFamily.isLUB
 coeffMax -hard-> sqFamily::sqFamily.nonempty
+component3PushforwardSum -hard-> Component3
+component3PushforwardSum -hard-> Component3::ScottOpen.upper_preimage
+component3PushforwardSum -hard-> Component3::component3_anchor_dom
+component3PushforwardSum -hard-> Component3::component3_pushforward_sum
+component3PushforwardSum -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
+component3PushforwardSum -hard-> Component3::finset_exists_minimal_subset
+component3PushforwardSum -hard-> Component3::upper_erase_minimal_props
+component3PushforwardSum -hard-> approxOp
+component3PushforwardSum -hard-> approxOp::approxOp.apply
+component3PushforwardSum -hard-> approxOp::approxOp.dirac_apply_nonneg
+component3PushforwardSum -hard-> approxOp::approxOp.eq_ofReal_of_finite
+component3PushforwardSum -hard-> approxOp::approxOp.ge_on_plateau
+component3PushforwardSum -hard-> approxOp::approxOp.ge_sum_rawTerm
+component3PushforwardSum -hard-> approxOp::approxOp.le_anchorBound
+component3PushforwardSum -hard-> approxOp::approxOp.le_capacity
+component3PushforwardSum -hard-> approxOp::approxOp.mono
+component3PushforwardSum -hard-> approxOp::approxOp.mono_atom_add
+component3PushforwardSum -hard-> approxOp::approxOp.mono_of_simple_wayBelow
+component3PushforwardSum -hard-> approxOp::approxOp.mono_simple
+component3PushforwardSum -hard-> approxOp::approxOp.mono_upward_move
+component3PushforwardSum -hard-> approxOp::approxOp.tendsto_along_directed
+component3PushforwardSum::component3_pushforward_sum -uses-> Component3::component3_pushforward_sum
+component3PushforwardSum::component3_pushforward_sum -uses-> approxOp::approxOp.ge_on_plateau
+component3PushforwardSum::component3_pushforward_sum -hard-> component3PushforwardSum
 component3Telescoping -hard-> Component3
 component3Telescoping -hard-> Component3::ScottOpen.upper_preimage
 component3Telescoping -hard-> Component3::component3_anchor_dom
@@ -4770,6 +4830,7 @@ diffVal -hard-> rawCoeff
 diffVal -hard-> rawCoeff::rawCoeff.le_beta
 diffVal -hard-> rawCoeff::rawCoeff.nonneg
 diffVal -hard-> rawTerm
+diffVal -hard-> rawTerm::rawTerm.apply_of_lt_K
 diffVal -hard-> rawTerm::rawTerm.le_anchor
 diffVal -hard-> sqFamily
 diffVal -hard-> sqFamily::sqFamily.directed
@@ -4980,6 +5041,7 @@ dirac -hard-> rawCoeff
 dirac -hard-> rawCoeff::rawCoeff.le_beta
 dirac -hard-> rawCoeff::rawCoeff.nonneg
 dirac -hard-> rawTerm
+dirac -hard-> rawTerm::rawTerm.apply_of_lt_K
 dirac -hard-> rawTerm::rawTerm.le_anchor
 dirac -hard-> sqFamily
 dirac -hard-> sqFamily::sqFamily.directed
@@ -5089,6 +5151,7 @@ eta -hard-> rawCoeff
 eta -hard-> rawCoeff::rawCoeff.le_beta
 eta -hard-> rawCoeff::rawCoeff.nonneg
 eta -hard-> rawTerm
+eta -hard-> rawTerm::rawTerm.apply_of_lt_K
 eta -hard-> rawTerm::rawTerm.le_anchor
 eta -hard-> sqFamily
 eta -hard-> sqFamily::sqFamily.directed
@@ -5336,6 +5399,7 @@ kappa -hard-> rawCoeff
 kappa -hard-> rawCoeff::rawCoeff.le_beta
 kappa -hard-> rawCoeff::rawCoeff.nonneg
 kappa -hard-> rawTerm
+kappa -hard-> rawTerm::rawTerm.apply_of_lt_K
 kappa -hard-> rawTerm::rawTerm.le_anchor
 kappa -hard-> sqFamily
 kappa -hard-> sqFamily::sqFamily.directed
@@ -5477,6 +5541,7 @@ openA -hard-> rawCoeff
 openA -hard-> rawCoeff::rawCoeff.le_beta
 openA -hard-> rawCoeff::rawCoeff.nonneg
 openA -hard-> rawTerm
+openA -hard-> rawTerm::rawTerm.apply_of_lt_K
 openA -hard-> rawTerm::rawTerm.le_anchor
 openA -hard-> sqFamily
 openA -hard-> sqFamily::sqFamily.directed
@@ -5609,6 +5674,7 @@ openB -hard-> rawCoeff
 openB -hard-> rawCoeff::rawCoeff.le_beta
 openB -hard-> rawCoeff::rawCoeff.nonneg
 openB -hard-> rawTerm
+openB -hard-> rawTerm::rawTerm.apply_of_lt_K
 openB -hard-> rawTerm::rawTerm.le_anchor
 openB -hard-> sqFamily
 openB -hard-> sqFamily::sqFamily.directed
@@ -5828,6 +5894,7 @@ preimageUpperScottOpen -hard-> rawCoeff
 preimageUpperScottOpen -hard-> rawCoeff::rawCoeff.le_beta
 preimageUpperScottOpen -hard-> rawCoeff::rawCoeff.nonneg
 preimageUpperScottOpen -hard-> rawTerm
+preimageUpperScottOpen -hard-> rawTerm::rawTerm.apply_of_lt_K
 preimageUpperScottOpen -hard-> rawTerm::rawTerm.le_anchor
 preimageUpperScottOpen -hard-> sqFamily
 preimageUpperScottOpen -hard-> sqFamily::sqFamily.directed
@@ -5969,6 +6036,7 @@ profile -hard-> rawCoeff
 profile -hard-> rawCoeff::rawCoeff.le_beta
 profile -hard-> rawCoeff::rawCoeff.nonneg
 profile -hard-> rawTerm
+profile -hard-> rawTerm::rawTerm.apply_of_lt_K
 profile -hard-> rawTerm::rawTerm.le_anchor
 profile -hard-> sqFamily
 profile -hard-> sqFamily::sqFamily.directed
@@ -6140,6 +6208,7 @@ profileRange -hard-> rawCoeff
 profileRange -hard-> rawCoeff::rawCoeff.le_beta
 profileRange -hard-> rawCoeff::rawCoeff.nonneg
 profileRange -hard-> rawTerm
+profileRange -hard-> rawTerm::rawTerm.apply_of_lt_K
 profileRange -hard-> rawTerm::rawTerm.le_anchor
 profileRange -hard-> sqFamily
 profileRange -hard-> sqFamily::sqFamily.directed
@@ -6271,6 +6340,7 @@ profileRep -hard-> rawCoeff
 profileRep -hard-> rawCoeff::rawCoeff.le_beta
 profileRep -hard-> rawCoeff::rawCoeff.nonneg
 profileRep -hard-> rawTerm
+profileRep -hard-> rawTerm::rawTerm.apply_of_lt_K
 profileRep -hard-> rawTerm::rawTerm.le_anchor
 profileRep -hard-> sqFamily
 profileRep -hard-> sqFamily::sqFamily.directed
@@ -6360,6 +6430,7 @@ psiBuf -hard-> rawCoeff
 psiBuf -hard-> rawCoeff::rawCoeff.le_beta
 psiBuf -hard-> rawCoeff::rawCoeff.nonneg
 psiBuf -hard-> rawTerm
+psiBuf -hard-> rawTerm::rawTerm.apply_of_lt_K
 psiBuf -hard-> rawTerm::rawTerm.le_anchor
 psiBuf -hard-> sqFamily
 psiBuf -hard-> sqFamily::sqFamily.directed
@@ -6459,6 +6530,7 @@ psiReal -hard-> rawCoeff
 psiReal -hard-> rawCoeff::rawCoeff.le_beta
 psiReal -hard-> rawCoeff::rawCoeff.nonneg
 psiReal -hard-> rawTerm
+psiReal -hard-> rawTerm::rawTerm.apply_of_lt_K
 psiReal -hard-> rawTerm::rawTerm.le_anchor
 psiReal -hard-> sqFamily
 psiReal -hard-> sqFamily::sqFamily.directed
@@ -6599,6 +6671,8 @@ pushforward -hard-> clamp::clamp.nonneg
 pushforward -hard-> clamp::clamp.ofReal
 pushforward -hard-> clamp::clamp.ofReal_le
 pushforward -hard-> coeffMax
+pushforward -hard-> component3PushforwardSum
+pushforward -hard-> component3PushforwardSum::component3_pushforward_sum
 pushforward -hard-> eta
 pushforward -hard-> eta::eta.nonneg
 pushforward -hard-> eta::eta.one_sub_pos
@@ -6634,6 +6708,7 @@ pushforward -hard-> rawCoeff
 pushforward -hard-> rawCoeff::rawCoeff.le_beta
 pushforward -hard-> rawCoeff::rawCoeff.nonneg
 pushforward -hard-> rawTerm
+pushforward -hard-> rawTerm::rawTerm.apply_of_lt_K
 pushforward -hard-> rawTerm::rawTerm.le_anchor
 pushforward -hard-> sqFamily
 pushforward -hard-> sqFamily::sqFamily.directed
@@ -6708,6 +6783,7 @@ rawCoeff -hard-> coeffMax
 rawCoeff -hard-> gridMesh
 rawCoeff -hard-> gridVal
 rawCoeff -hard-> rawTerm
+rawCoeff -hard-> rawTerm::rawTerm.apply_of_lt_K
 rawCoeff -hard-> rawTerm::rawTerm.le_anchor
 rawCoeff -hard-> sqFamily
 rawCoeff -hard-> sqFamily::sqFamily.directed
@@ -6789,6 +6865,8 @@ rawTerm -hard-> sqFamily::sqFamily.dominated_pair
 rawTerm -hard-> sqFamily::sqFamily.fs
 rawTerm -hard-> sqFamily::sqFamily.isLUB
 rawTerm -hard-> sqFamily::sqFamily.nonempty
+rawTerm::rawTerm.apply_of_lt_K -uses-> approxOp::approxOp.ge_on_plateau
+rawTerm::rawTerm.apply_of_lt_K -hard-> rawTerm
 rawTerm::rawTerm.le_anchor -uses-> approxOp::approxOp.le_anchorBound
 rawTerm::rawTerm.le_anchor -hard-> rawTerm
 sqFamily -hard-> Component1
@@ -6843,8 +6921,11 @@ sqFamily::sqFamily.isLUB -uses-> Component1::component1_square_saturation
 sqFamily::sqFamily.isLUB -hard-> sqFamily
 sqFamily::sqFamily.nonempty -uses-> Component1::component1_square_saturation
 sqFamily::sqFamily.nonempty -hard-> sqFamily
+telescopingInter -hard-> component3PushforwardSum
+telescopingInter -hard-> component3PushforwardSum::component3_pushforward_sum
 telescopingInter -hard-> component3Telescoping
 telescopingInter -hard-> component3Telescoping::component3_telescoping
+telescopingInter::telescoping_inter -uses-> component3PushforwardSum::component3_pushforward_sum
 telescopingInter::telescoping_inter -uses-> component3Telescoping::component3_telescoping
 telescopingInter::telescoping_inter -hard-> telescopingInter
 upperEraseMinimalProps -hard-> telescopingInter
@@ -6940,6 +7021,7 @@ wPlus -hard-> rawCoeff
 wPlus -hard-> rawCoeff::rawCoeff.le_beta
 wPlus -hard-> rawCoeff::rawCoeff.nonneg
 wPlus -hard-> rawTerm
+wPlus -hard-> rawTerm::rawTerm.apply_of_lt_K
 wPlus -hard-> rawTerm::rawTerm.le_anchor
 wPlus -hard-> sqFamily
 wPlus -hard-> sqFamily::sqFamily.directed
@@ -7062,6 +7144,7 @@ wPlusReal -hard-> rawCoeff
 wPlusReal -hard-> rawCoeff::rawCoeff.le_beta
 wPlusReal -hard-> rawCoeff::rawCoeff.nonneg
 wPlusReal -hard-> rawTerm
+wPlusReal -hard-> rawTerm::rawTerm.apply_of_lt_K
 wPlusReal -hard-> rawTerm::rawTerm.le_anchor
 wPlusReal -hard-> sqFamily
 wPlusReal -hard-> sqFamily::sqFamily.directed
@@ -7252,6 +7335,7 @@ wTent -hard-> rawCoeff
 wTent -hard-> rawCoeff::rawCoeff.le_beta
 wTent -hard-> rawCoeff::rawCoeff.nonneg
 wTent -hard-> rawTerm
+wTent -hard-> rawTerm::rawTerm.apply_of_lt_K
 wTent -hard-> rawTerm::rawTerm.le_anchor
 wTent -hard-> sqFamily
 wTent -hard-> sqFamily::sqFamily.directed
@@ -7264,6 +7348,7 @@ wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0 -uses-> wTent::wTent.eq_one_on_plat
 wTent::wTent.continuous -uses-> FPlus::FPlus.continuous
 wTent::wTent.continuous -uses-> psiBuf::psiBuf.continuous
 wTent::wTent.continuous -hard-> wTent
+wTent::wTent.eq_one_on_plateau -uses-> approxOp::approxOp.ge_on_plateau
 wTent::wTent.eq_one_on_plateau -hard-> wTent
 wTent::wTent.le_one -uses-> rawCoeff::rawCoeff.le_beta
 wTent::wTent.le_one -hard-> wTent
@@ -7384,6 +7469,7 @@ wTentReal -hard-> rawCoeff
 wTentReal -hard-> rawCoeff::rawCoeff.le_beta
 wTentReal -hard-> rawCoeff::rawCoeff.nonneg
 wTentReal -hard-> rawTerm
+wTentReal -hard-> rawTerm::rawTerm.apply_of_lt_K
 wTentReal -hard-> rawTerm::rawTerm.le_anchor
 wTentReal -hard-> sqFamily
 wTentReal -hard-> sqFamily::sqFamily.directed

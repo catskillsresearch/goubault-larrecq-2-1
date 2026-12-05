@@ -106,6 +106,21 @@ theorem le_anchor {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : Te
     have hK : ¬ μ (P.A S) < ENNReal.ofReal p.K := hfin
     simp [hK, ContValuation.zero, dirac.apply_eq]
 
+/-- **Subgoal** (rawTerm): evaluation below the cutoff (passs1 `rawTerm_apply_of_lt_K`). -/
+theorem apply_of_lt_K {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D) (S : Finset D)
+    (hfin : μ (P.A S) < ENNReal.ofReal p.K) (U : ScottOpen D) :
+    rawTerm P p hg μ S U =
+      ENNReal.ofReal ((1 - eta P p) * wTent p (μ (P.A S))) *
+        pushforward (f ∘ f) hg (cellVal P μ S (lt_trans hfin ENNReal.ofReal_lt_top)) U := by
+  classical
+  have hfwd : rawTerm P p hg μ S U =
+      ENNReal.ofReal ((1 - eta P p) * wTent p (μ (P.A S))) *
+        pushforward (f ∘ f) hg (cellVal P μ S (lt_trans hfin ENNReal.ofReal_lt_top)) U := by
+    dsimp [rawTerm]
+    simp [hfin, ContValuation.smul, pushforward]
+  simpa using hfwd
+
 end rawTerm
 
 end GoubaultLarrecq21

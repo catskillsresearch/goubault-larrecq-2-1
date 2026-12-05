@@ -50,6 +50,7 @@ public import GoubaultLarrecq21.anchorCoeff
 public import GoubaultLarrecq21.coeffMax
 public import GoubaultLarrecq21.anchorBound
 public import GoubaultLarrecq21.approxOpReal
+public import GoubaultLarrecq21.component3PushforwardSum
 
 @[expose] public section
 
@@ -107,7 +108,7 @@ theorem le_anchorBound {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p
   exact add_le_add_left (rawTerm.le_anchor P p hEta hg μ S.1 S.2 U) _
 
 /-- **Subgoal** (approxOp): capacity bound (passs1 `approxOp_le_capacity`). -/
-theorem le_capacity {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+theorem le_capacity {D : Type*} [Dcpo D] [DecidableEq D] {f : D → D} (P : ProfileData f) (p : TentParams)
     (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D)
     (U : ScottOpen D) :
     approxOp P p hg μ U ≤ ENNReal.ofReal (1 - (eta P p) ^ 2) * μ U :=
@@ -120,14 +121,35 @@ theorem eq_ofReal_of_finite {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData 
     approxOp P p hg μ U = ENNReal.ofReal ((1 - eta P p) * approxOpReal P p hg μ U) := sorry
 
 /-- **Subgoal** (approxOp): plateau lower bound (passs1 `approxOp_ge_on_plateau`). -/
-theorem ge_on_plateau {D : Type*} [Dcpo D] {f : D → D}
+theorem ge_on_plateau {D : Type*} [Dcpo D] [DecidableEq D] {f : D → D}
     (P : ProfileData f) (p : TentParams) (hg : ScottContinuous (f ∘ f))
     (ν : ContValuation D) (hfinD : ν (ScottOpen.univ D) < ⊤)
     (hupper : ∀ S ∈ P.R, ν (P.A S) < ENNReal.ofReal p.K0)
     (hlower : ∀ S ∈ P.R, ν (P.A S) = 0 ∨ ENNReal.ofReal p.a1 ≤ ν (P.A S))
     (U : ScottOpen D) :
     ENNReal.ofReal (1 - eta P p) * pushforward (f ∘ f) hg ν U ≤
-      approxOp P p hg ν U := sorry
+      approxOp P p hg ν U := by
+  classical
+  rw [← component3_pushforward_sum P ν hfinD hg U, Finset.mul_sum]
+  refine (Finset.sum_le_sum fun S hS => ?_).trans (ge_sum_rawTerm P p hg ν U)
+  have hcell_fin : ν (P.A S) < ⊤ :=
+    lt_of_le_of_lt (ν.mono (P.A S) (ScottOpen.univ D) fun _ _ => Set.mem_univ _) hfinD
+  have hfinK : ν (P.A S) < ENNReal.ofReal p.K :=
+    lt_trans (hupper S hS) ((ENNReal.ofReal_lt_ofReal_iff p.K_pos).mpr p.K0_lt_K)
+  rw [rawTerm.apply_of_lt_K P p hg ν S hfinK U]
+  rcases hlower S hS with hzero | hge_a1
+  · have hcell0 :
+        pushforward (f ∘ f) hg (cellVal P ν S hcell_fin) U = 0 := by
+      dsimp [pushforward]
+      apply nonpos_iff_eq_zero.mp
+      dsimp [cellVal, diffVal]
+      rw [← hzero]
+      exact cellVal.le_A P ν S hcell_fin (ScottOpen.preimage (f ∘ f) hg U)
+    rw [hcell0, mul_zero]
+    exact bot_le
+  · have hw1 : wTent p (ν (P.A S)) = 1 :=
+      wTent.eq_one_on_plateau p hge_a1 (le_of_lt (hupper S hS))
+    rw [hw1, mul_one]
 
 theorem mono {D : Type*} [ContinuousDcpo D] {f : D → D}
     (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)

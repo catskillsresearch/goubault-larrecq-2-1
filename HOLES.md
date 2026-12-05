@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T07:05:16Z  
-**`sorry` occurrences:** 44 · 8 open · 45 blocked · 300 done + 7 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 11, 'provisional': 1, 'done': 56} · subgoals {'open': 8, 'blocked': 34, 'provisional': 6, 'done': 244} · 11 file(s) with `sorry`.
+**Updated:** 2026-12-05T07:08:44Z  
+**`sorry` occurrences:** 42 · 7 open · 44 blocked · 304 done + 8 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 11, 'provisional': 1, 'done': 57} · subgoals {'open': 7, 'blocked': 33, 'provisional': 7, 'done': 247} · 11 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -20,7 +20,7 @@ scripts/serve_holes.sh           # http://127.0.0.1:8772/holes.html
 | blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `V_isFS`, `V_le_one_isFS`, `prob_retract_of_subprob`, `V_one_isFS_of_pointed`, `V_one_twoPoint_not_FS` |
 | done | `IsFSDomain` | FS-domain | 0 |  |
 | done | `ContValuation` | continuous valuation V | 0 |  |
-| blocked | `approxOp` | approximating operator Q (Component 5) | 8 | `eq_ofReal_of_finite`, `ge_on_plateau`, `mono`, `mono_simple`, `mono_atom_add`, `mono_upward_move`, `mono_of_simple_wayBelow`, `tendsto_along_directed` |
+| blocked | `approxOp` | approximating operator Q (Component 5) | 7 | `eq_ofReal_of_finite`, `mono`, `mono_simple`, `mono_atom_add`, `mono_upward_move`, `mono_of_simple_wayBelow`, `tendsto_along_directed` |
 
 ## Open now
 
@@ -39,7 +39,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | provisional | `Component2::upper_union_A_subset_of_anchors_mem` | subgoal of Component 2 | 0 |
 | blocked | `Component3::ScottOpen.upper_preimage` | subgoal of Component 3: cell valuations (untagged) | 1 |
 | provisional | `Component3::component3_anchor_dom` | subgoal of Component 3 | 0 |
-| blocked | `Component3::component3_pushforward_sum` | subgoal of Component 3: cell valuations (untagged) | 1 |
+| provisional | `Component3::component3_pushforward_sum` | subgoal of Component 3: cell valuations (untagged) | 0 |
 | blocked | `Component3::ennreal_eq_add_tsub_of_add_eq` | subgoal of Component 3: cell valuations (untagged) | 1 |
 | blocked | `Component3::finset_exists_minimal_subset` | subgoal of Component 3: cell valuations (untagged) | 1 |
 | blocked | `Component3::upper_erase_minimal_props` | subgoal of Component 3: cell valuations (untagged) | 1 |
@@ -196,7 +196,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `approxOp::approxOp.apply` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.dirac_apply_nonneg` | subgoal of approxOp | 0 |
 | open | `approxOp::approxOp.eq_ofReal_of_finite` | subgoal of approxOp | 1 |
-| open | `approxOp::approxOp.ge_on_plateau` | subgoal of approxOp | 1 |
+| done | `approxOp::approxOp.ge_on_plateau` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.ge_sum_rawTerm` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.le_anchorBound` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.le_capacity` | subgoal of approxOp | 0 |
@@ -222,6 +222,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `clamp::clamp.nonneg` | subgoal of clamp (untagged) | 0 |
 | done | `clamp::clamp.ofReal` | subgoal of clamp | 0 |
 | done | `clamp::clamp.ofReal_le` | subgoal of clamp | 0 |
+| done | `component3PushforwardSum::component3_pushforward_sum` | subgoal of Component 3 | 0 |
 | done | `component3Telescoping::component3_telescoping` | subgoal of Component 3 | 0 |
 | done | `diffVal::diffVal.modular` | subgoal of Component 3 / Layer 3.2b | 0 |
 | done | `diffVal::diffVal.mono` | subgoal of Component 3 / Layer 3.2a | 0 |
@@ -280,6 +281,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `pushforward::pushforward.scott` | subgoal of pushforward | 0 |
 | done | `rawCoeff::rawCoeff.le_beta` | subgoal of rawCoeff | 0 |
 | done | `rawCoeff::rawCoeff.nonneg` | subgoal of rawCoeff | 0 |
+| done | `rawTerm::rawTerm.apply_of_lt_K` | subgoal of rawTerm | 0 |
 | done | `rawTerm::rawTerm.le_anchor` | subgoal of rawTerm | 0 |
 | blocked | `sqFamily::sqFamily.directed` | subgoal of square family {h²} (untagged) | 1 |
 | blocked | `sqFamily::sqFamily.dominated_pair` | subgoal of square family {h²} (untagged) | 1 |
@@ -393,7 +395,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `activeProfiles` |  | 0 |  |
 | done | `anchorBound` |  | 0 |  |
 | done | `anchorCoeff` |  | 0 |  |
-| blocked | `approxOp` | approximating operator Q (Component 5) | 8 | `approxOp::approxOp.eq_ofReal_of_finite`, `approxOp::approxOp.ge_on_plateau`, `approxOp::approxOp.mono`, `approxOp::approxOp.mono_atom_add`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.mono_upward_move`, `approxOp::approxOp.tendsto_along_directed` |
+| blocked | `approxOp` | approximating operator Q (Component 5) | 7 | `approxOp::approxOp.eq_ofReal_of_finite`, `approxOp::approxOp.mono`, `approxOp::approxOp.mono_atom_add`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.mono_upward_move`, `approxOp::approxOp.tendsto_along_directed` |
 | done | `approxOpReal` |  | 0 |  |
 | done | `cellPushReal` |  | 0 |  |
 | done | `coeffMax` |  | 0 |  |
@@ -412,7 +414,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 |---|---|---|---|---|
 | blocked | `Component1` | Component 1: square saturation | 1 | `Component1::batch_reaching_list`, `Component1::component1_square_saturation`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 | provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Component2::cell_dom_aux`, `Component2::upper_dom_aux`, `Component2::upper_union_A_subset_of_anchors_mem`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| blocked | `Component3` | Component 3: cell valuations | 5 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Component3::component3_anchor_dom`, `Component3::component3_pushforward_sum`, `Component3::ennreal_eq_add_tsub_of_add_eq`, `Component3::finset_exists_minimal_subset`, `Component3::upper_erase_minimal_props`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| blocked | `Component3` | Component 3: cell valuations | 4 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Component3::component3_anchor_dom`, `Component3::component3_pushforward_sum`, `Component3::ennreal_eq_add_tsub_of_add_eq`, `Component3::finset_exists_minimal_subset`, `Component3::upper_erase_minimal_props`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 | blocked | `Component5` | Component 5: capacity & separation | 4 | `Component1`, `Component2`, `Component3`, `Component5::active_upperClosure_props`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Component5::roundGrid_spec`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 | blocked | `Component6` | Component 6: Scott continuity of Q | 9 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::atom_add_updates`, `Component6::cell_self_taper_le`, `Component6::component6_elementary_transport`, `Component6::component6_scott_continuous`, `Component6::directed_subtype_atTop_neBot`, `Component6::eval_tendsto_of_dSup`, `Component6::splitting_lemma_simple`, `Component6::upward_move_updates_eq`, `Component6::upward_move_updates_ssubset`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 | blocked | `Component7` | Component 7: batch reaching | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::TentParams.choose`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::finset_pos_min_and_max`, `Component7::single_fs_pushforward_reach`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |

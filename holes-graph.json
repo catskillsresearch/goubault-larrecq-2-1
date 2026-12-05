@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T07:05:16Z",
+ "updated": "2026-12-05T07:08:44Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 44,
+ "sorryCount": 42,
  "counts": {
-  "open": 8,
-  "blocked": 45,
-  "provisional": 7,
-  "done": 300
+  "open": 7,
+  "blocked": 44,
+  "provisional": 8,
+  "done": 304
  },
  "goalCounts": {
   "open": 0,
   "blocked": 11,
   "provisional": 1,
-  "done": 56
+  "done": 57
  },
  "subgoalCounts": {
-  "open": 8,
-  "blocked": 34,
-  "provisional": 6,
-  "done": 244
+  "open": 7,
+  "blocked": 33,
+  "provisional": 7,
+  "done": 247
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -794,9 +794,8 @@
    "sectionTitle": "Proof components 1–7",
    "paper": "Component 3: cell valuations",
    "file": "GoubaultLarrecq21/Component3.lean",
-   "sorryCount": 5,
+   "sorryCount": 4,
    "holes": [
-    "component3_pushforward_sum",
     "finset_exists_minimal_subset",
     "upper_erase_minimal_props",
     "ennreal_eq_add_tsub_of_add_eq",
@@ -848,6 +847,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "component3Telescoping",
     "diffVal",
     "dirac",
@@ -888,7 +888,7 @@
     "gridVal",
     "sqFamily"
    ],
-   "detail": "5 sorry: component3_pushforward_sum, finset_exists_minimal_subset, upper_erase_minimal_props, ennreal_eq_add_tsub_of_add_eq, upper_preimage"
+   "detail": "4 sorry: finset_exists_minimal_subset, upper_erase_minimal_props, ennreal_eq_add_tsub_of_add_eq, upper_preimage"
   },
   {
    "id": "Component3::ScottOpen.upper_preimage",
@@ -944,6 +944,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "component3Telescoping",
     "diffVal",
     "dirac",
@@ -1049,6 +1050,7 @@
     "cellVal::anchor_dom",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "component3Telescoping",
     "diffVal",
     "dirac",
@@ -1095,17 +1097,15 @@
    "parentGoal": "Component3",
    "tagged": false,
    "file": "GoubaultLarrecq21/Component3.lean",
-   "sorryCount": 1,
-   "holes": [
-    "component3_pushforward_sum"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "blocked",
+   "status": "provisional",
    "deps": [
     "Component1",
     "Component2",
@@ -1139,6 +1139,8 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
+    "component3PushforwardSum::component3_pushforward_sum",
     "component3Telescoping",
     "diffVal",
     "dirac",
@@ -1173,25 +1175,7 @@
     "gridVal",
     "sqFamily"
    ],
-   "detail": "sorry: component3_pushforward_sum — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]",
-   "difficulty": {
-    "score": 42.3,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "14 tokens; 0 binders; cites 0; heavy: component",
-    "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "component"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: component3_pushforward_sum — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "Component3::ennreal_eq_add_tsub_of_add_eq",
@@ -1247,6 +1231,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "component3Telescoping",
     "diffVal",
     "dirac",
@@ -1354,6 +1339,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "component3Telescoping",
     "diffVal",
     "dirac",
@@ -1461,6 +1447,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "component3Telescoping",
     "diffVal",
     "dirac",
@@ -10017,10 +10004,9 @@
    "sectionTitle": "Approximating operator Q",
    "paper": "approximating operator Q (Component 5)",
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 8,
+   "sorryCount": 7,
    "holes": [
     "eq_ofReal_of_finite",
-    "ge_on_plateau",
     "mono",
     "mono_simple",
     "mono_atom_add",
@@ -10077,6 +10063,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "diffVal",
     "dirac",
     "eta",
@@ -10099,7 +10086,6 @@
    ],
    "blockers": [
     "approxOp::approxOp.eq_ofReal_of_finite",
-    "approxOp::approxOp.ge_on_plateau",
     "approxOp::approxOp.mono",
     "approxOp::approxOp.mono_atom_add",
     "approxOp::approxOp.mono_of_simple_wayBelow",
@@ -10107,7 +10093,7 @@
     "approxOp::approxOp.mono_upward_move",
     "approxOp::approxOp.tendsto_along_directed"
    ],
-   "detail": "8 sorry: eq_ofReal_of_finite, ge_on_plateau, mono, mono_simple, mono_atom_add, mono_upward_move, mono_of_simple_wayBelow, tendsto_along_directed"
+   "detail": "7 sorry: eq_ofReal_of_finite, mono, mono_simple, mono_atom_add, mono_upward_move, mono_of_simple_wayBelow, tendsto_along_directed"
   },
   {
    "id": "approxOp::approxOp.apply",
@@ -10157,6 +10143,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "diffVal",
     "dirac",
     "dirac::dirac.apply",
@@ -10227,6 +10214,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "diffVal",
     "dirac",
     "eta",
@@ -10298,6 +10286,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "diffVal",
     "dirac",
     "eta",
@@ -10349,17 +10338,15 @@
    "parentGoal": "approxOp",
    "tagged": true,
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 1,
-   "holes": [
-    "approxOp.ge_on_plateau"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): plateau lower bound (passs1 `approxOp_ge_on_plateau`).",
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10382,11 +10369,16 @@
     "anchor",
     "anchorBound",
     "anchorCoeff",
+    "approxOp::approxOp.apply",
+    "approxOp::approxOp.ge_sum_rawTerm",
     "approxOpReal",
     "cellC",
     "cellVal",
+    "cellVal::cellVal.le_A",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
+    "component3PushforwardSum::component3_pushforward_sum",
     "diffVal",
     "dirac",
     "eta",
@@ -10402,32 +10394,15 @@
     "pushforward",
     "rawCoeff",
     "rawTerm",
+    "rawTerm::rawTerm.apply_of_lt_K",
     "wPlus",
     "wPlusReal",
     "wTent",
+    "wTent::wTent.eq_one_on_plateau",
     "wTentReal"
    ],
    "blockers": [],
-   "detail": "sorry: approxOp.ge_on_plateau — subgoal of approxOp (in approxOp)",
-   "difficulty": {
-    "score": 64.5,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "129 tokens; 2 binders; cites 0; heavy: approxOp, plateau",
-    "features": {
-     "tokens": 129,
-     "binders": 2,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "approxOp",
-      "plateau"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: approxOp.ge_on_plateau — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.ge_sum_rawTerm",
@@ -10477,6 +10452,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "diffVal",
     "dirac",
     "eta",
@@ -10547,6 +10523,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "diffVal",
     "dirac",
     "eta",
@@ -10621,6 +10598,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "diffVal",
     "dirac",
     "eta",
@@ -10694,6 +10672,7 @@
     "clamp",
     "clamp::clamp.mono",
     "coeffMax",
+    "component3PushforwardSum",
     "diffVal",
     "diffVal::diffVal.mono",
     "dirac",
@@ -10788,6 +10767,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "diffVal",
     "dirac",
     "eta",
@@ -10877,6 +10857,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "diffVal",
     "dirac",
     "eta",
@@ -10966,6 +10947,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "diffVal",
     "dirac",
     "eta",
@@ -11055,6 +11037,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "diffVal",
     "dirac",
     "eta",
@@ -11144,6 +11127,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component3PushforwardSum",
     "diffVal",
     "dirac",
     "eta",
@@ -12254,6 +12238,68 @@
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "component3PushforwardSum",
+   "label": "component3PushforwardSum",
+   "section": "component3PushforwardSum",
+   "sectionTitle": "component3PushforwardSum",
+   "paper": null,
+   "file": "GoubaultLarrecq21/component3PushforwardSum.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "kind": "goal",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottOpen",
+    "cellVal",
+    "component3PushforwardSum::component3_pushforward_sum",
+    "pushforward",
+    "telescopingInter"
+   ],
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "component3PushforwardSum::component3_pushforward_sum",
+   "label": "component3_pushforward_sum",
+   "kind": "subgoal",
+   "section": "component3PushforwardSum",
+   "sectionTitle": "component3PushforwardSum",
+   "paper": "subgoal of Component 3",
+   "parentGoal": "component3PushforwardSum",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component3PushforwardSum.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 3): pushforward splits over cells (passs1 `component3_pushforward_sum`).",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ProfileData::ProfileData.mem_R",
+    "ScottOpen",
+    "cellVal",
+    "pushforward",
+    "telescopingInter",
+    "telescopingInter::telescoping_inter"
+   ],
+   "blockers": [],
+   "detail": "proved: component3_pushforward_sum — subgoal of Component 3 (in component3PushforwardSum)"
   },
   {
    "id": "component3Telescoping",
@@ -15459,7 +15505,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 1
+    "theorem": 2
    },
    "paperGoal": false,
    "verified": true,
@@ -15502,6 +15548,7 @@
     "psiReal",
     "pushforward",
     "rawCoeff",
+    "rawTerm::rawTerm.apply_of_lt_K",
     "rawTerm::rawTerm.le_anchor",
     "wPlus",
     "wPlusReal",
@@ -15510,6 +15557,70 @@
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "rawTerm::rawTerm.apply_of_lt_K",
+   "label": "apply_of_lt_K",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of rawTerm",
+   "parentGoal": "rawTerm",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/rawTerm.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (rawTerm): evaluation below the cutoff (passs1 `rawTerm_apply_of_lt_K`).",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "FPlus",
+    "FPlusReal",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "TentParams",
+    "WPlusReal",
+    "WayBelow",
+    "anchor",
+    "cellC",
+    "cellVal",
+    "clamp",
+    "diffVal",
+    "dirac",
+    "eta",
+    "kappa",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "profileRep",
+    "psiBuf",
+    "psiReal",
+    "pushforward",
+    "rawCoeff",
+    "wPlus",
+    "wPlusReal",
+    "wTent",
+    "wTentReal"
+   ],
+   "blockers": [],
+   "detail": "proved: rawTerm.apply_of_lt_K — subgoal of rawTerm (in rawTerm)"
   },
   {
    "id": "rawTerm::rawTerm.le_anchor",
@@ -19090,6 +19201,16 @@
   },
   {
    "from": "ContValuation",
+   "to": "component3PushforwardSum",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "component3PushforwardSum::component3_pushforward_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "component3Telescoping",
    "kind": "hard"
   },
@@ -19411,6 +19532,11 @@
   {
    "from": "ContValuation",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -20685,6 +20811,11 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -21620,6 +21751,16 @@
   },
   {
    "from": "Dcpo",
+   "to": "component3PushforwardSum",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "component3PushforwardSum::component3_pushforward_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "component3Telescoping",
    "kind": "hard"
   },
@@ -21946,6 +22087,11 @@
   {
    "from": "Dcpo",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -22861,6 +23007,11 @@
   {
    "from": "DirectedHelpers",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -23870,6 +24021,11 @@
   },
   {
    "from": "FPlus",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "FPlus",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -24396,6 +24552,11 @@
   {
    "from": "FPlusReal",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "FPlusReal",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -25315,6 +25476,11 @@
   },
   {
    "from": "IsFSDomain",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -26095,6 +26261,11 @@
   },
   {
    "from": "IsFinitelySeparated",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -26866,6 +27037,11 @@
   {
    "from": "IsSimpleValuation",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -28145,6 +28321,11 @@
   },
   {
    "from": "ProbValuation",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -28625,6 +28806,16 @@
   },
   {
    "from": "ProfileData",
+   "to": "component3PushforwardSum",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "component3PushforwardSum::component3_pushforward_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
    "to": "component3Telescoping",
    "kind": "hard"
   },
@@ -28731,6 +28922,11 @@
   {
    "from": "ProfileData",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -28847,6 +29043,11 @@
    "from": "ProfileData::ProfileData.mem_R",
    "to": "ProfileData",
    "kind": "subgoal"
+  },
+  {
+   "from": "ProfileData::ProfileData.mem_R",
+   "to": "component3PushforwardSum::component3_pushforward_sum",
+   "kind": "uses"
   },
   {
    "from": "ProfileData::ProfileData.mem_R",
@@ -29676,6 +29877,11 @@
   {
    "from": "ScottContinuous",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -30585,6 +30791,16 @@
   },
   {
    "from": "ScottOpen",
+   "to": "component3PushforwardSum",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "component3PushforwardSum::component3_pushforward_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "component3Telescoping",
    "kind": "hard"
   },
@@ -30911,6 +31127,11 @@
   {
    "from": "ScottOpen",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -31900,6 +32121,11 @@
   },
   {
    "from": "SubprobSet",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -32635,6 +32861,11 @@
   },
   {
    "from": "SubprobValuation",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -33346,6 +33577,11 @@
   {
    "from": "TentParams",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -34251,6 +34487,11 @@
   {
    "from": "WPlusReal",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -35435,6 +35676,11 @@
   },
   {
    "from": "WayBelow",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -36516,6 +36762,11 @@
   {
    "from": "anchor",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "anchor",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -37620,6 +37871,11 @@
   },
   {
    "from": "approxOp::approxOp.apply",
+   "to": "approxOp::approxOp.ge_on_plateau",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.apply",
    "to": "approxOp::approxOp.ge_sum_rawTerm",
    "kind": "uses"
   },
@@ -37647,6 +37903,11 @@
    "from": "approxOp::approxOp.ge_sum_rawTerm",
    "to": "approxOp",
    "kind": "subgoal"
+  },
+  {
+   "from": "approxOp::approxOp.ge_sum_rawTerm",
+   "to": "approxOp::approxOp.ge_on_plateau",
+   "kind": "uses"
   },
   {
    "from": "approxOp::approxOp.le_anchorBound",
@@ -38605,6 +38866,11 @@
   },
   {
    "from": "cellC",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "cellC",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -39320,6 +39586,16 @@
   },
   {
    "from": "cellVal",
+   "to": "component3PushforwardSum",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "component3PushforwardSum::component3_pushforward_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
    "to": "eta",
    "kind": "hard"
   },
@@ -39420,6 +39696,11 @@
   },
   {
    "from": "cellVal",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -39466,6 +39747,11 @@
   {
    "from": "cellVal::anchor_dom",
    "to": "rawTerm::rawTerm.le_anchor",
+   "kind": "uses"
+  },
+  {
+   "from": "cellVal::cellVal.le_A",
+   "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "uses"
   },
   {
@@ -39926,6 +40212,11 @@
   {
    "from": "clamp",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "clamp",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -40532,6 +40823,126 @@
    "from": "coeffMax",
    "to": "sqFamily::sqFamily.nonempty",
    "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "Component3",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "Component3::ScottOpen.upper_preimage",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "Component3::component3_anchor_dom",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "Component3::component3_pushforward_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "Component3::ennreal_eq_add_tsub_of_add_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "Component3::finset_exists_minimal_subset",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "Component3::upper_erase_minimal_props",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.apply",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.dirac_apply_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.ge_on_plateau",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.ge_sum_rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.le_anchorBound",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.le_capacity",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.mono",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.mono_of_simple_wayBelow",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.mono_simple",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.mono_upward_move",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.tendsto_along_directed",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum::component3_pushforward_sum",
+   "to": "Component3::component3_pushforward_sum",
+   "kind": "uses"
+  },
+  {
+   "from": "component3PushforwardSum::component3_pushforward_sum",
+   "to": "approxOp::approxOp.ge_on_plateau",
+   "kind": "uses"
+  },
+  {
+   "from": "component3PushforwardSum::component3_pushforward_sum",
+   "to": "component3PushforwardSum",
+   "kind": "subgoal"
   },
   {
    "from": "component3Telescoping",
@@ -41286,6 +41697,11 @@
   {
    "from": "diffVal",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -42340,6 +42756,11 @@
   },
   {
    "from": "dirac",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -42881,6 +43302,11 @@
   {
    "from": "eta",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "eta",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -44120,6 +44546,11 @@
   },
   {
    "from": "kappa",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "kappa",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -44825,6 +45256,11 @@
   },
   {
    "from": "openA",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -45481,6 +45917,11 @@
   {
    "from": "openB",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -46580,6 +47021,11 @@
   },
   {
    "from": "preimageUpperScottOpen",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -47281,6 +47727,11 @@
   {
    "from": "profile",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -48140,6 +48591,11 @@
   },
   {
    "from": "profileRange",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -48795,6 +49251,11 @@
   },
   {
    "from": "profileRep",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRep",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -49236,6 +49697,11 @@
   {
    "from": "psiBuf",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "psiBuf",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -49731,6 +50197,11 @@
   {
    "from": "psiReal",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "psiReal",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -50435,6 +50906,16 @@
   },
   {
    "from": "pushforward",
+   "to": "component3PushforwardSum",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "component3PushforwardSum::component3_pushforward_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
    "to": "eta",
    "kind": "hard"
   },
@@ -50606,6 +51087,11 @@
   {
    "from": "pushforward",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -50980,6 +51466,11 @@
   },
   {
    "from": "rawCoeff",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "rawCoeff",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -51384,6 +51875,16 @@
    "kind": "hard"
   },
   {
+   "from": "rawTerm::rawTerm.apply_of_lt_K",
+   "to": "approxOp::approxOp.ge_on_plateau",
+   "kind": "uses"
+  },
+  {
+   "from": "rawTerm::rawTerm.apply_of_lt_K",
+   "to": "rawTerm",
+   "kind": "subgoal"
+  },
+  {
    "from": "rawTerm::rawTerm.le_anchor",
    "to": "approxOp::approxOp.le_anchorBound",
    "kind": "uses"
@@ -51655,6 +52156,16 @@
   },
   {
    "from": "telescopingInter",
+   "to": "component3PushforwardSum",
+   "kind": "hard"
+  },
+  {
+   "from": "telescopingInter",
+   "to": "component3PushforwardSum::component3_pushforward_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "telescopingInter",
    "to": "component3Telescoping",
    "kind": "hard"
   },
@@ -51662,6 +52173,11 @@
    "from": "telescopingInter",
    "to": "component3Telescoping::component3_telescoping",
    "kind": "hard"
+  },
+  {
+   "from": "telescopingInter::telescoping_inter",
+   "to": "component3PushforwardSum::component3_pushforward_sum",
+   "kind": "uses"
   },
   {
    "from": "telescopingInter::telescoping_inter",
@@ -52136,6 +52652,11 @@
   {
    "from": "wPlus",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "wPlus",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -52746,6 +53267,11 @@
   {
    "from": "wPlusReal",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "wPlusReal",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -53700,6 +54226,11 @@
   },
   {
    "from": "wTent",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
+   "kind": "hard"
+  },
+  {
+   "from": "wTent",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "hard"
   },
@@ -53757,6 +54288,11 @@
    "from": "wTent::wTent.continuous",
    "to": "wTent",
    "kind": "subgoal"
+  },
+  {
+   "from": "wTent::wTent.eq_one_on_plateau",
+   "to": "approxOp::approxOp.ge_on_plateau",
+   "kind": "uses"
   },
   {
    "from": "wTent::wTent.eq_one_on_plateau",
@@ -54356,6 +54892,11 @@
   {
    "from": "wTentReal",
    "to": "rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
+   "to": "rawTerm::rawTerm.apply_of_lt_K",
    "kind": "hard"
   },
   {
@@ -56028,10 +56569,6 @@
   },
   {
    "from": "anchorBound",
-   "to": "approxOp::approxOp.ge_on_plateau"
-  },
-  {
-   "from": "anchorBound",
    "to": "approxOp::approxOp.le_anchorBound"
   },
   {
@@ -56100,7 +56637,7 @@
   },
   {
    "from": "approxOp::approxOp.ge_sum_rawTerm",
-   "to": "approxOp"
+   "to": "approxOp::approxOp.ge_on_plateau"
   },
   {
    "from": "approxOp::approxOp.le_anchorBound",
@@ -56145,10 +56682,6 @@
   {
    "from": "approxOpReal",
    "to": "approxOp::approxOp.eq_ofReal_of_finite"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "approxOp::approxOp.ge_on_plateau"
   },
   {
    "from": "approxOpReal",
@@ -56229,6 +56762,10 @@
   {
    "from": "cellVal",
    "to": "cellPushReal"
+  },
+  {
+   "from": "cellVal",
+   "to": "component3PushforwardSum::component3_pushforward_sum"
   },
   {
    "from": "cellVal::anchor_dom",
@@ -56317,6 +56854,50 @@
   {
    "from": "coeffMax",
    "to": "anchorBound::anchorBound.apply"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.apply"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.dirac_apply_nonneg"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.le_anchorBound"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.mono"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.mono_atom_add"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.mono_of_simple_wayBelow"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.mono_simple"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.mono_upward_move"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.tendsto_along_directed"
+  },
+  {
+   "from": "component3PushforwardSum::component3_pushforward_sum",
+   "to": "component3PushforwardSum"
   },
   {
    "from": "component3Telescoping",
@@ -56816,6 +57397,10 @@
   },
   {
    "from": "rawCoeff",
+   "to": "rawTerm::rawTerm.apply_of_lt_K"
+  },
+  {
+   "from": "rawCoeff",
    "to": "rawTerm::rawTerm.le_anchor"
   },
   {
@@ -56829,6 +57414,10 @@
   {
    "from": "rawTerm",
    "to": "anchorCoeff::anchorCoeff.nonneg"
+  },
+  {
+   "from": "rawTerm::rawTerm.apply_of_lt_K",
+   "to": "rawTerm"
   },
   {
    "from": "rawTerm::rawTerm.le_anchor",
@@ -56857,6 +57446,10 @@
   {
    "from": "sqFamily::sqFamily.nonempty",
    "to": "sqFamily"
+  },
+  {
+   "from": "telescopingInter",
+   "to": "component3PushforwardSum::component3_pushforward_sum"
   },
   {
    "from": "telescopingInter",
@@ -57240,13 +57833,13 @@
    "T1": 0,
    "T2": 0,
    "T3": 2,
-   "T4": 6,
+   "T4": 5,
    "T5": 0
   },
   "blocked": {
    "T1": 22,
    "T2": 0,
-   "T3": 7,
+   "T3": 6,
    "T4": 5,
    "T5": 0
   }

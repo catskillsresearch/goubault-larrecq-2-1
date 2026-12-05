@@ -118,6 +118,7 @@ VERIFIED: set[str] = {
     "upperPreimageScottOpen",
     "telescopingInter",
     "component3Telescoping",
+    "component3PushforwardSum",
     "kappa",
     "rawTerm",
     "rawCoeff",
