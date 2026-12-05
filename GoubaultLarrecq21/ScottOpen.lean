@@ -193,8 +193,15 @@ theorem wayBelow_mem {D : Type*} [ContinuousDcpo D] (b x : D) :
     x ∈ (wayBelow b).carrier ↔ b ≪ x :=
   Iff.rfl
 
-/-- **Subgoal** (Jones §2.1.3): Scott opens are unions of way-below opens
-`O = ⋃_{x ∈ O} V_x`. -/
+/-- Principal upper set `↑x = {z | x ≤ z}`; Scott-open on a continuous dcpo. -/
+def Ici {D : Type*} [ContinuousDcpo D] (x₀ : D) : ScottOpen D where
+  carrier := {z | x₀ ≤ z}
+  isUpper := fun a b hab ha => Set.mem_ofPred.mpr ((Set.mem_ofPred.mp ha).trans hab)
+  scott := by
+    intro s hne hdir hxsup
+    have hxle : x₀ ≤ Dcpo.dSup s hne hdir := hxsup
+    simpa using ContinuousDcpo.exists_ge_of_le_dSup (x := x₀) (s := s) hne hdir hxle
+
 theorem eq_iUnion_wayBelow {D : Type*} [ContinuousDcpo D] (O : ScottOpen D) :
     O.carrier = ⋃ x ∈ O.carrier, (wayBelow x).carrier := by
   ext y

@@ -100,6 +100,17 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "ContinuousDcpo::WayBelow.interpolation": [],
   "Dcpo::Dcpo.dSup_le": [],
   "Dcpo::Dcpo.le_dSup": [],
@@ -1187,7 +1198,12 @@
    "Classical.choice",
    "Quot.sound"
   ],
-  "splittingLemmaSimple::splitting_lemma_simple": [
+  "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple": [
    "propext",
    "sorryAx",
    "Classical.choice",
@@ -1401,5 +1417,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T10:37:42Z"
+ "generated": "2026-12-05T11:39:04Z"
 }
