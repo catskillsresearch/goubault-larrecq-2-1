@@ -89,7 +89,11 @@ noncomputable def component2_profile_anchor {D : Type*} [Dcpo D]
       simp [openB, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage]
     h := fun S hS => anchor M f S hS
     cell_dom := fun S hS x hx => anchor.cell_dom M f hf.1.1 hSep S hS hx
-    upper_dom := fun S hS y hy => anchor.upper_dom M f hSep S hS hy }
+    upper_dom := fun S hS y hy => anchor.upper_dom M f hSep S hS hy
+    h_ssubset := fun S T hS hT hST =>
+      anchor.h_le_of_ssubset M f hf.1 hf.1.1 hSep S hS T hT hST
+    ff_ge_h := fun S hS x hx => by
+      sorry }
 
 /-- **Subgoal** (Component 2): cell domination from equal profiles. -/
 theorem cell_dom_aux {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)

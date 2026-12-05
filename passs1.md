@@ -26,17 +26,30 @@ The following question, already asked by Achim Jung and Regina Tix, is therefore
 
 [5] Achim Jung and Regina Tix. The troublesome probabilistic powerdomain. In A. Edalat, A. Jung, K. Keimel, and M. Kwiatkowska, editors, *Proc. 3rd Workshop on Computation and Approximation*, volume 13 of *Electronic Lecture Notes in Computer Science*, Amsterdam, The Netherlands, The Netherlands, 1998. Elsevier Science Publishers B. V. 23pp.
 
+[6] Xiaoyong Xi, Guohua Shen, and Dongsheng Zhao. Probabilistic powerdomains of pointed FS-domains are FS-domains. Preprint, arXiv:2610.25051v1, October 18, 2026. Local copy: `sources/xi-shen-zhao-2026.pdf`.
+
 ## Proof Strategy for Problem 2.1
 
-The answer depends on whether $\mathbf{FS}$ denotes **pointed** FS-domains (the standard convention in domain theory: Jung 1990, Abramsky–Jung 1994, Xi–Shen–Zhao 2026) or allows **unpointed** FS-domains:
+The answer depends on whether $\mathbf{FS}$ denotes **pointed** FS-domains (the standard convention in domain theory: Jung 1990, Abramsky–Jung 1994, Xi–Shen–Zhao 2026 [6]) or allows **unpointed** FS-domains:
 
 | Functor | Pointed $\mathbf{FS}$ (standard convention) | Unpointed $\mathbf{FS}$ |
 | :--- | :--- | :--- |
-| $\mathbf{V}_{\le 1}$ (subprobability) | **Yes** (Xi–Shen–Zhao, Oct 2026, `arXiv:2610.25051`) | **Yes** (always lands in pointed $\mathbf{FS}$) |
-| $\mathbf{V}_1$ (probability) | **Yes** (Xi–Shen–Zhao, Oct 2026, via retraction from $\mathbf{V}_{\le 1}$) | **No** (counterexample: two-point antichain $\{0,1\}$) |
+| $\mathbf{V}_{\le 1}$ (subprobability) | **Yes** (Xi–Shen–Zhao [6], Theorem 1.1) | **Yes** (always lands in pointed $\mathbf{FS}$) |
+| $\mathbf{V}_1$ (probability) | **Yes** (Xi–Shen–Zhao [6], via Scott retraction $N$ from $\mathbf{V}_{\le 1}$) | **No** (counterexample: two-point antichain $\{0,1\}$) |
 | $\mathbf{V}$ (extended, $\overline{\mathbb{R}}_+$-valued) | **Yes** (extension of Xi–Shen–Zhao via a two-sided logarithmic tent weight and self-taper buffer, detailed below) | **Yes** (always lands in pointed $\mathbf{FS}$) |
 
-*(Historical note: in 2026, Chen–Kou–Lyu showed $\mathbf{FS} \neq \mathbf{RB}$ [`arXiv:2607.00568`] and built a Cartesian-closed subcategory $\omega\mathbf{FVA} \subset \mathbf{FS}$ closed under $\mathbf{V}_{\le 1}, \mathbf{V}_1$ [`arXiv:2608.03073`]; Xi–Shen–Zhao then proved in [`arXiv:2610.25051`] that $\mathbf{V}_{\le 1}(D)$ and $\mathbf{V}_1(D)$ are FS-domains for every pointed FS-domain $D$. Below we decompose both Xi–Shen–Zhao's proof and its extension to extended valuations $\mathbf{V}(D)$ into modular, independently provable components.)*
+*(Historical note: in 2026, Chen–Kou–Lyu showed $\mathbf{FS} \neq \mathbf{RB}$ [`arXiv:2607.00568`] and built a Cartesian-closed subcategory $\omega\mathbf{FVA} \subset \mathbf{FS}$ closed under $\mathbf{V}_{\le 1}, \mathbf{V}_1$ [`arXiv:2608.03073`]; Xi–Shen–Zhao then proved in [6] that $\mathbf{V}_{\le 1}(D)$ and $\mathbf{V}_1(D)$ are FS-domains for every pointed FS-domain $D$. Below we decompose both Xi–Shen–Zhao's proof and its extension to extended valuations $\mathbf{V}(D)$ into modular, independently provable components.)*
+
+### Relation to Xi–Shen–Zhao (2026): intersection vs. extensions
+
+**Intersection (already settled informally by [6]).** For every *pointed* FS-domain $D$, both $\mathbf{V}_{\le 1}(D)$ and $\mathbf{V}_1(D)$ are FS-domains ([6, Theorem 1.1]). Their construction uses a one-sided rising logarithmic weight on total mass in $[0,1]$, profile/anchor cells $\mu_S(U)=\mu(U\cap A_S)-\mu(U\cap B_S)$, an integrated anchor buffer, elementary transport, and finite-batch square saturation. $\mathbf{V}_1$ is obtained from $\mathbf{V}_{\le 1}$ by the Scott retraction $N(\mu)=\mu+(1-\mu(D))\,\delta_\bot$, so pointedness is essential for that step. Jones’s simple-valuation basis results are used as a black box.
+
+**Extensions contributed by this formalization (genuinely beyond [6]).**
+1. **Extended functor $\mathbf{V}$** (values in $\overline{\mathbb{R}}_+=[0,\infty]$). Problem 2.1 asks about $\mathbf{V}$ first; [6] never leaves mass $\le 1$, so there is no $\infty-\infty$ in cell differences and no upper truncation. The proof below adds upper cutoffs $K_0,K$ (turning the rising log ramp into a two-sided logarithmic tent), a self-taper buffer $\psi$ to preserve monotonicity across $[K_0,K]$, and a monotonicity bypass $Q(\mu_j)\ge Q(\nu_j)$ when some $\mu_j$ is infinite.
+2. **Unpointed FS-domains.** [6] assumes a least element $\bot$ throughout. Profiles/anchors in Component 2 do not need $\bot$; $\mathbf{V}$ and $\mathbf{V}_{\le 1}$ still preserve unpointed FS-domains (always landing in pointed FS-domains via the zero valuation), whereas $\mathbf{V}_1$ fails on the discrete two-point antichain $\{0,1\}$ (an uncountable antichain of probability valuations).
+3. **Machine-checked Lean 4 development.** [6] is a short informal preprint; formalizing both their pointed $\mathbf{V}_{\le 1}$/$\mathbf{V}_1$ theorems *and* the extended-$\mathbf{V}$ / unpointed cases is new. Their citation of Jones does not remove the need to formalize the simple-valuation way-below basis used here.
+
+**Practical consequence for the architecture.** Keep a single extended construction for $\mathbf{V}(D)$; recover pointed $\mathbf{V}_{\le 1}$ as the specialization $K_0=1$ (hence $\psi\equiv 0$ on $[0,1]$), and recover pointed $\mathbf{V}_1$ by the retraction $N$ as in [6]. Do not maintain a second parallel “XSZ-only” proof path unless a paper-faithful milestone formalization of [6, Theorem 1.1] is desired for its own sake.
 
 ---
 
@@ -45,7 +58,7 @@ The answer depends on whether $\mathbf{FS}$ denotes **pointed** FS-domains (the 
 The entire proof factors into **8 cleanly decoupled components** with the dependency chain:
 $$\text{C1 (Square Saturation)} \;\;+\;\; \Big(\text{C2 (Profiles)} \to \text{C3 (Cell Valuations)} \to \text{C4 (Log Tent)} \to \text{C5 (Capacity \& Separation)} \to \text{C6 (Scott Continuity)}\Big) \;\to\; \text{C7 (Main Theorems } \mathbf{V}, \mathbf{V}_{\le 1}\text{)} \;\to\; \text{C8 (}\mathbf{V}_1\text{)}.$$
 
-Notice that **setting the upper cutoff $K_0 = 1$** makes the self-taper buffer $\psi \equiv 0$ on $[0, 1]$, recovering Xi–Shen–Zhao's proof for $\mathbf{V}_{\le 1}(D)$ erbatim as a special case of the extended-valuation proof for $\mathbf{V}(D)$.
+Notice that **setting the upper cutoff $K_0 = 1$** makes the self-taper buffer $\psi \equiv 0$ on $[0, 1]$, recovering Xi–Shen–Zhao's proof for $\mathbf{V}_{\le 1}(D)$ verbatim as a special case of the extended-valuation proof for $\mathbf{V}(D)$.
 
 ---
 

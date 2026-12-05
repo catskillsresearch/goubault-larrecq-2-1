@@ -53,6 +53,19 @@ theorem le_apply_of_forall_le {D E : Type u} [Dcpo D] [Dcpo E]
     pushforward g hg ν U ≤ pushforward g hg ρ U :=
   hle (ScottOpen.preimage g hg U)
 
+/-- Pointwise equality of valuations lifts to pushforward. -/
+theorem apply_eq_of_forall_eq {D E : Type u} [Dcpo D] [Dcpo E]
+    (g : D → E) (hg : ScottContinuous g) {ν ρ : ContValuation D}
+    (heq : ∀ U, ν U = ρ U) (U : ScottOpen E) :
+    pushforward g hg ν U = pushforward g hg ρ U :=
+  heq (ScottOpen.preimage g hg U)
+
+/-- Pushforward distributes over pointwise addition. -/
+theorem add {D E : Type u} [Dcpo D] [Dcpo E]
+    (g : D → E) (hg : ScottContinuous g) (ν ρ : ContValuation D) (U : ScottOpen E) :
+    pushforward g hg (ContValuation.add ν ρ) U =
+      pushforward g hg ν U + pushforward g hg ρ U := rfl
+
 /-- **Subgoal** (pushforward): Scott continuity of `U ↦ g_*μ(U)` in the open argument. -/
 theorem scott {D E : Type u} [Dcpo D] [Dcpo E]
     (g : D → E) (hg : ScottContinuous g) (μ : ContValuation D)
