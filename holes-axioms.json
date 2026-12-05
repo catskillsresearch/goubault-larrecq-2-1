@@ -554,9 +554,13 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "WPlusReal::WPlusReal.WPlusReal_at_a1": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "WPlusReal::WPlusReal.continuous": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1026,5 +1030,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T05:05:23Z"
+ "generated": "2026-12-05T05:07:27Z"
 }

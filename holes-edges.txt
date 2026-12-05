@@ -288,8 +288,6 @@ ContValuation -hard-> TentParams::TentParams.K_pos
 ContValuation -hard-> TentParams::TentParams.a1_pos
 ContValuation -hard-> TentParams::TentParams.a_lt_K0
 ContValuation -hard-> TentParams::TentParams.a_lt_a1
-ContValuation -hard-> WPlusReal
-ContValuation -hard-> WPlusReal::WPlusReal.continuous
 ContValuation -hard-> activeProfiles
 ContValuation -hard-> anchor
 ContValuation -hard-> anchor::anchor.cell_dom
@@ -561,8 +559,6 @@ ContinuousDcpo -hard-> TentParams::TentParams.K_pos
 ContinuousDcpo -hard-> TentParams::TentParams.a1_pos
 ContinuousDcpo -hard-> TentParams::TentParams.a_lt_K0
 ContinuousDcpo -hard-> TentParams::TentParams.a_lt_a1
-ContinuousDcpo -hard-> WPlusReal
-ContinuousDcpo -hard-> WPlusReal::WPlusReal.continuous
 ContinuousDcpo -hard-> activeProfiles
 ContinuousDcpo -hard-> anchor
 ContinuousDcpo -hard-> anchor::anchor.cell_dom
@@ -788,8 +784,6 @@ Dcpo -hard-> TentParams::TentParams.K_pos
 Dcpo -hard-> TentParams::TentParams.a1_pos
 Dcpo -hard-> TentParams::TentParams.a_lt_K0
 Dcpo -hard-> TentParams::TentParams.a_lt_a1
-Dcpo -hard-> WPlusReal
-Dcpo -hard-> WPlusReal::WPlusReal.continuous
 Dcpo -hard-> WayBelow
 Dcpo -hard-> WayBelow::WayBelow.le
 Dcpo -hard-> WayBelow::WayBelow.le_trans
@@ -1002,8 +996,6 @@ DirectedHelpers -hard-> TentParams::TentParams.K_pos
 DirectedHelpers -hard-> TentParams::TentParams.a1_pos
 DirectedHelpers -hard-> TentParams::TentParams.a_lt_K0
 DirectedHelpers -hard-> TentParams::TentParams.a_lt_a1
-DirectedHelpers -hard-> WPlusReal
-DirectedHelpers -hard-> WPlusReal::WPlusReal.continuous
 DirectedHelpers -hard-> activeProfiles
 DirectedHelpers -hard-> anchor
 DirectedHelpers -hard-> anchor::anchor.cell_dom
@@ -1472,8 +1464,6 @@ IsFSDomain -hard-> TentParams::TentParams.K_pos
 IsFSDomain -hard-> TentParams::TentParams.a1_pos
 IsFSDomain -hard-> TentParams::TentParams.a_lt_K0
 IsFSDomain -hard-> TentParams::TentParams.a_lt_a1
-IsFSDomain -hard-> WPlusReal
-IsFSDomain -hard-> WPlusReal::WPlusReal.continuous
 IsFSDomain -hard-> activeProfiles
 IsFSDomain -hard-> anchor
 IsFSDomain -hard-> anchor::anchor.cell_dom
@@ -1634,8 +1624,6 @@ IsFinitelySeparated -hard-> TentParams::TentParams.K_pos
 IsFinitelySeparated -hard-> TentParams::TentParams.a1_pos
 IsFinitelySeparated -hard-> TentParams::TentParams.a_lt_K0
 IsFinitelySeparated -hard-> TentParams::TentParams.a_lt_a1
-IsFinitelySeparated -hard-> WPlusReal
-IsFinitelySeparated -hard-> WPlusReal::WPlusReal.continuous
 IsFinitelySeparated -hard-> activeProfiles
 IsFinitelySeparated -hard-> anchor
 IsFinitelySeparated -hard-> anchor::anchor.cell_dom
@@ -1795,8 +1783,6 @@ IsSimpleValuation -hard-> TentParams::TentParams.K_pos
 IsSimpleValuation -hard-> TentParams::TentParams.a1_pos
 IsSimpleValuation -hard-> TentParams::TentParams.a_lt_K0
 IsSimpleValuation -hard-> TentParams::TentParams.a_lt_a1
-IsSimpleValuation -hard-> WPlusReal
-IsSimpleValuation -hard-> WPlusReal::WPlusReal.continuous
 IsSimpleValuation -hard-> activeProfiles
 IsSimpleValuation -hard-> anchor
 IsSimpleValuation -hard-> anchor::anchor.cell_dom
@@ -2057,8 +2043,6 @@ ProbValuation -hard-> TentParams::TentParams.K_pos
 ProbValuation -hard-> TentParams::TentParams.a1_pos
 ProbValuation -hard-> TentParams::TentParams.a_lt_K0
 ProbValuation -hard-> TentParams::TentParams.a_lt_a1
-ProbValuation -hard-> WPlusReal
-ProbValuation -hard-> WPlusReal::WPlusReal.continuous
 ProbValuation -hard-> activeProfiles
 ProbValuation -hard-> anchor
 ProbValuation -hard-> anchor::anchor.cell_dom
@@ -2206,8 +2190,6 @@ ProfileData -hard-> TentParams::TentParams.K_pos
 ProfileData -hard-> TentParams::TentParams.a1_pos
 ProfileData -hard-> TentParams::TentParams.a_lt_K0
 ProfileData -hard-> TentParams::TentParams.a_lt_a1
-ProfileData -hard-> WPlusReal
-ProfileData -hard-> WPlusReal::WPlusReal.continuous
 ProfileData -hard-> activeProfiles
 ProfileData -hard-> anchorBound
 ProfileData -hard-> anchorCoeff
@@ -2350,8 +2332,6 @@ ScottContinuous -hard-> TentParams::TentParams.K_pos
 ScottContinuous -hard-> TentParams::TentParams.a1_pos
 ScottContinuous -hard-> TentParams::TentParams.a_lt_K0
 ScottContinuous -hard-> TentParams::TentParams.a_lt_a1
-ScottContinuous -hard-> WPlusReal
-ScottContinuous -hard-> WPlusReal::WPlusReal.continuous
 ScottContinuous -hard-> activeProfiles
 ScottContinuous -hard-> anchor
 ScottContinuous -hard-> anchor::anchor.cell_dom
@@ -2569,8 +2549,6 @@ ScottOpen -hard-> TentParams::TentParams.K_pos
 ScottOpen -hard-> TentParams::TentParams.a1_pos
 ScottOpen -hard-> TentParams::TentParams.a_lt_K0
 ScottOpen -hard-> TentParams::TentParams.a_lt_a1
-ScottOpen -hard-> WPlusReal
-ScottOpen -hard-> WPlusReal::WPlusReal.continuous
 ScottOpen -hard-> activeProfiles
 ScottOpen -hard-> anchor
 ScottOpen -hard-> anchor::anchor.cell_dom
@@ -2795,8 +2773,6 @@ SubprobSet -hard-> TentParams::TentParams.K_pos
 SubprobSet -hard-> TentParams::TentParams.a1_pos
 SubprobSet -hard-> TentParams::TentParams.a_lt_K0
 SubprobSet -hard-> TentParams::TentParams.a_lt_a1
-SubprobSet -hard-> WPlusReal
-SubprobSet -hard-> WPlusReal::WPlusReal.continuous
 SubprobSet -hard-> activeProfiles
 SubprobSet -hard-> anchor
 SubprobSet -hard-> anchor::anchor.cell_dom
@@ -2948,8 +2924,6 @@ SubprobValuation -hard-> TentParams::TentParams.K_pos
 SubprobValuation -hard-> TentParams::TentParams.a1_pos
 SubprobValuation -hard-> TentParams::TentParams.a_lt_K0
 SubprobValuation -hard-> TentParams::TentParams.a_lt_a1
-SubprobValuation -hard-> WPlusReal
-SubprobValuation -hard-> WPlusReal::WPlusReal.continuous
 SubprobValuation -hard-> activeProfiles
 SubprobValuation -hard-> anchor
 SubprobValuation -hard-> anchor::anchor.cell_dom
@@ -3096,7 +3070,11 @@ TentParams -hard-> Main::prob_retract_of_subprob
 TentParams -hard-> Misc
 TentParams -hard-> Misc::mul_log_div_le_sub
 TentParams -hard-> WPlusReal
+TentParams -hard-> WPlusReal::WPlusReal.WPlusReal_at_a1
+TentParams -hard-> WPlusReal::WPlusReal.antiderivOn
+TentParams -hard-> WPlusReal::WPlusReal.antideriv_at_a1
 TentParams -hard-> WPlusReal::WPlusReal.continuous
+TentParams -hard-> WPlusReal::WPlusReal.eq_of_mem_frontier_Iic
 TentParams -hard-> activeProfiles
 TentParams -hard-> anchorBound
 TentParams -hard-> anchorCoeff
@@ -3173,6 +3151,8 @@ TentParams::TentParams.K_pos -hard-> TentParams
 TentParams::TentParams.a1_pos -hard-> TentParams
 TentParams::TentParams.a_lt_K0 -hard-> TentParams
 TentParams::TentParams.a_lt_a1 -hard-> TentParams
+TentParams::TentParams.a_lt_a1 -uses-> WPlusReal::WPlusReal.WPlusReal_at_a1
+TentParams::TentParams.a_lt_a1 -uses-> WPlusReal::WPlusReal.continuous
 TentParams::TentParams.a_lt_a1 -uses-> wPlusReal::wPlusReal.continuous
 TentParams::TentParams.a_lt_a1 -uses-> wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1
 WPlusReal -hard-> Component1
@@ -3280,6 +3260,12 @@ WPlusReal -hard-> wTent::wTent.continuous
 WPlusReal -hard-> wTent::wTent.eq_one_on_plateau
 WPlusReal -hard-> wTent::wTent.le_one
 WPlusReal -hard-> wTent::wTent.nonneg
+WPlusReal::WPlusReal.WPlusReal_at_a1 -hard-> WPlusReal
+WPlusReal::WPlusReal.antiderivOn -hard-> WPlusReal
+WPlusReal::WPlusReal.antiderivOn -uses-> WPlusReal::WPlusReal.continuous
+WPlusReal::WPlusReal.antideriv_at_a1 -hard-> WPlusReal
+WPlusReal::WPlusReal.antideriv_at_a1 -uses-> WPlusReal::WPlusReal.WPlusReal_at_a1
+WPlusReal::WPlusReal.antideriv_at_a1 -uses-> WPlusReal::WPlusReal.continuous
 WPlusReal::WPlusReal.continuous -uses-> FPlus::FPlus.continuous
 WPlusReal::WPlusReal.continuous -uses-> FPlusReal::FPlusReal.continuous
 WPlusReal::WPlusReal.continuous -hard-> WPlusReal
@@ -3287,6 +3273,8 @@ WPlusReal::WPlusReal.continuous -uses-> psiBuf::psiBuf.continuous
 WPlusReal::WPlusReal.continuous -uses-> psiReal::psiReal.continuous
 WPlusReal::WPlusReal.continuous -uses-> wPlus::wPlus.continuous
 WPlusReal::WPlusReal.continuous -uses-> wTent::wTent.continuous
+WPlusReal::WPlusReal.eq_of_mem_frontier_Iic -hard-> WPlusReal
+WPlusReal::WPlusReal.eq_of_mem_frontier_Iic -uses-> WPlusReal::WPlusReal.continuous
 WayBelow -hard-> Component1
 WayBelow -hard-> Component1::batch_reaching_list
 WayBelow -hard-> Component1::component1_square_saturation
@@ -3400,8 +3388,6 @@ WayBelow -hard-> TentParams::TentParams.K_pos
 WayBelow -hard-> TentParams::TentParams.a1_pos
 WayBelow -hard-> TentParams::TentParams.a_lt_K0
 WayBelow -hard-> TentParams::TentParams.a_lt_a1
-WayBelow -hard-> WPlusReal
-WayBelow -hard-> WPlusReal::WPlusReal.continuous
 WayBelow -hard-> activeProfiles
 WayBelow -hard-> anchor
 WayBelow -hard-> anchor::anchor.cell_dom
@@ -3650,8 +3636,6 @@ anchor -hard-> TentParams::TentParams.K_pos
 anchor -hard-> TentParams::TentParams.a1_pos
 anchor -hard-> TentParams::TentParams.a_lt_K0
 anchor -hard-> TentParams::TentParams.a_lt_a1
-anchor -hard-> WPlusReal
-anchor -hard-> WPlusReal::WPlusReal.continuous
 anchor -hard-> activeProfiles
 anchor -hard-> anchorBound
 anchor -hard-> anchorCoeff
@@ -4038,8 +4022,6 @@ cellC -hard-> TentParams::TentParams.K_pos
 cellC -hard-> TentParams::TentParams.a1_pos
 cellC -hard-> TentParams::TentParams.a_lt_K0
 cellC -hard-> TentParams::TentParams.a_lt_a1
-cellC -hard-> WPlusReal
-cellC -hard-> WPlusReal::WPlusReal.continuous
 cellC -hard-> activeProfiles
 cellC -hard-> anchor
 cellC -hard-> anchor::anchor.cell_dom
@@ -4224,8 +4206,6 @@ cellVal -hard-> TentParams::TentParams.K_pos
 cellVal -hard-> TentParams::TentParams.a1_pos
 cellVal -hard-> TentParams::TentParams.a_lt_K0
 cellVal -hard-> TentParams::TentParams.a_lt_a1
-cellVal -hard-> WPlusReal
-cellVal -hard-> WPlusReal::WPlusReal.continuous
 cellVal -hard-> activeProfiles
 cellVal -hard-> anchorBound
 cellVal -hard-> anchorCoeff
@@ -4337,8 +4317,6 @@ clamp -hard-> Main::V_one_twoPoint_not_FS
 clamp -hard-> Main::prob_retract_of_subprob
 clamp -hard-> Misc
 clamp -hard-> Misc::mul_log_div_le_sub
-clamp -hard-> WPlusReal
-clamp -hard-> WPlusReal::WPlusReal.continuous
 clamp -hard-> activeProfiles
 clamp -hard-> anchorBound
 clamp -hard-> anchorCoeff
@@ -4395,7 +4373,6 @@ clamp -hard-> wTent::wTent.le_one
 clamp -hard-> wTent::wTent.nonneg
 clamp::clamp.continuous -uses-> FPlus::FPlus.continuous
 clamp::clamp.continuous -uses-> FPlusReal::FPlusReal.continuous
-clamp::clamp.continuous -uses-> WPlusReal::WPlusReal.continuous
 clamp::clamp.continuous -hard-> clamp
 clamp::clamp.continuous -uses-> psiBuf::psiBuf.continuous
 clamp::clamp.continuous -uses-> psiReal::psiReal.continuous
@@ -4535,8 +4512,6 @@ diffVal -hard-> TentParams::TentParams.K_pos
 diffVal -hard-> TentParams::TentParams.a1_pos
 diffVal -hard-> TentParams::TentParams.a_lt_K0
 diffVal -hard-> TentParams::TentParams.a_lt_a1
-diffVal -hard-> WPlusReal
-diffVal -hard-> WPlusReal::WPlusReal.continuous
 diffVal -hard-> activeProfiles
 diffVal -hard-> anchor
 diffVal -hard-> anchor::anchor.cell_dom
@@ -4746,8 +4721,6 @@ dirac -hard-> TentParams::TentParams.K_pos
 dirac -hard-> TentParams::TentParams.a1_pos
 dirac -hard-> TentParams::TentParams.a_lt_K0
 dirac -hard-> TentParams::TentParams.a_lt_a1
-dirac -hard-> WPlusReal
-dirac -hard-> WPlusReal::WPlusReal.continuous
 dirac -hard-> activeProfiles
 dirac -hard-> anchor
 dirac -hard-> anchor::anchor.cell_dom
@@ -5225,8 +5198,6 @@ openA -hard-> TentParams::TentParams.K_pos
 openA -hard-> TentParams::TentParams.a1_pos
 openA -hard-> TentParams::TentParams.a_lt_K0
 openA -hard-> TentParams::TentParams.a_lt_a1
-openA -hard-> WPlusReal
-openA -hard-> WPlusReal::WPlusReal.continuous
 openA -hard-> activeProfiles
 openA -hard-> anchor
 openA -hard-> anchor::anchor.cell_dom
@@ -5365,8 +5336,6 @@ openB -hard-> TentParams::TentParams.K_pos
 openB -hard-> TentParams::TentParams.a1_pos
 openB -hard-> TentParams::TentParams.a_lt_K0
 openB -hard-> TentParams::TentParams.a_lt_a1
-openB -hard-> WPlusReal
-openB -hard-> WPlusReal::WPlusReal.continuous
 openB -hard-> activeProfiles
 openB -hard-> anchor
 openB -hard-> anchor::anchor.cell_dom
@@ -5586,8 +5555,6 @@ preimageUpperScottOpen -hard-> TentParams::TentParams.K_pos
 preimageUpperScottOpen -hard-> TentParams::TentParams.a1_pos
 preimageUpperScottOpen -hard-> TentParams::TentParams.a_lt_K0
 preimageUpperScottOpen -hard-> TentParams::TentParams.a_lt_a1
-preimageUpperScottOpen -hard-> WPlusReal
-preimageUpperScottOpen -hard-> WPlusReal::WPlusReal.continuous
 preimageUpperScottOpen -hard-> activeProfiles
 preimageUpperScottOpen -hard-> anchor
 preimageUpperScottOpen -hard-> anchor::anchor.cell_dom
@@ -5727,8 +5694,6 @@ profile -hard-> TentParams::TentParams.K_pos
 profile -hard-> TentParams::TentParams.a1_pos
 profile -hard-> TentParams::TentParams.a_lt_K0
 profile -hard-> TentParams::TentParams.a_lt_a1
-profile -hard-> WPlusReal
-profile -hard-> WPlusReal::WPlusReal.continuous
 profile -hard-> activeProfiles
 profile -hard-> anchor
 profile -hard-> anchor::anchor.cell_dom
@@ -5897,8 +5862,6 @@ profileRange -hard-> TentParams::TentParams.K_pos
 profileRange -hard-> TentParams::TentParams.a1_pos
 profileRange -hard-> TentParams::TentParams.a_lt_K0
 profileRange -hard-> TentParams::TentParams.a_lt_a1
-profileRange -hard-> WPlusReal
-profileRange -hard-> WPlusReal::WPlusReal.continuous
 profileRange -hard-> activeProfiles
 profileRange -hard-> anchor
 profileRange -hard-> anchor::anchor.cell_dom
@@ -6045,8 +6008,6 @@ profileRep -hard-> TentParams::TentParams.K_pos
 profileRep -hard-> TentParams::TentParams.a1_pos
 profileRep -hard-> TentParams::TentParams.a_lt_K0
 profileRep -hard-> TentParams::TentParams.a_lt_a1
-profileRep -hard-> WPlusReal
-profileRep -hard-> WPlusReal::WPlusReal.continuous
 profileRep -hard-> activeProfiles
 profileRep -hard-> anchor
 profileRep -hard-> anchor::anchor.cell_dom
@@ -6370,8 +6331,6 @@ pushforward -hard-> TentParams::TentParams.K_pos
 pushforward -hard-> TentParams::TentParams.a1_pos
 pushforward -hard-> TentParams::TentParams.a_lt_K0
 pushforward -hard-> TentParams::TentParams.a_lt_a1
-pushforward -hard-> WPlusReal
-pushforward -hard-> WPlusReal::WPlusReal.continuous
 pushforward -hard-> activeProfiles
 pushforward -hard-> anchor
 pushforward -hard-> anchor::anchor.cell_dom
@@ -6820,7 +6779,11 @@ wPlusReal -hard-> Main::prob_retract_of_subprob
 wPlusReal -hard-> Misc
 wPlusReal -hard-> Misc::mul_log_div_le_sub
 wPlusReal -hard-> WPlusReal
+wPlusReal -hard-> WPlusReal::WPlusReal.WPlusReal_at_a1
+wPlusReal -hard-> WPlusReal::WPlusReal.antiderivOn
+wPlusReal -hard-> WPlusReal::WPlusReal.antideriv_at_a1
 wPlusReal -hard-> WPlusReal::WPlusReal.continuous
+wPlusReal -hard-> WPlusReal::WPlusReal.eq_of_mem_frontier_Iic
 wPlusReal -hard-> activeProfiles
 wPlusReal -hard-> anchorBound
 wPlusReal -hard-> anchorCoeff
@@ -6881,6 +6844,7 @@ wPlusReal -hard-> wTentReal::wTentReal.b_mul_log_K_K0
 wPlusReal -hard-> wTentReal::wTentReal.continuous
 wPlusReal -hard-> wTentReal::wTentReal.eq_of_mem_frontier_Iic
 wPlusReal -hard-> wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1
+wPlusReal::wPlusReal.b_mul_log_a1_a -uses-> WPlusReal::WPlusReal.antideriv_at_a1
 wPlusReal::wPlusReal.b_mul_log_a1_a -hard-> wPlusReal
 wPlusReal::wPlusReal.b_mul_log_a1_a -uses-> wPlusReal::wPlusReal.continuous
 wPlusReal::wPlusReal.b_mul_log_a1_a -uses-> wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1
@@ -6893,6 +6857,7 @@ wPlusReal::wPlusReal.continuous -uses-> wPlus::wPlus.continuous
 wPlusReal::wPlusReal.continuous -hard-> wPlusReal
 wPlusReal::wPlusReal.continuous -uses-> wTent::wTent.continuous
 wPlusReal::wPlusReal.continuous -uses-> wTentReal::wTentReal.continuous
+wPlusReal::wPlusReal.eq_of_mem_frontier_Iic -uses-> WPlusReal::WPlusReal.eq_of_mem_frontier_Iic
 wPlusReal::wPlusReal.eq_of_mem_frontier_Iic -hard-> wPlusReal
 wPlusReal::wPlusReal.eq_of_mem_frontier_Iic -uses-> wPlusReal::wPlusReal.continuous
 wPlusReal::wPlusReal.eq_of_mem_frontier_Iic -uses-> wTentReal::wTentReal.eq_of_mem_frontier_Iic
@@ -7045,8 +7010,6 @@ wTentReal -hard-> Main::V_one_twoPoint_not_FS
 wTentReal -hard-> Main::prob_retract_of_subprob
 wTentReal -hard-> Misc
 wTentReal -hard-> Misc::mul_log_div_le_sub
-wTentReal -hard-> WPlusReal
-wTentReal -hard-> WPlusReal::WPlusReal.continuous
 wTentReal -hard-> activeProfiles
 wTentReal -hard-> anchorBound
 wTentReal -hard-> anchorCoeff
@@ -7107,7 +7070,6 @@ wTentReal::wTentReal.b_mul_log_K_K0 -hard-> wTentReal
 wTentReal::wTentReal.b_mul_log_K_K0 -uses-> wTentReal::wTentReal.continuous
 wTentReal::wTentReal.continuous -uses-> FPlus::FPlus.continuous
 wTentReal::wTentReal.continuous -uses-> FPlusReal::FPlusReal.continuous
-wTentReal::wTentReal.continuous -uses-> WPlusReal::WPlusReal.continuous
 wTentReal::wTentReal.continuous -uses-> psiBuf::psiBuf.continuous
 wTentReal::wTentReal.continuous -uses-> psiReal::psiReal.continuous
 wTentReal::wTentReal.continuous -uses-> wPlus::wPlus.continuous
