@@ -44,11 +44,9 @@ public import GoubaultLarrecq21.FPlus
 public import GoubaultLarrecq21.psiBuf
 public import GoubaultLarrecq21.eta
 public import GoubaultLarrecq21.kappa
-public import GoubaultLarrecq21.rawTerm
 public import GoubaultLarrecq21.rawCoeff
 public import GoubaultLarrecq21.anchorCoeff
 public import GoubaultLarrecq21.coeffMax
-public import GoubaultLarrecq21.approxOp
 
 @[expose] public section
 
@@ -56,9 +54,14 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
-noncomputable def anchorBound {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) : True := sorry
+/-- Anchor upper bound `τ(μ) = ∑_{S ∈ R} c_S(μ) δ_{h_S}` (passs1 Layer 5.2). -/
+noncomputable def anchorBound {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (μ : ContValuation D) : ContValuation D :=
+  ContValuation.finsetSum P.R.attach fun S =>
+    ContValuation.smul (ENNReal.ofReal (anchorCoeff P p μ S.1)) (dirac (P.h S.1 S.2))
+
 namespace anchorBound
--- associated lemmas postponed
+
 end anchorBound
 
 end GoubaultLarrecq21
