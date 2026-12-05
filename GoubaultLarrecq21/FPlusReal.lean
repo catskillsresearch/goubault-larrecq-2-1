@@ -77,7 +77,7 @@ theorem le_diag (p : TentParams) {R t : ℝ} (hR : 0 ≤ R) (ht : 0 ≤ t) :
     FPlusReal p R t ≤ FPlusReal p R R := by
   by_cases h : t ≤ R
   · exact mono_right p hR ht h
-  · push_neg at h
+  · push Not at h
     simp [FPlusReal, min_eq_right (le_of_lt h)]
 
 private theorem diagonal_le_cap (p : TentParams) {R : ℝ} :
@@ -175,7 +175,7 @@ theorem cross_transport (p : TentParams) {t q R : ℝ}
       max_eq_right (sub_nonpos.mpr hw)
     rw [hmax, mul_zero]
     exact sub_nonneg.mpr (mono_right p hR ht (le_add_of_nonneg_right hq))
-  · push_neg at hK0
+  · push Not at hK0
     by_cases ha1 : p.a1 ≤ t + q
     · have h1 : wTentReal p (t + q) = 1 := by
         rw [wTentReal.eq_wPlus_of_le_K0 p hK0, wPlusReal.eq_one_of_ge_a1 p ha1]
@@ -185,7 +185,7 @@ theorem cross_transport (p : TentParams) {t q R : ℝ}
         max_eq_right (by linarith)
       rw [hmax, mul_zero]
       exact sub_nonneg.mpr (mono_right p hR ht (le_add_of_nonneg_right hq))
-    · push_neg at ha1
+    · push Not at ha1
       have hu1 : min (min t R) p.a1 = t := by
         rw [min_eq_left (le_trans (le_add_of_nonneg_right hq) hle),
           min_eq_left (le_of_lt (lt_of_le_of_lt (le_add_of_nonneg_right hq) ha1))]

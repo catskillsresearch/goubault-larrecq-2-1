@@ -82,7 +82,7 @@ theorem not_le_iff_exists_wayBelow_not_le {D : Type*} [ContinuousDcpo D] {x a : 
   constructor
   · intro hxna
     by_contra hall
-    push_neg at hall
+    push Not at hall
     have hxa : x ≤ a := by
       rw [← ContinuousDcpo.wayBelow_dSup (α := D) x]
       exact Dcpo.dSup_le _ (ContinuousDcpo.wayBelow_nonempty x) (ContinuousDcpo.wayBelow_directed x) hall

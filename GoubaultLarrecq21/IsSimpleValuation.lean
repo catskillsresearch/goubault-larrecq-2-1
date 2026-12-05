@@ -893,7 +893,7 @@ theorem exists_simple_le_gt_on_opens {D : Type*} [ContinuousDcpo D]
                     (by simpa [hδVJ J] using hδ))
               else ContValuation.zero
             else ContValuation.zero := by
-          simp only [νAtom, dif_pos hne]
+          simp only [νAtom, dite_eq_left hne]
         rw [this]
         split_ifs with hV hδ
         · obtain ⟨_, _, hsimple, _, _, _, _, _⟩ :=
@@ -914,7 +914,7 @@ theorem exists_simple_le_gt_on_opens {D : Type*} [ContinuousDcpo D]
                     (by simpa [hδVJ J] using hδ))
               else ContValuation.zero
             else ContValuation.zero := by
-          simp only [νAtom, dif_pos hne]
+          simp only [νAtom, dite_eq_left hne]
         rw [this]
         split_ifs with hV hδ
         · obtain ⟨_, _, _, hle, _, _, _, _⟩ :=
@@ -940,7 +940,7 @@ theorem exists_simple_le_gt_on_opens {D : Type*} [ContinuousDcpo D]
                     (by simpa [hδVJ J] using hδ))
               else ContValuation.zero
             else ContValuation.zero := by
-          simp only [νAtom, dif_pos hne]
+          simp only [νAtom, dite_eq_left hne]
         rw [hrewrite]
         split_ifs with hV hδ
         · obtain ⟨_, _, _, _, _, _, hW, _⟩ :=
@@ -1244,7 +1244,7 @@ theorem exists_simple_le_gt_on_opens {D : Type*} [ContinuousDcpo D]
                       (by simpa [hδVJ J] using hδ))
                 else ContValuation.zero
               else ContValuation.zero := by
-            simp only [νAtom, dif_pos hne]
+            simp only [νAtom, dite_eq_left hne]
           rw [hrewrite]
           split_ifs with hV hδ
           · obtain ⟨_, x, _, _, hx, hgt, _, hcongr⟩ :=

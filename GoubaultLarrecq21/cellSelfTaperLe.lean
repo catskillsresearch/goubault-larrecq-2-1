@@ -27,7 +27,7 @@ theorem cell_self_taper_le (p : TentParams) {r r' m d : ℝ}
     have h2 : psiBuf p (ENNReal.ofReal r) * d ≤ psiBuf p (ENNReal.ofReal r') * d :=
       mul_le_mul_of_nonneg_right (psiBuf.mono p (ENNReal.ofReal_le_ofReal hle)) hd0
     linarith
-  · push_neg at hw
+  · push Not at hw
     have hmax : max (wTent p (ENNReal.ofReal r) - wTent p (ENNReal.ofReal r')) 0 =
         wTent p (ENNReal.ofReal r) - wTent p (ENNReal.ofReal r') :=
       max_eq_left (sub_nonneg.mpr (le_of_lt hw))

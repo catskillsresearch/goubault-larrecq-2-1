@@ -55,14 +55,14 @@ theorem hall_of_majorization {α : Fin r → NNReal} {β : Fin s → NNReal}
     calc
       (∑ i ∈ I, (α i : ℝ≥0∞)) = ∑ i ∈ I, (α i : ℝ≥0∞) * dirac (x i) U :=
         Finset.sum_congr rfl fun i hi => by
-          have hxU : x i ∈ U.carrier := by simpa [hU', Set.mem_setOf_eq] using hxI i hi
+          have hxU : x i ∈ U.carrier := by simpa [hU', Set.mem_ofPred_eq] using hxI i hi
           simp [dirac, hxU]
       _ ≤ ∑ i : Fin r, (α i : ℝ≥0∞) * dirac (x i) U :=
         Finset.sum_le_sum_of_subset (subset_univ I)
   have hJterm : ∀ j ∈ J, (β j : ℝ≥0∞) * dirac (y j) U = 0 := by
     intro j hj
     have hy : y j ∉ U.carrier := by
-      simp only [hU', Set.mem_setOf_eq, not_forall, exists_prop, not_not]
+      simp only [hU', Set.mem_ofPred_eq, not_forall, exists_prop, not_not]
       exact ⟨j, hj, le_rfl⟩
     simp [dirac, hy]
   have hJzero : ∑ j ∈ J, (β j : ℝ≥0∞) * dirac (y j) U = 0 :=

@@ -87,16 +87,16 @@ theorem self_taper (p : TentParams) {r r' : ℝ} (hr : 0 ≤ r) (hle : r ≤ r')
   by_cases hdrop : wTentReal p r ≤ wTentReal p r'
   · rw [max_eq_right (sub_nonpos.mpr hdrop), mul_zero]
     exact sub_nonneg.mpr (mono p hle)
-  · push_neg at hdrop
+  · push Not at hdrop
     rw [max_eq_left (sub_nonneg.mpr (le_of_lt hdrop))]
     have hr_lt_K : r < p.K := by
       by_contra h
-      push_neg at h
+      push Not at h
       have h1 : wTentReal p r = 0 := wTentReal.eq_zero_of_K_le p h
       linarith [wTentReal.nonneg p r']
     have hK0_lt_r' : p.K0 < r' := by
       by_contra h
-      push_neg at h
+      push Not at h
       have h1 := wTentReal.mono_on_Iic_K0 p h hle
       linarith
     set s₁ := max r p.K0

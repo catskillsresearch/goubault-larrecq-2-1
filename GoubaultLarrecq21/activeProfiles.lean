@@ -79,8 +79,7 @@ theorem upperClosure_props {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f
     obtain ⟨hS₀R, hS₀U⟩ := (mem_iff P U S₀).mp hS₀J
     have hsub : S₀ ⊆ P.k x := by simpa [ProfileData.k_eq_profile] using hS₀le
     exact U.isUpper (P.upper_dom S₀ hS₀R x hsub) hS₀U
-  · intro S hSJ
-    intro x hx'
+  · intro S hSJ x hx'
     change x ∈ (UW : Set D)
     simp only [UW, ScottOpen.carrier, Set.mem_preimage, W, Finset.mem_filter]
     refine Finset.mem_filter.mpr ⟨P.mem_R x, S, hSJ, ?_⟩

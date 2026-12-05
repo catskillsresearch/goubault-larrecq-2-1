@@ -67,20 +67,20 @@ theorem le_mass_mul_ind {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     · have hdom := anchor_dom P μ V hV hAfin hg U
       have hle : pushforward (f ∘ f) hg (cellVal P μ V hAfin) U ≤ μ (P.A V) := by
         have := hdom
-        rw [dirac.apply_eq, if_pos hmem, mul_one] at this
+        rw [dirac.apply_eq, ite_eq_left hmem, mul_one] at this
         exact this.trans ((tsub_le_iff_right (α := ℝ≥0∞)).mpr (le_add_of_nonneg_right bot_le))
       have hAne : μ (P.A V) ≠ ⊤ := ne_of_lt hAfin
       have hne : pushforward (f ∘ f) hg (cellVal P μ V hAfin) U ≠ ⊤ :=
         ne_of_lt (lt_of_le_of_lt hle hAfin)
       have h1 := (ENNReal.toReal_le_toReal hne hAne).mpr hle
-      simp only [cellPushReal, dif_pos hAfin, indReal, hmem, ↓reduceIte]
+      simp only [cellPushReal, dite_eq_left hAfin, indReal, hmem, ↓reduceIte]
       simpa [one_mul] using h1
     · have hdom := anchor_dom P μ V hV hAfin hg U
       have hzero : pushforward (f ∘ f) hg (cellVal P μ V hAfin) U = 0 := by
         simpa [dirac.apply_eq, hmem, mul_zero] using hdom
-      simp only [cellPushReal, dif_pos hAfin, indReal, hmem, ↓reduceIte, hzero, ENNReal.toReal_zero, mul_zero,
+      simp only [cellPushReal, dite_eq_left hAfin, indReal, hmem, ↓reduceIte, hzero, ENNReal.toReal_zero, mul_zero,
         le_rfl]
-  · simp only [cellPushReal, dif_neg hAfin, ENNReal.toReal_zero, mul_zero, le_rfl]
+  · simp only [cellPushReal, dite_eq_right hAfin, ENNReal.toReal_zero, mul_zero, le_rfl]
     dsimp [indReal]
     split_ifs <;> exact mul_nonneg ENNReal.toReal_nonneg (by norm_num)
 
