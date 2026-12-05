@@ -234,8 +234,6 @@ ContValuation -hard-> FPlus::FPlus.bound
 ContValuation -hard-> FPlus::FPlus.continuous
 ContValuation -hard-> FPlus::FPlus.cross_transport_comp
 ContValuation -hard-> FPlus::FPlus.mono
-ContValuation -hard-> FPlusReal
-ContValuation -hard-> FPlusReal::FPlusReal.continuous
 ContValuation -hard-> IsSimpleValuation
 ContValuation -hard-> IsSimpleValuation::IsSimpleValuation.basis_interpolation
 ContValuation -hard-> IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis
@@ -493,8 +491,6 @@ ContinuousDcpo -hard-> FPlus::FPlus.bound
 ContinuousDcpo -hard-> FPlus::FPlus.continuous
 ContinuousDcpo -hard-> FPlus::FPlus.cross_transport_comp
 ContinuousDcpo -hard-> FPlus::FPlus.mono
-ContinuousDcpo -hard-> FPlusReal
-ContinuousDcpo -hard-> FPlusReal::FPlusReal.continuous
 ContinuousDcpo -hard-> IsFSDomain
 ContinuousDcpo -hard-> IsFSDomain::IsFSDomain.closed_under_retract
 ContinuousDcpo -hard-> IsFSDomain::IsFSDomain.dcpo_of_isLowerSet
@@ -711,8 +707,6 @@ Dcpo -hard-> FPlus::FPlus.bound
 Dcpo -hard-> FPlus::FPlus.continuous
 Dcpo -hard-> FPlus::FPlus.cross_transport_comp
 Dcpo -hard-> FPlus::FPlus.mono
-Dcpo -hard-> FPlusReal
-Dcpo -hard-> FPlusReal::FPlusReal.continuous
 Dcpo -hard-> IsFSDomain
 Dcpo -hard-> IsFSDomain::IsFSDomain.closed_under_retract
 Dcpo -hard-> IsFSDomain::IsFSDomain.dcpo_of_isLowerSet
@@ -962,8 +956,6 @@ DirectedHelpers -hard-> FPlus::FPlus.bound
 DirectedHelpers -hard-> FPlus::FPlus.continuous
 DirectedHelpers -hard-> FPlus::FPlus.cross_transport_comp
 DirectedHelpers -hard-> FPlus::FPlus.mono
-DirectedHelpers -hard-> FPlusReal
-DirectedHelpers -hard-> FPlusReal::FPlusReal.continuous
 DirectedHelpers -hard-> IsFinitelySeparated
 DirectedHelpers -hard-> IsFinitelySeparated::IsFinitelySeparated.comp_self
 DirectedHelpers -hard-> IsFinitelySeparated::IsFinitelySeparated.le_id
@@ -1438,8 +1430,6 @@ IsFSDomain -hard-> FPlus::FPlus.bound
 IsFSDomain -hard-> FPlus::FPlus.continuous
 IsFSDomain -hard-> FPlus::FPlus.cross_transport_comp
 IsFSDomain -hard-> FPlus::FPlus.mono
-IsFSDomain -hard-> FPlusReal
-IsFSDomain -hard-> FPlusReal::FPlusReal.continuous
 IsFSDomain -hard-> Main
 IsFSDomain -hard-> Main::V_isFS
 IsFSDomain -hard-> Main::V_le_one_isFS
@@ -1599,8 +1589,6 @@ IsFinitelySeparated -hard-> FPlus::FPlus.bound
 IsFinitelySeparated -hard-> FPlus::FPlus.continuous
 IsFinitelySeparated -hard-> FPlus::FPlus.cross_transport_comp
 IsFinitelySeparated -hard-> FPlus::FPlus.mono
-IsFinitelySeparated -hard-> FPlusReal
-IsFinitelySeparated -hard-> FPlusReal::FPlusReal.continuous
 IsFinitelySeparated -hard-> IsFSDomain
 IsFinitelySeparated -hard-> IsFSDomain::IsFSDomain.closed_under_retract
 IsFinitelySeparated -hard-> IsFSDomain::IsFSDomain.dcpo_of_isLowerSet
@@ -1759,8 +1747,6 @@ IsSimpleValuation -hard-> FPlus::FPlus.bound
 IsSimpleValuation -hard-> FPlus::FPlus.continuous
 IsSimpleValuation -hard-> FPlus::FPlus.cross_transport_comp
 IsSimpleValuation -hard-> FPlus::FPlus.mono
-IsSimpleValuation -hard-> FPlusReal
-IsSimpleValuation -hard-> FPlusReal::FPlusReal.continuous
 IsSimpleValuation -hard-> Main
 IsSimpleValuation -hard-> Main::V_isFS
 IsSimpleValuation -hard-> Main::V_le_one_isFS
@@ -2024,8 +2010,6 @@ ProbValuation -hard-> FPlus::FPlus.bound
 ProbValuation -hard-> FPlus::FPlus.continuous
 ProbValuation -hard-> FPlus::FPlus.cross_transport_comp
 ProbValuation -hard-> FPlus::FPlus.mono
-ProbValuation -hard-> FPlusReal
-ProbValuation -hard-> FPlusReal::FPlusReal.continuous
 ProbValuation -hard-> Main
 ProbValuation -hard-> Main::V_isFS
 ProbValuation -hard-> Main::V_le_one_isFS
@@ -2173,8 +2157,6 @@ ProfileData -hard-> FPlus::FPlus.bound
 ProfileData -hard-> FPlus::FPlus.continuous
 ProfileData -hard-> FPlus::FPlus.cross_transport_comp
 ProfileData -hard-> FPlus::FPlus.mono
-ProfileData -hard-> FPlusReal
-ProfileData -hard-> FPlusReal::FPlusReal.continuous
 ProfileData -hard-> Main
 ProfileData -hard-> Main::V_isFS
 ProfileData -hard-> Main::V_le_one_isFS
@@ -2294,8 +2276,6 @@ ScottContinuous -hard-> FPlus::FPlus.bound
 ScottContinuous -hard-> FPlus::FPlus.continuous
 ScottContinuous -hard-> FPlus::FPlus.cross_transport_comp
 ScottContinuous -hard-> FPlus::FPlus.mono
-ScottContinuous -hard-> FPlusReal
-ScottContinuous -hard-> FPlusReal::FPlusReal.continuous
 ScottContinuous -hard-> IsFSDomain
 ScottContinuous -hard-> IsFSDomain::IsFSDomain.closed_under_retract
 ScottContinuous -hard-> IsFSDomain::IsFSDomain.dcpo_of_isLowerSet
@@ -2495,8 +2475,6 @@ ScottOpen -hard-> FPlus::FPlus.bound
 ScottOpen -hard-> FPlus::FPlus.continuous
 ScottOpen -hard-> FPlus::FPlus.cross_transport_comp
 ScottOpen -hard-> FPlus::FPlus.mono
-ScottOpen -hard-> FPlusReal
-ScottOpen -hard-> FPlusReal::FPlusReal.continuous
 ScottOpen -hard-> IsSimpleValuation
 ScottOpen -hard-> IsSimpleValuation::IsSimpleValuation.basis_interpolation
 ScottOpen -hard-> IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis
@@ -2749,8 +2727,6 @@ SubprobSet -hard-> FPlus::FPlus.bound
 SubprobSet -hard-> FPlus::FPlus.continuous
 SubprobSet -hard-> FPlus::FPlus.cross_transport_comp
 SubprobSet -hard-> FPlus::FPlus.mono
-SubprobSet -hard-> FPlusReal
-SubprobSet -hard-> FPlusReal::FPlusReal.continuous
 SubprobSet -hard-> Main
 SubprobSet -hard-> Main::V_isFS
 SubprobSet -hard-> Main::V_le_one_isFS
@@ -2905,8 +2881,6 @@ SubprobValuation -hard-> FPlus::FPlus.bound
 SubprobValuation -hard-> FPlus::FPlus.continuous
 SubprobValuation -hard-> FPlus::FPlus.cross_transport_comp
 SubprobValuation -hard-> FPlus::FPlus.mono
-SubprobValuation -hard-> FPlusReal
-SubprobValuation -hard-> FPlusReal::FPlusReal.continuous
 SubprobValuation -hard-> Main
 SubprobValuation -hard-> Main::V_isFS
 SubprobValuation -hard-> Main::V_le_one_isFS
@@ -3318,8 +3292,6 @@ WayBelow -hard-> FPlus::FPlus.bound
 WayBelow -hard-> FPlus::FPlus.continuous
 WayBelow -hard-> FPlus::FPlus.cross_transport_comp
 WayBelow -hard-> FPlus::FPlus.mono
-WayBelow -hard-> FPlusReal
-WayBelow -hard-> FPlusReal::FPlusReal.continuous
 WayBelow -hard-> IsFSDomain
 WayBelow -hard-> IsFSDomain::IsFSDomain.closed_under_retract
 WayBelow -hard-> IsFSDomain::IsFSDomain.dcpo_of_isLowerSet
@@ -3617,8 +3589,6 @@ anchor -hard-> FPlus::FPlus.bound
 anchor -hard-> FPlus::FPlus.continuous
 anchor -hard-> FPlus::FPlus.cross_transport_comp
 anchor -hard-> FPlus::FPlus.mono
-anchor -hard-> FPlusReal
-anchor -hard-> FPlusReal::FPlusReal.continuous
 anchor -hard-> Main
 anchor -hard-> Main::V_isFS
 anchor -hard-> Main::V_le_one_isFS
@@ -4003,8 +3973,6 @@ cellC -hard-> FPlus::FPlus.bound
 cellC -hard-> FPlus::FPlus.continuous
 cellC -hard-> FPlus::FPlus.cross_transport_comp
 cellC -hard-> FPlus::FPlus.mono
-cellC -hard-> FPlusReal
-cellC -hard-> FPlusReal::FPlusReal.continuous
 cellC -hard-> Main
 cellC -hard-> Main::V_isFS
 cellC -hard-> Main::V_le_one_isFS
@@ -4189,8 +4157,6 @@ cellVal -hard-> FPlus::FPlus.bound
 cellVal -hard-> FPlus::FPlus.continuous
 cellVal -hard-> FPlus::FPlus.cross_transport_comp
 cellVal -hard-> FPlus::FPlus.mono
-cellVal -hard-> FPlusReal
-cellVal -hard-> FPlusReal::FPlusReal.continuous
 cellVal -hard-> Main
 cellVal -hard-> Main::V_isFS
 cellVal -hard-> Main::V_le_one_isFS
@@ -4307,8 +4273,6 @@ clamp -hard-> FPlus::FPlus.bound
 clamp -hard-> FPlus::FPlus.continuous
 clamp -hard-> FPlus::FPlus.cross_transport_comp
 clamp -hard-> FPlus::FPlus.mono
-clamp -hard-> FPlusReal
-clamp -hard-> FPlusReal::FPlusReal.continuous
 clamp -hard-> Main
 clamp -hard-> Main::V_isFS
 clamp -hard-> Main::V_le_one_isFS
@@ -4372,7 +4336,6 @@ clamp -hard-> wTent::wTent.eq_one_on_plateau
 clamp -hard-> wTent::wTent.le_one
 clamp -hard-> wTent::wTent.nonneg
 clamp::clamp.continuous -uses-> FPlus::FPlus.continuous
-clamp::clamp.continuous -uses-> FPlusReal::FPlusReal.continuous
 clamp::clamp.continuous -hard-> clamp
 clamp::clamp.continuous -uses-> psiBuf::psiBuf.continuous
 clamp::clamp.continuous -uses-> psiReal::psiReal.continuous
@@ -4493,8 +4456,6 @@ diffVal -hard-> FPlus::FPlus.bound
 diffVal -hard-> FPlus::FPlus.continuous
 diffVal -hard-> FPlus::FPlus.cross_transport_comp
 diffVal -hard-> FPlus::FPlus.mono
-diffVal -hard-> FPlusReal
-diffVal -hard-> FPlusReal::FPlusReal.continuous
 diffVal -hard-> Main
 diffVal -hard-> Main::V_isFS
 diffVal -hard-> Main::V_le_one_isFS
@@ -4675,8 +4636,6 @@ dirac -hard-> FPlus::FPlus.bound
 dirac -hard-> FPlus::FPlus.continuous
 dirac -hard-> FPlus::FPlus.cross_transport_comp
 dirac -hard-> FPlus::FPlus.mono
-dirac -hard-> FPlusReal
-dirac -hard-> FPlusReal::FPlusReal.continuous
 dirac -hard-> IsSimpleValuation
 dirac -hard-> IsSimpleValuation::IsSimpleValuation.basis_interpolation
 dirac -hard-> IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis
@@ -5179,8 +5138,6 @@ openA -hard-> FPlus::FPlus.bound
 openA -hard-> FPlus::FPlus.continuous
 openA -hard-> FPlus::FPlus.cross_transport_comp
 openA -hard-> FPlus::FPlus.mono
-openA -hard-> FPlusReal
-openA -hard-> FPlusReal::FPlusReal.continuous
 openA -hard-> Main
 openA -hard-> Main::V_isFS
 openA -hard-> Main::V_le_one_isFS
@@ -5317,8 +5274,6 @@ openB -hard-> FPlus::FPlus.bound
 openB -hard-> FPlus::FPlus.continuous
 openB -hard-> FPlus::FPlus.cross_transport_comp
 openB -hard-> FPlus::FPlus.mono
-openB -hard-> FPlusReal
-openB -hard-> FPlusReal::FPlusReal.continuous
 openB -hard-> Main
 openB -hard-> Main::V_isFS
 openB -hard-> Main::V_le_one_isFS
@@ -5536,8 +5491,6 @@ preimageUpperScottOpen -hard-> FPlus::FPlus.bound
 preimageUpperScottOpen -hard-> FPlus::FPlus.continuous
 preimageUpperScottOpen -hard-> FPlus::FPlus.cross_transport_comp
 preimageUpperScottOpen -hard-> FPlus::FPlus.mono
-preimageUpperScottOpen -hard-> FPlusReal
-preimageUpperScottOpen -hard-> FPlusReal::FPlusReal.continuous
 preimageUpperScottOpen -hard-> Main
 preimageUpperScottOpen -hard-> Main::V_isFS
 preimageUpperScottOpen -hard-> Main::V_le_one_isFS
@@ -5675,8 +5628,6 @@ profile -hard-> FPlus::FPlus.bound
 profile -hard-> FPlus::FPlus.continuous
 profile -hard-> FPlus::FPlus.cross_transport_comp
 profile -hard-> FPlus::FPlus.mono
-profile -hard-> FPlusReal
-profile -hard-> FPlusReal::FPlusReal.continuous
 profile -hard-> Main
 profile -hard-> Main::V_isFS
 profile -hard-> Main::V_le_one_isFS
@@ -5843,8 +5794,6 @@ profileRange -hard-> FPlus::FPlus.bound
 profileRange -hard-> FPlus::FPlus.continuous
 profileRange -hard-> FPlus::FPlus.cross_transport_comp
 profileRange -hard-> FPlus::FPlus.mono
-profileRange -hard-> FPlusReal
-profileRange -hard-> FPlusReal::FPlusReal.continuous
 profileRange -hard-> Main
 profileRange -hard-> Main::V_isFS
 profileRange -hard-> Main::V_le_one_isFS
@@ -5989,8 +5938,6 @@ profileRep -hard-> FPlus::FPlus.bound
 profileRep -hard-> FPlus::FPlus.continuous
 profileRep -hard-> FPlus::FPlus.cross_transport_comp
 profileRep -hard-> FPlus::FPlus.mono
-profileRep -hard-> FPlusReal
-profileRep -hard-> FPlusReal::FPlusReal.continuous
 profileRep -hard-> Main
 profileRep -hard-> Main::V_isFS
 profileRep -hard-> Main::V_le_one_isFS
@@ -6312,8 +6259,6 @@ pushforward -hard-> FPlus::FPlus.bound
 pushforward -hard-> FPlus::FPlus.continuous
 pushforward -hard-> FPlus::FPlus.cross_transport_comp
 pushforward -hard-> FPlus::FPlus.mono
-pushforward -hard-> FPlusReal
-pushforward -hard-> FPlusReal::FPlusReal.continuous
 pushforward -hard-> Main
 pushforward -hard-> Main::V_isFS
 pushforward -hard-> Main::V_le_one_isFS
@@ -7000,8 +6945,6 @@ wTentReal -hard-> FPlus::FPlus.bound
 wTentReal -hard-> FPlus::FPlus.continuous
 wTentReal -hard-> FPlus::FPlus.cross_transport_comp
 wTentReal -hard-> FPlus::FPlus.mono
-wTentReal -hard-> FPlusReal
-wTentReal -hard-> FPlusReal::FPlusReal.continuous
 wTentReal -hard-> Main
 wTentReal -hard-> Main::V_isFS
 wTentReal -hard-> Main::V_le_one_isFS
@@ -7069,7 +7012,6 @@ wTentReal::wTentReal.a1_le_K0 -uses-> wTentReal::wTentReal.continuous
 wTentReal::wTentReal.b_mul_log_K_K0 -hard-> wTentReal
 wTentReal::wTentReal.b_mul_log_K_K0 -uses-> wTentReal::wTentReal.continuous
 wTentReal::wTentReal.continuous -uses-> FPlus::FPlus.continuous
-wTentReal::wTentReal.continuous -uses-> FPlusReal::FPlusReal.continuous
 wTentReal::wTentReal.continuous -uses-> psiBuf::psiBuf.continuous
 wTentReal::wTentReal.continuous -uses-> psiReal::psiReal.continuous
 wTentReal::wTentReal.continuous -uses-> wPlus::wPlus.continuous

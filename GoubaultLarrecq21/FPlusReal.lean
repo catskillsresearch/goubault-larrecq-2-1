@@ -5,47 +5,31 @@ Released under Apache 2.0 license as described in the file LICENSE.
 module
 
 public import Mathlib
-public import GoubaultLarrecq21.Dcpo
-public import GoubaultLarrecq21.DirectedHelpers
-public import GoubaultLarrecq21.ScottContinuous
-public import GoubaultLarrecq21.WayBelow
-public import GoubaultLarrecq21.ContinuousDcpo
-public import GoubaultLarrecq21.IsFinitelySeparated
-public import GoubaultLarrecq21.IsFSDomain
-public import GoubaultLarrecq21.ScottOpen
-public import GoubaultLarrecq21.ContValuation
-public import GoubaultLarrecq21.SubprobSet
-public import GoubaultLarrecq21.SubprobValuation
-public import GoubaultLarrecq21.ProbValuation
-public import GoubaultLarrecq21.dirac
-public import GoubaultLarrecq21.IsSimpleValuation
-public import GoubaultLarrecq21.pushforward
-public import GoubaultLarrecq21.diffVal
-public import GoubaultLarrecq21.profile
-public import GoubaultLarrecq21.profileRange
-public import GoubaultLarrecq21.preimageUpperScottOpen
-public import GoubaultLarrecq21.openA
-public import GoubaultLarrecq21.openB
-public import GoubaultLarrecq21.cellC
-public import GoubaultLarrecq21.profileRep
-public import GoubaultLarrecq21.anchor
-public import GoubaultLarrecq21.ProfileData
-public import GoubaultLarrecq21.cellVal
 public import GoubaultLarrecq21.TentParams
-public import GoubaultLarrecq21.clamp
 public import GoubaultLarrecq21.wPlusReal
-public import GoubaultLarrecq21.wTentReal
 public import GoubaultLarrecq21.WPlusReal
 
 @[expose] public section
 
-open scoped ENNReal BigOperators
+open scoped BigOperators Topology
 
 namespace GoubaultLarrecq21
 
-noncomputable def FPlusReal (p : TentParams) : ℝ → ℝ := sorry
+/-- Real-domain cross-profile buffer `F_+(R,t) = u·w_+(R) - W_+(u)` with `u = min(min t R) a₁` (passs1 Layer 4.4). -/
+noncomputable def FPlusReal (p : TentParams) (R t : ℝ) : ℝ :=
+  let u := min (min t R) p.a1
+  u * wPlusReal p R - WPlusReal p u
+
 namespace FPlusReal
-theorem continuous (p : TentParams) : Continuous (FPlusReal p) := sorry
+
+/-- **Subgoal** (FPlusReal): continuity on `ℝ × ℝ`. -/
+theorem continuous (p : TentParams) : Continuous (fun x : ℝ × ℝ => FPlusReal p x.1 x.2) := by
+  dsimp only [FPlusReal]
+  have hu : Continuous (fun x : ℝ × ℝ => min (min x.2 x.1) p.a1) :=
+  ((continuous_snd.min continuous_fst).min continuous_const)
+  exact (hu.mul ((wPlusReal.continuous p).comp continuous_fst)).sub
+    ((WPlusReal.continuous p).comp hu)
+
 end FPlusReal
 
 end GoubaultLarrecq21

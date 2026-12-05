@@ -104,6 +104,7 @@ VERIFIED: set[str] = {
     "wPlusReal",
     "wTentReal",
     "WPlusReal",
+    "FPlusReal",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T05:07:28Z  
-**`sorry` occurrences:** 91 · 1 open · 98 blocked · 184 done + 2 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 28, 'provisional': 1, 'done': 33} · subgoals {'open': 1, 'blocked': 70, 'provisional': 1, 'done': 151} · 28 file(s) with `sorry`.
+**Updated:** 2026-12-05T05:07:58Z  
+**`sorry` occurrences:** 89 · 1 open · 96 blocked · 186 done + 2 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 27, 'provisional': 1, 'done': 34} · subgoals {'open': 1, 'blocked': 69, 'provisional': 1, 'done': 152} · 27 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -96,7 +96,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | blocked | `FPlus::FPlus.continuous` | subgoal of FPlus (untagged) | 1 |
 | blocked | `FPlus::FPlus.cross_transport_comp` | subgoal of FPlus (untagged) | 1 |
 | blocked | `FPlus::FPlus.mono` | subgoal of FPlus (untagged) | 1 |
-| open | `FPlusReal::FPlusReal.continuous` | subgoal of FPlusReal (untagged) | 1 |
+| done | `FPlusReal::FPlusReal.continuous` | subgoal of FPlusReal | 0 |
 | done | `IsFSDomain::IsFSDomain.closed_under_retract` | subgoal of FS-domain (untagged) | 0 |
 | done | `IsFSDomain::IsFSDomain.dcpo_of_isLowerSet` | subgoal of FS-domain | 0 |
 | done | `IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet` | subgoal of FS-domain (untagged) | 0 |
@@ -232,7 +232,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | blocked | `psiBuf::psiBuf.continuous` | subgoal of psiBuf (untagged) | 1 |
 | blocked | `psiBuf::psiBuf.mono` | subgoal of psiBuf (untagged) | 1 |
 | blocked | `psiBuf::psiBuf.self_taper_comp` | subgoal of psiBuf (untagged) | 1 |
-| blocked | `psiReal::psiReal.continuous` | subgoal of psiReal (untagged) | 1 |
+| open | `psiReal::psiReal.continuous` | subgoal of psiReal (untagged) | 1 |
 | done | `pushforward::pushforward.scott` | subgoal of pushforward | 0 |
 | blocked | `sqFamily::sqFamily.directed` | subgoal of square family {h²} (untagged) | 1 |
 | blocked | `sqFamily::sqFamily.dominated_pair` | subgoal of square family {h²} (untagged) | 1 |
@@ -305,58 +305,58 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `FPlus` |  | 5 | `FPlus::FPlus.bound`, `FPlus::FPlus.continuous`, `FPlus::FPlus.cross_transport_comp`, `FPlus::FPlus.mono`, `FPlusReal`, `psiReal`, `wPlus`, `wTent` |
-| blocked | `FPlusReal` |  | 2 | `FPlusReal::FPlusReal.continuous` |
+| blocked | `FPlus` |  | 5 | `FPlus::FPlus.bound`, `FPlus::FPlus.continuous`, `FPlus::FPlus.cross_transport_comp`, `FPlus::FPlus.mono`, `psiReal`, `wPlus`, `wTent` |
+| done | `FPlusReal` |  | 0 |  |
 | done | `TentParams` | log-tent parameters (Component 4) | 0 |  |
 | done | `WPlusReal` |  | 0 |  |
 | done | `clamp` |  | 0 |  |
-| blocked | `psiBuf` |  | 6 | `FPlus`, `FPlusReal`, `psiBuf::TentParams.zero_le_a_vanishes`, `psiBuf::psiBuf.bound`, `psiBuf::psiBuf.continuous`, `psiBuf::psiBuf.mono`, `psiBuf::psiBuf.self_taper_comp`, `psiReal`, `wPlus`, `wTent` |
-| blocked | `psiReal` |  | 2 | `FPlusReal`, `psiReal::psiReal.continuous` |
-| blocked | `wPlus` |  | 5 | `FPlusReal`, `psiReal`, `wPlus::wPlus.continuous`, `wPlus::wPlus.eq_one_on_plateau`, `wPlus::wPlus.le_one`, `wPlus::wPlus.nonneg` |
+| blocked | `psiBuf` |  | 6 | `FPlus`, `psiBuf::TentParams.zero_le_a_vanishes`, `psiBuf::psiBuf.bound`, `psiBuf::psiBuf.continuous`, `psiBuf::psiBuf.mono`, `psiBuf::psiBuf.self_taper_comp`, `psiReal`, `wPlus`, `wTent` |
+| blocked | `psiReal` |  | 2 | `psiReal::psiReal.continuous` |
+| blocked | `wPlus` |  | 5 | `psiReal`, `wPlus::wPlus.continuous`, `wPlus::wPlus.eq_one_on_plateau`, `wPlus::wPlus.le_one`, `wPlus::wPlus.nonneg` |
 | done | `wPlusReal` |  | 0 |  |
-| blocked | `wTent` |  | 5 | `FPlusReal`, `psiReal`, `wPlus`, `wTent::wTent.continuous`, `wTent::wTent.eq_one_on_plateau`, `wTent::wTent.le_one`, `wTent::wTent.nonneg` |
+| blocked | `wTent` |  | 5 | `psiReal`, `wPlus`, `wTent::wTent.continuous`, `wTent::wTent.eq_one_on_plateau`, `wTent::wTent.le_one`, `wTent::wTent.nonneg` |
 | done | `wTentReal` |  | 0 |  |
 
 ### Approximating operator Q
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `activeProfiles` |  | 1 | `FPlus`, `FPlusReal`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
-| blocked | `anchorBound` |  | 1 | `FPlus`, `FPlusReal`, `anchorCoeff`, `approxOp`, `coeffMax`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
-| blocked | `anchorCoeff` |  | 1 | `FPlus`, `FPlusReal`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
-| blocked | `approxOp` | approximating operator Q (Component 5) | 13 | `FPlus`, `FPlusReal`, `anchorCoeff`, `approxOp::approxOp.apply`, `approxOp::approxOp.eq_ofReal_of_finite`, `approxOp::approxOp.ge_on_plateau`, `approxOp::approxOp.ge_sum_rawTerm`, `approxOp::approxOp.le_anchorBound`, `approxOp::approxOp.le_capacity`, `approxOp::approxOp.mono`, `approxOp::approxOp.mono_atom_add`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.mono_upward_move`, `approxOp::approxOp.tendsto_along_directed`, `coeffMax`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
-| blocked | `approxOpReal` |  | 1 | `FPlus`, `FPlusReal`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
-| blocked | `cellPushReal` |  | 1 | `FPlus`, `FPlusReal`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
-| blocked | `coeffMax` |  | 1 | `FPlus`, `FPlusReal`, `anchorCoeff`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
-| blocked | `eta` |  | 5 | `FPlus`, `FPlusReal`, `eta::eta.nonneg`, `eta::eta.one_sub_pos`, `eta::eta.one_sub_sq_pos`, `eta::eta.pos_of_nonempty`, `psiBuf`, `psiReal`, `wPlus`, `wTent` |
-| blocked | `gridMesh` |  | 1 | `FPlus`, `FPlusReal`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
-| blocked | `gridVal` |  | 1 | `FPlus`, `FPlusReal`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `eta`, `gridMesh`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
-| blocked | `indReal` |  | 1 | `FPlus`, `FPlusReal`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
-| blocked | `kappa` |  | 1 | `FPlus`, `FPlusReal`, `eta`, `psiBuf`, `psiReal`, `wPlus`, `wTent` |
-| blocked | `rawCoeff` |  | 1 | `FPlus`, `FPlusReal`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawTerm`, `wPlus`, `wTent` |
-| blocked | `rawTerm` |  | 1 | `FPlus`, `FPlusReal`, `eta`, `kappa`, `psiBuf`, `psiReal`, `wPlus`, `wTent` |
-| blocked | `sqFamily` | square family {h²} | 4 | `FPlus`, `FPlusReal`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB`, `wPlus`, `wTent` |
+| blocked | `activeProfiles` |  | 1 | `FPlus`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
+| blocked | `anchorBound` |  | 1 | `FPlus`, `anchorCoeff`, `approxOp`, `coeffMax`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
+| blocked | `anchorCoeff` |  | 1 | `FPlus`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
+| blocked | `approxOp` | approximating operator Q (Component 5) | 13 | `FPlus`, `anchorCoeff`, `approxOp::approxOp.apply`, `approxOp::approxOp.eq_ofReal_of_finite`, `approxOp::approxOp.ge_on_plateau`, `approxOp::approxOp.ge_sum_rawTerm`, `approxOp::approxOp.le_anchorBound`, `approxOp::approxOp.le_capacity`, `approxOp::approxOp.mono`, `approxOp::approxOp.mono_atom_add`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.mono_upward_move`, `approxOp::approxOp.tendsto_along_directed`, `coeffMax`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
+| blocked | `approxOpReal` |  | 1 | `FPlus`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
+| blocked | `cellPushReal` |  | 1 | `FPlus`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
+| blocked | `coeffMax` |  | 1 | `FPlus`, `anchorCoeff`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
+| blocked | `eta` |  | 5 | `FPlus`, `eta::eta.nonneg`, `eta::eta.one_sub_pos`, `eta::eta.one_sub_sq_pos`, `eta::eta.pos_of_nonempty`, `psiBuf`, `psiReal`, `wPlus`, `wTent` |
+| blocked | `gridMesh` |  | 1 | `FPlus`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
+| blocked | `gridVal` |  | 1 | `FPlus`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `eta`, `gridMesh`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
+| blocked | `indReal` |  | 1 | `FPlus`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `wPlus`, `wTent` |
+| blocked | `kappa` |  | 1 | `FPlus`, `eta`, `psiBuf`, `psiReal`, `wPlus`, `wTent` |
+| blocked | `rawCoeff` |  | 1 | `FPlus`, `eta`, `kappa`, `psiBuf`, `psiReal`, `rawTerm`, `wPlus`, `wTent` |
+| blocked | `rawTerm` |  | 1 | `FPlus`, `eta`, `kappa`, `psiBuf`, `psiReal`, `wPlus`, `wTent` |
+| blocked | `sqFamily` | square family {h²} | 4 | `FPlus`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB`, `wPlus`, `wTent` |
 
 ### Proof components 1–7
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Component1` | Component 1: square saturation | 1 | `Component1::batch_reaching_list`, `Component1::component1_square_saturation`, `FPlus`, `FPlusReal`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
-| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `FPlus`, `FPlusReal`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
-| blocked | `Component3` | Component 3: cell valuations | 7 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Component3::component3_anchor_dom`, `Component3::component3_pushforward_sum`, `Component3::component3_telescoping`, `Component3::ennreal_eq_add_tsub_of_add_eq`, `Component3::finset_exists_minimal_subset`, `Component3::upper_erase_minimal_props`, `FPlus`, `FPlusReal`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
-| blocked | `Component5` | Component 5: capacity & separation | 4 | `Component1`, `Component2`, `Component3`, `Component5::active_upperClosure_props`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Component5::roundGrid_spec`, `FPlus`, `FPlusReal`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
-| blocked | `Component6` | Component 6: Scott continuity of Q | 9 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::atom_add_updates`, `Component6::cell_self_taper_le`, `Component6::component6_elementary_transport`, `Component6::component6_scott_continuous`, `Component6::directed_subtype_atTop_neBot`, `Component6::eval_tendsto_of_dSup`, `Component6::splitting_lemma_simple`, `Component6::upward_move_updates_eq`, `Component6::upward_move_updates_ssubset`, `FPlus`, `FPlusReal`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
-| blocked | `Component7` | Component 7: batch reaching | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::TentParams.choose`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::finset_pos_min_and_max`, `Component7::single_fs_pushforward_reach`, `FPlus`, `FPlusReal`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
+| blocked | `Component1` | Component 1: square saturation | 1 | `Component1::batch_reaching_list`, `Component1::component1_square_saturation`, `FPlus`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
+| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `FPlus`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
+| blocked | `Component3` | Component 3: cell valuations | 7 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Component3::component3_anchor_dom`, `Component3::component3_pushforward_sum`, `Component3::component3_telescoping`, `Component3::ennreal_eq_add_tsub_of_add_eq`, `Component3::finset_exists_minimal_subset`, `Component3::upper_erase_minimal_props`, `FPlus`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
+| blocked | `Component5` | Component 5: capacity & separation | 4 | `Component1`, `Component2`, `Component3`, `Component5::active_upperClosure_props`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Component5::roundGrid_spec`, `FPlus`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
+| blocked | `Component6` | Component 6: Scott continuity of Q | 9 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::atom_add_updates`, `Component6::cell_self_taper_le`, `Component6::component6_elementary_transport`, `Component6::component6_scott_continuous`, `Component6::directed_subtype_atTop_neBot`, `Component6::eval_tendsto_of_dSup`, `Component6::splitting_lemma_simple`, `Component6::upward_move_updates_eq`, `Component6::upward_move_updates_ssubset`, `FPlus`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
+| blocked | `Component7` | Component 7: batch reaching | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::TentParams.choose`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::finset_pos_min_and_max`, `Component7::single_fs_pushforward_reach`, `FPlus`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
 
 ### Main theorems
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7`, `FPlus`, `FPlusReal`, `Main::V_isFS`, `Main::V_le_one_isFS`, `Main::V_one_isFS_of_pointed`, `Main::V_one_twoPoint_not_FS`, `Main::prob_retract_of_subprob`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
+| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7`, `FPlus`, `Main::V_isFS`, `Main::V_le_one_isFS`, `Main::V_one_isFS_of_pointed`, `Main::V_one_twoPoint_not_FS`, `Main::prob_retract_of_subprob`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
 
 ### Auxiliary
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Misc` |  | 1 | `FPlus`, `FPlusReal`, `Misc::mul_log_div_le_sub`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
+| blocked | `Misc` |  | 1 | `FPlus`, `Misc::mul_log_div_le_sub`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `psiBuf`, `psiReal`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wTent` |
 

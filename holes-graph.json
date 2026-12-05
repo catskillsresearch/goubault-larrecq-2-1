@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T05:07:28Z",
+ "updated": "2026-12-05T05:07:58Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 91,
+ "sorryCount": 89,
  "counts": {
   "open": 1,
-  "blocked": 98,
+  "blocked": 96,
   "provisional": 2,
-  "done": 184
+  "done": 186
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 28,
+  "blocked": 27,
   "provisional": 1,
-  "done": 33
+  "done": 34
  },
  "subgoalCounts": {
   "open": 1,
-  "blocked": 70,
+  "blocked": 69,
   "provisional": 1,
-  "done": 151
+  "done": 152
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -55,7 +55,6 @@
   "FPlus::FPlus.continuous",
   "FPlus::FPlus.cross_transport_comp",
   "FPlus::FPlus.mono",
-  "FPlusReal::FPlusReal.continuous",
   "IsFSDomain::IsFSDomain.closed_under_retract",
   "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet",
   "Main::V_isFS",
@@ -225,7 +224,6 @@
     "Component1::batch_reaching_list",
     "Component1::component1_square_saturation",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -330,7 +328,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -456,7 +453,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -567,7 +563,6 @@
    "blockers": [
     "Component1",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -944,7 +939,6 @@
     "Component3::finset_exists_minimal_subset",
     "Component3::upper_erase_minimal_props",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -1056,7 +1050,6 @@
     "Component1",
     "Component2",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -1181,7 +1174,6 @@
     "Component1",
     "Component2",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -1309,7 +1301,6 @@
     "Component1",
     "Component2",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -1436,7 +1427,6 @@
     "Component1",
     "Component2",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -1563,7 +1553,6 @@
     "Component1",
     "Component2",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -1688,7 +1677,6 @@
     "Component1",
     "Component2",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -1813,7 +1801,6 @@
     "Component1",
     "Component2",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -1945,7 +1932,6 @@
     "Component5::component5_finite_separation",
     "Component5::roundGrid_spec",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -2056,7 +2042,6 @@
     "Component2",
     "Component3",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -2186,7 +2171,6 @@
     "Component2",
     "Component3",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -2320,7 +2304,6 @@
     "Component2",
     "Component3",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -2450,7 +2433,6 @@
     "Component2",
     "Component3",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -2599,7 +2581,6 @@
     "Component6::upward_move_updates_eq",
     "Component6::upward_move_updates_ssubset",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -2712,7 +2693,6 @@
     "Component3",
     "Component5",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -2844,7 +2824,6 @@
     "Component3",
     "Component5",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -2973,7 +2952,6 @@
     "Component3",
     "Component5",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -3107,7 +3085,6 @@
     "Component3",
     "Component5",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -3238,7 +3215,6 @@
     "Component3",
     "Component5",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -3367,7 +3343,6 @@
     "Component3",
     "Component5",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -3498,7 +3473,6 @@
     "Component3",
     "Component5",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -3627,7 +3601,6 @@
     "Component3",
     "Component5",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -3756,7 +3729,6 @@
     "Component3",
     "Component5",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -3895,7 +3867,6 @@
     "Component7::finset_pos_min_and_max",
     "Component7::single_fs_pushforward_reach",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -4013,7 +3984,6 @@
     "Component5",
     "Component6",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -4148,7 +4118,6 @@
     "Component5",
     "Component6",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -4281,7 +4250,6 @@
     "Component5",
     "Component6",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -4412,7 +4380,6 @@
     "Component5",
     "Component6",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -4543,7 +4510,6 @@
     "Component5",
     "Component6",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -5841,7 +5807,6 @@
     "FPlus::FPlus.continuous",
     "FPlus::FPlus.cross_transport_comp",
     "FPlus::FPlus.mono",
-    "FPlusReal",
     "psiReal",
     "wPlus",
     "wTent"
@@ -5913,7 +5878,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlusReal",
     "psiReal",
     "wPlus",
     "wTent"
@@ -6009,8 +5973,6 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "FPlusReal",
-    "FPlusReal::FPlusReal.continuous",
     "psiReal",
     "psiReal::psiReal.continuous",
     "wPlus",
@@ -6101,7 +6063,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlusReal",
     "psiReal",
     "wPlus",
     "wTent"
@@ -6191,7 +6152,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlusReal",
     "psiReal",
     "wPlus",
     "wTent"
@@ -6221,57 +6181,24 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": null,
    "file": "GoubaultLarrecq21/FPlusReal.lean",
-   "sorryCount": 2,
-   "holes": [
-    "FPlusReal",
-    "continuous"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
     "theorem": 1
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
     "FPlusReal::FPlusReal.continuous",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward",
-    "wPlusReal",
-    "wTentReal"
+    "wPlusReal"
    ],
-   "blockers": [
-    "FPlusReal::FPlusReal.continuous"
-   ],
-   "detail": "2 sorry: FPlusReal, continuous"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "FPlusReal::FPlusReal.continuous",
@@ -6281,80 +6208,31 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "subgoal of FPlusReal",
    "parentGoal": "FPlusReal",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/FPlusReal.lean",
-   "sorryCount": 1,
-   "holes": [
-    "FPlusReal.continuous"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (FPlusReal): continuity on `ℝ × ℝ`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "clamp::clamp.continuous",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward",
     "wPlusReal",
-    "wPlusReal::wPlusReal.continuous",
-    "wTentReal",
-    "wTentReal::wTentReal.continuous"
+    "wPlusReal::wPlusReal.continuous"
    ],
    "blockers": [],
-   "detail": "sorry: FPlusReal.continuous — subgoal of FPlusReal (in FPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 28.2,
-    "tier": "T2",
-    "tierName": "easy",
-    "reason": "13 tokens; 0 binders; cites 4",
-    "features": {
-     "tokens": 13,
-     "binders": 0,
-     "uses": 4,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: FPlusReal.continuous — subgoal of FPlusReal (in FPlusReal) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsFSDomain",
@@ -7858,7 +7736,6 @@
     "Component6",
     "Component7",
     "FPlus",
-    "FPlusReal",
     "Main::V_isFS",
     "Main::V_le_one_isFS",
     "Main::V_one_isFS_of_pointed",
@@ -7983,7 +7860,6 @@
     "Component6",
     "Component7",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -8119,7 +7995,6 @@
     "Component6",
     "Component7",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -8255,7 +8130,6 @@
     "Component6",
     "Component7",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -8388,7 +8262,6 @@
     "Component6",
     "Component7",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -8524,7 +8397,6 @@
     "Component6",
     "Component7",
     "FPlus",
-    "FPlusReal",
     "Misc",
     "activeProfiles",
     "anchorBound",
@@ -8641,7 +8513,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "Misc::mul_log_div_le_sub",
     "activeProfiles",
     "anchorBound",
@@ -8745,7 +8616,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
@@ -10261,7 +10131,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
@@ -10714,7 +10583,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "approxOp",
     "coeffMax",
@@ -10792,7 +10660,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "eta",
     "kappa",
     "psiBuf",
@@ -10894,7 +10761,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "approxOp::approxOp.apply",
     "approxOp::approxOp.eq_ofReal_of_finite",
@@ -10995,7 +10861,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "coeffMax",
     "eta",
@@ -11101,7 +10966,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "coeffMax",
     "eta",
@@ -11207,7 +11071,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "coeffMax",
     "eta",
@@ -11314,7 +11177,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "coeffMax",
     "eta",
@@ -11420,7 +11282,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "coeffMax",
     "eta",
@@ -11527,7 +11388,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "coeffMax",
     "eta",
@@ -11639,7 +11499,6 @@
    "blockers": [
     "FPlus",
     "FPlus::FPlus.mono",
-    "FPlusReal",
     "anchorCoeff",
     "coeffMax",
     "eta",
@@ -11746,7 +11605,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "coeffMax",
     "eta",
@@ -11852,7 +11710,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "coeffMax",
     "eta",
@@ -11958,7 +11815,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "coeffMax",
     "eta",
@@ -12064,7 +11920,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "coeffMax",
     "eta",
@@ -12170,7 +12025,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "coeffMax",
     "eta",
@@ -12272,7 +12126,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
@@ -12662,7 +12515,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
@@ -13121,7 +12973,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "anchorCoeff",
     "eta",
     "kappa",
@@ -13645,7 +13496,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "eta::eta.nonneg",
     "eta::eta.one_sub_pos",
     "eta::eta.one_sub_sq_pos",
@@ -13727,7 +13577,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -13821,7 +13670,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -13913,7 +13761,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -14005,7 +13852,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -14097,7 +13943,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
@@ -14183,7 +14028,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
@@ -14273,7 +14117,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
@@ -14354,7 +14197,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "eta",
     "psiBuf",
     "psiReal",
@@ -15518,7 +15360,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "psiBuf::TentParams.zero_le_a_vanishes",
     "psiBuf::psiBuf.bound",
     "psiBuf::psiBuf.continuous",
@@ -15597,7 +15438,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "psiReal",
     "wPlus",
     "wTent"
@@ -15689,7 +15529,6 @@
    "blockers": [
     "FPlus",
     "FPlus::FPlus.bound",
-    "FPlusReal",
     "psiReal",
     "wPlus",
     "wTent"
@@ -15789,8 +15628,6 @@
    "blockers": [
     "FPlus",
     "FPlus::FPlus.continuous",
-    "FPlusReal",
-    "FPlusReal::FPlusReal.continuous",
     "psiReal",
     "psiReal::psiReal.continuous",
     "wPlus",
@@ -15887,7 +15724,6 @@
    "blockers": [
     "FPlus",
     "FPlus::FPlus.mono",
-    "FPlusReal",
     "psiReal",
     "wPlus",
     "wTent"
@@ -15977,7 +15813,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "psiReal",
     "wPlus",
     "wTent"
@@ -16056,7 +15891,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlusReal",
     "psiReal::psiReal.continuous"
    ],
    "detail": "2 sorry: psiReal, continuous"
@@ -16087,7 +15921,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16127,10 +15961,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "blockers": [
-    "FPlusReal",
-    "FPlusReal::FPlusReal.continuous"
-   ],
+   "blockers": [],
    "detail": "sorry: psiReal.continuous — subgoal of psiReal (in psiReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 32.2,
@@ -16271,7 +16102,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "eta",
     "kappa",
     "psiBuf",
@@ -16343,7 +16173,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "eta",
     "kappa",
     "psiBuf",
@@ -16435,7 +16264,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
@@ -16543,7 +16371,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
@@ -16662,7 +16489,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
@@ -16784,7 +16610,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
@@ -16906,7 +16731,6 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
@@ -17085,7 +16909,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlusReal",
     "psiReal",
     "wPlus::wPlus.continuous",
     "wPlus::wPlus.eq_one_on_plateau",
@@ -17163,8 +16986,6 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "FPlusReal",
-    "FPlusReal::FPlusReal.continuous",
     "psiReal",
     "psiReal::psiReal.continuous"
    ],
@@ -17249,7 +17070,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlusReal",
     "psiReal"
    ],
    "detail": "sorry: wPlus.eq_one_on_plateau — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -17335,7 +17155,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlusReal",
     "psiReal"
    ],
    "detail": "sorry: wPlus.le_one — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -17419,7 +17238,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlusReal",
     "psiReal"
    ],
    "detail": "sorry: wPlus.nonneg — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -17618,7 +17436,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlusReal",
     "psiReal",
     "wPlus",
     "wTent::wTent.continuous",
@@ -17699,8 +17516,6 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "FPlusReal",
-    "FPlusReal::FPlusReal.continuous",
     "psiReal",
     "psiReal::psiReal.continuous",
     "wPlus",
@@ -17789,7 +17604,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlusReal",
     "psiReal",
     "wPlus",
     "wPlus::wPlus.eq_one_on_plateau"
@@ -17879,7 +17693,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlusReal",
     "psiReal",
     "wPlus",
     "wPlus::wPlus.le_one"
@@ -17967,7 +17780,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlusReal",
     "psiReal",
     "wPlus",
     "wPlus::wPlus.nonneg"
@@ -19352,16 +19164,6 @@
   },
   {
    "from": "ContValuation",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "IsSimpleValuation",
    "kind": "hard"
   },
@@ -20647,16 +20449,6 @@
   },
   {
    "from": "ContinuousDcpo",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
    "to": "IsFSDomain",
    "kind": "hard"
   },
@@ -21733,16 +21525,6 @@
   {
    "from": "Dcpo",
    "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -22988,16 +22770,6 @@
   {
    "from": "DirectedHelpers",
    "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -25372,16 +25144,6 @@
   },
   {
    "from": "IsFSDomain",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
    "to": "Main",
    "kind": "hard"
   },
@@ -26177,16 +25939,6 @@
   },
   {
    "from": "IsFinitelySeparated",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
    "to": "IsFSDomain",
    "kind": "hard"
   },
@@ -26973,16 +26725,6 @@
   {
    "from": "IsSimpleValuation",
    "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -28302,16 +28044,6 @@
   },
   {
    "from": "ProbValuation",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
    "to": "Main",
    "kind": "hard"
   },
@@ -29047,16 +28779,6 @@
   },
   {
    "from": "ProfileData",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
    "to": "Main",
    "kind": "hard"
   },
@@ -29648,16 +29370,6 @@
   {
    "from": "ScottContinuous",
    "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -30653,16 +30365,6 @@
   {
    "from": "ScottOpen",
    "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -31927,16 +31629,6 @@
   },
   {
    "from": "SubprobSet",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
    "to": "Main",
    "kind": "hard"
   },
@@ -32703,16 +32395,6 @@
   {
    "from": "SubprobValuation",
    "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -34772,16 +34454,6 @@
   },
   {
    "from": "WayBelow",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
    "to": "IsFSDomain",
    "kind": "hard"
   },
@@ -36263,16 +35935,6 @@
   {
    "from": "anchor",
    "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -38197,16 +37859,6 @@
   },
   {
    "from": "cellC",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
    "to": "Main",
    "kind": "hard"
   },
@@ -39127,16 +38779,6 @@
   },
   {
    "from": "cellVal",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
    "to": "Main",
    "kind": "hard"
   },
@@ -39717,16 +39359,6 @@
   },
   {
    "from": "clamp",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
    "to": "Main",
    "kind": "hard"
   },
@@ -40038,11 +39670,6 @@
   {
    "from": "clamp::clamp.continuous",
    "to": "FPlus::FPlus.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "clamp::clamp.continuous",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "uses"
   },
   {
@@ -40643,16 +40270,6 @@
   {
    "from": "diffVal",
    "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -41553,16 +41170,6 @@
   {
    "from": "dirac",
    "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -44077,16 +43684,6 @@
   },
   {
    "from": "openA",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
    "to": "Main",
    "kind": "hard"
   },
@@ -44763,16 +44360,6 @@
   {
    "from": "openB",
    "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -45862,16 +45449,6 @@
   },
   {
    "from": "preimageUpperScottOpen",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
    "to": "Main",
    "kind": "hard"
   },
@@ -46553,16 +46130,6 @@
   {
    "from": "profile",
    "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -47397,16 +46964,6 @@
   },
   {
    "from": "profileRange",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
    "to": "Main",
    "kind": "hard"
   },
@@ -48123,16 +47680,6 @@
   {
    "from": "profileRep",
    "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -49738,16 +49285,6 @@
   {
    "from": "pushforward",
    "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "hard"
   },
   {
@@ -53182,16 +52719,6 @@
   },
   {
    "from": "wTentReal",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "FPlusReal::FPlusReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
    "to": "Main",
    "kind": "hard"
   },
@@ -53523,11 +53050,6 @@
   {
    "from": "wTentReal::wTentReal.continuous",
    "to": "FPlus::FPlus.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "wTentReal::wTentReal.continuous",
-   "to": "FPlusReal::FPlusReal.continuous",
    "kind": "uses"
   },
   {
@@ -54791,7 +54313,7 @@
   },
   {
    "from": "clamp",
-   "to": "FPlusReal::FPlusReal.continuous"
+   "to": "psiReal::psiReal.continuous"
   },
   {
    "from": "clamp::clamp.continuous",
@@ -55399,7 +54921,7 @@
   },
   {
    "from": "wTentReal",
-   "to": "FPlusReal::FPlusReal.continuous"
+   "to": "psiReal::psiReal.continuous"
   },
   {
    "from": "wTentReal::wTentReal.a1_le_K0",
@@ -55432,7 +54954,7 @@
   },
   "blocked": {
    "T1": 36,
-   "T2": 6,
+   "T2": 5,
    "T3": 22,
    "T4": 6,
    "T5": 0
