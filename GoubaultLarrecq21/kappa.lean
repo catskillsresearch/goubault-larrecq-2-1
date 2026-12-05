@@ -50,9 +50,16 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
-noncomputable def kappa {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) : True := sorry
+/-- Buffer coefficient `κ_S(μ)` (passs1 Layer 5.2). -/
+noncomputable def kappa {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (μ : ContValuation D) (S : Finset D) : ℝ := by
+  classical
+  exact (1 - eta P p) *
+    (psiBuf p (μ (P.A S)) +
+      ∑ T ∈ P.R.filter (fun T => S ⊂ T), FPlus p (μ (P.A S)) (μ (P.A T)))
+
 namespace kappa
--- associated lemmas postponed
+
 end kappa
 
 end GoubaultLarrecq21

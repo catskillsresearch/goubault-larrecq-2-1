@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T05:45:43Z",
+ "updated": "2026-12-05T05:51:11Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 72,
+ "sorryCount": 60,
  "counts": {
-  "open": 5,
-  "blocked": 75,
+  "open": 1,
+  "blocked": 67,
   "provisional": 2,
-  "done": 236
+  "done": 261
  },
  "goalCounts": {
-  "open": 0,
-  "blocked": 23,
+  "open": 1,
+  "blocked": 19,
   "provisional": 1,
-  "done": 38
+  "done": 41
  },
  "subgoalCounts": {
-  "open": 5,
-  "blocked": 52,
+  "open": 0,
+  "blocked": 48,
   "provisional": 1,
-  "done": 198
+  "done": 220
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -102,15 +102,13 @@
   "clamp::clamp.clamp_eq_of_ofReal_le",
   "clamp::clamp.min_ofReal_ne_top",
   "clamp::clamp.nonneg",
-  "eta::eta.nonneg",
-  "eta::eta.one_sub_pos",
-  "eta::eta.one_sub_sq_pos",
-  "eta::eta.pos_of_nonempty",
-  "psiBuf::TentParams.zero_le_a_vanishes",
-  "psiBuf::psiBuf.bound",
-  "psiBuf::psiBuf.continuous",
-  "psiBuf::psiBuf.mono",
-  "psiBuf::psiBuf.self_taper_comp",
+  "psiReal::psiReal.eq_cap_of_K_le",
+  "psiReal::psiReal.eq_of_Icc",
+  "psiReal::psiReal.eq_zero_of_le_K0",
+  "psiReal::psiReal.le_b_mul",
+  "psiReal::psiReal.le_cap",
+  "psiReal::psiReal.mono",
+  "psiReal::psiReal.nonneg",
   "sqFamily::sqFamily.directed",
   "sqFamily::sqFamily.dominated_pair",
   "sqFamily::sqFamily.fs",
@@ -132,11 +130,13 @@
   "wTent::wTent.nonneg",
   "wTentReal::wTentReal.a1_le_K0",
   "wTentReal::wTentReal.b_mul_log_K_K0",
+  "wTentReal::wTentReal.eq_log_on_Icc",
   "wTentReal::wTentReal.eq_of_mem_frontier_Iic",
   "wTentReal::wTentReal.eq_one_of_mem_plateau",
   "wTentReal::wTentReal.eq_wPlus_of_le_K0",
   "wTentReal::wTentReal.le_one",
   "wTentReal::wTentReal.le_wPlus",
+  "wTentReal::wTentReal.mono_on_Iic_K0",
   "wTentReal::wTentReal.nonneg",
   "wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1"
  ],
@@ -246,12 +246,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -346,12 +343,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -467,12 +461,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -573,12 +564,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -945,12 +933,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -1052,12 +1037,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -1172,12 +1154,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -1295,12 +1274,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -1417,12 +1393,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -1539,12 +1512,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -1659,12 +1629,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -1779,12 +1746,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -1906,12 +1870,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -2012,12 +1973,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -2137,12 +2095,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -2266,12 +2221,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -2391,12 +2343,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -2535,12 +2484,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -2643,12 +2589,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -2770,12 +2713,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -2894,12 +2834,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -3023,12 +2960,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -3149,12 +3083,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -3273,12 +3204,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -3399,12 +3327,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -3523,12 +3448,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -3647,12 +3569,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -3781,12 +3700,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -3894,12 +3810,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -4024,12 +3937,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -4152,12 +4062,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -4278,12 +4185,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -4404,12 +4308,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -5821,7 +5722,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 10
+    "theorem": 11
    },
    "paperGoal": false,
    "verified": true,
@@ -5832,6 +5733,7 @@
     "FPlusReal::FPlusReal.cross_transport",
     "FPlusReal::FPlusReal.diagonal_le_b_mul_R",
     "FPlusReal::FPlusReal.diagonal_le_cap",
+    "FPlusReal::FPlusReal.eq_zero_of_le_a",
     "FPlusReal::FPlusReal.le_b_mul_R",
     "FPlusReal::FPlusReal.le_cap",
     "FPlusReal::FPlusReal.le_diag",
@@ -5989,6 +5891,43 @@
    ],
    "blockers": [],
    "detail": "proved: FPlusReal.diagonal_le_cap — subgoal of FPlusReal (in FPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "label": "eq_zero_of_le_a",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of FPlusReal",
+   "parentGoal": "FPlusReal",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/FPlusReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (FPlusReal): vanishing when `R ≤ a` (passs1 `FPlusReal_eq_zero_of_le_a`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "WPlusReal",
+    "WPlusReal::WPlusReal.eq_zero_of_le_a",
+    "WayBelow::WayBelow.le_trans",
+    "wPlusReal",
+    "wPlusReal::wPlusReal.eq_zero_of_le_a",
+    "wTentReal",
+    "wTentReal::wTentReal.eq_zero_of_le_a"
+   ],
+   "blockers": [],
+   "detail": "proved: FPlusReal.eq_zero_of_le_a — subgoal of FPlusReal (in FPlusReal) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "FPlusReal::FPlusReal.le_b_mul_R",
@@ -7715,12 +7654,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -7830,12 +7766,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -7961,12 +7894,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -8092,12 +8022,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -8220,12 +8147,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -8351,12 +8275,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -8463,12 +8384,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -8562,12 +8480,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily"
@@ -10199,9 +10114,6 @@
     "anchorCoeff",
     "approxOp",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -10646,9 +10558,6 @@
     "anchorCoeff",
     "approxOp",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -10716,9 +10625,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -10827,9 +10733,6 @@
     "approxOp::approxOp.mono_upward_move",
     "approxOp::approxOp.tendsto_along_directed",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -10911,9 +10814,6 @@
    "blockers": [
     "anchorCoeff",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -11012,9 +10912,6 @@
    "blockers": [
     "anchorCoeff",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -11113,9 +11010,6 @@
    "blockers": [
     "anchorCoeff",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -11215,9 +11109,6 @@
    "blockers": [
     "anchorCoeff",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -11316,9 +11207,6 @@
    "blockers": [
     "anchorCoeff",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -11418,9 +11306,6 @@
    "blockers": [
     "anchorCoeff",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -11514,6 +11399,7 @@
     "psiBuf",
     "psiBuf::psiBuf.mono",
     "psiReal",
+    "psiReal::psiReal.mono",
     "pushforward",
     "rawCoeff",
     "rawTerm",
@@ -11526,10 +11412,6 @@
    "blockers": [
     "anchorCoeff",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
-    "psiBuf::psiBuf.mono",
     "rawCoeff",
     "rawTerm"
    ],
@@ -11538,11 +11420,11 @@
     "score": 68.0,
     "tier": "T4",
     "tierName": "hard",
-    "reason": "48 tokens; 0 binders; cites 6; heavy: approxOp",
+    "reason": "48 tokens; 0 binders; cites 7; heavy: approxOp",
     "features": {
      "tokens": 48,
      "binders": 0,
-     "uses": 6,
+     "uses": 7,
      "deep": 0,
      "heavy": [
       "approxOp"
@@ -11628,9 +11510,6 @@
    "blockers": [
     "anchorCoeff",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -11729,9 +11608,6 @@
    "blockers": [
     "anchorCoeff",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -11830,9 +11706,6 @@
    "blockers": [
     "anchorCoeff",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -11931,9 +11804,6 @@
    "blockers": [
     "anchorCoeff",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -12032,9 +11902,6 @@
    "blockers": [
     "anchorCoeff",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -12132,11 +11999,8 @@
     "anchorCoeff",
     "approxOp",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -12518,11 +12382,8 @@
     "approxOp",
     "approxOpReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -12697,7 +12558,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 7
+    "theorem": 8
    },
    "paperGoal": false,
    "verified": true,
@@ -12724,6 +12585,7 @@
     "cellVal",
     "clamp::clamp.clamp_eq_of_ofReal_le",
     "clamp::clamp.continuous",
+    "clamp::clamp.le_of_le_ofReal",
     "clamp::clamp.min_ofReal_ne_top",
     "clamp::clamp.mono",
     "clamp::clamp.nonneg",
@@ -12854,6 +12716,62 @@
    ],
    "blockers": [],
    "detail": "proved: clamp.continuous — subgoal of clamp (in clamp) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "clamp::clamp.le_of_le_ofReal",
+   "label": "le_of_le_ofReal",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of clamp",
+   "parentGoal": "clamp",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/clamp.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (clamp): if `r ≤ ofReal x` then `clamp C r ≤ x`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "TentParams",
+    "WayBelow",
+    "anchor",
+    "cellC",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "profileRep",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: clamp.le_of_le_ofReal — subgoal of clamp (in clamp) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "clamp::clamp.min_ofReal_ne_top",
@@ -13198,9 +13116,6 @@
    ],
    "blockers": [
     "anchorCoeff",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -13656,22 +13571,16 @@
    "sectionTitle": "Approximating operator Q",
    "paper": null,
    "file": "GoubaultLarrecq21/eta.lean",
-   "sorryCount": 5,
-   "holes": [
-    "eta",
-    "nonneg",
-    "pos_of_nonempty",
-    "one_sub_pos",
-    "one_sub_sq_pos"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
     "theorem": 4
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13715,14 +13624,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "eta::eta.nonneg",
-    "eta::eta.one_sub_pos",
-    "eta::eta.one_sub_sq_pos",
-    "eta::eta.pos_of_nonempty",
-    "psiBuf"
-   ],
-   "detail": "5 sorry: eta, nonneg, pos_of_nonempty, one_sub_pos, one_sub_sq_pos"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "eta::eta.nonneg",
@@ -13732,25 +13635,22 @@
    "sectionTitle": "Approximating operator Q",
    "paper": "subgoal of eta",
    "parentGoal": "eta",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/eta.lean",
-   "sorryCount": 1,
-   "holes": [
-    "eta.nonneg"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (eta): nonnegativity (passs1 `eta_nonneg`).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13786,6 +13686,7 @@
     "profileRep",
     "psiBuf",
     "psiReal",
+    "psiReal::psiReal.nonneg",
     "pushforward",
     "wPlus",
     "wPlus::wPlus.nonneg",
@@ -13796,26 +13697,8 @@
     "wTentReal",
     "wTentReal::wTentReal.nonneg"
    ],
-   "blockers": [
-    "psiBuf"
-   ],
-   "detail": "sorry: eta.nonneg — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 35.8,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "35 tokens; 0 binders; cites 6",
-    "features": {
-     "tokens": 35,
-     "binders": 0,
-     "uses": 6,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: eta.nonneg — subgoal of eta (in eta) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "eta::eta.one_sub_pos",
@@ -13825,25 +13708,22 @@
    "sectionTitle": "Approximating operator Q",
    "paper": "subgoal of eta",
    "parentGoal": "eta",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/eta.lean",
-   "sorryCount": 1,
-   "holes": [
-    "eta.one_sub_pos"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (eta): `1 - η > 0` when `η < 1/2` (passs1 `one_sub_eta_pos`).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13883,26 +13763,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "psiBuf"
-   ],
-   "detail": "sorry: eta.one_sub_pos — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 15.3,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "32 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 32,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: eta.one_sub_pos — subgoal of eta (in eta) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "eta::eta.one_sub_sq_pos",
@@ -13912,25 +13774,22 @@
    "sectionTitle": "Approximating operator Q",
    "paper": "subgoal of eta",
    "parentGoal": "eta",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/eta.lean",
-   "sorryCount": 1,
-   "holes": [
-    "eta.one_sub_sq_pos"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (eta): `1 - η² > 0` when `η < 1/2` (passs1 `one_sub_eta_sq_pos`).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13956,6 +13815,7 @@
     "clamp",
     "diffVal",
     "dirac",
+    "eta::eta.nonneg",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -13970,26 +13830,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "psiBuf"
-   ],
-   "detail": "sorry: eta.one_sub_sq_pos — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 15.3,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "32 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 32,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: eta.one_sub_sq_pos — subgoal of eta (in eta) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "eta::eta.pos_of_nonempty",
@@ -13999,25 +13841,22 @@
    "sectionTitle": "Approximating operator Q",
    "paper": "subgoal of eta",
    "parentGoal": "eta",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/eta.lean",
-   "sorryCount": 1,
-   "holes": [
-    "eta.pos_of_nonempty"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (eta): positivity when `R` is nonempty (passs1 `eta_pos_of_nonempty`).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -14057,26 +13896,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "psiBuf"
-   ],
-   "detail": "sorry: eta.pos_of_nonempty — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 15.3,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "32 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 32,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: eta.pos_of_nonempty — subgoal of eta (in eta) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "gridMesh",
@@ -14150,9 +13971,6 @@
     "anchorCoeff",
     "approxOp",
     "coeffMax",
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -14231,10 +14049,7 @@
     "anchorCoeff",
     "approxOp",
     "coeffMax",
-    "eta",
     "gridMesh",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -14318,11 +14133,8 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -14335,17 +14147,15 @@
    "sectionTitle": "Approximating operator Q",
    "paper": null,
    "file": "GoubaultLarrecq21/kappa.lean",
-   "sorryCount": 1,
-   "holes": [
-    "kappa"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -14386,11 +14196,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "eta",
-    "psiBuf"
-   ],
-   "detail": "1 sorry: kappa"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "openA",
@@ -15485,23 +15292,16 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": null,
    "file": "GoubaultLarrecq21/psiBuf.lean",
-   "sorryCount": 6,
-   "holes": [
-    "psiBuf",
-    "bound",
-    "self_taper_comp",
-    "continuous",
-    "mono",
-    "zero_le_a_vanishes"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
     "theorem": 5
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -15545,14 +15345,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "psiBuf::TentParams.zero_le_a_vanishes",
-    "psiBuf::psiBuf.bound",
-    "psiBuf::psiBuf.continuous",
-    "psiBuf::psiBuf.mono",
-    "psiBuf::psiBuf.self_taper_comp"
-   ],
-   "detail": "6 sorry: psiBuf, bound, self_taper_comp, continuous, mono, zero_le_a_vanishes"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "psiBuf::TentParams.zero_le_a_vanishes",
@@ -15560,27 +15354,24 @@
    "kind": "subgoal",
    "section": "Tent",
    "sectionTitle": "Logarithmic tent & buffers",
-   "paper": "subgoal of psiBuf",
+   "paper": "subgoal of TentParams",
    "parentGoal": "psiBuf",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/psiBuf.lean",
-   "sorryCount": 1,
-   "holes": [
-    "TentParams.zero_le_a_vanishes"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (TentParams): vanishing below `a` on lifts (passs1 `component4_zero_le_a`).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -15588,6 +15379,7 @@
     "DirectedHelpers",
     "FPlus",
     "FPlusReal",
+    "FPlusReal::FPlusReal.eq_zero_of_le_a",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -15598,12 +15390,15 @@
     "SubprobSet",
     "SubprobValuation",
     "TentParams",
+    "TentParams::TentParams.a_lt_K0",
     "WPlusReal",
     "WayBelow",
     "anchor",
     "cellC",
     "cellVal",
     "clamp",
+    "clamp::clamp.le_of_le_ofReal",
+    "clamp::clamp.nonneg",
     "diffVal",
     "dirac",
     "openA",
@@ -15613,30 +15408,16 @@
     "profileRange",
     "profileRep",
     "psiReal",
+    "psiReal::psiReal.eq_zero_of_le_K0",
     "pushforward",
     "wPlus",
     "wPlusReal",
     "wTent",
-    "wTentReal"
+    "wTentReal",
+    "wTentReal::wTentReal.eq_zero_of_le_a"
    ],
    "blockers": [],
-   "detail": "sorry: TentParams.zero_le_a_vanishes — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 17.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "45 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 45,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: TentParams.zero_le_a_vanishes — subgoal of TentParams (in psiBuf) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "psiBuf::psiBuf.bound",
@@ -15646,25 +15427,22 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "subgoal of psiBuf",
    "parentGoal": "psiBuf",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/psiBuf.lean",
-   "sorryCount": 1,
-   "holes": [
-    "psiBuf.bound"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (psiBuf): bounds on `ℝ≥0∞` (passs1 `component4_psi_bound`).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -15689,6 +15467,8 @@
     "cellC",
     "cellVal",
     "clamp",
+    "clamp::clamp.nonneg",
+    "clamp::clamp.ofReal_le",
     "diffVal",
     "dirac",
     "openA",
@@ -15698,6 +15478,9 @@
     "profileRange",
     "profileRep",
     "psiReal",
+    "psiReal::psiReal.le_b_mul",
+    "psiReal::psiReal.le_cap",
+    "psiReal::psiReal.nonneg",
     "pushforward",
     "wPlus",
     "wPlusReal",
@@ -15705,23 +15488,7 @@
     "wTentReal"
    ],
    "blockers": [],
-   "detail": "sorry: psiBuf.bound — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 16.7,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "16 tokens; 0 binders; cites 1",
-    "features": {
-     "tokens": 16,
-     "binders": 0,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: psiBuf.bound — subgoal of psiBuf (in psiBuf) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "psiBuf::psiBuf.continuous",
@@ -15731,25 +15498,22 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "subgoal of psiBuf",
    "parentGoal": "psiBuf",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/psiBuf.lean",
-   "sorryCount": 1,
-   "holes": [
-    "psiBuf.continuous"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (psiBuf): continuity on `ℝ≥0∞` (passs1 `component4_psi_continuous`).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -15798,23 +15562,7 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [],
-   "detail": "sorry: psiBuf.continuous — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 31.5,
-    "tier": "T2",
-    "tierName": "easy",
-    "reason": "9 tokens; 0 binders; cites 9",
-    "features": {
-     "tokens": 9,
-     "binders": 0,
-     "uses": 9,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: psiBuf.continuous — subgoal of psiBuf (in psiBuf) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "psiBuf::psiBuf.mono",
@@ -15824,25 +15572,22 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "subgoal of psiBuf",
    "parentGoal": "psiBuf",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/psiBuf.lean",
-   "sorryCount": 1,
-   "holes": [
-    "psiBuf.mono"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (psiBuf): monotonicity on `ℝ≥0∞` (passs1 `component4_psi_mono`).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -15879,6 +15624,7 @@
     "profileRange",
     "profileRep",
     "psiReal",
+    "psiReal::psiReal.mono",
     "pushforward",
     "wPlus",
     "wPlusReal",
@@ -15887,23 +15633,7 @@
     "wTentReal"
    ],
    "blockers": [],
-   "detail": "sorry: psiBuf.mono — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 17.2,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "13 tokens; 0 binders; cites 5; looks like bookkeeping",
-    "features": {
-     "tokens": 13,
-     "binders": 0,
-     "uses": 5,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": true
-    }
-   }
+   "detail": "proved: psiBuf.mono — subgoal of psiBuf (in psiBuf) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "psiBuf::psiBuf.self_taper_comp",
@@ -15913,25 +15643,22 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "subgoal of psiBuf",
    "parentGoal": "psiBuf",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/psiBuf.lean",
-   "sorryCount": 1,
-   "holes": [
-    "psiBuf.self_taper_comp"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (psiBuf): self-taper on finite inputs (passs1 `component4_self_taper_comp`).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -15955,6 +15682,7 @@
     "cellC",
     "cellVal",
     "clamp",
+    "clamp::clamp.ofReal",
     "diffVal",
     "dirac",
     "openA",
@@ -15964,30 +15692,17 @@
     "profileRange",
     "profileRep",
     "psiReal",
+    "psiReal::psiReal.eq_cap_of_K_le",
+    "psiReal::psiReal.self_taper",
     "pushforward",
     "wPlus",
     "wPlusReal",
     "wTent",
-    "wTentReal"
+    "wTentReal",
+    "wTentReal::wTentReal.eq_zero_of_K_le"
    ],
    "blockers": [],
-   "detail": "sorry: psiBuf.self_taper_comp — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 11.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "9 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 9,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: psiBuf.self_taper_comp — subgoal of psiBuf (in psiBuf) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "psiReal",
@@ -16000,7 +15715,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 1
+    "theorem": 9
    },
    "paperGoal": false,
    "verified": true,
@@ -16008,7 +15723,17 @@
    "status": "done",
    "deps": [
     "TentParams",
-    "psiReal::psiReal.continuous"
+    "WPlusReal",
+    "psiReal::psiReal.continuous",
+    "psiReal::psiReal.eq_cap_of_K_le",
+    "psiReal::psiReal.eq_of_Icc",
+    "psiReal::psiReal.eq_zero_of_le_K0",
+    "psiReal::psiReal.le_b_mul",
+    "psiReal::psiReal.le_cap",
+    "psiReal::psiReal.mono",
+    "psiReal::psiReal.nonneg",
+    "psiReal::psiReal.self_taper",
+    "wTentReal"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -16038,10 +15763,298 @@
    ],
    "status": "done",
    "deps": [
-    "TentParams"
+    "TentParams",
+    "WPlusReal",
+    "WPlusReal::WPlusReal.continuous",
+    "wPlusReal::wPlusReal.continuous",
+    "wTentReal",
+    "wTentReal::wTentReal.continuous"
    ],
    "blockers": [],
    "detail": "proved: psiReal.continuous — subgoal of psiReal (in psiReal) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "psiReal::psiReal.eq_cap_of_K_le",
+   "label": "eq_cap_of_K_le",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of psiReal",
+   "parentGoal": "psiReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/psiReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "TentParams::TentParams.K0_lt_K",
+    "WPlusReal",
+    "wTentReal"
+   ],
+   "blockers": [],
+   "detail": "proved: psiReal.eq_cap_of_K_le — subgoal of psiReal (in psiReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "psiReal::psiReal.eq_of_Icc",
+   "label": "eq_of_Icc",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of psiReal",
+   "parentGoal": "psiReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/psiReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "WPlusReal",
+    "wTentReal"
+   ],
+   "blockers": [],
+   "detail": "proved: psiReal.eq_of_Icc — subgoal of psiReal (in psiReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "psiReal::psiReal.eq_zero_of_le_K0",
+   "label": "eq_zero_of_le_K0",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of psiReal",
+   "parentGoal": "psiReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/psiReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "TentParams::TentParams.K0_lt_K",
+    "WPlusReal",
+    "wTentReal"
+   ],
+   "blockers": [],
+   "detail": "proved: psiReal.eq_zero_of_le_K0 — subgoal of psiReal (in psiReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "psiReal::psiReal.le_b_mul",
+   "label": "le_b_mul",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of psiReal",
+   "parentGoal": "psiReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/psiReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "TentParams::TentParams.K0_lt_K",
+    "TentParams::TentParams.K0_pos",
+    "WPlusReal",
+    "psiReal::psiReal.eq_cap_of_K_le",
+    "psiReal::psiReal.eq_of_Icc",
+    "psiReal::psiReal.eq_zero_of_le_K0",
+    "wTentReal"
+   ],
+   "blockers": [],
+   "detail": "proved: psiReal.le_b_mul — subgoal of psiReal (in psiReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "psiReal::psiReal.le_cap",
+   "label": "le_cap",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of psiReal",
+   "parentGoal": "psiReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/psiReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "WPlusReal",
+    "wTentReal"
+   ],
+   "blockers": [],
+   "detail": "proved: psiReal.le_cap — subgoal of psiReal (in psiReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "psiReal::psiReal.mono",
+   "label": "mono",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of psiReal",
+   "parentGoal": "psiReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/psiReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "WPlusReal",
+    "diffVal::diffVal.mono",
+    "profile::profile.mono",
+    "wPlusReal::wPlusReal.mono",
+    "wTentReal"
+   ],
+   "blockers": [],
+   "detail": "proved: psiReal.mono — subgoal of psiReal (in psiReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "psiReal::psiReal.nonneg",
+   "label": "nonneg",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of psiReal",
+   "parentGoal": "psiReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/psiReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "TentParams::TentParams.K0_lt_K",
+    "WPlusReal",
+    "wPlusReal::wPlusReal.nonneg",
+    "wTentReal",
+    "wTentReal::wTentReal.nonneg"
+   ],
+   "blockers": [],
+   "detail": "proved: psiReal.nonneg — subgoal of psiReal (in psiReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "psiReal::psiReal.self_taper",
+   "label": "self_taper",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of psiReal",
+   "parentGoal": "psiReal",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/psiReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (psiReal): self-taper on `ℝ` (passs1 `psiReal_self_taper`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "TentParams::TentParams.K0_lt_K",
+    "TentParams::TentParams.K0_pos",
+    "WPlusReal",
+    "WPlusReal::WPlusReal.mul_log_div_le_sub",
+    "psiReal::psiReal.eq_cap_of_K_le",
+    "psiReal::psiReal.eq_of_Icc",
+    "psiReal::psiReal.eq_zero_of_le_K0",
+    "psiReal::psiReal.mono",
+    "wPlusReal::wPlusReal.le_one",
+    "wTentReal",
+    "wTentReal::wTentReal.b_mul_log_K_K0",
+    "wTentReal::wTentReal.eq_log_on_Icc",
+    "wTentReal::wTentReal.eq_zero_of_K_le",
+    "wTentReal::wTentReal.le_wPlus",
+    "wTentReal::wTentReal.mono_on_Iic_K0",
+    "wTentReal::wTentReal.nonneg"
+   ],
+   "blockers": [],
+   "detail": "proved: psiReal.self_taper — subgoal of psiReal (in psiReal) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "pushforward",
@@ -16164,9 +16177,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "eta",
-    "kappa",
-    "psiBuf",
     "rawTerm"
    ],
    "detail": "1 sorry: rawCoeff"
@@ -16188,7 +16198,7 @@
    "paperGoal": false,
    "verified": false,
    "kind": "goal",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16230,11 +16240,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "eta",
-    "kappa",
-    "psiBuf"
-   ],
+   "blockers": [],
    "detail": "1 sorry: rawTerm"
   },
   {
@@ -16325,12 +16331,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm",
     "sqFamily::sqFamily.directed",
@@ -16428,12 +16431,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -16542,12 +16542,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -16659,12 +16656,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -16776,12 +16770,9 @@
     "approxOpReal",
     "cellPushReal",
     "coeffMax",
-    "eta",
     "gridMesh",
     "gridVal",
     "indReal",
-    "kappa",
-    "psiBuf",
     "rawCoeff",
     "rawTerm"
    ],
@@ -17627,7 +17618,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 12
+    "theorem": 15
    },
    "paperGoal": false,
    "verified": true,
@@ -17640,12 +17631,15 @@
     "wTentReal::wTentReal.antitone_on_Ici_K0",
     "wTentReal::wTentReal.b_mul_log_K_K0",
     "wTentReal::wTentReal.continuous",
+    "wTentReal::wTentReal.eq_log_on_Icc",
     "wTentReal::wTentReal.eq_of_mem_frontier_Iic",
     "wTentReal::wTentReal.eq_one_of_mem_plateau",
     "wTentReal::wTentReal.eq_wPlus_of_le_K0",
     "wTentReal::wTentReal.eq_zero_of_K_le",
+    "wTentReal::wTentReal.eq_zero_of_le_a",
     "wTentReal::wTentReal.le_one",
     "wTentReal::wTentReal.le_wPlus",
+    "wTentReal::wTentReal.mono_on_Iic_K0",
     "wTentReal::wTentReal.nonneg",
     "wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1"
    ],
@@ -17788,6 +17782,40 @@
    "detail": "proved: wTentReal.continuous — subgoal of wTentReal (in wTentReal) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
+   "id": "wTentReal::wTentReal.eq_log_on_Icc",
+   "label": "eq_log_on_Icc",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wTentReal",
+   "parentGoal": "wTentReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/wTentReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "wPlusReal",
+    "wPlusReal::wPlusReal.eq_one_of_ge_a1",
+    "wTentReal::wTentReal.a1_le_K0",
+    "wTentReal::wTentReal.b_mul_log_K_K0"
+   ],
+   "blockers": [],
+   "detail": "proved: wTentReal.eq_log_on_Icc — subgoal of wTentReal (in wTentReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
    "id": "wTentReal::wTentReal.eq_of_mem_frontier_Iic",
    "label": "eq_of_mem_frontier_Iic",
    "kind": "subgoal",
@@ -17910,6 +17938,39 @@
    "detail": "proved: wTentReal.eq_zero_of_K_le — subgoal of wTentReal (in wTentReal) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
+   "id": "wTentReal::wTentReal.eq_zero_of_le_a",
+   "label": "eq_zero_of_le_a",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wTentReal",
+   "parentGoal": "wTentReal",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/wTentReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (wTentReal): vanishing at or below `a` (passs1 `wTentReal_eq_zero_of_le_a`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "TentParams::TentParams.a_lt_K0",
+    "wPlusReal",
+    "wPlusReal::wPlusReal.eq_zero_of_le_a"
+   ],
+   "blockers": [],
+   "detail": "proved: wTentReal.eq_zero_of_le_a — subgoal of wTentReal (in wTentReal) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
    "id": "wTentReal::wTentReal.le_one",
    "label": "le_one",
    "kind": "subgoal",
@@ -17977,6 +18038,39 @@
    ],
    "blockers": [],
    "detail": "proved: wTentReal.le_wPlus — subgoal of wTentReal (in wTentReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "wTentReal::wTentReal.mono_on_Iic_K0",
+   "label": "mono_on_Iic_K0",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wTentReal",
+   "parentGoal": "wTentReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/wTentReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "wPlusReal",
+    "wPlusReal::wPlusReal.mono",
+    "wTentReal::wTentReal.eq_wPlus_of_le_K0"
+   ],
+   "blockers": [],
+   "detail": "proved: wTentReal.mono_on_Iic_K0 — subgoal of wTentReal (in wTentReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "wTentReal::wTentReal.nonneg",
@@ -19638,6 +19732,11 @@
   },
   {
    "from": "ContValuation",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -20914,6 +21013,11 @@
   {
    "from": "ContinuousDcpo",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "clamp::clamp.le_of_le_ofReal",
    "kind": "hard"
   },
   {
@@ -21988,6 +22092,11 @@
   },
   {
    "from": "Dcpo",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -22949,6 +23058,11 @@
   {
    "from": "DirectedHelpers",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "clamp::clamp.le_of_le_ofReal",
    "kind": "hard"
   },
   {
@@ -24687,6 +24801,16 @@
    "kind": "uses"
   },
   {
+   "from": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "to": "FPlusReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "to": "psiBuf::TentParams.zero_le_a_vanishes",
+   "kind": "uses"
+  },
+  {
    "from": "FPlusReal::FPlusReal.le_b_mul_R",
    "to": "FPlus::FPlus.bound",
    "kind": "uses"
@@ -25254,6 +25378,11 @@
   {
    "from": "IsFSDomain",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
+   "to": "clamp::clamp.le_of_le_ofReal",
    "kind": "hard"
   },
   {
@@ -25983,6 +26112,11 @@
   },
   {
    "from": "IsFinitelySeparated",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -26699,6 +26833,11 @@
   {
    "from": "IsSimpleValuation",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "clamp::clamp.le_of_le_ofReal",
    "kind": "hard"
   },
   {
@@ -27928,6 +28067,11 @@
   },
   {
    "from": "ProbValuation",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -28519,6 +28663,11 @@
   {
    "from": "ProfileData",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "clamp::clamp.le_of_le_ofReal",
    "kind": "hard"
   },
   {
@@ -29219,6 +29368,11 @@
   {
    "from": "ScottContinuous",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "clamp::clamp.le_of_le_ofReal",
    "kind": "hard"
   },
   {
@@ -30229,6 +30383,11 @@
   {
    "from": "ScottOpen",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "clamp::clamp.le_of_le_ofReal",
    "kind": "hard"
   },
   {
@@ -31278,6 +31437,11 @@
   },
   {
    "from": "SubprobSet",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -31958,6 +32122,11 @@
   },
   {
    "from": "SubprobValuation",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -32433,6 +32602,11 @@
   },
   {
    "from": "TentParams",
+   "to": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
    "to": "FPlusReal::FPlusReal.le_b_mul_R",
    "kind": "hard"
   },
@@ -32658,6 +32832,11 @@
   },
   {
    "from": "TentParams",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -32769,6 +32948,46 @@
   {
    "from": "TentParams",
    "to": "psiReal::psiReal.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "psiReal::psiReal.eq_cap_of_K_le",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "psiReal::psiReal.eq_of_Icc",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "psiReal::psiReal.eq_zero_of_le_K0",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "psiReal::psiReal.le_b_mul",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "psiReal::psiReal.le_cap",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "psiReal::psiReal.mono",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "psiReal::psiReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "psiReal::psiReal.self_taper",
    "kind": "hard"
   },
   {
@@ -32953,6 +33172,11 @@
   },
   {
    "from": "TentParams",
+   "to": "wTentReal::wTentReal.eq_log_on_Icc",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
    "to": "wTentReal::wTentReal.eq_of_mem_frontier_Iic",
    "kind": "hard"
   },
@@ -32973,12 +33197,22 @@
   },
   {
    "from": "TentParams",
+   "to": "wTentReal::wTentReal.eq_zero_of_le_a",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
    "to": "wTentReal::wTentReal.le_one",
    "kind": "hard"
   },
   {
    "from": "TentParams",
    "to": "wTentReal::wTentReal.le_wPlus",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "wTentReal::wTentReal.mono_on_Iic_K0",
    "kind": "hard"
   },
   {
@@ -32995,6 +33229,31 @@
    "from": "TentParams::TentParams.K0_lt_K",
    "to": "TentParams",
    "kind": "subgoal"
+  },
+  {
+   "from": "TentParams::TentParams.K0_lt_K",
+   "to": "psiReal::psiReal.eq_cap_of_K_le",
+   "kind": "uses"
+  },
+  {
+   "from": "TentParams::TentParams.K0_lt_K",
+   "to": "psiReal::psiReal.eq_zero_of_le_K0",
+   "kind": "uses"
+  },
+  {
+   "from": "TentParams::TentParams.K0_lt_K",
+   "to": "psiReal::psiReal.le_b_mul",
+   "kind": "uses"
+  },
+  {
+   "from": "TentParams::TentParams.K0_lt_K",
+   "to": "psiReal::psiReal.nonneg",
+   "kind": "uses"
+  },
+  {
+   "from": "TentParams::TentParams.K0_lt_K",
+   "to": "psiReal::psiReal.self_taper",
+   "kind": "uses"
   },
   {
    "from": "TentParams::TentParams.K0_lt_K",
@@ -33019,6 +33278,16 @@
   {
    "from": "TentParams::TentParams.K0_pos",
    "to": "TentParams::TentParams.K0_lt_K",
+   "kind": "uses"
+  },
+  {
+   "from": "TentParams::TentParams.K0_pos",
+   "to": "psiReal::psiReal.le_b_mul",
+   "kind": "uses"
+  },
+  {
+   "from": "TentParams::TentParams.K0_pos",
+   "to": "psiReal::psiReal.self_taper",
    "kind": "uses"
   },
   {
@@ -33050,6 +33319,16 @@
    "from": "TentParams::TentParams.a_lt_K0",
    "to": "TentParams",
    "kind": "subgoal"
+  },
+  {
+   "from": "TentParams::TentParams.a_lt_K0",
+   "to": "psiBuf::TentParams.zero_le_a_vanishes",
+   "kind": "uses"
+  },
+  {
+   "from": "TentParams::TentParams.a_lt_K0",
+   "to": "wTentReal::wTentReal.eq_zero_of_le_a",
+   "kind": "uses"
   },
   {
    "from": "TentParams::TentParams.a_lt_a1",
@@ -33298,6 +33577,11 @@
   },
   {
    "from": "WPlusReal",
+   "to": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "kind": "hard"
+  },
+  {
+   "from": "WPlusReal",
    "to": "FPlusReal::FPlusReal.le_b_mul_R",
    "kind": "hard"
   },
@@ -33538,6 +33822,56 @@
   },
   {
    "from": "WPlusReal",
+   "to": "psiReal",
+   "kind": "hard"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.eq_cap_of_K_le",
+   "kind": "hard"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.eq_of_Icc",
+   "kind": "hard"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.eq_zero_of_le_K0",
+   "kind": "hard"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.le_b_mul",
+   "kind": "hard"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.le_cap",
+   "kind": "hard"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.mono",
+   "kind": "hard"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.self_taper",
+   "kind": "hard"
+  },
+  {
+   "from": "WPlusReal",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -33642,6 +33976,11 @@
    "kind": "uses"
   },
   {
+   "from": "WPlusReal::WPlusReal.continuous",
+   "to": "psiReal::psiReal.continuous",
+   "kind": "uses"
+  },
+  {
    "from": "WPlusReal::WPlusReal.convex_upper",
    "to": "FPlusReal::FPlusReal.cross_transport",
    "kind": "uses"
@@ -33683,6 +34022,11 @@
   },
   {
    "from": "WPlusReal::WPlusReal.eq_zero_of_le_a",
+   "to": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "WPlusReal::WPlusReal.eq_zero_of_le_a",
    "to": "WPlusReal",
    "kind": "subgoal"
   },
@@ -33704,6 +34048,11 @@
   {
    "from": "WPlusReal::WPlusReal.mul_log_div_le_sub",
    "to": "WPlusReal::WPlusReal.convex_upper",
+   "kind": "uses"
+  },
+  {
+   "from": "WPlusReal::WPlusReal.mul_log_div_le_sub",
+   "to": "psiReal::psiReal.self_taper",
    "kind": "uses"
   },
   {
@@ -34423,6 +34772,11 @@
   },
   {
    "from": "WayBelow",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -34814,6 +35168,11 @@
   {
    "from": "WayBelow::WayBelow.le_trans",
    "to": "FPlusReal::FPlusReal.cross_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le_trans",
+   "to": "FPlusReal::FPlusReal.eq_zero_of_le_a",
    "kind": "uses"
   },
   {
@@ -35524,6 +35883,11 @@
   {
    "from": "anchor",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "anchor",
+   "to": "clamp::clamp.le_of_le_ofReal",
    "kind": "hard"
   },
   {
@@ -37418,6 +37782,11 @@
   },
   {
    "from": "cellC",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "cellC",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -38213,6 +38582,11 @@
   },
   {
    "from": "cellVal",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -38912,6 +39286,16 @@
    "kind": "uses"
   },
   {
+   "from": "clamp::clamp.le_of_le_ofReal",
+   "to": "clamp",
+   "kind": "subgoal"
+  },
+  {
+   "from": "clamp::clamp.le_of_le_ofReal",
+   "to": "psiBuf::TentParams.zero_le_a_vanishes",
+   "kind": "uses"
+  },
+  {
    "from": "clamp::clamp.min_ofReal_ne_top",
    "to": "clamp",
    "kind": "subgoal"
@@ -38973,6 +39357,16 @@
   },
   {
    "from": "clamp::clamp.nonneg",
+   "to": "psiBuf::TentParams.zero_le_a_vanishes",
+   "kind": "uses"
+  },
+  {
+   "from": "clamp::clamp.nonneg",
+   "to": "psiBuf::psiBuf.bound",
+   "kind": "uses"
+  },
+  {
+   "from": "clamp::clamp.nonneg",
    "to": "wPlus::wPlus.nonneg",
    "kind": "uses"
   },
@@ -38992,6 +39386,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "clamp::clamp.ofReal",
+   "to": "psiBuf::psiBuf.self_taper_comp",
+   "kind": "uses"
+  },
+  {
    "from": "clamp::clamp.ofReal_le",
    "to": "FPlus::FPlus.bound",
    "kind": "uses"
@@ -39000,6 +39399,11 @@
    "from": "clamp::clamp.ofReal_le",
    "to": "clamp",
    "kind": "subgoal"
+  },
+  {
+   "from": "clamp::clamp.ofReal_le",
+   "to": "psiBuf::psiBuf.bound",
+   "kind": "uses"
   },
   {
    "from": "coeffMax",
@@ -39803,6 +40207,11 @@
   },
   {
    "from": "diffVal",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -40059,6 +40468,11 @@
   {
    "from": "diffVal::diffVal.mono",
    "to": "psiBuf::psiBuf.mono",
+   "kind": "uses"
+  },
+  {
+   "from": "diffVal::diffVal.mono",
+   "to": "psiReal::psiReal.mono",
    "kind": "uses"
   },
   {
@@ -40783,6 +41197,11 @@
   },
   {
    "from": "dirac",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -41470,6 +41889,11 @@
    "from": "eta::eta.nonneg",
    "to": "eta",
    "kind": "subgoal"
+  },
+  {
+   "from": "eta::eta.nonneg",
+   "to": "eta::eta.one_sub_sq_pos",
+   "kind": "uses"
   },
   {
    "from": "eta::eta.one_sub_pos",
@@ -43093,6 +43517,11 @@
   },
   {
    "from": "openA",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -43704,6 +44133,11 @@
   {
    "from": "openB",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "clamp::clamp.le_of_le_ofReal",
    "kind": "hard"
   },
   {
@@ -44733,6 +45167,11 @@
   },
   {
    "from": "preimageUpperScottOpen",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -45353,6 +45792,11 @@
   },
   {
    "from": "profile",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -45629,6 +46073,11 @@
   {
    "from": "profile::profile.mono",
    "to": "psiBuf::psiBuf.mono",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.mono",
+   "to": "psiReal::psiReal.mono",
    "kind": "uses"
   },
   {
@@ -46128,6 +46577,11 @@
   },
   {
    "from": "profileRange",
+   "to": "clamp::clamp.le_of_le_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
    "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
@@ -46749,6 +47203,11 @@
   {
    "from": "profileRep",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRep",
+   "to": "clamp::clamp.le_of_le_ofReal",
    "kind": "hard"
   },
   {
@@ -47782,6 +48241,126 @@
    "kind": "subgoal"
   },
   {
+   "from": "psiReal::psiReal.eq_cap_of_K_le",
+   "to": "psiBuf::psiBuf.self_taper_comp",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.eq_cap_of_K_le",
+   "to": "psiReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "psiReal::psiReal.eq_cap_of_K_le",
+   "to": "psiReal::psiReal.le_b_mul",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.eq_cap_of_K_le",
+   "to": "psiReal::psiReal.self_taper",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.eq_of_Icc",
+   "to": "psiReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "psiReal::psiReal.eq_of_Icc",
+   "to": "psiReal::psiReal.le_b_mul",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.eq_of_Icc",
+   "to": "psiReal::psiReal.self_taper",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.eq_zero_of_le_K0",
+   "to": "psiBuf::TentParams.zero_le_a_vanishes",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.eq_zero_of_le_K0",
+   "to": "psiReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "psiReal::psiReal.eq_zero_of_le_K0",
+   "to": "psiReal::psiReal.le_b_mul",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.eq_zero_of_le_K0",
+   "to": "psiReal::psiReal.self_taper",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.le_b_mul",
+   "to": "psiBuf::psiBuf.bound",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.le_b_mul",
+   "to": "psiReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "psiReal::psiReal.le_cap",
+   "to": "psiBuf::psiBuf.bound",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.le_cap",
+   "to": "psiReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "psiReal::psiReal.mono",
+   "to": "approxOp::approxOp.mono",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.mono",
+   "to": "psiBuf::psiBuf.mono",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.mono",
+   "to": "psiReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "psiReal::psiReal.mono",
+   "to": "psiReal::psiReal.self_taper",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.nonneg",
+   "to": "eta::eta.nonneg",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.nonneg",
+   "to": "psiBuf::psiBuf.bound",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.nonneg",
+   "to": "psiReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "psiReal::psiReal.self_taper",
+   "to": "psiBuf::psiBuf.self_taper_comp",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.self_taper",
+   "to": "psiReal",
+   "kind": "subgoal"
+  },
+  {
    "from": "pushforward",
    "to": "Component1",
    "kind": "hard"
@@ -48229,6 +48808,11 @@
   {
    "from": "pushforward",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "clamp::clamp.le_of_le_ofReal",
    "kind": "hard"
   },
   {
@@ -50118,6 +50702,11 @@
   },
   {
    "from": "wPlusReal",
+   "to": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "kind": "hard"
+  },
+  {
+   "from": "wPlusReal",
    "to": "FPlusReal::FPlusReal.le_b_mul_R",
    "kind": "hard"
   },
@@ -50498,6 +51087,11 @@
   },
   {
    "from": "wPlusReal",
+   "to": "wTentReal::wTentReal.eq_log_on_Icc",
+   "kind": "hard"
+  },
+  {
+   "from": "wPlusReal",
    "to": "wTentReal::wTentReal.eq_of_mem_frontier_Iic",
    "kind": "hard"
   },
@@ -50518,12 +51112,22 @@
   },
   {
    "from": "wPlusReal",
+   "to": "wTentReal::wTentReal.eq_zero_of_le_a",
+   "kind": "hard"
+  },
+  {
+   "from": "wPlusReal",
    "to": "wTentReal::wTentReal.le_one",
    "kind": "hard"
   },
   {
    "from": "wPlusReal",
    "to": "wTentReal::wTentReal.le_wPlus",
+   "kind": "hard"
+  },
+  {
+   "from": "wPlusReal",
+   "to": "wTentReal::wTentReal.mono_on_Iic_K0",
    "kind": "hard"
   },
   {
@@ -50584,6 +51188,11 @@
   {
    "from": "wPlusReal::wPlusReal.continuous",
    "to": "psiBuf::psiBuf.continuous",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.continuous",
+   "to": "psiReal::psiReal.continuous",
    "kind": "uses"
   },
   {
@@ -50673,6 +51282,11 @@
   },
   {
    "from": "wPlusReal::wPlusReal.eq_one_of_ge_a1",
+   "to": "wTentReal::wTentReal.eq_log_on_Icc",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.eq_one_of_ge_a1",
    "to": "wTentReal::wTentReal.eq_one_of_mem_plateau",
    "kind": "uses"
   },
@@ -50713,6 +51327,11 @@
   },
   {
    "from": "wPlusReal::wPlusReal.eq_zero_of_le_a",
+   "to": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.eq_zero_of_le_a",
    "to": "WPlusReal::WPlusReal.convex_upper",
    "kind": "uses"
   },
@@ -50732,8 +51351,18 @@
    "kind": "uses"
   },
   {
+   "from": "wPlusReal::wPlusReal.eq_zero_of_le_a",
+   "to": "wTentReal::wTentReal.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
    "from": "wPlusReal::wPlusReal.le_one",
    "to": "FPlusReal::FPlusReal.cross_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.le_one",
+   "to": "psiReal::psiReal.self_taper",
    "kind": "uses"
   },
   {
@@ -50798,8 +51427,18 @@
   },
   {
    "from": "wPlusReal::wPlusReal.mono",
+   "to": "psiReal::psiReal.mono",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.mono",
    "to": "wPlusReal",
    "kind": "subgoal"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.mono",
+   "to": "wTentReal::wTentReal.mono_on_Iic_K0",
+   "kind": "uses"
   },
   {
    "from": "wPlusReal::wPlusReal.nonneg",
@@ -50809,6 +51448,11 @@
   {
    "from": "wPlusReal::wPlusReal.nonneg",
    "to": "eta::eta.nonneg",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.nonneg",
+   "to": "psiReal::psiReal.nonneg",
    "kind": "uses"
   },
   {
@@ -51573,6 +52217,11 @@
   },
   {
    "from": "wTentReal",
+   "to": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
    "to": "FPlusReal::FPlusReal.le_b_mul_R",
    "kind": "hard"
   },
@@ -51813,6 +52462,56 @@
   },
   {
    "from": "wTentReal",
+   "to": "psiReal",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.eq_cap_of_K_le",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.eq_of_Icc",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.eq_zero_of_le_K0",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.le_b_mul",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.le_cap",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.mono",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.self_taper",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -51898,6 +52597,11 @@
   },
   {
    "from": "wTentReal::wTentReal.a1_le_K0",
+   "to": "wTentReal::wTentReal.eq_log_on_Icc",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.a1_le_K0",
    "to": "wTentReal::wTentReal.le_wPlus",
    "kind": "uses"
   },
@@ -51913,12 +52617,22 @@
   },
   {
    "from": "wTentReal::wTentReal.b_mul_log_K_K0",
+   "to": "psiReal::psiReal.self_taper",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.b_mul_log_K_K0",
    "to": "wTentReal",
    "kind": "subgoal"
   },
   {
    "from": "wTentReal::wTentReal.b_mul_log_K_K0",
    "to": "wTentReal::wTentReal.continuous",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.b_mul_log_K_K0",
+   "to": "wTentReal::wTentReal.eq_log_on_Icc",
    "kind": "uses"
   },
   {
@@ -51948,11 +52662,26 @@
   },
   {
    "from": "wTentReal::wTentReal.continuous",
+   "to": "psiReal::psiReal.continuous",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.continuous",
    "to": "wTent::wTent.continuous",
    "kind": "uses"
   },
   {
    "from": "wTentReal::wTentReal.continuous",
+   "to": "wTentReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_log_on_Icc",
+   "to": "psiReal::psiReal.self_taper",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_log_on_Icc",
    "to": "wTentReal",
    "kind": "subgoal"
   },
@@ -51992,8 +52721,23 @@
    "kind": "subgoal"
   },
   {
+   "from": "wTentReal::wTentReal.eq_wPlus_of_le_K0",
+   "to": "wTentReal::wTentReal.mono_on_Iic_K0",
+   "kind": "uses"
+  },
+  {
    "from": "wTentReal::wTentReal.eq_zero_of_K_le",
    "to": "FPlus::FPlus.cross_transport_comp",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_zero_of_K_le",
+   "to": "psiBuf::psiBuf.self_taper_comp",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_zero_of_K_le",
+   "to": "psiReal::psiReal.self_taper",
    "kind": "uses"
   },
   {
@@ -52005,6 +52749,21 @@
    "from": "wTentReal::wTentReal.eq_zero_of_K_le",
    "to": "wTentReal::wTentReal.antitone_on_Ici_K0",
    "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_zero_of_le_a",
+   "to": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_zero_of_le_a",
+   "to": "psiBuf::TentParams.zero_le_a_vanishes",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_zero_of_le_a",
+   "to": "wTentReal",
+   "kind": "subgoal"
   },
   {
    "from": "wTentReal::wTentReal.le_one",
@@ -52028,6 +52787,21 @@
   },
   {
    "from": "wTentReal::wTentReal.le_wPlus",
+   "to": "psiReal::psiReal.self_taper",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.le_wPlus",
+   "to": "wTentReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "wTentReal::wTentReal.mono_on_Iic_K0",
+   "to": "psiReal::psiReal.self_taper",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.mono_on_Iic_K0",
    "to": "wTentReal",
    "kind": "subgoal"
   },
@@ -52039,6 +52813,16 @@
   {
    "from": "wTentReal::wTentReal.nonneg",
    "to": "eta::eta.nonneg",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.nonneg",
+   "to": "psiReal::psiReal.nonneg",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.nonneg",
+   "to": "psiReal::psiReal.self_taper",
    "kind": "uses"
   },
   {
@@ -52725,6 +53509,10 @@
    "to": "FPlusReal::FPlusReal.le_cap"
   },
   {
+   "from": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "to": "FPlusReal"
+  },
+  {
    "from": "FPlusReal::FPlusReal.le_b_mul_R",
    "to": "FPlusReal"
   },
@@ -53106,6 +53894,10 @@
   },
   {
    "from": "TentParams",
+   "to": "clamp::clamp.le_of_le_ofReal"
+  },
+  {
+   "from": "TentParams",
    "to": "clamp::clamp.min_ofReal_ne_top"
   },
   {
@@ -53115,10 +53907,6 @@
   {
    "from": "TentParams",
    "to": "clamp::clamp.ofReal"
-  },
-  {
-   "from": "TentParams",
-   "to": "psiReal::psiReal.continuous"
   },
   {
    "from": "TentParams",
@@ -53182,11 +53970,43 @@
   },
   {
    "from": "WPlusReal",
+   "to": "FPlusReal::FPlusReal.eq_zero_of_le_a"
+  },
+  {
+   "from": "WPlusReal",
    "to": "FPlusReal::FPlusReal.mono_left"
   },
   {
    "from": "WPlusReal",
    "to": "FPlusReal::FPlusReal.mono_right"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.continuous"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.eq_cap_of_K_le"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.eq_of_Icc"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.eq_zero_of_le_K0"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.le_cap"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.mono"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "psiReal::psiReal.nonneg"
   },
   {
    "from": "WPlusReal::WPlusReal.WPlusReal_at_a1",
@@ -53445,6 +54265,10 @@
    "to": "clamp"
   },
   {
+   "from": "clamp::clamp.le_of_le_ofReal",
+   "to": "clamp"
+  },
+  {
    "from": "clamp::clamp.min_ofReal_ne_top",
    "to": "clamp::clamp.continuous"
   },
@@ -53626,7 +54450,7 @@
   },
   {
    "from": "eta::eta.nonneg",
-   "to": "eta"
+   "to": "eta::eta.one_sub_sq_pos"
   },
   {
    "from": "eta::eta.one_sub_pos",
@@ -53870,10 +54694,6 @@
   },
   {
    "from": "psiBuf",
-   "to": "eta::eta.one_sub_sq_pos"
-  },
-  {
-   "from": "psiBuf",
    "to": "eta::eta.pos_of_nonempty"
   },
   {
@@ -53918,6 +54738,50 @@
   },
   {
    "from": "psiReal::psiReal.continuous",
+   "to": "psiReal"
+  },
+  {
+   "from": "psiReal::psiReal.eq_cap_of_K_le",
+   "to": "psiReal::psiReal.le_b_mul"
+  },
+  {
+   "from": "psiReal::psiReal.eq_cap_of_K_le",
+   "to": "psiReal::psiReal.self_taper"
+  },
+  {
+   "from": "psiReal::psiReal.eq_of_Icc",
+   "to": "psiReal::psiReal.le_b_mul"
+  },
+  {
+   "from": "psiReal::psiReal.eq_of_Icc",
+   "to": "psiReal::psiReal.self_taper"
+  },
+  {
+   "from": "psiReal::psiReal.eq_zero_of_le_K0",
+   "to": "psiReal::psiReal.le_b_mul"
+  },
+  {
+   "from": "psiReal::psiReal.eq_zero_of_le_K0",
+   "to": "psiReal::psiReal.self_taper"
+  },
+  {
+   "from": "psiReal::psiReal.le_b_mul",
+   "to": "psiReal"
+  },
+  {
+   "from": "psiReal::psiReal.le_cap",
+   "to": "psiReal"
+  },
+  {
+   "from": "psiReal::psiReal.mono",
+   "to": "psiReal::psiReal.self_taper"
+  },
+  {
+   "from": "psiReal::psiReal.nonneg",
+   "to": "psiReal"
+  },
+  {
+   "from": "psiReal::psiReal.self_taper",
    "to": "psiReal"
   },
   {
@@ -54062,6 +54926,10 @@
   },
   {
    "from": "wPlusReal",
+   "to": "wTentReal::wTentReal.eq_zero_of_le_a"
+  },
+  {
+   "from": "wPlusReal",
    "to": "wTentReal::wTentReal.nonneg"
   },
   {
@@ -54170,11 +55038,43 @@
   },
   {
    "from": "wTentReal",
+   "to": "FPlusReal::FPlusReal.eq_zero_of_le_a"
+  },
+  {
+   "from": "wTentReal",
    "to": "FPlusReal::FPlusReal.mono_left"
   },
   {
    "from": "wTentReal",
    "to": "FPlusReal::FPlusReal.mono_right"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.continuous"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.eq_cap_of_K_le"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.eq_of_Icc"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.eq_zero_of_le_K0"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.le_cap"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.mono"
+  },
+  {
+   "from": "wTentReal",
+   "to": "psiReal::psiReal.nonneg"
   },
   {
    "from": "wTentReal",
@@ -54202,6 +55102,10 @@
   },
   {
    "from": "wTentReal::wTentReal.a1_le_K0",
+   "to": "wTentReal::wTentReal.eq_log_on_Icc"
+  },
+  {
+   "from": "wTentReal::wTentReal.a1_le_K0",
    "to": "wTentReal::wTentReal.le_wPlus"
   },
   {
@@ -54211,6 +55115,10 @@
   {
    "from": "wTentReal::wTentReal.b_mul_log_K_K0",
    "to": "wTentReal::wTentReal.continuous"
+  },
+  {
+   "from": "wTentReal::wTentReal.b_mul_log_K_K0",
+   "to": "wTentReal::wTentReal.eq_log_on_Icc"
   },
   {
    "from": "wTentReal::wTentReal.b_mul_log_K_K0",
@@ -54225,6 +55133,10 @@
    "to": "wTentReal"
   },
   {
+   "from": "wTentReal::wTentReal.eq_log_on_Icc",
+   "to": "wTentReal"
+  },
+  {
    "from": "wTentReal::wTentReal.eq_of_mem_frontier_Iic",
    "to": "wTentReal::wTentReal.continuous"
   },
@@ -54234,11 +55146,15 @@
   },
   {
    "from": "wTentReal::wTentReal.eq_wPlus_of_le_K0",
-   "to": "wTentReal"
+   "to": "wTentReal::wTentReal.mono_on_Iic_K0"
   },
   {
    "from": "wTentReal::wTentReal.eq_zero_of_K_le",
    "to": "wTentReal::wTentReal.antitone_on_Ici_K0"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_zero_of_le_a",
+   "to": "wTentReal"
   },
   {
    "from": "wTentReal::wTentReal.le_one",
@@ -54246,6 +55162,10 @@
   },
   {
    "from": "wTentReal::wTentReal.le_wPlus",
+   "to": "wTentReal"
+  },
+  {
+   "from": "wTentReal::wTentReal.mono_on_Iic_K0",
    "to": "wTentReal"
   },
   {
@@ -54259,16 +55179,16 @@
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 4,
-   "T2": 1,
+   "T1": 0,
+   "T2": 0,
    "T3": 0,
    "T4": 0,
    "T5": 0
   },
   "blocked": {
-   "T1": 25,
+   "T1": 22,
    "T2": 0,
-   "T3": 21,
+   "T3": 20,
    "T4": 6,
    "T5": 0
   }

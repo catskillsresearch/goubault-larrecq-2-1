@@ -280,6 +280,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "FPlusReal::FPlusReal.eq_zero_of_le_a": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "FPlusReal::FPlusReal.le_b_mul_R": [
    "propext",
    "Classical.choice",
@@ -759,6 +764,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "clamp::clamp.le_of_le_ofReal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "clamp::clamp.mono": [
    "propext",
    "Classical.choice",
@@ -836,25 +846,21 @@
   ],
   "eta::eta.nonneg": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "eta::eta.one_sub_pos": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "eta::eta.one_sub_sq_pos": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "eta::eta.pos_of_nonempty": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -960,35 +966,70 @@
   ],
   "psiBuf::TentParams.zero_le_a_vanishes": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "psiBuf::psiBuf.bound": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "psiBuf::psiBuf.continuous": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "psiBuf::psiBuf.mono": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "psiBuf::psiBuf.self_taper_comp": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "psiReal::psiReal.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.eq_cap_of_K_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.eq_of_Icc": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.eq_zero_of_le_K0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.le_b_mul": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.le_cap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.self_taper": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -1130,6 +1171,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "wTentReal::wTentReal.eq_log_on_Icc": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "wTentReal::wTentReal.eq_one_of_mem_plateau": [
    "propext",
    "Classical.choice",
@@ -1145,6 +1191,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "wTentReal::wTentReal.eq_zero_of_le_a": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "wTentReal::wTentReal.le_one": [
    "propext",
    "Classical.choice",
@@ -1155,11 +1206,16 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "wTentReal::wTentReal.mono_on_Iic_K0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "wTentReal::wTentReal.nonneg": [
    "propext",
    "Classical.choice",
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T05:45:34Z"
+ "generated": "2026-12-05T05:51:10Z"
 }

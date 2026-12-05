@@ -109,6 +109,9 @@ VERIFIED: set[str] = {
     "wPlus",
     "wTent",
     "FPlus",
+    "psiBuf",
+    "eta",
+    "kappa",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

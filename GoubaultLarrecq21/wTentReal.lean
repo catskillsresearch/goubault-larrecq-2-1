@@ -122,6 +122,24 @@ theorem eq_wPlus_of_le_K0 (p : TentParams) {x : ℝ} (hx : x ≤ p.K0) : wTentRe
   unfold wTentReal
   simp [hx]
 
+theorem mono_on_Iic_K0 (p : TentParams) {x y : ℝ} (hy : y ≤ p.K0) (hxy : x ≤ y) :
+    wTentReal p x ≤ wTentReal p y := by
+  rw [eq_wPlus_of_le_K0 p (hxy.trans hy), eq_wPlus_of_le_K0 p hy]
+  exact wPlusReal.mono p hxy
+
+theorem eq_log_on_Icc (p : TentParams) {x : ℝ} (h1 : p.K0 ≤ x) (h2 : x ≤ p.K) :
+    wTentReal p x = p.b * Real.log (p.K / x) := by
+  unfold wTentReal
+  rcases eq_or_lt_of_le h1 with rfl | hK0lt
+  · simp [le_rfl, wPlusReal.eq_one_of_ge_a1 p (a1_le_K0 p), b_mul_log_K_K0 p]
+  · simp [not_le.mpr hK0lt, h2]
+
+/-- **Subgoal** (wTentReal): vanishing at or below `a` (passs1 `wTentReal_eq_zero_of_le_a`). -/
+theorem eq_zero_of_le_a (p : TentParams) {x : ℝ} (hx : x ≤ p.a) : wTentReal p x = 0 := by
+  unfold wTentReal
+  have hK0 : x ≤ p.K0 := hx.trans (le_of_lt (TentParams.a_lt_K0 p))
+  simp [hK0, wPlusReal.eq_zero_of_le_a p hx]
+
 /-- **Subgoal** (wTentReal): vanishing above `K` (passs1 `wTentReal_eq_zero_of_K_le`). -/
 theorem eq_zero_of_K_le (p : TentParams) {x : ℝ} (hx : p.K ≤ x) : wTentReal p x = 0 := by
   unfold wTentReal

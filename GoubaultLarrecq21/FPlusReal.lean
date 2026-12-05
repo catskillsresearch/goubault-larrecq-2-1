@@ -153,6 +153,16 @@ theorem le_b_mul_R (p : TentParams) {R t : ℝ} (hR : 0 ≤ R) (ht : 0 ≤ t) :
     FPlusReal p R t ≤ p.b * R :=
   (le_diag p hR ht).trans (diagonal_le_b_mul_R p hR)
 
+/-- **Subgoal** (FPlusReal): vanishing when `R ≤ a` (passs1 `FPlusReal_eq_zero_of_le_a`). -/
+theorem eq_zero_of_le_a (p : TentParams) {R t : ℝ} (hR : 0 ≤ R) (ht : 0 ≤ t) (hRa : R ≤ p.a) :
+    FPlusReal p R t = 0 := by
+  dsimp [FPlusReal]
+  have hR' : wPlusReal p R = 0 := wPlusReal.eq_zero_of_le_a p hRa
+  have hu : min (min t R) p.a1 ≤ p.a :=
+    le_trans (min_le_left (min t R) p.a1) (le_trans (min_le_right t R) hRa)
+  have hW : WPlusReal p (min (min t R) p.a1) = 0 := WPlusReal.eq_zero_of_le_a p hu
+  simp [hR', hW]
+
 /-- **Subgoal** (FPlusReal): cross-profile transport (passs1 `FPlusReal_cross_transport`). -/
 theorem cross_transport (p : TentParams) {t q R : ℝ}
     (ht : 0 ≤ t) (hq : 0 ≤ q) (hle : t + q ≤ R) :

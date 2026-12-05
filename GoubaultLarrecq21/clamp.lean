@@ -92,7 +92,22 @@ theorem ofReal {C x : ℝ} (hC : 0 ≤ C) (hx : 0 ≤ x) :
       min_eq_right (ENNReal.ofReal_le_ofReal hCx), ENNReal.toReal_ofReal hC]
     simp [min_eq_right hCx]
 
+/-- **Subgoal** (clamp): if `r ≤ ofReal x` then `clamp C r ≤ x`. -/
+theorem le_of_le_ofReal {C x : ℝ} {r : ℝ≥0∞} (_hC : 0 ≤ C) (hx : 0 ≤ x)
+    (hr : r ≤ ENNReal.ofReal x) : clamp C r ≤ x := by
+  dsimp [clamp]
+  have hmin : min r (ENNReal.ofReal C) ≤ ENNReal.ofReal x := (min_le_left r _).trans hr
+  have hrne : min r (ENNReal.ofReal C) ≠ ∞ :=
+    ne_top_of_lt (lt_of_le_of_lt hmin ENNReal.ofReal_lt_top)
+  have hne : r ≠ ∞ := ne_of_lt (lt_of_le_of_lt hr ENNReal.ofReal_lt_top)
+  have hrto : r.toReal ≤ x := by
+    simpa [ENNReal.toReal_ofReal hx] using ENNReal.toReal_mono ENNReal.ofReal_ne_top hr
+  have hminle : ENNReal.toReal (min r (ENNReal.ofReal C)) ≤ r.toReal :=
+    ENNReal.toReal_mono hne (min_le_left r (ENNReal.ofReal C))
+  exact hminle.trans hrto
+
 /-- **Subgoal** (clamp): `ofReal (clamp C r) ≤ r`. -/
+
 theorem ofReal_le (C : ℝ) (r : ℝ≥0∞) : ENNReal.ofReal (clamp C r) ≤ r := by
   dsimp [clamp]
   rcases eq_top_or_lt_top r with hr | hr
