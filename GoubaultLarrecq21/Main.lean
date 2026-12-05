@@ -357,22 +357,38 @@ inductive DiscreteBool
 
 namespace DiscreteBool
 
-instance : PartialOrder DiscreteBool where
-  le a b := a = b
-  le_refl _ := rfl
-  le_trans _ _ _ := Eq.trans
-  le_antisymm _ _ h _ := h
+def le (a b : DiscreteBool) : Prop := a = b
 
-noncomputable instance : Dcpo DiscreteBool where
-  dSup s hne _hdir := Classical.choose hne
-  isLUB_dSup s hne hdir := by
-    constructor
-    · intro a ha
-      obtain ⟨c, hc, hac, hbc⟩ :=
-        hdir a ha (Classical.choose hne) (Classical.choose_spec hne)
-      exact hac.trans hbc.symm
-    · intro u hu
-      exact hu (Classical.choose_spec hne)
+theorem le_refl (a : DiscreteBool) : le a a := rfl
+
+theorem le_trans (a b c : DiscreteBool) (hab : le a b) (hbc : le b c) : le a c :=
+  Eq.trans hab hbc
+
+theorem le_antisymm (a b : DiscreteBool) (hab : le a b) (_hba : le b a) : a = b := hab
+
+instance instPartialOrder : PartialOrder DiscreteBool where
+  le := DiscreteBool.le
+  le_refl := DiscreteBool.le_refl
+  le_trans := DiscreteBool.le_trans
+  le_antisymm := DiscreteBool.le_antisymm
+
+noncomputable def dSupVal (s : Set DiscreteBool) (hne : s.Nonempty)
+    (_hdir : DirectedOn (· ≤ ·) s) : DiscreteBool :=
+  Classical.choose hne
+
+theorem isLUB_dSupVal (s : Set DiscreteBool) (hne : s.Nonempty)
+    (hdir : DirectedOn (· ≤ ·) s) : IsLUB s (dSupVal s hne hdir) := by
+  constructor
+  · intro a ha
+    obtain ⟨c, hc, hac, hbc⟩ :=
+      hdir a ha (Classical.choose hne) (Classical.choose_spec hne)
+    exact hac.trans hbc.symm
+  · intro u hu
+    exact hu (Classical.choose_spec hne)
+
+noncomputable instance instDcpo : Dcpo DiscreteBool where
+  dSup := DiscreteBool.dSupVal
+  isLUB_dSup := DiscreteBool.isLUB_dSupVal
 
 /-- **Subgoal** (Unpointed obstruction): every subset of an antichain is Scott-open. -/
 def scott (s : Set DiscreteBool) : ScottOpen DiscreteBool where

@@ -1,28 +1,28 @@
 #!/usr/bin/env bash
-# Diff Challenge vs Solution types for every comparator.json name.
-# Palomar Comparator looks up those names in two lean4export environments
-# and compares ConstantVal (name, levelParams, type, and definition value)
-# with pp.all-level fidelity. Instance names in types and values are part of
-# the comparison. A green `lake build` does not imply a match.
+# Diff Challenge vs Solution types for every comparator.json name, then run the strict
+# closure check (scripts/compare_challenge_solution_strict.sh: every reachable constant in
+# every namespace, `._proof_N` included, as Palomar Compare.loop does), then the readable
+# pretty-printed project-namespace dump diff below (a debugging aid only).
 #
-# Gotchas this script is meant to catch:
-# - instance-path mismatch (e.g. ConditionallyCompletePartialOrder.toSupSet
-#   vs ScottMap.instSupSet)
-# - pretty-printer hiding a module prefix (`Challenge.Foo` vs `Foo`)
-# - a `def` listed under theorem_names (Comparator then throws
-#   "constant kind don't match")
-# - a structure listed under definition_names (Comparator then throws
-#   "Challenge constant is not a definition")
-# - universe parameter names (`IsContinuousLattice.{u_3}` vs `.{u_2}`):
-#   Comparator BEqs ConstantVal.levelParams, so auto-generated `u_n`
-#   names must agree. Pin compared decls to `Type u` / `Type v`.
+# Named theorem_names / definition_names are holes (types only). Everything
+# else in the project's namespace prefix(es) must match as a full constant,
+# including generated `._proof_N` names.
 set -euo pipefail
+
 cd "$(dirname "$0")/.."
 
 mapfile -t NAMES < <(python3 - <<'PY'
 import json
 cfg = json.load(open("comparator.json"))
 for n in cfg["theorem_names"] + cfg.get("definition_names", []):
+    print(n)
+PY
+)
+
+mapfile -t THEOREM_NAMES < <(python3 - <<'PY'
+import json
+cfg = json.load(open("comparator.json"))
+for n in cfg["theorem_names"]:
     print(n)
 PY
 )
@@ -34,6 +34,9 @@ for n in cfg.get("definition_names", []):
     print(n)
 PY
 )
+
+CHALLENGE_MODULE="$(python3 -c 'import json; print(json.load(open("comparator.json"))["challenge_module"])')"
+SOLUTION_MODULE="$(python3 -c 'import json; print(json.load(open("comparator.json"))["solution_module"])')"
 
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
@@ -53,19 +56,64 @@ write_lean() {
   } >"${out}"
 }
 
-write_lean Challenge "${tmp}/ChallengeTypes.lean"
-write_lean Solution "${tmp}/SolutionTypes.lean"
+write_lean "$CHALLENGE_MODULE" "${tmp}/ChallengeTypes.lean"
+write_lean "$SOLUTION_MODULE" "${tmp}/SolutionTypes.lean"
 
-lake env lean "${tmp}/ChallengeTypes.lean" 2>/dev/null \
-  | grep -vE 'LEAN_PATH|trace:|warning:|declaration uses' \
-  >"${tmp}/challenge.txt"
-lake env lean "${tmp}/SolutionTypes.lean" 2>/dev/null \
-  | grep -vE 'LEAN_PATH|trace:|warning:|declaration uses' \
-  >"${tmp}/solution.txt"
+if [[ "${PALOMAR_CHECK_DECL_KINDS:-1}" != 0 ]]; then
+  write_kind_lean() {
+    local module="$1" out="$2"
+    {
+      echo "import ${module}"
+      cat <<'LEAN'
+open Lean Elab Command
+elab "#assert_theorem " n:ident : command => do
+  match (← getEnv).find? n.getId with
+  | some (.thmInfo _) => pure ()
+  | some _ => throwError "{n.getId} is not a theorem"
+  | none => throwError "unknown declaration {n.getId}"
+elab "#assert_definition " n:ident : command => do
+  match (← getEnv).find? n.getId with
+  | some (.defnInfo _) => pure ()
+  | some _ => throwError "{n.getId} is not a definition"
+  | none => throwError "unknown declaration {n.getId}"
+LEAN
+      for n in "${THEOREM_NAMES[@]}"; do
+        echo "#assert_theorem ${n}"
+      done
+      for n in "${DEFINITION_NAMES[@]}"; do
+        echo "#assert_definition ${n}"
+      done
+    } >"${out}"
+  }
+  write_kind_lean "$CHALLENGE_MODULE" "${tmp}/ChallengeKinds.lean"
+  write_kind_lean "$SOLUTION_MODULE" "${tmp}/SolutionKinds.lean"
+  for role in Challenge Solution; do
+    if ! lake env lean "${tmp}/${role}Kinds.lean" >"${tmp}/${role}-kinds.raw" 2>&1; then
+      echo "FAIL: Comparator declaration-kind check failed in ${role}."
+      cat "${tmp}/${role}-kinds.raw"
+      exit 1
+    fi
+  done
+  echo "OK: theorem_names and definition_names have the required declaration kinds."
+fi
 
-# Palomar Comparator BEqs ConstantVal.levelParams, so `.{u_3}` vs `.{u_2}`
-# is a rejection. Do not strip universe names. A secondary stripped view is
-# printed only to make instance-path mismatches easier to read.
+if ! lake env lean "${tmp}/ChallengeTypes.lean" >"${tmp}/challenge.raw" 2>&1; then
+  echo "FAIL: could not inspect Challenge declarations."
+  cat "${tmp}/challenge.raw"
+  exit 1
+fi
+if ! lake env lean "${tmp}/SolutionTypes.lean" >"${tmp}/solution.raw" 2>&1; then
+  echo "FAIL: could not inspect Solution declarations."
+  cat "${tmp}/solution.raw"
+  exit 1
+fi
+grep -vE 'LEAN_PATH|trace:|warning:|declaration uses' \
+  <"${tmp}/challenge.raw" >"${tmp}/challenge.txt" || true
+grep -vE 'LEAN_PATH|trace:|warning:|declaration uses' \
+  <"${tmp}/solution.raw" >"${tmp}/solution.txt" || true
+
+# Palomar Comparator BEqs ConstantVal.levelParams. Do not strip universe names
+# for the primary diff. A stripped view is a hint for instance-path mismatches.
 normalize_instances() {
   sed -E 's/\.\{u_[0-9]+(,[ ]*u_[0-9]+)*\}//g; s/u_[0-9]+/u/g'
 }
@@ -90,18 +138,59 @@ else
   exit 1
 fi
 
-# Extra concrete definitions reached transitively from theorem_7_2 that
-# are not already listed in comparator.json definition_names.
-LOCKED_DEFINITIONS=(
+mapfile -t BODY_NAMES < <(
+  python3 - "${tmp}/challenge.txt" "${tmp}/solution.txt" <<'PY'
+import json
+import os
+import re
+import sys
+
+cfg = json.load(open("comparator.json"))
+holes = set(cfg["theorem_names"]) | set(cfg.get("definition_names", []))
+prefixes = {name.split(".", 1)[0] for name in holes if name}
+for extra in os.environ.get("PALOMAR_CLOSURE_PREFIXES", "").split():
+    if extra:
+        prefixes.add(extra)
+if not prefixes:
+    raise SystemExit(0)
+alt = "|".join(re.escape(p) for p in sorted(prefixes, key=len, reverse=True))
+name_re = re.compile(rf"(?:{alt})(?:\.[A-Za-z_][A-Za-z0-9_'\u2080-\u2089\u2090-\u209c]*)*")
+ordered = []
+seen = set()
+
+def add(name: str) -> None:
+    if name and name not in seen:
+        seen.add(name)
+        ordered.append(name)
+
+# Comparator treats every explicit definition target as a hole: it compares
+# only ConstantVal (name, level parameters, and type) plus safety, regardless
+# of whether Challenge gives that declaration a concrete body. Never seed the
+# transitive body walk with definition_names.
+for extra in os.environ.get("PALOMAR_EXTRA_PRINT_NAMES", "").split():
+    add(extra)
+for path in sys.argv[1:]:
+    try:
+        text = open(path, encoding="utf-8", errors="replace").read()
+    except OSError:
+        continue
+    for match in name_re.finditer(text):
+        name = match.group(0)
+        if "._proof_" in name:
+            continue
+        if name not in holes:
+            add(name)
+print("\n".join(ordered))
+PY
 )
 
-# Every `definition_names` value is compared by Palomar. `LOCKED_DEFINITIONS`
-# adds concrete definitions reached transitively through theorem types and
-# instances. Deduplicate while preserving order.
-mapfile -t BODY_NAMES < <(
-  printf '%s\n' "${DEFINITION_NAMES[@]}" "${LOCKED_DEFINITIONS[@]}" |
-    awk '!seen[$0]++'
-)
+# Strict closure check (all namespaces, `._proof_N` included), mirroring Compare.loop.
+bash scripts/compare_challenge_solution_strict.sh
+
+if [[ ${#BODY_NAMES[@]} -eq 0 || -z "${BODY_NAMES[0]:-}" ]]; then
+  echo "OK: no definition bodies to compare yet."
+  exit 0
+fi
 
 write_definition_dump() {
   local module="$1" out="$2"
@@ -118,30 +207,129 @@ write_definition_dump() {
   } >"${out}"
 }
 
-write_definition_dump Challenge "${tmp}/ChallengeDefinitions.lean"
-write_definition_dump Solution "${tmp}/SolutionDefinitions.lean"
-lake env lean "${tmp}/ChallengeDefinitions.lean" 2>/dev/null \
-  | grep -vE 'LEAN_PATH|trace:|warning:|declaration uses' \
-  >"${tmp}/challenge-definitions.txt"
-lake env lean "${tmp}/SolutionDefinitions.lean" 2>/dev/null \
-  | grep -vE 'LEAN_PATH|trace:|warning:|declaration uses' \
-  >"${tmp}/solution-definitions.txt"
+dump_bodies() {
+  write_definition_dump "$CHALLENGE_MODULE" "${tmp}/ChallengeDefinitions.lean"
+  write_definition_dump "$SOLUTION_MODULE" "${tmp}/SolutionDefinitions.lean"
+  # `#print` of a truncated name (e.g. `Model.s` from `s₀`) makes `lean` exit 1;
+  # keep going under `pipefail` and drop those error lines so Challenge/Solution
+  # path prefixes do not create a spurious dump diff.
+  { lake env lean "${tmp}/ChallengeDefinitions.lean" || true; } 2>/dev/null \
+    | { grep -vE 'LEAN_PATH|trace:|warning:|declaration uses|error\(lean|Unknown constant' || true; } \
+    >"${tmp}/challenge-definitions.txt"
+  { lake env lean "${tmp}/SolutionDefinitions.lean" || true; } 2>/dev/null \
+    | { grep -vE 'LEAN_PATH|trace:|warning:|declaration uses|error\(lean|Unknown constant' || true; } \
+    >"${tmp}/solution-definitions.txt"
+}
 
-# Inline structure proofs elaborate to private constants such as
-# `instPartialOrder._proof_4`. Their generated values can differ between the
-# modules even when the source proposition is identical. Require every proof
-# boundary in a locked value to be a stable, named theorem target instead.
-if grep -nE '\._proof_[0-9]+' \
-    "${tmp}/challenge-definitions.txt" "${tmp}/solution-definitions.txt"; then
-  echo "FAIL: a locked definition depends on an anonymous generated proof."
-  echo "Move the field proof to a named theorem and add it to theorem_names."
-  exit 1
-fi
+dump_bodies
 
-if diff -u "${tmp}/challenge-definitions.txt" "${tmp}/solution-definitions.txt"; then
+printf '%s\n' "${BODY_NAMES[@]}" >"${tmp}/known-bodies.txt"
+for _ in 1 2 3 4 5 6 7 8; do
+  mapfile -t extra < <(
+    python3 - "${tmp}/known-bodies.txt" \
+      "${tmp}/challenge-definitions.txt" "${tmp}/solution-definitions.txt" <<'PY'
+import json
+import os
+import re
+import sys
+
+cfg = json.load(open("comparator.json"))
+holes = set(cfg["theorem_names"]) | set(cfg.get("definition_names", []))
+prefixes = {name.split(".", 1)[0] for name in holes if name}
+for item in os.environ.get("PALOMAR_CLOSURE_PREFIXES", "").split():
+    if item:
+        prefixes.add(item)
+if not prefixes:
+    raise SystemExit(0)
+alt = "|".join(re.escape(p) for p in sorted(prefixes, key=len, reverse=True))
+name_re = re.compile(rf"(?:{alt})(?:\.[A-Za-z_][A-Za-z0-9_'\u2080-\u2089\u2090-\u209c]*)*")
+known = {
+    line.strip()
+    for line in open(sys.argv[1], encoding="utf-8", errors="replace")
+    if line.strip()
+}
+ordered = []
+seen = set(known)
+
+def add(name: str) -> None:
+    if name and name not in seen and name not in holes:
+        seen.add(name)
+        ordered.append(name)
+
+for path in sys.argv[2:]:
+    try:
+        text = open(path, encoding="utf-8", errors="replace").read()
+    except OSError:
+        continue
+    for match in name_re.finditer(text):
+        name = match.group(0)
+        if "._proof_" in name:
+            continue
+        add(name)
+print("\n".join(ordered))
+PY
+  )
+  if [[ ${#extra[@]} -eq 0 || -z "${extra[0]:-}" ]]; then
+    break
+  fi
+  BODY_NAMES+=("${extra[@]}")
+  printf '%s\n' "${BODY_NAMES[@]}" >"${tmp}/known-bodies.txt"
+  dump_bodies
+done
+
+proof_names() {
+  python3 - "$@" <<'PY'
+import os
+import re
+import sys
+import json
+
+cfg = json.load(open("comparator.json"))
+holes = set(cfg["theorem_names"]) | set(cfg.get("definition_names", []))
+prefixes = {name.split(".", 1)[0] for name in holes if name}
+for item in os.environ.get("PALOMAR_CLOSURE_PREFIXES", "").split():
+    if item:
+        prefixes.add(item)
+if not prefixes:
+    raise SystemExit(0)
+alt = "|".join(re.escape(p) for p in sorted(prefixes, key=len, reverse=True))
+pat = re.compile(rf"(?:{alt})(?:\.[A-Za-z_][A-Za-z0-9_'\u2080-\u2089\u2090-\u209c]*)*\._proof_[0-9]+")
+found = []
+seen = set()
+for path in sys.argv[1:]:
+    try:
+        text = open(path, encoding="utf-8", errors="replace").read()
+    except OSError:
+        continue
+    for match in pat.finditer(text):
+        name = match.group(0)
+        if name not in seen:
+            seen.add(name)
+            found.append(name)
+print("\n".join(found))
+PY
+}
+
+if diff -u "${tmp}/challenge-definitions.txt" "${tmp}/solution-definitions.txt" \
+    >"${tmp}/definitions.diff"; then
+  mapfile -t proofs < <(proof_names \
+    "${tmp}/challenge-definitions.txt" "${tmp}/solution-definitions.txt")
+  if [[ ${#proofs[@]} -gt 0 && -n "${proofs[0]:-}" ]]; then
+    echo "WARNING: locked dumps mention generated proofs (Comparator will compare them):"
+    printf '  %s\n' "${proofs[@]}"
+  fi
   echo "OK: compared and transitively locked definition values match."
 else
   echo "FAIL: a compared or transitively locked definition value differs."
   echo "Palomar Comparator will reject the mismatching constant."
+  mapfile -t proofs < <(proof_names \
+    "${tmp}/challenge-definitions.txt" "${tmp}/solution-definitions.txt")
+  if [[ ${#proofs[@]} -gt 0 && -n "${proofs[0]:-}" ]]; then
+    echo "Generated proofs mentioned in the dumps:"
+    printf '  %s\n' "${proofs[@]}"
+  fi
+  echo
+  echo "== First 80 lines of the pretty-print diff =="
+  head -n 80 "${tmp}/definitions.diff"
   exit 1
 fi

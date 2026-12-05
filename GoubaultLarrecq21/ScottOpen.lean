@@ -18,9 +18,13 @@ structure ScottOpen (α : Type*) [Dcpo α] where
   scott : ∀ (s : Set α) (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s),
     Dcpo.dSup s hne hdir ∈ carrier → ∃ x ∈ s, x ∈ carrier
 
-instance {α : Type*} [Dcpo α] : SetLike (ScottOpen α) α where
+theorem ScottOpen.coe_injective' {α : Type*} [Dcpo α] :
+    Function.Injective (ScottOpen.carrier (α := α)) := by
+  rintro ⟨_, _, _⟩ ⟨_, _, _⟩ h; congr
+
+instance instSetLikeScottOpen {α : Type*} [Dcpo α] : SetLike (ScottOpen α) α where
   coe := ScottOpen.carrier
-  coe_injective := by rintro ⟨_, _, _⟩ ⟨_, _, _⟩ h; congr
+  coe_injective := ScottOpen.coe_injective'
 
 namespace ScottOpen
 

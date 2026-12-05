@@ -30,12 +30,23 @@ structure ContValuation.{u} (D : Type u) [Dcpo D] where
 instance {D : Type*} [Dcpo D] : CoeFun (ContValuation D) (fun _ => ScottOpen D → ℝ≥0∞) where
   coe := ContValuation.toFun
 
-instance {D : Type*} [Dcpo D] : PartialOrder (ContValuation D) where
+/-- Reflexivity of the pointwise order (named to avoid Comparator `._proof_N`). -/
+theorem ContValuation.le_refl_pt {D : Type*} [Dcpo D] (μ : ContValuation D) :
+    ∀ U, μ U ≤ μ U := fun _ => le_rfl
+
+theorem ContValuation.le_trans_pt {D : Type*} [Dcpo D] (μ ν ρ : ContValuation D)
+    (h1 : ∀ U, μ U ≤ ν U) (h2 : ∀ U, ν U ≤ ρ U) : ∀ U, μ U ≤ ρ U :=
+  fun U => (h1 U).trans (h2 U)
+
+theorem ContValuation.le_antisymm_pt {D : Type*} [Dcpo D] (μ ν : ContValuation D)
+    (h1 : ∀ U, μ U ≤ ν U) (h2 : ∀ U, ν U ≤ μ U) : μ = ν := by
+  cases μ; cases ν; congr; funext U; exact le_antisymm (α := ℝ≥0∞) (h1 U) (h2 U)
+
+instance instPartialOrderContValuation {D : Type*} [Dcpo D] : PartialOrder (ContValuation D) where
   le μ ν := ∀ U, μ U ≤ ν U
-  le_refl _ _ := le_rfl
-  le_trans _ _ _ h1 h2 U := (h1 U).trans (h2 U)
-  le_antisymm μ ν h1 h2 := by
-    cases μ; cases ν; congr; funext U; exact le_antisymm (h1 U) (h2 U)
+  le_refl := ContValuation.le_refl_pt
+  le_trans := ContValuation.le_trans_pt
+  le_antisymm := ContValuation.le_antisymm_pt
 
 namespace ContValuation
 
@@ -145,59 +156,66 @@ theorem finsetSum_apply {ι : Type*} (s : Finset ι) (v : ι → ContValuation D
 
 theorem congr_carrier (μ : ContValuation D) {U V : ScottOpen D}
     (h : U.carrier = V.carrier) : μ U = μ V :=
-  le_antisymm (μ.mono U V h.le) (μ.mono V U h.symm.le)
+  le_antisymm (α := ℝ≥0∞) (μ.mono U V h.le) (μ.mono V U h.symm.le)
 
 end ContValuation
 
 /-- Directed supremum of continuous valuations is the pointwise ENNReal supremum. -/
+noncomputable def ContValuation.dSupVal {D : Type*} [Dcpo D]
+    (S : Set (ContValuation D)) (_hne : S.Nonempty) (hdir : DirectedOn (· ≤ ·) S) :
+    ContValuation D where
+  toFun := fun U => ⨆ μ : S, (μ : ContValuation D) U
+  strict := by
+    intro U hU
+    simp [fun μ : S => (μ : ContValuation D).strict U hU]
+  mono := by
+    intro U V h
+    exact iSup_mono fun μ : S => (μ : ContValuation D).mono U V h
+  modular := by
+    intro U V Ucup Ucap hcup hcap
+    have hdirUV : ∀ (μ ν : S),
+        ∃ κ : S,
+          (μ : ContValuation D) U + (ν : ContValuation D) V ≤
+            (κ : ContValuation D) U + (κ : ContValuation D) V := by
+      intro μ ν
+      obtain ⟨κ, hκS, hμκ, hνκ⟩ := hdir μ.1 μ.2 ν.1 ν.2
+      exact ⟨⟨κ, hκS⟩, add_le_add (hμκ U) (hνκ V)⟩
+    have hmod : ∀ μ : S,
+        (μ : ContValuation D) U + (μ : ContValuation D) V =
+          (μ : ContValuation D) Ucup + (μ : ContValuation D) Ucap :=
+      fun μ => (μ : ContValuation D).modular U V Ucup Ucap hcup hcap
+    calc
+      (⨆ μ : S, (μ : ContValuation D) U) + (⨆ μ : S, (μ : ContValuation D) V)
+          = ⨆ μ : S, (μ : ContValuation D) U + (μ : ContValuation D) V :=
+            ENNReal.iSup_add_iSup fun μ ν => hdirUV μ ν
+      _ = ⨆ μ : S, (μ : ContValuation D) Ucup + (μ : ContValuation D) Ucap := by
+            simp_rw [hmod]
+      _ = (⨆ μ : S, (μ : ContValuation D) Ucup) +
+            (⨆ μ : S, (μ : ContValuation D) Ucap) := by
+            refine (ENNReal.iSup_add_iSup ?_).symm
+            intro μ ν
+            obtain ⟨κ, hκS, hμκ, hνκ⟩ := hdir μ.1 μ.2 ν.1 ν.2
+            exact ⟨⟨κ, hκS⟩, add_le_add (hμκ Ucup) (hνκ Ucap)⟩
+  scott := by
+    intro ι U Utop hι hdirU hUnion
+    calc
+      ⨆ μ : S, (μ : ContValuation D) Utop
+          = ⨆ μ : S, ⨆ i, (μ : ContValuation D) (U i) :=
+            iSup_congr fun μ =>
+              (μ : ContValuation D).scott ι U Utop hι hdirU hUnion
+      _ = ⨆ i, ⨆ μ : S, (μ : ContValuation D) (U i) := iSup_comm
+
+theorem ContValuation.isLUB_dSupVal {D : Type*} [Dcpo D]
+    (S : Set (ContValuation D)) (hne : S.Nonempty) (hdir : DirectedOn (· ≤ ·) S) :
+    IsLUB S (ContValuation.dSupVal S hne hdir) := by
+  constructor
+  · intro μ hμ U
+    exact le_iSup (fun ν : S => (ν : ContValuation D) U) ⟨μ, hμ⟩
+  · intro ν hν U
+    exact iSup_le fun μ : S => (hν μ.2) U
+
 noncomputable instance instDcpoContValuation (D : Type*) [Dcpo D] : Dcpo (ContValuation D) where
-  dSup S hne hdir :=
-    { toFun := fun U => ⨆ μ : S, (μ : ContValuation D) U
-      strict := by
-        intro U hU
-        simp [fun μ : S => (μ : ContValuation D).strict U hU]
-      mono := by
-        intro U V h
-        exact iSup_mono fun μ : S => (μ : ContValuation D).mono U V h
-      modular := by
-        intro U V Ucup Ucap hcup hcap
-        have hdirUV : ∀ (μ ν : S),
-            ∃ κ : S,
-              (μ : ContValuation D) U + (ν : ContValuation D) V ≤
-                (κ : ContValuation D) U + (κ : ContValuation D) V := by
-          intro μ ν
-          obtain ⟨κ, hκS, hμκ, hνκ⟩ := hdir μ.1 μ.2 ν.1 ν.2
-          exact ⟨⟨κ, hκS⟩, add_le_add (hμκ U) (hνκ V)⟩
-        -- iSup_μ (μU + μV) = iSup μU + iSup μV via modular and directedness
-        have hmod : ∀ μ : S,
-            (μ : ContValuation D) U + (μ : ContValuation D) V =
-              (μ : ContValuation D) Ucup + (μ : ContValuation D) Ucap :=
-          fun μ => (μ : ContValuation D).modular U V Ucup Ucap hcup hcap
-        calc
-          (⨆ μ : S, (μ : ContValuation D) U) + (⨆ μ : S, (μ : ContValuation D) V)
-              = ⨆ μ : S, (μ : ContValuation D) U + (μ : ContValuation D) V :=
-                ENNReal.iSup_add_iSup fun μ ν => hdirUV μ ν
-          _ = ⨆ μ : S, (μ : ContValuation D) Ucup + (μ : ContValuation D) Ucap := by
-                simp_rw [hmod]
-          _ = (⨆ μ : S, (μ : ContValuation D) Ucup) +
-                (⨆ μ : S, (μ : ContValuation D) Ucap) := by
-                refine (ENNReal.iSup_add_iSup ?_).symm
-                intro μ ν
-                obtain ⟨κ, hκS, hμκ, hνκ⟩ := hdir μ.1 μ.2 ν.1 ν.2
-                exact ⟨⟨κ, hκS⟩, add_le_add (hμκ Ucup) (hνκ Ucap)⟩
-      scott := by
-        intro ι U Utop hι hdirU hUnion
-        calc
-          ⨆ μ : S, (μ : ContValuation D) Utop
-              = ⨆ μ : S, ⨆ i, (μ : ContValuation D) (U i) :=
-                iSup_congr fun μ =>
-                  (μ : ContValuation D).scott ι U Utop hι hdirU hUnion
-          _ = ⨆ i, ⨆ μ : S, (μ : ContValuation D) (U i) := iSup_comm }
-  isLUB_dSup S hne hdir := by
-    constructor
-    · intro μ hμ U
-      exact le_iSup (fun ν : S => (ν : ContValuation D) U) ⟨μ, hμ⟩
-    · intro ν hν U
-      exact iSup_le fun μ : S => (hν μ.2) U
+  dSup := ContValuation.dSupVal
+  isLUB_dSup := ContValuation.isLUB_dSupVal
 
 end GoubaultLarrecq21
