@@ -15,12 +15,17 @@ public import GoubaultLarrecq21.cellVal
 
 @[expose] public section
 
+open scoped ENNReal
+
 namespace GoubaultLarrecq21
 
 /-- Real-valued pushforward cell mass (passs1 Layer 6.2). -/
 noncomputable def cellPushReal {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
-    (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D) (V : Finset D) (U : ScottOpen D) : ℝ :=
-  sorry
+    (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D) (V : Finset D) (U : ScottOpen D) : ℝ := by
+  classical
+  exact if hfin : μ (P.A V) < ⊤ then
+    (pushforward (f ∘ f) hg (cellVal P μ V hfin) U).toReal
+  else 0
 
 namespace cellPushReal
 

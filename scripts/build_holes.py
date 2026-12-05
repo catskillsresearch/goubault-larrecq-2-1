@@ -119,6 +119,7 @@ VERIFIED: set[str] = {
     "anchorBound",
     "indReal",
     "approxOpReal",
+    "cellPushReal",
 }
 
 # Paper labels for modules that carry a numbered result or definition.
