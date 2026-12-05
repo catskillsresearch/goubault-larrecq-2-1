@@ -326,6 +326,7 @@ ContValuation -hard-> cellVal::cellVal.le_A
 ContValuation -hard-> cellVal::cellVal.univ
 ContValuation -hard-> clamp
 ContValuation -hard-> clamp::clamp.continuous
+ContValuation -hard-> clamp::clamp.min_ofReal_ne_top
 ContValuation -hard-> clamp::clamp.ofReal_le
 ContValuation -hard-> coeffMax
 ContValuation -hard-> diffVal
@@ -602,6 +603,7 @@ ContinuousDcpo -hard-> cellVal::cellVal.le_A
 ContinuousDcpo -hard-> cellVal::cellVal.univ
 ContinuousDcpo -hard-> clamp
 ContinuousDcpo -hard-> clamp::clamp.continuous
+ContinuousDcpo -hard-> clamp::clamp.min_ofReal_ne_top
 ContinuousDcpo -hard-> clamp::clamp.ofReal_le
 ContinuousDcpo -hard-> coeffMax
 ContinuousDcpo -hard-> dirac
@@ -836,6 +838,7 @@ Dcpo -hard-> cellVal::cellVal.le_A
 Dcpo -hard-> cellVal::cellVal.univ
 Dcpo -hard-> clamp
 Dcpo -hard-> clamp::clamp.continuous
+Dcpo -hard-> clamp::clamp.min_ofReal_ne_top
 Dcpo -hard-> clamp::clamp.ofReal_le
 Dcpo -hard-> coeffMax
 Dcpo -hard-> diffVal
@@ -1049,6 +1052,7 @@ DirectedHelpers -hard-> cellVal::cellVal.le_A
 DirectedHelpers -hard-> cellVal::cellVal.univ
 DirectedHelpers -hard-> clamp
 DirectedHelpers -hard-> clamp::clamp.continuous
+DirectedHelpers -hard-> clamp::clamp.min_ofReal_ne_top
 DirectedHelpers -hard-> clamp::clamp.ofReal_le
 DirectedHelpers -hard-> coeffMax
 DirectedHelpers -hard-> eta
@@ -1522,6 +1526,7 @@ IsFSDomain -hard-> cellVal::cellVal.le_A
 IsFSDomain -hard-> cellVal::cellVal.univ
 IsFSDomain -hard-> clamp
 IsFSDomain -hard-> clamp::clamp.continuous
+IsFSDomain -hard-> clamp::clamp.min_ofReal_ne_top
 IsFSDomain -hard-> clamp::clamp.ofReal_le
 IsFSDomain -hard-> coeffMax
 IsFSDomain -hard-> eta
@@ -1687,6 +1692,7 @@ IsFinitelySeparated -hard-> cellVal::cellVal.le_A
 IsFinitelySeparated -hard-> cellVal::cellVal.univ
 IsFinitelySeparated -hard-> clamp
 IsFinitelySeparated -hard-> clamp::clamp.continuous
+IsFinitelySeparated -hard-> clamp::clamp.min_ofReal_ne_top
 IsFinitelySeparated -hard-> clamp::clamp.ofReal_le
 IsFinitelySeparated -hard-> coeffMax
 IsFinitelySeparated -hard-> eta
@@ -1851,6 +1857,7 @@ IsSimpleValuation -hard-> cellVal::cellVal.le_A
 IsSimpleValuation -hard-> cellVal::cellVal.univ
 IsSimpleValuation -hard-> clamp
 IsSimpleValuation -hard-> clamp::clamp.continuous
+IsSimpleValuation -hard-> clamp::clamp.min_ofReal_ne_top
 IsSimpleValuation -hard-> clamp::clamp.ofReal_le
 IsSimpleValuation -hard-> coeffMax
 IsSimpleValuation -hard-> eta
@@ -2116,6 +2123,7 @@ ProbValuation -hard-> cellVal::cellVal.le_A
 ProbValuation -hard-> cellVal::cellVal.univ
 ProbValuation -hard-> clamp
 ProbValuation -hard-> clamp::clamp.continuous
+ProbValuation -hard-> clamp::clamp.min_ofReal_ne_top
 ProbValuation -hard-> clamp::clamp.ofReal_le
 ProbValuation -hard-> coeffMax
 ProbValuation -hard-> eta
@@ -2255,6 +2263,7 @@ ProfileData -hard-> cellVal::cellVal.le_A
 ProfileData -hard-> cellVal::cellVal.univ
 ProfileData -hard-> clamp
 ProfileData -hard-> clamp::clamp.continuous
+ProfileData -hard-> clamp::clamp.min_ofReal_ne_top
 ProfileData -hard-> clamp::clamp.ofReal_le
 ProfileData -hard-> coeffMax
 ProfileData -hard-> eta
@@ -2415,6 +2424,7 @@ ScottContinuous -hard-> cellVal::cellVal.le_A
 ScottContinuous -hard-> cellVal::cellVal.univ
 ScottContinuous -hard-> clamp
 ScottContinuous -hard-> clamp::clamp.continuous
+ScottContinuous -hard-> clamp::clamp.min_ofReal_ne_top
 ScottContinuous -hard-> clamp::clamp.ofReal_le
 ScottContinuous -hard-> coeffMax
 ScottContinuous -hard-> eta
@@ -2637,6 +2647,7 @@ ScottOpen -hard-> cellVal::cellVal.le_A
 ScottOpen -hard-> cellVal::cellVal.univ
 ScottOpen -hard-> clamp
 ScottOpen -hard-> clamp::clamp.continuous
+ScottOpen -hard-> clamp::clamp.min_ofReal_ne_top
 ScottOpen -hard-> clamp::clamp.ofReal_le
 ScottOpen -hard-> coeffMax
 ScottOpen -hard-> diffVal
@@ -2866,6 +2877,7 @@ SubprobSet -hard-> cellVal::cellVal.le_A
 SubprobSet -hard-> cellVal::cellVal.univ
 SubprobSet -hard-> clamp
 SubprobSet -hard-> clamp::clamp.continuous
+SubprobSet -hard-> clamp::clamp.min_ofReal_ne_top
 SubprobSet -hard-> clamp::clamp.ofReal_le
 SubprobSet -hard-> coeffMax
 SubprobSet -hard-> eta
@@ -3022,6 +3034,7 @@ SubprobValuation -hard-> cellVal::cellVal.le_A
 SubprobValuation -hard-> cellVal::cellVal.univ
 SubprobValuation -hard-> clamp
 SubprobValuation -hard-> clamp::clamp.continuous
+SubprobValuation -hard-> clamp::clamp.min_ofReal_ne_top
 SubprobValuation -hard-> clamp::clamp.ofReal_le
 SubprobValuation -hard-> coeffMax
 SubprobValuation -hard-> eta
@@ -3156,6 +3169,7 @@ TentParams -hard-> approxOpReal
 TentParams -hard-> cellPushReal
 TentParams -hard-> clamp
 TentParams -hard-> clamp::clamp.continuous
+TentParams -hard-> clamp::clamp.min_ofReal_ne_top
 TentParams -hard-> clamp::clamp.ofReal_le
 TentParams -hard-> coeffMax
 TentParams -hard-> eta
@@ -3199,6 +3213,7 @@ TentParams -hard-> wTentReal
 TentParams -hard-> wTentReal::wTentReal.continuous
 TentParams::TentParams.K0_lt_K -hard-> TentParams
 TentParams::TentParams.K0_pos -hard-> TentParams
+TentParams::TentParams.K0_pos -uses-> TentParams::TentParams.K0_lt_K
 TentParams::TentParams.K_pos -hard-> TentParams
 TentParams::TentParams.a1_pos -hard-> TentParams
 TentParams::TentParams.a_lt_K0 -hard-> TentParams
@@ -3466,6 +3481,7 @@ WayBelow -hard-> cellVal::cellVal.le_A
 WayBelow -hard-> cellVal::cellVal.univ
 WayBelow -hard-> clamp
 WayBelow -hard-> clamp::clamp.continuous
+WayBelow -hard-> clamp::clamp.min_ofReal_ne_top
 WayBelow -hard-> clamp::clamp.ofReal_le
 WayBelow -hard-> coeffMax
 WayBelow -hard-> dirac
@@ -3706,6 +3722,7 @@ anchor -hard-> cellVal::cellVal.le_A
 anchor -hard-> cellVal::cellVal.univ
 anchor -hard-> clamp
 anchor -hard-> clamp::clamp.continuous
+anchor -hard-> clamp::clamp.min_ofReal_ne_top
 anchor -hard-> clamp::clamp.ofReal_le
 anchor -hard-> coeffMax
 anchor -hard-> eta
@@ -4104,6 +4121,7 @@ cellC -hard-> cellVal::cellVal.le_A
 cellC -hard-> cellVal::cellVal.univ
 cellC -hard-> clamp
 cellC -hard-> clamp::clamp.continuous
+cellC -hard-> clamp::clamp.min_ofReal_ne_top
 cellC -hard-> clamp::clamp.ofReal_le
 cellC -hard-> coeffMax
 cellC -hard-> eta
@@ -4283,6 +4301,7 @@ cellVal -hard-> approxOpReal
 cellVal -hard-> cellPushReal
 cellVal -hard-> clamp
 cellVal -hard-> clamp::clamp.continuous
+cellVal -hard-> clamp::clamp.min_ofReal_ne_top
 cellVal -hard-> clamp::clamp.ofReal_le
 cellVal -hard-> coeffMax
 cellVal -hard-> eta
@@ -4447,6 +4466,9 @@ clamp::clamp.continuous -uses-> wPlus::wPlus.continuous
 clamp::clamp.continuous -uses-> wPlusReal::wPlusReal.continuous
 clamp::clamp.continuous -uses-> wTent::wTent.continuous
 clamp::clamp.continuous -uses-> wTentReal::wTentReal.continuous
+clamp::clamp.min_ofReal_ne_top -hard-> clamp
+clamp::clamp.min_ofReal_ne_top -uses-> clamp::clamp.continuous
+clamp::clamp.min_ofReal_ne_top -uses-> clamp::clamp.ofReal_le
 clamp::clamp.ofReal_le -hard-> clamp
 coeffMax -hard-> Component1
 coeffMax -hard-> Component1::batch_reaching_list
@@ -4616,6 +4638,7 @@ diffVal -hard-> cellVal::cellVal.le_A
 diffVal -hard-> cellVal::cellVal.univ
 diffVal -hard-> clamp
 diffVal -hard-> clamp::clamp.continuous
+diffVal -hard-> clamp::clamp.min_ofReal_ne_top
 diffVal -hard-> clamp::clamp.ofReal_le
 diffVal -hard-> coeffMax
 diffVal -hard-> eta
@@ -4830,6 +4853,7 @@ dirac -hard-> cellVal::cellVal.le_A
 dirac -hard-> cellVal::cellVal.univ
 dirac -hard-> clamp
 dirac -hard-> clamp::clamp.continuous
+dirac -hard-> clamp::clamp.min_ofReal_ne_top
 dirac -hard-> clamp::clamp.ofReal_le
 dirac -hard-> coeffMax
 dirac -hard-> eta
@@ -5312,6 +5336,7 @@ openA -hard-> cellVal::cellVal.le_A
 openA -hard-> cellVal::cellVal.univ
 openA -hard-> clamp
 openA -hard-> clamp::clamp.continuous
+openA -hard-> clamp::clamp.min_ofReal_ne_top
 openA -hard-> clamp::clamp.ofReal_le
 openA -hard-> coeffMax
 openA -hard-> eta
@@ -5455,6 +5480,7 @@ openB -hard-> cellVal::cellVal.le_A
 openB -hard-> cellVal::cellVal.univ
 openB -hard-> clamp
 openB -hard-> clamp::clamp.continuous
+openB -hard-> clamp::clamp.min_ofReal_ne_top
 openB -hard-> clamp::clamp.ofReal_le
 openB -hard-> coeffMax
 openB -hard-> eta
@@ -5679,6 +5705,7 @@ preimageUpperScottOpen -hard-> cellVal::cellVal.le_A
 preimageUpperScottOpen -hard-> cellVal::cellVal.univ
 preimageUpperScottOpen -hard-> clamp
 preimageUpperScottOpen -hard-> clamp::clamp.continuous
+preimageUpperScottOpen -hard-> clamp::clamp.min_ofReal_ne_top
 preimageUpperScottOpen -hard-> clamp::clamp.ofReal_le
 preimageUpperScottOpen -hard-> coeffMax
 preimageUpperScottOpen -hard-> eta
@@ -5823,6 +5850,7 @@ profile -hard-> cellVal::cellVal.le_A
 profile -hard-> cellVal::cellVal.univ
 profile -hard-> clamp
 profile -hard-> clamp::clamp.continuous
+profile -hard-> clamp::clamp.min_ofReal_ne_top
 profile -hard-> clamp::clamp.ofReal_le
 profile -hard-> coeffMax
 profile -hard-> eta
@@ -5996,6 +6024,7 @@ profileRange -hard-> cellVal::cellVal.le_A
 profileRange -hard-> cellVal::cellVal.univ
 profileRange -hard-> clamp
 profileRange -hard-> clamp::clamp.continuous
+profileRange -hard-> clamp::clamp.min_ofReal_ne_top
 profileRange -hard-> clamp::clamp.ofReal_le
 profileRange -hard-> coeffMax
 profileRange -hard-> eta
@@ -6141,6 +6170,7 @@ profileRep -hard-> cellVal::cellVal.le_A
 profileRep -hard-> cellVal::cellVal.univ
 profileRep -hard-> clamp
 profileRep -hard-> clamp::clamp.continuous
+profileRep -hard-> clamp::clamp.min_ofReal_ne_top
 profileRep -hard-> clamp::clamp.ofReal_le
 profileRep -hard-> coeffMax
 profileRep -hard-> eta
@@ -6475,6 +6505,7 @@ pushforward -hard-> cellVal::cellVal.le_A
 pushforward -hard-> cellVal::cellVal.univ
 pushforward -hard-> clamp
 pushforward -hard-> clamp::clamp.continuous
+pushforward -hard-> clamp::clamp.min_ofReal_ne_top
 pushforward -hard-> clamp::clamp.ofReal_le
 pushforward -hard-> coeffMax
 pushforward -hard-> eta

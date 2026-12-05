@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T04:46:09Z",
+ "updated": "2026-12-05T04:55:42Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 102,
+ "sorryCount": 97,
  "counts": {
-  "open": 2,
-  "blocked": 109,
-  "provisional": 6,
-  "done": 157
+  "open": 1,
+  "blocked": 104,
+  "provisional": 2,
+  "done": 168
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 33,
+  "blocked": 31,
   "provisional": 1,
-  "done": 28
+  "done": 30
  },
  "subgoalCounts": {
-  "open": 2,
-  "blocked": 76,
-  "provisional": 5,
-  "done": 129
+  "open": 1,
+  "blocked": 73,
+  "provisional": 1,
+  "done": 138
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -73,12 +73,10 @@
   "SubprobValuation::SubprobValuation.eq_subtype",
   "SubprobValuation::SubprobValuation.wayBelow_basis",
   "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
-  "TentParams::TentParams.K0_lt_K",
   "TentParams::TentParams.K0_pos",
   "TentParams::TentParams.K_pos",
   "TentParams::TentParams.a1_pos",
   "TentParams::TentParams.a_lt_K0",
-  "TentParams::TentParams.a_lt_a1",
   "WPlusReal::WPlusReal.continuous",
   "anchor::cell_dom_aux",
   "anchor::upper_dom_aux",
@@ -94,8 +92,7 @@
   "approxOp::approxOp.mono_simple",
   "approxOp::approxOp.mono_upward_move",
   "approxOp::approxOp.tendsto_along_directed",
-  "clamp::clamp.continuous",
-  "clamp::clamp.ofReal_le",
+  "clamp::clamp.min_ofReal_ne_top",
   "eta::eta.nonneg",
   "eta::eta.one_sub_pos",
   "eta::eta.one_sub_sq_pos",
@@ -223,7 +220,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -231,7 +227,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -333,7 +328,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -341,7 +335,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -464,7 +457,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -472,7 +464,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -580,7 +571,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -588,7 +578,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -962,7 +951,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -970,7 +958,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -1079,7 +1066,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -1087,7 +1073,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -1209,7 +1194,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -1217,7 +1201,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -1342,7 +1325,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -1350,7 +1332,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -1474,7 +1455,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -1482,7 +1462,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -1606,7 +1585,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -1614,7 +1592,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -1736,7 +1713,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -1744,7 +1720,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -1866,7 +1841,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -1874,7 +1848,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -2003,7 +1976,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -2011,7 +1983,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -2119,7 +2090,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -2127,7 +2097,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -2254,7 +2223,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -2262,7 +2230,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -2393,7 +2360,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -2401,7 +2367,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -2528,7 +2493,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -2536,7 +2500,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -2682,7 +2645,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -2690,7 +2652,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -2800,7 +2761,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -2808,7 +2768,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -2937,7 +2896,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -2945,7 +2903,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -3071,7 +3028,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -3079,7 +3035,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -3210,7 +3165,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -3218,7 +3172,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -3346,7 +3299,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -3354,7 +3306,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -3480,7 +3431,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -3488,7 +3438,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -3616,7 +3565,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -3624,7 +3572,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -3750,7 +3697,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -3758,7 +3704,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -3884,7 +3829,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -3892,7 +3836,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -4028,7 +3971,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -4036,7 +3978,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -4151,7 +4092,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -4159,7 +4099,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -4291,7 +4230,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -4299,7 +4237,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -4429,7 +4366,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -4437,7 +4373,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -4565,7 +4500,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -4573,7 +4507,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -4701,7 +4634,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -4709,7 +4641,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -6003,9 +5934,7 @@
     "FPlus::FPlus.cross_transport_comp",
     "FPlus::FPlus.mono",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -6080,9 +6009,7 @@
    ],
    "blockers": [
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -6182,11 +6109,8 @@
    "blockers": [
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
-    "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "clamp",
-    "clamp::clamp.continuous",
     "psiReal",
     "psiReal::psiReal.continuous",
     "wPlus",
@@ -6282,9 +6206,7 @@
    ],
    "blockers": [
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -6377,9 +6299,7 @@
    ],
    "blockers": [
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -6460,9 +6380,7 @@
    ],
    "blockers": [
     "FPlusReal::FPlusReal.continuous",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "wPlusReal",
     "wTentReal"
    ],
@@ -6533,11 +6451,8 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "clamp",
-    "clamp::clamp.continuous",
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous",
     "wTentReal",
@@ -8070,7 +7985,6 @@
     "Main::V_one_twoPoint_not_FS",
     "Main::prob_retract_of_subprob",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -8078,7 +7992,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -8195,7 +8108,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -8203,7 +8115,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -8336,7 +8247,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -8344,7 +8254,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -8477,7 +8386,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -8485,7 +8393,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -8615,7 +8522,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -8623,7 +8529,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -8756,7 +8661,6 @@
     "FPlus",
     "FPlusReal",
     "Misc",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -8764,7 +8668,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -8878,7 +8781,6 @@
     "FPlus",
     "FPlusReal",
     "Misc::mul_log_div_le_sub",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -8886,7 +8788,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -8986,7 +8887,6 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -8994,7 +8894,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -9777,20 +9676,17 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "log-tent parameters (Component 4)",
    "file": "GoubaultLarrecq21/TentParams.lean",
-   "sorryCount": 2,
-   "holes": [
-    "a_lt_a1",
-    "K0_lt_K"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "structure": 1,
     "def": 2,
     "theorem": 6
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -9825,15 +9721,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "TentParams::TentParams.K0_lt_K",
-    "TentParams::TentParams.K0_pos",
-    "TentParams::TentParams.K_pos",
-    "TentParams::TentParams.a1_pos",
-    "TentParams::TentParams.a_lt_K0",
-    "TentParams::TentParams.a_lt_a1"
-   ],
-   "detail": "2 sorry: a_lt_a1, K0_lt_K"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "TentParams::TentParams.K0_lt_K",
@@ -9841,27 +9730,24 @@
    "kind": "subgoal",
    "section": "Tent",
    "sectionTitle": "Logarithmic tent & buffers",
-   "paper": "subgoal of log-tent parameters (Component 4)",
+   "paper": "subgoal of TentParams",
    "parentGoal": "TentParams",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/TentParams.lean",
-   "sorryCount": 1,
-   "holes": [
-    "TentParams.K0_lt_K"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (TentParams): `K₀ < K` since `K = K₀ · e^(1/b)`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -9876,6 +9762,7 @@
     "ScottOpen",
     "SubprobSet",
     "SubprobValuation",
+    "TentParams::TentParams.K0_pos",
     "WayBelow",
     "anchor",
     "cellC",
@@ -9891,23 +9778,7 @@
     "pushforward"
    ],
    "blockers": [],
-   "detail": "sorry: TentParams.K0_lt_K — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 11.8,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "11 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 11,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: TentParams.K0_lt_K — subgoal of TentParams (in TentParams) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams::TentParams.K0_pos",
@@ -9929,11 +9800,10 @@
    "doc": "",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -9963,7 +9833,7 @@
     "pushforward"
    ],
    "blockers": [],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K0_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
+   "detail": "proved: TentParams.K0_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams::TentParams.K_pos",
@@ -9985,11 +9855,10 @@
    "doc": "",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10019,7 +9888,7 @@
     "pushforward"
    ],
    "blockers": [],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
+   "detail": "proved: TentParams.K_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams::TentParams.a1_pos",
@@ -10041,11 +9910,10 @@
    "doc": "",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10075,7 +9943,7 @@
     "pushforward"
    ],
    "blockers": [],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a1_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
+   "detail": "proved: TentParams.a1_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams::TentParams.a_lt_K0",
@@ -10097,11 +9965,10 @@
    "doc": "",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10131,7 +9998,7 @@
     "pushforward"
    ],
    "blockers": [],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a_lt_K0 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
+   "detail": "proved: TentParams.a_lt_K0 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams::TentParams.a_lt_a1",
@@ -10139,27 +10006,24 @@
    "kind": "subgoal",
    "section": "Tent",
    "sectionTitle": "Logarithmic tent & buffers",
-   "paper": "subgoal of log-tent parameters (Component 4)",
+   "paper": "subgoal of TentParams",
    "parentGoal": "TentParams",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/TentParams.lean",
-   "sorryCount": 1,
-   "holes": [
-    "TentParams.a_lt_a1"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (TentParams): `a < a₁` since `a₁ = a · e^(1/b)`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10189,23 +10053,7 @@
     "pushforward"
    ],
    "blockers": [],
-   "detail": "sorry: TentParams.a_lt_a1 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 11.8,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "11 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 11,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: TentParams.a_lt_a1 — subgoal of TentParams (in TentParams) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "WPlusReal",
@@ -10261,9 +10109,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "TentParams",
     "WPlusReal::WPlusReal.continuous",
-    "clamp",
     "wPlusReal",
     "wTentReal"
    ],
@@ -10332,9 +10178,6 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "TentParams",
-    "clamp",
-    "clamp::clamp.continuous",
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous",
     "wTentReal",
@@ -10531,12 +10374,10 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -10989,11 +10830,9 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
     "approxOp",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -11072,9 +10911,7 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "eta",
     "kappa",
     "psiBuf",
@@ -11179,7 +11016,6 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
     "approxOp::approxOp.apply",
@@ -11194,7 +11030,6 @@
     "approxOp::approxOp.mono_simple",
     "approxOp::approxOp.mono_upward_move",
     "approxOp::approxOp.tendsto_along_directed",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -11285,10 +11120,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -11396,10 +11229,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -11507,10 +11338,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -11619,10 +11448,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -11730,10 +11557,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -11842,10 +11667,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -11959,10 +11782,8 @@
     "FPlus",
     "FPlus::FPlus.mono",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -12071,10 +11892,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -12182,10 +12001,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -12293,10 +12110,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -12404,10 +12219,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -12515,10 +12328,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -12622,13 +12433,11 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -13017,14 +12826,12 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
     "approxOpReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -13206,20 +13013,16 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": null,
    "file": "GoubaultLarrecq21/clamp.lean",
-   "sorryCount": 3,
-   "holes": [
-    "clamp",
-    "continuous",
-    "ofReal_le"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 2
+    "theorem": 3
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13240,6 +13043,7 @@
     "cellC",
     "cellVal",
     "clamp::clamp.continuous",
+    "clamp::clamp.min_ofReal_ne_top",
     "clamp::clamp.ofReal_le",
     "diffVal",
     "dirac",
@@ -13251,12 +13055,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "TentParams",
-    "clamp::clamp.continuous",
-    "clamp::clamp.ofReal_le"
-   ],
-   "detail": "3 sorry: clamp, continuous, ofReal_le"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "clamp::clamp.continuous",
@@ -13266,25 +13066,74 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "subgoal of clamp",
    "parentGoal": "clamp",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/clamp.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (clamp): continuity on `ℝ≥0∞`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "TentParams",
+    "WayBelow",
+    "anchor",
+    "cellC",
+    "cellVal",
+    "clamp::clamp.min_ofReal_ne_top",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "profileRep",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: clamp.continuous — subgoal of clamp (in clamp) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "clamp::clamp.min_ofReal_ne_top",
+   "label": "min_ofReal_ne_top",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of clamp",
+   "parentGoal": "clamp",
    "tagged": false,
    "file": "GoubaultLarrecq21/clamp.lean",
-   "sorryCount": 1,
-   "holes": [
-    "clamp.continuous"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13314,26 +13163,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "TentParams"
-   ],
-   "detail": "sorry: clamp.continuous — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 12.2,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "13 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 13,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: clamp.min_ofReal_ne_top — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "clamp::clamp.ofReal_le",
@@ -13343,25 +13174,22 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "subgoal of clamp",
    "parentGoal": "clamp",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/clamp.lean",
-   "sorryCount": 1,
-   "holes": [
-    "clamp.ofReal_le"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (clamp): `ofReal (clamp C r) ≤ r`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13381,6 +13209,7 @@
     "anchor",
     "cellC",
     "cellVal",
+    "clamp::clamp.min_ofReal_ne_top",
     "diffVal",
     "dirac",
     "openA",
@@ -13391,26 +13220,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "TentParams"
-   ],
-   "detail": "sorry: clamp.ofReal_le — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 12.7,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "16 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 16,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: clamp.ofReal_le — subgoal of clamp (in clamp) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "coeffMax",
@@ -13477,10 +13288,8 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "clamp",
     "eta",
     "kappa",
     "psiBuf",
@@ -14006,9 +13815,7 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "eta::eta.nonneg",
     "eta::eta.one_sub_pos",
     "eta::eta.one_sub_sq_pos",
@@ -14093,9 +13900,7 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -14192,9 +13997,7 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -14289,9 +14092,7 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -14386,9 +14187,7 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiBuf",
     "psiReal",
     "wPlus",
@@ -14483,13 +14282,11 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
-    "clamp",
     "coeffMax",
     "eta",
     "kappa",
@@ -14574,13 +14371,11 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
     "anchorCoeff",
     "approxOp",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -14669,7 +14464,6 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -14677,7 +14471,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -14755,9 +14548,7 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "eta",
     "psiBuf",
     "psiReal",
@@ -15924,9 +15715,7 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiBuf::TentParams.zero_le_a_vanishes",
     "psiBuf::psiBuf.bound",
     "psiBuf::psiBuf.continuous",
@@ -16008,9 +15797,7 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -16105,9 +15892,7 @@
     "FPlus",
     "FPlus::FPlus.bound",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -16211,11 +15996,8 @@
     "FPlus::FPlus.continuous",
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
-    "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "clamp",
-    "clamp::clamp.continuous",
     "psiReal",
     "psiReal::psiReal.continuous",
     "wPlus",
@@ -16317,9 +16099,7 @@
     "FPlus",
     "FPlus::FPlus.mono",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -16412,9 +16192,7 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -16496,9 +16274,7 @@
    ],
    "blockers": [
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal::psiReal.continuous",
     "wPlusReal",
     "wTentReal"
@@ -16574,11 +16350,8 @@
    "blockers": [
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
-    "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "clamp",
-    "clamp::clamp.continuous",
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous",
     "wTentReal",
@@ -16725,9 +16498,7 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "eta",
     "kappa",
     "psiBuf",
@@ -16802,9 +16573,7 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "eta",
     "kappa",
     "psiBuf",
@@ -16899,7 +16668,6 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -16907,7 +16675,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -17012,7 +16779,6 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -17020,7 +16786,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -17136,7 +16901,6 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -17144,7 +16908,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -17263,7 +17026,6 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -17271,7 +17033,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -17390,7 +17151,6 @@
    "blockers": [
     "FPlus",
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
     "activeProfiles",
     "anchorBound",
@@ -17398,7 +17158,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "clamp",
     "coeffMax",
     "eta",
     "gridMesh",
@@ -17574,9 +17333,7 @@
    ],
    "blockers": [
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlus::wPlus.continuous",
     "wPlus::wPlus.eq_one_on_plateau",
@@ -17658,11 +17415,8 @@
    "blockers": [
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
-    "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "clamp",
-    "clamp::clamp.continuous",
     "psiReal",
     "psiReal::psiReal.continuous",
     "wPlusReal",
@@ -17752,9 +17506,7 @@
    ],
    "blockers": [
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlusReal",
     "wTentReal"
@@ -17843,9 +17595,7 @@
    ],
    "blockers": [
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlusReal",
     "wTentReal"
@@ -17932,9 +17682,7 @@
    ],
    "blockers": [
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlusReal",
     "wTentReal"
@@ -18009,8 +17757,6 @@
     "wPlusReal::wPlusReal.continuous"
    ],
    "blockers": [
-    "TentParams",
-    "clamp",
     "wPlusReal::wPlusReal.continuous"
    ],
    "detail": "2 sorry: wPlusReal, continuous"
@@ -18041,7 +17787,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -18073,11 +17819,7 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "TentParams",
-    "clamp",
-    "clamp::clamp.continuous"
-   ],
+   "blockers": [],
    "detail": "sorry: wPlusReal.continuous — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 16.2,
@@ -18161,9 +17903,7 @@
    ],
    "blockers": [
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlus",
     "wPlusReal",
@@ -18248,11 +17988,8 @@
    "blockers": [
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
-    "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "clamp",
-    "clamp::clamp.continuous",
     "psiReal",
     "psiReal::psiReal.continuous",
     "wPlus",
@@ -18346,9 +18083,7 @@
    ],
    "blockers": [
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlus",
     "wPlus::wPlus.eq_one_on_plateau",
@@ -18441,9 +18176,7 @@
    ],
    "blockers": [
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlus",
     "wPlus::wPlus.le_one",
@@ -18534,9 +18267,7 @@
    ],
    "blockers": [
     "FPlusReal",
-    "TentParams",
     "WPlusReal",
-    "clamp",
     "psiReal",
     "wPlus",
     "wPlus::wPlus.nonneg",
@@ -18614,8 +18345,6 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "TentParams",
-    "clamp",
     "wPlusReal",
     "wTentReal::wTentReal.continuous"
    ],
@@ -18682,9 +18411,6 @@
     "wPlusReal::wPlusReal.continuous"
    ],
    "blockers": [
-    "TentParams",
-    "clamp",
-    "clamp::clamp.continuous",
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous"
    ],
@@ -20345,6 +20071,11 @@
   },
   {
    "from": "ContValuation",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -21725,6 +21456,11 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -22895,6 +22631,11 @@
   },
   {
    "from": "Dcpo",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -23956,6 +23697,11 @@
   {
    "from": "DirectedHelpers",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
   {
@@ -26325,6 +26071,11 @@
   },
   {
    "from": "IsFSDomain",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -27150,6 +26901,11 @@
   },
   {
    "from": "IsFinitelySeparated",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -27966,6 +27722,11 @@
   {
    "from": "IsSimpleValuation",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
   {
@@ -29295,6 +29056,11 @@
   },
   {
    "from": "ProbValuation",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -29986,6 +29752,11 @@
   {
    "from": "ProfileData",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
   {
@@ -30786,6 +30557,11 @@
   {
    "from": "ScottContinuous",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
   {
@@ -31896,6 +31672,11 @@
   {
    "from": "ScottOpen",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
   {
@@ -33045,6 +32826,11 @@
   },
   {
    "from": "SubprobSet",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -33825,6 +33611,11 @@
   },
   {
    "from": "SubprobValuation",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -34495,6 +34286,11 @@
   },
   {
    "from": "TentParams",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -34707,6 +34503,11 @@
    "from": "TentParams::TentParams.K0_pos",
    "to": "TentParams",
    "kind": "subgoal"
+  },
+  {
+   "from": "TentParams::TentParams.K0_pos",
+   "to": "TentParams::TentParams.K0_lt_K",
+   "kind": "uses"
   },
   {
    "from": "TentParams::TentParams.K_pos",
@@ -36045,6 +35846,11 @@
   },
   {
    "from": "WayBelow",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -37241,6 +37047,11 @@
   {
    "from": "anchor",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "anchor",
+   "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
   {
@@ -39235,6 +39046,11 @@
   },
   {
    "from": "cellC",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "cellC",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -40130,6 +39946,11 @@
   },
   {
    "from": "cellVal",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -40946,6 +40767,21 @@
   {
    "from": "clamp::clamp.continuous",
    "to": "wTentReal::wTentReal.continuous",
+   "kind": "uses"
+  },
+  {
+   "from": "clamp::clamp.min_ofReal_ne_top",
+   "to": "clamp",
+   "kind": "subgoal"
+  },
+  {
+   "from": "clamp::clamp.min_ofReal_ne_top",
+   "to": "clamp::clamp.continuous",
+   "kind": "uses"
+  },
+  {
+   "from": "clamp::clamp.min_ofReal_ne_top",
+   "to": "clamp::clamp.ofReal_le",
    "kind": "uses"
   },
   {
@@ -41791,6 +41627,11 @@
   {
    "from": "diffVal",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
   {
@@ -42861,6 +42702,11 @@
   {
    "from": "dirac",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
   {
@@ -45275,6 +45121,11 @@
   },
   {
    "from": "openA",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -45986,6 +45837,11 @@
   {
    "from": "openB",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
   {
@@ -47110,6 +46966,11 @@
   },
   {
    "from": "preimageUpperScottOpen",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -47826,6 +47687,11 @@
   {
    "from": "profile",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
   {
@@ -48695,6 +48561,11 @@
   },
   {
    "from": "profileRange",
+   "to": "clamp::clamp.min_ofReal_ne_top",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
    "to": "clamp::clamp.ofReal_le",
    "kind": "hard"
   },
@@ -49416,6 +49287,11 @@
   {
    "from": "profileRep",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRep",
+   "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
   {
@@ -51086,6 +50962,11 @@
   {
    "from": "pushforward",
    "to": "clamp::clamp.continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "clamp::clamp.min_ofReal_ne_top",
    "kind": "hard"
   },
   {
@@ -55534,11 +55415,7 @@
   },
   {
    "from": "TentParams",
-   "to": "clamp::clamp.continuous"
-  },
-  {
-   "from": "TentParams",
-   "to": "clamp::clamp.ofReal_le"
+   "to": "clamp::clamp.min_ofReal_ne_top"
   },
   {
    "from": "TentParams::TentParams.K0_lt_K",
@@ -55546,7 +55423,7 @@
   },
   {
    "from": "TentParams::TentParams.K0_pos",
-   "to": "TentParams"
+   "to": "TentParams::TentParams.K0_lt_K"
   },
   {
    "from": "TentParams::TentParams.K_pos",
@@ -55722,10 +55599,6 @@
   },
   {
    "from": "cellVal",
-   "to": "TentParams::TentParams.K0_lt_K"
-  },
-  {
-   "from": "cellVal",
    "to": "TentParams::TentParams.K0_pos"
   },
   {
@@ -55759,6 +55632,14 @@
   {
    "from": "clamp::clamp.continuous",
    "to": "clamp"
+  },
+  {
+   "from": "clamp::clamp.min_ofReal_ne_top",
+   "to": "clamp::clamp.continuous"
+  },
+  {
+   "from": "clamp::clamp.min_ofReal_ne_top",
+   "to": "clamp::clamp.ofReal_le"
   },
   {
    "from": "clamp::clamp.ofReal_le",
@@ -56331,14 +56212,14 @@
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 2,
+   "T1": 1,
    "T2": 0,
    "T3": 0,
    "T4": 0,
    "T5": 0
   },
   "blocked": {
-   "T1": 39,
+   "T1": 36,
    "T2": 9,
    "T3": 22,
    "T4": 6,

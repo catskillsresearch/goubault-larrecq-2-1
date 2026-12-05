@@ -39,10 +39,43 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
-noncomputable def clamp (C : ℝ) (r : ℝ≥0∞) : ℝ := sorry
+/-- Continuous monotone clamping `ℝ≥0∞ → ℝ` at finite level `C`, with `⊤ ↦ C`. -/
+noncomputable def clamp (C : ℝ) (r : ℝ≥0∞) : ℝ :=
+  ENNReal.toReal (min r (ENNReal.ofReal C))
+
 namespace clamp
-theorem continuous (C : ℝ) : Continuous (clamp C) := sorry
-theorem ofReal_le (C : ℝ) (r : ℝ≥0∞) : True := sorry
+
+private theorem min_ofReal_ne_top (C : ℝ) (r : ℝ≥0∞) : min r (ENNReal.ofReal C) ≠ ∞ :=
+  ne_top_of_lt (lt_of_le_of_lt (min_le_right r (ENNReal.ofReal C)) ENNReal.ofReal_lt_top)
+
+/-- **Subgoal** (clamp): continuity on `ℝ≥0∞`. -/
+theorem continuous (C : ℝ) : Continuous (clamp C) := by
+  unfold clamp
+  refine continuous_iff_continuousAt.2 fun x => ?_
+  have hne := min_ofReal_ne_top C x
+  have hmin : ContinuousAt (fun r => min r (ENNReal.ofReal C)) x :=
+    continuousAt_id.inf (continuousAt_const (y := ENNReal.ofReal C))
+  have htoNNReal_at : ContinuousAt ENNReal.toNNReal (min x (ENNReal.ofReal C)) :=
+    ENNReal.continuousOn_toNNReal.continuousAt (ENNReal.isOpen_ne_top.mem_nhds_iff.mpr hne)
+  have hcompose : ContinuousAt (ENNReal.toNNReal ∘ fun r => min r (ENNReal.ofReal C)) x :=
+    ContinuousAt.comp htoNNReal_at hmin
+  exact ContinuousAt.comp NNReal.continuous_coe.continuousAt hcompose
+
+/-- **Subgoal** (clamp): `ofReal (clamp C r) ≤ r`. -/
+theorem ofReal_le (C : ℝ) (r : ℝ≥0∞) : ENNReal.ofReal (clamp C r) ≤ r := by
+  dsimp [clamp]
+  rcases eq_top_or_lt_top r with hr | hr
+  · subst hr
+    have hmin : min (⊤ : ℝ≥0∞) (ENNReal.ofReal C) = ENNReal.ofReal C :=
+      min_eq_right (le_of_lt ENNReal.ofReal_lt_top)
+    rw [hmin, ENNReal.ofReal_toReal ENNReal.ofReal_lt_top.ne]
+    exact le_top
+  · have hmin := min_le_left r (ENNReal.ofReal C)
+    have hne := min_ofReal_ne_top C r
+    calc ENNReal.ofReal (ENNReal.toReal (min r (ENNReal.ofReal C)))
+        = min r (ENNReal.ofReal C) := ENNReal.ofReal_toReal hne
+      _ ≤ r := hmin
+
 end clamp
 
 end GoubaultLarrecq21

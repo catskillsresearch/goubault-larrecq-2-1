@@ -526,37 +526,31 @@
   ],
   "TentParams::TentParams.K0_lt_K": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "TentParams::TentParams.K0_pos": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "TentParams::TentParams.K_pos": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "TentParams::TentParams.a1_pos": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "TentParams::TentParams.a_lt_K0": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "TentParams::TentParams.a_lt_a1": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -708,13 +702,11 @@
   ],
   "clamp::clamp.continuous": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "clamp::clamp.ofReal_le": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1021,5 +1013,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T04:46:08Z"
+ "generated": "2026-12-05T04:55:41Z"
 }
