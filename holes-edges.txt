@@ -7,7 +7,6 @@ Component1 -hard-> Component3
 Component1 -hard-> Component3::ScottOpen.upper_preimage
 Component1 -hard-> Component3::component3_anchor_dom
 Component1 -hard-> Component3::component3_pushforward_sum
-Component1 -hard-> Component3::component3_telescoping
 Component1 -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 Component1 -hard-> Component3::finset_exists_minimal_subset
 Component1 -hard-> Component3::upper_erase_minimal_props
@@ -44,7 +43,6 @@ Component2 -hard-> Component3
 Component2 -hard-> Component3::ScottOpen.upper_preimage
 Component2 -hard-> Component3::component3_anchor_dom
 Component2 -hard-> Component3::component3_pushforward_sum
-Component2 -hard-> Component3::component3_telescoping
 Component2 -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 Component2 -hard-> Component3::finset_exists_minimal_subset
 Component2 -hard-> Component3::upper_erase_minimal_props
@@ -108,7 +106,6 @@ Component3 -hard-> Main::prob_retract_of_subprob
 Component3::ScottOpen.upper_preimage -hard-> Component3
 Component3::component3_anchor_dom -hard-> Component3
 Component3::component3_pushforward_sum -hard-> Component3
-Component3::component3_telescoping -hard-> Component3
 Component3::ennreal_eq_add_tsub_of_add_eq -hard-> Component3
 Component3::finset_exists_minimal_subset -hard-> Component3
 Component3::upper_erase_minimal_props -hard-> Component3
@@ -181,7 +178,6 @@ ContValuation -hard-> Component3
 ContValuation -hard-> Component3::ScottOpen.upper_preimage
 ContValuation -hard-> Component3::component3_anchor_dom
 ContValuation -hard-> Component3::component3_pushforward_sum
-ContValuation -hard-> Component3::component3_telescoping
 ContValuation -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 ContValuation -hard-> Component3::finset_exists_minimal_subset
 ContValuation -hard-> Component3::upper_erase_minimal_props
@@ -281,7 +277,6 @@ ContValuation -hard-> TentParams::TentParams.K_pos
 ContValuation -hard-> TentParams::TentParams.a1_pos
 ContValuation -hard-> TentParams::TentParams.a_lt_K0
 ContValuation -hard-> TentParams::TentParams.a_lt_a1
-ContValuation -hard-> activeProfiles
 ContValuation -hard-> anchor
 ContValuation -hard-> anchor::anchor.cell_dom
 ContValuation -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -291,6 +286,8 @@ ContValuation -hard-> anchor::cell_dom_aux
 ContValuation -hard-> anchor::upper_dom_aux
 ContValuation -hard-> anchorBound
 ContValuation -hard-> anchorBound::anchorBound.apply
+ContValuation -hard-> anchorBound::anchorBound.apply_eq_sum_active
+ContValuation -hard-> anchorBound::anchorBound.le_capacity
 ContValuation -hard-> anchorCoeff
 ContValuation -hard-> anchorCoeff::anchorCoeff.nonneg
 ContValuation -hard-> approxOp
@@ -329,6 +326,8 @@ ContValuation -hard-> clamp::clamp.nonneg
 ContValuation -hard-> clamp::clamp.ofReal
 ContValuation -hard-> clamp::clamp.ofReal_le
 ContValuation -hard-> coeffMax
+ContValuation -hard-> component3Telescoping
+ContValuation -hard-> component3Telescoping::component3_telescoping
 ContValuation -hard-> diffVal
 ContValuation -hard-> diffVal::diffVal.modular
 ContValuation -hard-> diffVal::diffVal.mono
@@ -351,6 +350,7 @@ ContValuation -hard-> eta::eta.pos_of_nonempty
 ContValuation -hard-> gridMesh
 ContValuation -hard-> gridVal
 ContValuation -hard-> kappa
+ContValuation -hard-> kappa::kappa.le_linear
 ContValuation -hard-> kappa::kappa.nonneg
 ContValuation -hard-> openA
 ContValuation -hard-> openB
@@ -388,6 +388,7 @@ ContValuation -hard-> psiBuf::psiBuf.self_taper_comp
 ContValuation -hard-> pushforward
 ContValuation -hard-> pushforward::pushforward.scott
 ContValuation -hard-> rawCoeff
+ContValuation -hard-> rawCoeff::rawCoeff.le_beta
 ContValuation -hard-> rawCoeff::rawCoeff.nonneg
 ContValuation -hard-> rawTerm
 ContValuation -hard-> rawTerm::rawTerm.le_anchor
@@ -436,7 +437,6 @@ ContinuousDcpo -hard-> Component3
 ContinuousDcpo -hard-> Component3::ScottOpen.upper_preimage
 ContinuousDcpo -hard-> Component3::component3_anchor_dom
 ContinuousDcpo -hard-> Component3::component3_pushforward_sum
-ContinuousDcpo -hard-> Component3::component3_telescoping
 ContinuousDcpo -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 ContinuousDcpo -hard-> Component3::finset_exists_minimal_subset
 ContinuousDcpo -hard-> Component3::upper_erase_minimal_props
@@ -548,7 +548,6 @@ ContinuousDcpo -hard-> TentParams::TentParams.K_pos
 ContinuousDcpo -hard-> TentParams::TentParams.a1_pos
 ContinuousDcpo -hard-> TentParams::TentParams.a_lt_K0
 ContinuousDcpo -hard-> TentParams::TentParams.a_lt_a1
-ContinuousDcpo -hard-> activeProfiles
 ContinuousDcpo -hard-> anchor
 ContinuousDcpo -hard-> anchor::anchor.cell_dom
 ContinuousDcpo -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -558,6 +557,8 @@ ContinuousDcpo -hard-> anchor::cell_dom_aux
 ContinuousDcpo -hard-> anchor::upper_dom_aux
 ContinuousDcpo -hard-> anchorBound
 ContinuousDcpo -hard-> anchorBound::anchorBound.apply
+ContinuousDcpo -hard-> anchorBound::anchorBound.apply_eq_sum_active
+ContinuousDcpo -hard-> anchorBound::anchorBound.le_capacity
 ContinuousDcpo -hard-> anchorCoeff
 ContinuousDcpo -hard-> anchorCoeff::anchorCoeff.nonneg
 ContinuousDcpo -hard-> approxOp
@@ -611,6 +612,7 @@ ContinuousDcpo -hard-> eta::eta.pos_of_nonempty
 ContinuousDcpo -hard-> gridMesh
 ContinuousDcpo -hard-> gridVal
 ContinuousDcpo -hard-> kappa
+ContinuousDcpo -hard-> kappa::kappa.le_linear
 ContinuousDcpo -hard-> kappa::kappa.nonneg
 ContinuousDcpo -hard-> openA
 ContinuousDcpo -hard-> openB
@@ -634,6 +636,7 @@ ContinuousDcpo -hard-> psiBuf::psiBuf.continuous
 ContinuousDcpo -hard-> psiBuf::psiBuf.mono
 ContinuousDcpo -hard-> psiBuf::psiBuf.self_taper_comp
 ContinuousDcpo -hard-> rawCoeff
+ContinuousDcpo -hard-> rawCoeff::rawCoeff.le_beta
 ContinuousDcpo -hard-> rawCoeff::rawCoeff.nonneg
 ContinuousDcpo -hard-> rawTerm
 ContinuousDcpo -hard-> rawTerm::rawTerm.le_anchor
@@ -659,7 +662,6 @@ Dcpo -hard-> Component3
 Dcpo -hard-> Component3::ScottOpen.upper_preimage
 Dcpo -hard-> Component3::component3_anchor_dom
 Dcpo -hard-> Component3::component3_pushforward_sum
-Dcpo -hard-> Component3::component3_telescoping
 Dcpo -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 Dcpo -hard-> Component3::finset_exists_minimal_subset
 Dcpo -hard-> Component3::upper_erase_minimal_props
@@ -769,6 +771,7 @@ Dcpo -hard-> WayBelow::WayBelow.le
 Dcpo -hard-> WayBelow::WayBelow.le_trans
 Dcpo -hard-> WayBelow::WayBelow.trans_le
 Dcpo -hard-> activeProfiles
+Dcpo -hard-> activeProfiles::activeProfiles.upperClosure_props
 Dcpo -hard-> anchor
 Dcpo -hard-> anchor::anchor.cell_dom
 Dcpo -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -778,6 +781,8 @@ Dcpo -hard-> anchor::cell_dom_aux
 Dcpo -hard-> anchor::upper_dom_aux
 Dcpo -hard-> anchorBound
 Dcpo -hard-> anchorBound::anchorBound.apply
+Dcpo -hard-> anchorBound::anchorBound.apply_eq_sum_active
+Dcpo -hard-> anchorBound::anchorBound.le_capacity
 Dcpo -hard-> anchorCoeff
 Dcpo -hard-> anchorCoeff::anchorCoeff.nonneg
 Dcpo -hard-> approxOp
@@ -816,6 +821,8 @@ Dcpo -hard-> clamp::clamp.nonneg
 Dcpo -hard-> clamp::clamp.ofReal
 Dcpo -hard-> clamp::clamp.ofReal_le
 Dcpo -hard-> coeffMax
+Dcpo -hard-> component3Telescoping
+Dcpo -hard-> component3Telescoping::component3_telescoping
 Dcpo -hard-> diffVal
 Dcpo -hard-> diffVal::diffVal.modular
 Dcpo -hard-> diffVal::diffVal.mono
@@ -839,6 +846,7 @@ Dcpo -hard-> gridMesh
 Dcpo -hard-> gridVal
 Dcpo -hard-> indReal
 Dcpo -hard-> kappa
+Dcpo -hard-> kappa::kappa.le_linear
 Dcpo -hard-> kappa::kappa.nonneg
 Dcpo -hard-> openA
 Dcpo -hard-> openB
@@ -876,6 +884,7 @@ Dcpo -hard-> psiBuf::psiBuf.self_taper_comp
 Dcpo -hard-> pushforward
 Dcpo -hard-> pushforward::pushforward.scott
 Dcpo -hard-> rawCoeff
+Dcpo -hard-> rawCoeff::rawCoeff.le_beta
 Dcpo -hard-> rawCoeff::rawCoeff.nonneg
 Dcpo -hard-> rawTerm
 Dcpo -hard-> rawTerm::rawTerm.le_anchor
@@ -913,7 +922,6 @@ DirectedHelpers -hard-> Component3
 DirectedHelpers -hard-> Component3::ScottOpen.upper_preimage
 DirectedHelpers -hard-> Component3::component3_anchor_dom
 DirectedHelpers -hard-> Component3::component3_pushforward_sum
-DirectedHelpers -hard-> Component3::component3_telescoping
 DirectedHelpers -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 DirectedHelpers -hard-> Component3::finset_exists_minimal_subset
 DirectedHelpers -hard-> Component3::upper_erase_minimal_props
@@ -970,7 +978,6 @@ DirectedHelpers -hard-> TentParams::TentParams.K_pos
 DirectedHelpers -hard-> TentParams::TentParams.a1_pos
 DirectedHelpers -hard-> TentParams::TentParams.a_lt_K0
 DirectedHelpers -hard-> TentParams::TentParams.a_lt_a1
-DirectedHelpers -hard-> activeProfiles
 DirectedHelpers -hard-> anchor
 DirectedHelpers -hard-> anchor::anchor.cell_dom
 DirectedHelpers -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -980,6 +987,8 @@ DirectedHelpers -hard-> anchor::cell_dom_aux
 DirectedHelpers -hard-> anchor::upper_dom_aux
 DirectedHelpers -hard-> anchorBound
 DirectedHelpers -hard-> anchorBound::anchorBound.apply
+DirectedHelpers -hard-> anchorBound::anchorBound.apply_eq_sum_active
+DirectedHelpers -hard-> anchorBound::anchorBound.le_capacity
 DirectedHelpers -hard-> anchorCoeff
 DirectedHelpers -hard-> anchorCoeff::anchorCoeff.nonneg
 DirectedHelpers -hard-> approxOp
@@ -1024,6 +1033,7 @@ DirectedHelpers -hard-> eta::eta.pos_of_nonempty
 DirectedHelpers -hard-> gridMesh
 DirectedHelpers -hard-> gridVal
 DirectedHelpers -hard-> kappa
+DirectedHelpers -hard-> kappa::kappa.le_linear
 DirectedHelpers -hard-> kappa::kappa.nonneg
 DirectedHelpers -hard-> openA
 DirectedHelpers -hard-> openB
@@ -1047,6 +1057,7 @@ DirectedHelpers -hard-> psiBuf::psiBuf.continuous
 DirectedHelpers -hard-> psiBuf::psiBuf.mono
 DirectedHelpers -hard-> psiBuf::psiBuf.self_taper_comp
 DirectedHelpers -hard-> rawCoeff
+DirectedHelpers -hard-> rawCoeff::rawCoeff.le_beta
 DirectedHelpers -hard-> rawCoeff::rawCoeff.nonneg
 DirectedHelpers -hard-> rawTerm
 DirectedHelpers -hard-> rawTerm::rawTerm.le_anchor
@@ -1176,7 +1187,6 @@ FPlus -hard-> Component3
 FPlus -hard-> Component3::ScottOpen.upper_preimage
 FPlus -hard-> Component3::component3_anchor_dom
 FPlus -hard-> Component3::component3_pushforward_sum
-FPlus -hard-> Component3::component3_telescoping
 FPlus -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 FPlus -hard-> Component3::finset_exists_minimal_subset
 FPlus -hard-> Component3::upper_erase_minimal_props
@@ -1209,9 +1219,10 @@ FPlus -hard-> Main::V_one_twoPoint_not_FS
 FPlus -hard-> Main::prob_retract_of_subprob
 FPlus -hard-> Misc
 FPlus -hard-> Misc::mul_log_div_le_sub
-FPlus -hard-> activeProfiles
 FPlus -hard-> anchorBound
 FPlus -hard-> anchorBound::anchorBound.apply
+FPlus -hard-> anchorBound::anchorBound.apply_eq_sum_active
+FPlus -hard-> anchorBound::anchorBound.le_capacity
 FPlus -hard-> anchorCoeff
 FPlus -hard-> anchorCoeff::anchorCoeff.nonneg
 FPlus -hard-> approxOp
@@ -1238,6 +1249,7 @@ FPlus -hard-> eta::eta.pos_of_nonempty
 FPlus -hard-> gridMesh
 FPlus -hard-> gridVal
 FPlus -hard-> kappa
+FPlus -hard-> kappa::kappa.le_linear
 FPlus -hard-> kappa::kappa.nonneg
 FPlus -hard-> psiBuf
 FPlus -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -1246,6 +1258,7 @@ FPlus -hard-> psiBuf::psiBuf.continuous
 FPlus -hard-> psiBuf::psiBuf.mono
 FPlus -hard-> psiBuf::psiBuf.self_taper_comp
 FPlus -hard-> rawCoeff
+FPlus -hard-> rawCoeff::rawCoeff.le_beta
 FPlus -hard-> rawCoeff::rawCoeff.nonneg
 FPlus -hard-> rawTerm
 FPlus -hard-> rawTerm::rawTerm.le_anchor
@@ -1275,7 +1288,6 @@ FPlusReal -hard-> Component3
 FPlusReal -hard-> Component3::ScottOpen.upper_preimage
 FPlusReal -hard-> Component3::component3_anchor_dom
 FPlusReal -hard-> Component3::component3_pushforward_sum
-FPlusReal -hard-> Component3::component3_telescoping
 FPlusReal -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 FPlusReal -hard-> Component3::finset_exists_minimal_subset
 FPlusReal -hard-> Component3::upper_erase_minimal_props
@@ -1313,9 +1325,10 @@ FPlusReal -hard-> Main::V_one_twoPoint_not_FS
 FPlusReal -hard-> Main::prob_retract_of_subprob
 FPlusReal -hard-> Misc
 FPlusReal -hard-> Misc::mul_log_div_le_sub
-FPlusReal -hard-> activeProfiles
 FPlusReal -hard-> anchorBound
 FPlusReal -hard-> anchorBound::anchorBound.apply
+FPlusReal -hard-> anchorBound::anchorBound.apply_eq_sum_active
+FPlusReal -hard-> anchorBound::anchorBound.le_capacity
 FPlusReal -hard-> anchorCoeff
 FPlusReal -hard-> anchorCoeff::anchorCoeff.nonneg
 FPlusReal -hard-> approxOp
@@ -1341,6 +1354,7 @@ FPlusReal -hard-> eta::eta.pos_of_nonempty
 FPlusReal -hard-> gridMesh
 FPlusReal -hard-> gridVal
 FPlusReal -hard-> kappa
+FPlusReal -hard-> kappa::kappa.le_linear
 FPlusReal -hard-> kappa::kappa.nonneg
 FPlusReal -hard-> psiBuf
 FPlusReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -1349,6 +1363,7 @@ FPlusReal -hard-> psiBuf::psiBuf.continuous
 FPlusReal -hard-> psiBuf::psiBuf.mono
 FPlusReal -hard-> psiBuf::psiBuf.self_taper_comp
 FPlusReal -hard-> rawCoeff
+FPlusReal -hard-> rawCoeff::rawCoeff.le_beta
 FPlusReal -hard-> rawCoeff::rawCoeff.nonneg
 FPlusReal -hard-> rawTerm
 FPlusReal -hard-> rawTerm::rawTerm.le_anchor
@@ -1400,7 +1415,6 @@ IsFSDomain -hard-> Component3
 IsFSDomain -hard-> Component3::ScottOpen.upper_preimage
 IsFSDomain -hard-> Component3::component3_anchor_dom
 IsFSDomain -hard-> Component3::component3_pushforward_sum
-IsFSDomain -hard-> Component3::component3_telescoping
 IsFSDomain -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 IsFSDomain -hard-> Component3::finset_exists_minimal_subset
 IsFSDomain -hard-> Component3::upper_erase_minimal_props
@@ -1449,7 +1463,6 @@ IsFSDomain -hard-> TentParams::TentParams.K_pos
 IsFSDomain -hard-> TentParams::TentParams.a1_pos
 IsFSDomain -hard-> TentParams::TentParams.a_lt_K0
 IsFSDomain -hard-> TentParams::TentParams.a_lt_a1
-IsFSDomain -hard-> activeProfiles
 IsFSDomain -hard-> anchor
 IsFSDomain -hard-> anchor::anchor.cell_dom
 IsFSDomain -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -1459,6 +1472,8 @@ IsFSDomain -hard-> anchor::cell_dom_aux
 IsFSDomain -hard-> anchor::upper_dom_aux
 IsFSDomain -hard-> anchorBound
 IsFSDomain -hard-> anchorBound::anchorBound.apply
+IsFSDomain -hard-> anchorBound::anchorBound.apply_eq_sum_active
+IsFSDomain -hard-> anchorBound::anchorBound.le_capacity
 IsFSDomain -hard-> anchorCoeff
 IsFSDomain -hard-> anchorCoeff::anchorCoeff.nonneg
 IsFSDomain -hard-> approxOp
@@ -1503,6 +1518,7 @@ IsFSDomain -hard-> eta::eta.pos_of_nonempty
 IsFSDomain -hard-> gridMesh
 IsFSDomain -hard-> gridVal
 IsFSDomain -hard-> kappa
+IsFSDomain -hard-> kappa::kappa.le_linear
 IsFSDomain -hard-> kappa::kappa.nonneg
 IsFSDomain -hard-> openA
 IsFSDomain -hard-> openB
@@ -1526,6 +1542,7 @@ IsFSDomain -hard-> psiBuf::psiBuf.continuous
 IsFSDomain -hard-> psiBuf::psiBuf.mono
 IsFSDomain -hard-> psiBuf::psiBuf.self_taper_comp
 IsFSDomain -hard-> rawCoeff
+IsFSDomain -hard-> rawCoeff::rawCoeff.le_beta
 IsFSDomain -hard-> rawCoeff::rawCoeff.nonneg
 IsFSDomain -hard-> rawTerm
 IsFSDomain -hard-> rawTerm::rawTerm.le_anchor
@@ -1551,7 +1568,6 @@ IsFinitelySeparated -hard-> Component3
 IsFinitelySeparated -hard-> Component3::ScottOpen.upper_preimage
 IsFinitelySeparated -hard-> Component3::component3_anchor_dom
 IsFinitelySeparated -hard-> Component3::component3_pushforward_sum
-IsFinitelySeparated -hard-> Component3::component3_telescoping
 IsFinitelySeparated -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 IsFinitelySeparated -hard-> Component3::finset_exists_minimal_subset
 IsFinitelySeparated -hard-> Component3::upper_erase_minimal_props
@@ -1599,7 +1615,6 @@ IsFinitelySeparated -hard-> TentParams::TentParams.K_pos
 IsFinitelySeparated -hard-> TentParams::TentParams.a1_pos
 IsFinitelySeparated -hard-> TentParams::TentParams.a_lt_K0
 IsFinitelySeparated -hard-> TentParams::TentParams.a_lt_a1
-IsFinitelySeparated -hard-> activeProfiles
 IsFinitelySeparated -hard-> anchor
 IsFinitelySeparated -hard-> anchor::anchor.cell_dom
 IsFinitelySeparated -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -1609,6 +1624,8 @@ IsFinitelySeparated -hard-> anchor::cell_dom_aux
 IsFinitelySeparated -hard-> anchor::upper_dom_aux
 IsFinitelySeparated -hard-> anchorBound
 IsFinitelySeparated -hard-> anchorBound::anchorBound.apply
+IsFinitelySeparated -hard-> anchorBound::anchorBound.apply_eq_sum_active
+IsFinitelySeparated -hard-> anchorBound::anchorBound.le_capacity
 IsFinitelySeparated -hard-> anchorCoeff
 IsFinitelySeparated -hard-> anchorCoeff::anchorCoeff.nonneg
 IsFinitelySeparated -hard-> approxOp
@@ -1653,6 +1670,7 @@ IsFinitelySeparated -hard-> eta::eta.pos_of_nonempty
 IsFinitelySeparated -hard-> gridMesh
 IsFinitelySeparated -hard-> gridVal
 IsFinitelySeparated -hard-> kappa
+IsFinitelySeparated -hard-> kappa::kappa.le_linear
 IsFinitelySeparated -hard-> kappa::kappa.nonneg
 IsFinitelySeparated -hard-> openA
 IsFinitelySeparated -hard-> openB
@@ -1676,6 +1694,7 @@ IsFinitelySeparated -hard-> psiBuf::psiBuf.continuous
 IsFinitelySeparated -hard-> psiBuf::psiBuf.mono
 IsFinitelySeparated -hard-> psiBuf::psiBuf.self_taper_comp
 IsFinitelySeparated -hard-> rawCoeff
+IsFinitelySeparated -hard-> rawCoeff::rawCoeff.le_beta
 IsFinitelySeparated -hard-> rawCoeff::rawCoeff.nonneg
 IsFinitelySeparated -hard-> rawTerm
 IsFinitelySeparated -hard-> rawTerm::rawTerm.le_anchor
@@ -1701,7 +1720,6 @@ IsSimpleValuation -hard-> Component3
 IsSimpleValuation -hard-> Component3::ScottOpen.upper_preimage
 IsSimpleValuation -hard-> Component3::component3_anchor_dom
 IsSimpleValuation -hard-> Component3::component3_pushforward_sum
-IsSimpleValuation -hard-> Component3::component3_telescoping
 IsSimpleValuation -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 IsSimpleValuation -hard-> Component3::finset_exists_minimal_subset
 IsSimpleValuation -hard-> Component3::upper_erase_minimal_props
@@ -1748,7 +1766,6 @@ IsSimpleValuation -hard-> TentParams::TentParams.K_pos
 IsSimpleValuation -hard-> TentParams::TentParams.a1_pos
 IsSimpleValuation -hard-> TentParams::TentParams.a_lt_K0
 IsSimpleValuation -hard-> TentParams::TentParams.a_lt_a1
-IsSimpleValuation -hard-> activeProfiles
 IsSimpleValuation -hard-> anchor
 IsSimpleValuation -hard-> anchor::anchor.cell_dom
 IsSimpleValuation -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -1758,6 +1775,8 @@ IsSimpleValuation -hard-> anchor::cell_dom_aux
 IsSimpleValuation -hard-> anchor::upper_dom_aux
 IsSimpleValuation -hard-> anchorBound
 IsSimpleValuation -hard-> anchorBound::anchorBound.apply
+IsSimpleValuation -hard-> anchorBound::anchorBound.apply_eq_sum_active
+IsSimpleValuation -hard-> anchorBound::anchorBound.le_capacity
 IsSimpleValuation -hard-> anchorCoeff
 IsSimpleValuation -hard-> anchorCoeff::anchorCoeff.nonneg
 IsSimpleValuation -hard-> approxOp
@@ -1802,6 +1821,7 @@ IsSimpleValuation -hard-> eta::eta.pos_of_nonempty
 IsSimpleValuation -hard-> gridMesh
 IsSimpleValuation -hard-> gridVal
 IsSimpleValuation -hard-> kappa
+IsSimpleValuation -hard-> kappa::kappa.le_linear
 IsSimpleValuation -hard-> kappa::kappa.nonneg
 IsSimpleValuation -hard-> openA
 IsSimpleValuation -hard-> openB
@@ -1825,6 +1845,7 @@ IsSimpleValuation -hard-> psiBuf::psiBuf.continuous
 IsSimpleValuation -hard-> psiBuf::psiBuf.mono
 IsSimpleValuation -hard-> psiBuf::psiBuf.self_taper_comp
 IsSimpleValuation -hard-> rawCoeff
+IsSimpleValuation -hard-> rawCoeff::rawCoeff.le_beta
 IsSimpleValuation -hard-> rawCoeff::rawCoeff.nonneg
 IsSimpleValuation -hard-> rawTerm
 IsSimpleValuation -hard-> rawTerm::rawTerm.le_anchor
@@ -1913,7 +1934,6 @@ Misc -hard-> Component3
 Misc -hard-> Component3::ScottOpen.upper_preimage
 Misc -hard-> Component3::component3_anchor_dom
 Misc -hard-> Component3::component3_pushforward_sum
-Misc -hard-> Component3::component3_telescoping
 Misc -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 Misc -hard-> Component3::finset_exists_minimal_subset
 Misc -hard-> Component3::upper_erase_minimal_props
@@ -1956,7 +1976,6 @@ ProbValuation -hard-> Component3
 ProbValuation -hard-> Component3::ScottOpen.upper_preimage
 ProbValuation -hard-> Component3::component3_anchor_dom
 ProbValuation -hard-> Component3::component3_pushforward_sum
-ProbValuation -hard-> Component3::component3_telescoping
 ProbValuation -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 ProbValuation -hard-> Component3::finset_exists_minimal_subset
 ProbValuation -hard-> Component3::upper_erase_minimal_props
@@ -1998,7 +2017,6 @@ ProbValuation -hard-> TentParams::TentParams.K_pos
 ProbValuation -hard-> TentParams::TentParams.a1_pos
 ProbValuation -hard-> TentParams::TentParams.a_lt_K0
 ProbValuation -hard-> TentParams::TentParams.a_lt_a1
-ProbValuation -hard-> activeProfiles
 ProbValuation -hard-> anchor
 ProbValuation -hard-> anchor::anchor.cell_dom
 ProbValuation -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -2008,6 +2026,8 @@ ProbValuation -hard-> anchor::cell_dom_aux
 ProbValuation -hard-> anchor::upper_dom_aux
 ProbValuation -hard-> anchorBound
 ProbValuation -hard-> anchorBound::anchorBound.apply
+ProbValuation -hard-> anchorBound::anchorBound.apply_eq_sum_active
+ProbValuation -hard-> anchorBound::anchorBound.le_capacity
 ProbValuation -hard-> anchorCoeff
 ProbValuation -hard-> anchorCoeff::anchorCoeff.nonneg
 ProbValuation -hard-> approxOp
@@ -2052,6 +2072,7 @@ ProbValuation -hard-> eta::eta.pos_of_nonempty
 ProbValuation -hard-> gridMesh
 ProbValuation -hard-> gridVal
 ProbValuation -hard-> kappa
+ProbValuation -hard-> kappa::kappa.le_linear
 ProbValuation -hard-> kappa::kappa.nonneg
 ProbValuation -hard-> openA
 ProbValuation -hard-> openB
@@ -2075,6 +2096,7 @@ ProbValuation -hard-> psiBuf::psiBuf.continuous
 ProbValuation -hard-> psiBuf::psiBuf.mono
 ProbValuation -hard-> psiBuf::psiBuf.self_taper_comp
 ProbValuation -hard-> rawCoeff
+ProbValuation -hard-> rawCoeff::rawCoeff.le_beta
 ProbValuation -hard-> rawCoeff::rawCoeff.nonneg
 ProbValuation -hard-> rawTerm
 ProbValuation -hard-> rawTerm::rawTerm.le_anchor
@@ -2095,7 +2117,6 @@ ProfileData -hard-> Component3
 ProfileData -hard-> Component3::ScottOpen.upper_preimage
 ProfileData -hard-> Component3::component3_anchor_dom
 ProfileData -hard-> Component3::component3_pushforward_sum
-ProfileData -hard-> Component3::component3_telescoping
 ProfileData -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 ProfileData -hard-> Component3::finset_exists_minimal_subset
 ProfileData -hard-> Component3::upper_erase_minimal_props
@@ -2136,8 +2157,11 @@ ProfileData -hard-> TentParams::TentParams.a1_pos
 ProfileData -hard-> TentParams::TentParams.a_lt_K0
 ProfileData -hard-> TentParams::TentParams.a_lt_a1
 ProfileData -hard-> activeProfiles
+ProfileData -hard-> activeProfiles::activeProfiles.upperClosure_props
 ProfileData -hard-> anchorBound
 ProfileData -hard-> anchorBound::anchorBound.apply
+ProfileData -hard-> anchorBound::anchorBound.apply_eq_sum_active
+ProfileData -hard-> anchorBound::anchorBound.le_capacity
 ProfileData -hard-> anchorCoeff
 ProfileData -hard-> anchorCoeff::anchorCoeff.nonneg
 ProfileData -hard-> approxOp
@@ -2170,6 +2194,8 @@ ProfileData -hard-> clamp::clamp.nonneg
 ProfileData -hard-> clamp::clamp.ofReal
 ProfileData -hard-> clamp::clamp.ofReal_le
 ProfileData -hard-> coeffMax
+ProfileData -hard-> component3Telescoping
+ProfileData -hard-> component3Telescoping::component3_telescoping
 ProfileData -hard-> eta
 ProfileData -hard-> eta::eta.nonneg
 ProfileData -hard-> eta::eta.one_sub_pos
@@ -2178,6 +2204,7 @@ ProfileData -hard-> eta::eta.pos_of_nonempty
 ProfileData -hard-> gridMesh
 ProfileData -hard-> gridVal
 ProfileData -hard-> kappa
+ProfileData -hard-> kappa::kappa.le_linear
 ProfileData -hard-> kappa::kappa.nonneg
 ProfileData -hard-> psiBuf
 ProfileData -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -2186,6 +2213,7 @@ ProfileData -hard-> psiBuf::psiBuf.continuous
 ProfileData -hard-> psiBuf::psiBuf.mono
 ProfileData -hard-> psiBuf::psiBuf.self_taper_comp
 ProfileData -hard-> rawCoeff
+ProfileData -hard-> rawCoeff::rawCoeff.le_beta
 ProfileData -hard-> rawCoeff::rawCoeff.nonneg
 ProfileData -hard-> rawTerm
 ProfileData -hard-> rawTerm::rawTerm.le_anchor
@@ -2198,6 +2226,7 @@ ProfileData -hard-> sqFamily::sqFamily.nonempty
 ProfileData::ProfileData.B_sub_A -hard-> ProfileData
 ProfileData::ProfileData.B_sub_A -uses-> cellVal
 ProfileData::ProfileData.B_sub_A -uses-> cellVal::anchor_dom
+ProfileData::ProfileData.B_sub_A -uses-> rawCoeff::rawCoeff.le_beta
 ProfileData::ProfileData.B_sub_A -uses-> rawCoeff::rawCoeff.nonneg
 ScottContinuous -hard-> Component1
 ScottContinuous -hard-> Component1::batch_reaching_list
@@ -2210,7 +2239,6 @@ ScottContinuous -hard-> Component3
 ScottContinuous -hard-> Component3::ScottOpen.upper_preimage
 ScottContinuous -hard-> Component3::component3_anchor_dom
 ScottContinuous -hard-> Component3::component3_pushforward_sum
-ScottContinuous -hard-> Component3::component3_telescoping
 ScottContinuous -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 ScottContinuous -hard-> Component3::finset_exists_minimal_subset
 ScottContinuous -hard-> Component3::upper_erase_minimal_props
@@ -2271,7 +2299,6 @@ ScottContinuous -hard-> TentParams::TentParams.K_pos
 ScottContinuous -hard-> TentParams::TentParams.a1_pos
 ScottContinuous -hard-> TentParams::TentParams.a_lt_K0
 ScottContinuous -hard-> TentParams::TentParams.a_lt_a1
-ScottContinuous -hard-> activeProfiles
 ScottContinuous -hard-> anchor
 ScottContinuous -hard-> anchor::anchor.cell_dom
 ScottContinuous -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -2281,6 +2308,8 @@ ScottContinuous -hard-> anchor::cell_dom_aux
 ScottContinuous -hard-> anchor::upper_dom_aux
 ScottContinuous -hard-> anchorBound
 ScottContinuous -hard-> anchorBound::anchorBound.apply
+ScottContinuous -hard-> anchorBound::anchorBound.apply_eq_sum_active
+ScottContinuous -hard-> anchorBound::anchorBound.le_capacity
 ScottContinuous -hard-> anchorCoeff
 ScottContinuous -hard-> anchorCoeff::anchorCoeff.nonneg
 ScottContinuous -hard-> approxOp
@@ -2327,6 +2356,7 @@ ScottContinuous -hard-> eta::eta.pos_of_nonempty
 ScottContinuous -hard-> gridMesh
 ScottContinuous -hard-> gridVal
 ScottContinuous -hard-> kappa
+ScottContinuous -hard-> kappa::kappa.le_linear
 ScottContinuous -hard-> kappa::kappa.nonneg
 ScottContinuous -hard-> openA
 ScottContinuous -hard-> openB
@@ -2352,6 +2382,7 @@ ScottContinuous -hard-> psiBuf::psiBuf.self_taper_comp
 ScottContinuous -hard-> pushforward
 ScottContinuous -hard-> pushforward::pushforward.scott
 ScottContinuous -hard-> rawCoeff
+ScottContinuous -hard-> rawCoeff::rawCoeff.le_beta
 ScottContinuous -hard-> rawCoeff::rawCoeff.nonneg
 ScottContinuous -hard-> rawTerm
 ScottContinuous -hard-> rawTerm::rawTerm.le_anchor
@@ -2376,7 +2407,6 @@ ScottOpen -hard-> Component3
 ScottOpen -hard-> Component3::ScottOpen.upper_preimage
 ScottOpen -hard-> Component3::component3_anchor_dom
 ScottOpen -hard-> Component3::component3_pushforward_sum
-ScottOpen -hard-> Component3::component3_telescoping
 ScottOpen -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 ScottOpen -hard-> Component3::finset_exists_minimal_subset
 ScottOpen -hard-> Component3::upper_erase_minimal_props
@@ -2481,6 +2511,7 @@ ScottOpen -hard-> TentParams::TentParams.a1_pos
 ScottOpen -hard-> TentParams::TentParams.a_lt_K0
 ScottOpen -hard-> TentParams::TentParams.a_lt_a1
 ScottOpen -hard-> activeProfiles
+ScottOpen -hard-> activeProfiles::activeProfiles.upperClosure_props
 ScottOpen -hard-> anchor
 ScottOpen -hard-> anchor::anchor.cell_dom
 ScottOpen -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -2490,6 +2521,8 @@ ScottOpen -hard-> anchor::cell_dom_aux
 ScottOpen -hard-> anchor::upper_dom_aux
 ScottOpen -hard-> anchorBound
 ScottOpen -hard-> anchorBound::anchorBound.apply
+ScottOpen -hard-> anchorBound::anchorBound.apply_eq_sum_active
+ScottOpen -hard-> anchorBound::anchorBound.le_capacity
 ScottOpen -hard-> anchorCoeff
 ScottOpen -hard-> anchorCoeff::anchorCoeff.nonneg
 ScottOpen -hard-> approxOp
@@ -2528,6 +2561,8 @@ ScottOpen -hard-> clamp::clamp.nonneg
 ScottOpen -hard-> clamp::clamp.ofReal
 ScottOpen -hard-> clamp::clamp.ofReal_le
 ScottOpen -hard-> coeffMax
+ScottOpen -hard-> component3Telescoping
+ScottOpen -hard-> component3Telescoping::component3_telescoping
 ScottOpen -hard-> diffVal
 ScottOpen -hard-> diffVal::diffVal.modular
 ScottOpen -hard-> diffVal::diffVal.mono
@@ -2551,6 +2586,7 @@ ScottOpen -hard-> gridMesh
 ScottOpen -hard-> gridVal
 ScottOpen -hard-> indReal
 ScottOpen -hard-> kappa
+ScottOpen -hard-> kappa::kappa.le_linear
 ScottOpen -hard-> kappa::kappa.nonneg
 ScottOpen -hard-> openA
 ScottOpen -hard-> openB
@@ -2588,6 +2624,7 @@ ScottOpen -hard-> psiBuf::psiBuf.self_taper_comp
 ScottOpen -hard-> pushforward
 ScottOpen -hard-> pushforward::pushforward.scott
 ScottOpen -hard-> rawCoeff
+ScottOpen -hard-> rawCoeff::rawCoeff.le_beta
 ScottOpen -hard-> rawCoeff::rawCoeff.nonneg
 ScottOpen -hard-> rawTerm
 ScottOpen -hard-> rawTerm::rawTerm.le_anchor
@@ -2651,7 +2688,6 @@ SubprobSet -hard-> Component3
 SubprobSet -hard-> Component3::ScottOpen.upper_preimage
 SubprobSet -hard-> Component3::component3_anchor_dom
 SubprobSet -hard-> Component3::component3_pushforward_sum
-SubprobSet -hard-> Component3::component3_telescoping
 SubprobSet -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 SubprobSet -hard-> Component3::finset_exists_minimal_subset
 SubprobSet -hard-> Component3::upper_erase_minimal_props
@@ -2698,7 +2734,6 @@ SubprobSet -hard-> TentParams::TentParams.K_pos
 SubprobSet -hard-> TentParams::TentParams.a1_pos
 SubprobSet -hard-> TentParams::TentParams.a_lt_K0
 SubprobSet -hard-> TentParams::TentParams.a_lt_a1
-SubprobSet -hard-> activeProfiles
 SubprobSet -hard-> anchor
 SubprobSet -hard-> anchor::anchor.cell_dom
 SubprobSet -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -2708,6 +2743,8 @@ SubprobSet -hard-> anchor::cell_dom_aux
 SubprobSet -hard-> anchor::upper_dom_aux
 SubprobSet -hard-> anchorBound
 SubprobSet -hard-> anchorBound::anchorBound.apply
+SubprobSet -hard-> anchorBound::anchorBound.apply_eq_sum_active
+SubprobSet -hard-> anchorBound::anchorBound.le_capacity
 SubprobSet -hard-> anchorCoeff
 SubprobSet -hard-> anchorCoeff::anchorCoeff.nonneg
 SubprobSet -hard-> approxOp
@@ -2752,6 +2789,7 @@ SubprobSet -hard-> eta::eta.pos_of_nonempty
 SubprobSet -hard-> gridMesh
 SubprobSet -hard-> gridVal
 SubprobSet -hard-> kappa
+SubprobSet -hard-> kappa::kappa.le_linear
 SubprobSet -hard-> kappa::kappa.nonneg
 SubprobSet -hard-> openA
 SubprobSet -hard-> openB
@@ -2775,6 +2813,7 @@ SubprobSet -hard-> psiBuf::psiBuf.continuous
 SubprobSet -hard-> psiBuf::psiBuf.mono
 SubprobSet -hard-> psiBuf::psiBuf.self_taper_comp
 SubprobSet -hard-> rawCoeff
+SubprobSet -hard-> rawCoeff::rawCoeff.le_beta
 SubprobSet -hard-> rawCoeff::rawCoeff.nonneg
 SubprobSet -hard-> rawTerm
 SubprobSet -hard-> rawTerm::rawTerm.le_anchor
@@ -2797,7 +2836,6 @@ SubprobValuation -hard-> Component3
 SubprobValuation -hard-> Component3::ScottOpen.upper_preimage
 SubprobValuation -hard-> Component3::component3_anchor_dom
 SubprobValuation -hard-> Component3::component3_pushforward_sum
-SubprobValuation -hard-> Component3::component3_telescoping
 SubprobValuation -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 SubprobValuation -hard-> Component3::finset_exists_minimal_subset
 SubprobValuation -hard-> Component3::upper_erase_minimal_props
@@ -2839,7 +2877,6 @@ SubprobValuation -hard-> TentParams::TentParams.K_pos
 SubprobValuation -hard-> TentParams::TentParams.a1_pos
 SubprobValuation -hard-> TentParams::TentParams.a_lt_K0
 SubprobValuation -hard-> TentParams::TentParams.a_lt_a1
-SubprobValuation -hard-> activeProfiles
 SubprobValuation -hard-> anchor
 SubprobValuation -hard-> anchor::anchor.cell_dom
 SubprobValuation -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -2849,6 +2886,8 @@ SubprobValuation -hard-> anchor::cell_dom_aux
 SubprobValuation -hard-> anchor::upper_dom_aux
 SubprobValuation -hard-> anchorBound
 SubprobValuation -hard-> anchorBound::anchorBound.apply
+SubprobValuation -hard-> anchorBound::anchorBound.apply_eq_sum_active
+SubprobValuation -hard-> anchorBound::anchorBound.le_capacity
 SubprobValuation -hard-> anchorCoeff
 SubprobValuation -hard-> anchorCoeff::anchorCoeff.nonneg
 SubprobValuation -hard-> approxOp
@@ -2893,6 +2932,7 @@ SubprobValuation -hard-> eta::eta.pos_of_nonempty
 SubprobValuation -hard-> gridMesh
 SubprobValuation -hard-> gridVal
 SubprobValuation -hard-> kappa
+SubprobValuation -hard-> kappa::kappa.le_linear
 SubprobValuation -hard-> kappa::kappa.nonneg
 SubprobValuation -hard-> openA
 SubprobValuation -hard-> openB
@@ -2916,6 +2956,7 @@ SubprobValuation -hard-> psiBuf::psiBuf.continuous
 SubprobValuation -hard-> psiBuf::psiBuf.mono
 SubprobValuation -hard-> psiBuf::psiBuf.self_taper_comp
 SubprobValuation -hard-> rawCoeff
+SubprobValuation -hard-> rawCoeff::rawCoeff.le_beta
 SubprobValuation -hard-> rawCoeff::rawCoeff.nonneg
 SubprobValuation -hard-> rawTerm
 SubprobValuation -hard-> rawTerm::rawTerm.le_anchor
@@ -2941,7 +2982,6 @@ TentParams -hard-> Component3
 TentParams -hard-> Component3::ScottOpen.upper_preimage
 TentParams -hard-> Component3::component3_anchor_dom
 TentParams -hard-> Component3::component3_pushforward_sum
-TentParams -hard-> Component3::component3_telescoping
 TentParams -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 TentParams -hard-> Component3::finset_exists_minimal_subset
 TentParams -hard-> Component3::upper_erase_minimal_props
@@ -3001,9 +3041,10 @@ TentParams -hard-> WPlusReal::WPlusReal.convex_upper
 TentParams -hard-> WPlusReal::WPlusReal.eq_of_mem_frontier_Iic
 TentParams -hard-> WPlusReal::WPlusReal.eq_zero_of_le_a
 TentParams -hard-> WPlusReal::WPlusReal.mul_log_div_le_sub
-TentParams -hard-> activeProfiles
 TentParams -hard-> anchorBound
 TentParams -hard-> anchorBound::anchorBound.apply
+TentParams -hard-> anchorBound::anchorBound.apply_eq_sum_active
+TentParams -hard-> anchorBound::anchorBound.le_capacity
 TentParams -hard-> anchorCoeff
 TentParams -hard-> anchorCoeff::anchorCoeff.nonneg
 TentParams -hard-> approxOp
@@ -3039,6 +3080,7 @@ TentParams -hard-> eta::eta.pos_of_nonempty
 TentParams -hard-> gridMesh
 TentParams -hard-> gridVal
 TentParams -hard-> kappa
+TentParams -hard-> kappa::kappa.le_linear
 TentParams -hard-> kappa::kappa.nonneg
 TentParams -hard-> psiBuf
 TentParams -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -3057,6 +3099,7 @@ TentParams -hard-> psiReal::psiReal.mono
 TentParams -hard-> psiReal::psiReal.nonneg
 TentParams -hard-> psiReal::psiReal.self_taper
 TentParams -hard-> rawCoeff
+TentParams -hard-> rawCoeff::rawCoeff.le_beta
 TentParams -hard-> rawCoeff::rawCoeff.nonneg
 TentParams -hard-> rawTerm
 TentParams -hard-> rawTerm::rawTerm.le_anchor
@@ -3145,7 +3188,6 @@ WPlusReal -hard-> Component3
 WPlusReal -hard-> Component3::ScottOpen.upper_preimage
 WPlusReal -hard-> Component3::component3_anchor_dom
 WPlusReal -hard-> Component3::component3_pushforward_sum
-WPlusReal -hard-> Component3::component3_telescoping
 WPlusReal -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 WPlusReal -hard-> Component3::finset_exists_minimal_subset
 WPlusReal -hard-> Component3::upper_erase_minimal_props
@@ -3190,9 +3232,10 @@ WPlusReal -hard-> Main::V_one_twoPoint_not_FS
 WPlusReal -hard-> Main::prob_retract_of_subprob
 WPlusReal -hard-> Misc
 WPlusReal -hard-> Misc::mul_log_div_le_sub
-WPlusReal -hard-> activeProfiles
 WPlusReal -hard-> anchorBound
 WPlusReal -hard-> anchorBound::anchorBound.apply
+WPlusReal -hard-> anchorBound::anchorBound.apply_eq_sum_active
+WPlusReal -hard-> anchorBound::anchorBound.le_capacity
 WPlusReal -hard-> anchorCoeff
 WPlusReal -hard-> anchorCoeff::anchorCoeff.nonneg
 WPlusReal -hard-> approxOp
@@ -3218,6 +3261,7 @@ WPlusReal -hard-> eta::eta.pos_of_nonempty
 WPlusReal -hard-> gridMesh
 WPlusReal -hard-> gridVal
 WPlusReal -hard-> kappa
+WPlusReal -hard-> kappa::kappa.le_linear
 WPlusReal -hard-> kappa::kappa.nonneg
 WPlusReal -hard-> psiBuf
 WPlusReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -3236,6 +3280,7 @@ WPlusReal -hard-> psiReal::psiReal.mono
 WPlusReal -hard-> psiReal::psiReal.nonneg
 WPlusReal -hard-> psiReal::psiReal.self_taper
 WPlusReal -hard-> rawCoeff
+WPlusReal -hard-> rawCoeff::rawCoeff.le_beta
 WPlusReal -hard-> rawCoeff::rawCoeff.nonneg
 WPlusReal -hard-> rawTerm
 WPlusReal -hard-> rawTerm::rawTerm.le_anchor
@@ -3285,7 +3330,6 @@ WayBelow -hard-> Component3
 WayBelow -hard-> Component3::ScottOpen.upper_preimage
 WayBelow -hard-> Component3::component3_anchor_dom
 WayBelow -hard-> Component3::component3_pushforward_sum
-WayBelow -hard-> Component3::component3_telescoping
 WayBelow -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 WayBelow -hard-> Component3::finset_exists_minimal_subset
 WayBelow -hard-> Component3::upper_erase_minimal_props
@@ -3380,7 +3424,6 @@ WayBelow -hard-> TentParams::TentParams.K_pos
 WayBelow -hard-> TentParams::TentParams.a1_pos
 WayBelow -hard-> TentParams::TentParams.a_lt_K0
 WayBelow -hard-> TentParams::TentParams.a_lt_a1
-WayBelow -hard-> activeProfiles
 WayBelow -hard-> anchor
 WayBelow -hard-> anchor::anchor.cell_dom
 WayBelow -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -3390,6 +3433,8 @@ WayBelow -hard-> anchor::cell_dom_aux
 WayBelow -hard-> anchor::upper_dom_aux
 WayBelow -hard-> anchorBound
 WayBelow -hard-> anchorBound::anchorBound.apply
+WayBelow -hard-> anchorBound::anchorBound.apply_eq_sum_active
+WayBelow -hard-> anchorBound::anchorBound.le_capacity
 WayBelow -hard-> anchorCoeff
 WayBelow -hard-> anchorCoeff::anchorCoeff.nonneg
 WayBelow -hard-> approxOp
@@ -3443,6 +3488,7 @@ WayBelow -hard-> eta::eta.pos_of_nonempty
 WayBelow -hard-> gridMesh
 WayBelow -hard-> gridVal
 WayBelow -hard-> kappa
+WayBelow -hard-> kappa::kappa.le_linear
 WayBelow -hard-> kappa::kappa.nonneg
 WayBelow -hard-> openA
 WayBelow -hard-> openB
@@ -3466,6 +3512,7 @@ WayBelow -hard-> psiBuf::psiBuf.continuous
 WayBelow -hard-> psiBuf::psiBuf.mono
 WayBelow -hard-> psiBuf::psiBuf.self_taper_comp
 WayBelow -hard-> rawCoeff
+WayBelow -hard-> rawCoeff::rawCoeff.le_beta
 WayBelow -hard-> rawCoeff::rawCoeff.nonneg
 WayBelow -hard-> rawTerm
 WayBelow -hard-> rawTerm::rawTerm.le_anchor
@@ -3525,7 +3572,6 @@ activeProfiles -hard-> Component3
 activeProfiles -hard-> Component3::ScottOpen.upper_preimage
 activeProfiles -hard-> Component3::component3_anchor_dom
 activeProfiles -hard-> Component3::component3_pushforward_sum
-activeProfiles -hard-> Component3::component3_telescoping
 activeProfiles -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 activeProfiles -hard-> Component3::finset_exists_minimal_subset
 activeProfiles -hard-> Component3::upper_erase_minimal_props
@@ -3558,6 +3604,10 @@ activeProfiles -hard-> Main::V_one_twoPoint_not_FS
 activeProfiles -hard-> Main::prob_retract_of_subprob
 activeProfiles -hard-> Misc
 activeProfiles -hard-> Misc::mul_log_div_le_sub
+activeProfiles -hard-> anchorBound
+activeProfiles -hard-> anchorBound::anchorBound.apply
+activeProfiles -hard-> anchorBound::anchorBound.apply_eq_sum_active
+activeProfiles -hard-> anchorBound::anchorBound.le_capacity
 activeProfiles -hard-> gridMesh
 activeProfiles -hard-> gridVal
 activeProfiles -hard-> sqFamily
@@ -3566,6 +3616,8 @@ activeProfiles -hard-> sqFamily::sqFamily.dominated_pair
 activeProfiles -hard-> sqFamily::sqFamily.fs
 activeProfiles -hard-> sqFamily::sqFamily.isLUB
 activeProfiles -hard-> sqFamily::sqFamily.nonempty
+activeProfiles::activeProfiles.upperClosure_props -hard-> activeProfiles
+activeProfiles::activeProfiles.upperClosure_props -uses-> anchorBound::anchorBound.le_capacity
 anchor -hard-> Component1
 anchor -hard-> Component1::batch_reaching_list
 anchor -hard-> Component1::component1_square_saturation
@@ -3577,7 +3629,6 @@ anchor -hard-> Component3
 anchor -hard-> Component3::ScottOpen.upper_preimage
 anchor -hard-> Component3::component3_anchor_dom
 anchor -hard-> Component3::component3_pushforward_sum
-anchor -hard-> Component3::component3_telescoping
 anchor -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 anchor -hard-> Component3::finset_exists_minimal_subset
 anchor -hard-> Component3::upper_erase_minimal_props
@@ -3619,9 +3670,10 @@ anchor -hard-> TentParams::TentParams.K_pos
 anchor -hard-> TentParams::TentParams.a1_pos
 anchor -hard-> TentParams::TentParams.a_lt_K0
 anchor -hard-> TentParams::TentParams.a_lt_a1
-anchor -hard-> activeProfiles
 anchor -hard-> anchorBound
 anchor -hard-> anchorBound::anchorBound.apply
+anchor -hard-> anchorBound::anchorBound.apply_eq_sum_active
+anchor -hard-> anchorBound::anchorBound.le_capacity
 anchor -hard-> anchorCoeff
 anchor -hard-> anchorCoeff::anchorCoeff.nonneg
 anchor -hard-> approxOp
@@ -3660,6 +3712,7 @@ anchor -hard-> eta::eta.pos_of_nonempty
 anchor -hard-> gridMesh
 anchor -hard-> gridVal
 anchor -hard-> kappa
+anchor -hard-> kappa::kappa.le_linear
 anchor -hard-> kappa::kappa.nonneg
 anchor -hard-> psiBuf
 anchor -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -3668,6 +3721,7 @@ anchor -hard-> psiBuf::psiBuf.continuous
 anchor -hard-> psiBuf::psiBuf.mono
 anchor -hard-> psiBuf::psiBuf.self_taper_comp
 anchor -hard-> rawCoeff
+anchor -hard-> rawCoeff::rawCoeff.le_beta
 anchor -hard-> rawCoeff::rawCoeff.nonneg
 anchor -hard-> rawTerm
 anchor -hard-> rawTerm::rawTerm.le_anchor
@@ -3705,7 +3759,6 @@ anchorBound -hard-> Component3
 anchorBound -hard-> Component3::ScottOpen.upper_preimage
 anchorBound -hard-> Component3::component3_anchor_dom
 anchorBound -hard-> Component3::component3_pushforward_sum
-anchorBound -hard-> Component3::component3_telescoping
 anchorBound -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 anchorBound -hard-> Component3::finset_exists_minimal_subset
 anchorBound -hard-> Component3::upper_erase_minimal_props
@@ -3738,7 +3791,6 @@ anchorBound -hard-> Main::V_one_twoPoint_not_FS
 anchorBound -hard-> Main::prob_retract_of_subprob
 anchorBound -hard-> Misc
 anchorBound -hard-> Misc::mul_log_div_le_sub
-anchorBound -hard-> activeProfiles
 anchorBound -hard-> approxOp
 anchorBound -hard-> approxOp::approxOp.apply
 anchorBound -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -3762,7 +3814,12 @@ anchorBound -hard-> sqFamily::sqFamily.fs
 anchorBound -hard-> sqFamily::sqFamily.isLUB
 anchorBound -hard-> sqFamily::sqFamily.nonempty
 anchorBound::anchorBound.apply -hard-> anchorBound
+anchorBound::anchorBound.apply -uses-> anchorBound::anchorBound.le_capacity
 anchorBound::anchorBound.apply -uses-> approxOp::approxOp.apply
+anchorBound::anchorBound.apply_eq_sum_active -hard-> anchorBound
+anchorBound::anchorBound.apply_eq_sum_active -uses-> anchorBound::anchorBound.le_capacity
+anchorBound::anchorBound.le_capacity -hard-> anchorBound
+anchorBound::anchorBound.le_capacity -uses-> approxOp::approxOp.le_capacity
 anchorCoeff -hard-> Component1
 anchorCoeff -hard-> Component1::batch_reaching_list
 anchorCoeff -hard-> Component1::component1_square_saturation
@@ -3774,7 +3831,6 @@ anchorCoeff -hard-> Component3
 anchorCoeff -hard-> Component3::ScottOpen.upper_preimage
 anchorCoeff -hard-> Component3::component3_anchor_dom
 anchorCoeff -hard-> Component3::component3_pushforward_sum
-anchorCoeff -hard-> Component3::component3_telescoping
 anchorCoeff -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 anchorCoeff -hard-> Component3::finset_exists_minimal_subset
 anchorCoeff -hard-> Component3::upper_erase_minimal_props
@@ -3807,9 +3863,10 @@ anchorCoeff -hard-> Main::V_one_twoPoint_not_FS
 anchorCoeff -hard-> Main::prob_retract_of_subprob
 anchorCoeff -hard-> Misc
 anchorCoeff -hard-> Misc::mul_log_div_le_sub
-anchorCoeff -hard-> activeProfiles
 anchorCoeff -hard-> anchorBound
 anchorCoeff -hard-> anchorBound::anchorBound.apply
+anchorCoeff -hard-> anchorBound::anchorBound.apply_eq_sum_active
+anchorCoeff -hard-> anchorBound::anchorBound.le_capacity
 anchorCoeff -hard-> approxOp
 anchorCoeff -hard-> approxOp::approxOp.apply
 anchorCoeff -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -3845,7 +3902,6 @@ approxOp -hard-> Component3
 approxOp -hard-> Component3::ScottOpen.upper_preimage
 approxOp -hard-> Component3::component3_anchor_dom
 approxOp -hard-> Component3::component3_pushforward_sum
-approxOp -hard-> Component3::component3_telescoping
 approxOp -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 approxOp -hard-> Component3::finset_exists_minimal_subset
 approxOp -hard-> Component3::upper_erase_minimal_props
@@ -3878,7 +3934,6 @@ approxOp -hard-> Main::V_one_twoPoint_not_FS
 approxOp -hard-> Main::prob_retract_of_subprob
 approxOp -hard-> Misc
 approxOp -hard-> Misc::mul_log_div_le_sub
-approxOp -hard-> activeProfiles
 approxOp -hard-> gridMesh
 approxOp -hard-> gridVal
 approxOp -hard-> sqFamily
@@ -3895,6 +3950,7 @@ approxOp::approxOp.eq_ofReal_of_finite -hard-> approxOp
 approxOp::approxOp.ge_on_plateau -hard-> approxOp
 approxOp::approxOp.ge_sum_rawTerm -hard-> approxOp
 approxOp::approxOp.le_anchorBound -hard-> approxOp
+approxOp::approxOp.le_anchorBound -uses-> approxOp::approxOp.le_capacity
 approxOp::approxOp.le_capacity -hard-> approxOp
 approxOp::approxOp.mono -hard-> approxOp
 approxOp::approxOp.mono_atom_add -hard-> approxOp
@@ -3913,7 +3969,6 @@ approxOpReal -hard-> Component3
 approxOpReal -hard-> Component3::ScottOpen.upper_preimage
 approxOpReal -hard-> Component3::component3_anchor_dom
 approxOpReal -hard-> Component3::component3_pushforward_sum
-approxOpReal -hard-> Component3::component3_telescoping
 approxOpReal -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 approxOpReal -hard-> Component3::finset_exists_minimal_subset
 approxOpReal -hard-> Component3::upper_erase_minimal_props
@@ -3977,7 +4032,6 @@ cellC -hard-> Component3
 cellC -hard-> Component3::ScottOpen.upper_preimage
 cellC -hard-> Component3::component3_anchor_dom
 cellC -hard-> Component3::component3_pushforward_sum
-cellC -hard-> Component3::component3_telescoping
 cellC -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 cellC -hard-> Component3::finset_exists_minimal_subset
 cellC -hard-> Component3::upper_erase_minimal_props
@@ -4019,7 +4073,6 @@ cellC -hard-> TentParams::TentParams.K_pos
 cellC -hard-> TentParams::TentParams.a1_pos
 cellC -hard-> TentParams::TentParams.a_lt_K0
 cellC -hard-> TentParams::TentParams.a_lt_a1
-cellC -hard-> activeProfiles
 cellC -hard-> anchor
 cellC -hard-> anchor::anchor.cell_dom
 cellC -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -4029,6 +4082,8 @@ cellC -hard-> anchor::cell_dom_aux
 cellC -hard-> anchor::upper_dom_aux
 cellC -hard-> anchorBound
 cellC -hard-> anchorBound::anchorBound.apply
+cellC -hard-> anchorBound::anchorBound.apply_eq_sum_active
+cellC -hard-> anchorBound::anchorBound.le_capacity
 cellC -hard-> anchorCoeff
 cellC -hard-> anchorCoeff::anchorCoeff.nonneg
 cellC -hard-> approxOp
@@ -4067,6 +4122,7 @@ cellC -hard-> eta::eta.pos_of_nonempty
 cellC -hard-> gridMesh
 cellC -hard-> gridVal
 cellC -hard-> kappa
+cellC -hard-> kappa::kappa.le_linear
 cellC -hard-> kappa::kappa.nonneg
 cellC -hard-> profileRep
 cellC -hard-> profileRep::profileRep.spec
@@ -4077,6 +4133,7 @@ cellC -hard-> psiBuf::psiBuf.continuous
 cellC -hard-> psiBuf::psiBuf.mono
 cellC -hard-> psiBuf::psiBuf.self_taper_comp
 cellC -hard-> rawCoeff
+cellC -hard-> rawCoeff::rawCoeff.le_beta
 cellC -hard-> rawCoeff::rawCoeff.nonneg
 cellC -hard-> rawTerm
 cellC -hard-> rawTerm::rawTerm.le_anchor
@@ -4102,7 +4159,6 @@ cellPushReal -hard-> Component3
 cellPushReal -hard-> Component3::ScottOpen.upper_preimage
 cellPushReal -hard-> Component3::component3_anchor_dom
 cellPushReal -hard-> Component3::component3_pushforward_sum
-cellPushReal -hard-> Component3::component3_telescoping
 cellPushReal -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 cellPushReal -hard-> Component3::finset_exists_minimal_subset
 cellPushReal -hard-> Component3::upper_erase_minimal_props
@@ -4153,7 +4209,6 @@ cellVal -hard-> Component3
 cellVal -hard-> Component3::ScottOpen.upper_preimage
 cellVal -hard-> Component3::component3_anchor_dom
 cellVal -hard-> Component3::component3_pushforward_sum
-cellVal -hard-> Component3::component3_telescoping
 cellVal -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 cellVal -hard-> Component3::finset_exists_minimal_subset
 cellVal -hard-> Component3::upper_erase_minimal_props
@@ -4193,9 +4248,10 @@ cellVal -hard-> TentParams::TentParams.K_pos
 cellVal -hard-> TentParams::TentParams.a1_pos
 cellVal -hard-> TentParams::TentParams.a_lt_K0
 cellVal -hard-> TentParams::TentParams.a_lt_a1
-cellVal -hard-> activeProfiles
 cellVal -hard-> anchorBound
 cellVal -hard-> anchorBound::anchorBound.apply
+cellVal -hard-> anchorBound::anchorBound.apply_eq_sum_active
+cellVal -hard-> anchorBound::anchorBound.le_capacity
 cellVal -hard-> anchorCoeff
 cellVal -hard-> anchorCoeff::anchorCoeff.nonneg
 cellVal -hard-> approxOp
@@ -4231,6 +4287,7 @@ cellVal -hard-> eta::eta.pos_of_nonempty
 cellVal -hard-> gridMesh
 cellVal -hard-> gridVal
 cellVal -hard-> kappa
+cellVal -hard-> kappa::kappa.le_linear
 cellVal -hard-> kappa::kappa.nonneg
 cellVal -hard-> psiBuf
 cellVal -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -4239,6 +4296,7 @@ cellVal -hard-> psiBuf::psiBuf.continuous
 cellVal -hard-> psiBuf::psiBuf.mono
 cellVal -hard-> psiBuf::psiBuf.self_taper_comp
 cellVal -hard-> rawCoeff
+cellVal -hard-> rawCoeff::rawCoeff.le_beta
 cellVal -hard-> rawCoeff::rawCoeff.nonneg
 cellVal -hard-> rawTerm
 cellVal -hard-> rawTerm::rawTerm.le_anchor
@@ -4265,7 +4323,6 @@ clamp -hard-> Component3
 clamp -hard-> Component3::ScottOpen.upper_preimage
 clamp -hard-> Component3::component3_anchor_dom
 clamp -hard-> Component3::component3_pushforward_sum
-clamp -hard-> Component3::component3_telescoping
 clamp -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 clamp -hard-> Component3::finset_exists_minimal_subset
 clamp -hard-> Component3::upper_erase_minimal_props
@@ -4303,9 +4360,10 @@ clamp -hard-> Main::V_one_twoPoint_not_FS
 clamp -hard-> Main::prob_retract_of_subprob
 clamp -hard-> Misc
 clamp -hard-> Misc::mul_log_div_le_sub
-clamp -hard-> activeProfiles
 clamp -hard-> anchorBound
 clamp -hard-> anchorBound::anchorBound.apply
+clamp -hard-> anchorBound::anchorBound.apply_eq_sum_active
+clamp -hard-> anchorBound::anchorBound.le_capacity
 clamp -hard-> anchorCoeff
 clamp -hard-> anchorCoeff::anchorCoeff.nonneg
 clamp -hard-> approxOp
@@ -4331,6 +4389,7 @@ clamp -hard-> eta::eta.pos_of_nonempty
 clamp -hard-> gridMesh
 clamp -hard-> gridVal
 clamp -hard-> kappa
+clamp -hard-> kappa::kappa.le_linear
 clamp -hard-> kappa::kappa.nonneg
 clamp -hard-> psiBuf
 clamp -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -4339,6 +4398,7 @@ clamp -hard-> psiBuf::psiBuf.continuous
 clamp -hard-> psiBuf::psiBuf.mono
 clamp -hard-> psiBuf::psiBuf.self_taper_comp
 clamp -hard-> rawCoeff
+clamp -hard-> rawCoeff::rawCoeff.le_beta
 clamp -hard-> rawCoeff::rawCoeff.nonneg
 clamp -hard-> rawTerm
 clamp -hard-> rawTerm::rawTerm.le_anchor
@@ -4404,7 +4464,6 @@ coeffMax -hard-> Component3
 coeffMax -hard-> Component3::ScottOpen.upper_preimage
 coeffMax -hard-> Component3::component3_anchor_dom
 coeffMax -hard-> Component3::component3_pushforward_sum
-coeffMax -hard-> Component3::component3_telescoping
 coeffMax -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 coeffMax -hard-> Component3::finset_exists_minimal_subset
 coeffMax -hard-> Component3::upper_erase_minimal_props
@@ -4437,9 +4496,10 @@ coeffMax -hard-> Main::V_one_twoPoint_not_FS
 coeffMax -hard-> Main::prob_retract_of_subprob
 coeffMax -hard-> Misc
 coeffMax -hard-> Misc::mul_log_div_le_sub
-coeffMax -hard-> activeProfiles
 coeffMax -hard-> anchorBound
 coeffMax -hard-> anchorBound::anchorBound.apply
+coeffMax -hard-> anchorBound::anchorBound.apply_eq_sum_active
+coeffMax -hard-> anchorBound::anchorBound.le_capacity
 coeffMax -hard-> approxOp
 coeffMax -hard-> approxOp::approxOp.apply
 coeffMax -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -4462,6 +4522,19 @@ coeffMax -hard-> sqFamily::sqFamily.dominated_pair
 coeffMax -hard-> sqFamily::sqFamily.fs
 coeffMax -hard-> sqFamily::sqFamily.isLUB
 coeffMax -hard-> sqFamily::sqFamily.nonempty
+component3Telescoping -hard-> Component3
+component3Telescoping -hard-> Component3::ScottOpen.upper_preimage
+component3Telescoping -hard-> Component3::component3_anchor_dom
+component3Telescoping -hard-> Component3::component3_pushforward_sum
+component3Telescoping -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
+component3Telescoping -hard-> Component3::finset_exists_minimal_subset
+component3Telescoping -hard-> Component3::upper_erase_minimal_props
+component3Telescoping -hard-> anchorBound
+component3Telescoping -hard-> anchorBound::anchorBound.apply
+component3Telescoping -hard-> anchorBound::anchorBound.apply_eq_sum_active
+component3Telescoping -hard-> anchorBound::anchorBound.le_capacity
+component3Telescoping::component3_telescoping -uses-> anchorBound::anchorBound.le_capacity
+component3Telescoping::component3_telescoping -hard-> component3Telescoping
 diffVal -hard-> Component1
 diffVal -hard-> Component1::batch_reaching_list
 diffVal -hard-> Component1::component1_square_saturation
@@ -4473,7 +4546,6 @@ diffVal -hard-> Component3
 diffVal -hard-> Component3::ScottOpen.upper_preimage
 diffVal -hard-> Component3::component3_anchor_dom
 diffVal -hard-> Component3::component3_pushforward_sum
-diffVal -hard-> Component3::component3_telescoping
 diffVal -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 diffVal -hard-> Component3::finset_exists_minimal_subset
 diffVal -hard-> Component3::upper_erase_minimal_props
@@ -4515,7 +4587,6 @@ diffVal -hard-> TentParams::TentParams.K_pos
 diffVal -hard-> TentParams::TentParams.a1_pos
 diffVal -hard-> TentParams::TentParams.a_lt_K0
 diffVal -hard-> TentParams::TentParams.a_lt_a1
-diffVal -hard-> activeProfiles
 diffVal -hard-> anchor
 diffVal -hard-> anchor::anchor.cell_dom
 diffVal -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -4525,6 +4596,8 @@ diffVal -hard-> anchor::cell_dom_aux
 diffVal -hard-> anchor::upper_dom_aux
 diffVal -hard-> anchorBound
 diffVal -hard-> anchorBound::anchorBound.apply
+diffVal -hard-> anchorBound::anchorBound.apply_eq_sum_active
+diffVal -hard-> anchorBound::anchorBound.le_capacity
 diffVal -hard-> anchorCoeff
 diffVal -hard-> anchorCoeff::anchorCoeff.nonneg
 diffVal -hard-> approxOp
@@ -4569,6 +4642,7 @@ diffVal -hard-> eta::eta.pos_of_nonempty
 diffVal -hard-> gridMesh
 diffVal -hard-> gridVal
 diffVal -hard-> kappa
+diffVal -hard-> kappa::kappa.le_linear
 diffVal -hard-> kappa::kappa.nonneg
 diffVal -hard-> openA
 diffVal -hard-> openB
@@ -4592,6 +4666,7 @@ diffVal -hard-> psiBuf::psiBuf.continuous
 diffVal -hard-> psiBuf::psiBuf.mono
 diffVal -hard-> psiBuf::psiBuf.self_taper_comp
 diffVal -hard-> rawCoeff
+diffVal -hard-> rawCoeff::rawCoeff.le_beta
 diffVal -hard-> rawCoeff::rawCoeff.nonneg
 diffVal -hard-> rawTerm
 diffVal -hard-> rawTerm::rawTerm.le_anchor
@@ -4625,7 +4700,6 @@ dirac -hard-> Component3
 dirac -hard-> Component3::ScottOpen.upper_preimage
 dirac -hard-> Component3::component3_anchor_dom
 dirac -hard-> Component3::component3_pushforward_sum
-dirac -hard-> Component3::component3_telescoping
 dirac -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 dirac -hard-> Component3::finset_exists_minimal_subset
 dirac -hard-> Component3::upper_erase_minimal_props
@@ -4717,7 +4791,6 @@ dirac -hard-> TentParams::TentParams.K_pos
 dirac -hard-> TentParams::TentParams.a1_pos
 dirac -hard-> TentParams::TentParams.a_lt_K0
 dirac -hard-> TentParams::TentParams.a_lt_a1
-dirac -hard-> activeProfiles
 dirac -hard-> anchor
 dirac -hard-> anchor::anchor.cell_dom
 dirac -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -4727,6 +4800,8 @@ dirac -hard-> anchor::cell_dom_aux
 dirac -hard-> anchor::upper_dom_aux
 dirac -hard-> anchorBound
 dirac -hard-> anchorBound::anchorBound.apply
+dirac -hard-> anchorBound::anchorBound.apply_eq_sum_active
+dirac -hard-> anchorBound::anchorBound.le_capacity
 dirac -hard-> anchorCoeff
 dirac -hard-> anchorCoeff::anchorCoeff.nonneg
 dirac -hard-> approxOp
@@ -4771,6 +4846,7 @@ dirac -hard-> eta::eta.pos_of_nonempty
 dirac -hard-> gridMesh
 dirac -hard-> gridVal
 dirac -hard-> kappa
+dirac -hard-> kappa::kappa.le_linear
 dirac -hard-> kappa::kappa.nonneg
 dirac -hard-> openA
 dirac -hard-> openB
@@ -4794,6 +4870,7 @@ dirac -hard-> psiBuf::psiBuf.continuous
 dirac -hard-> psiBuf::psiBuf.mono
 dirac -hard-> psiBuf::psiBuf.self_taper_comp
 dirac -hard-> rawCoeff
+dirac -hard-> rawCoeff::rawCoeff.le_beta
 dirac -hard-> rawCoeff::rawCoeff.nonneg
 dirac -hard-> rawTerm
 dirac -hard-> rawTerm::rawTerm.le_anchor
@@ -4837,7 +4914,6 @@ eta -hard-> Component3
 eta -hard-> Component3::ScottOpen.upper_preimage
 eta -hard-> Component3::component3_anchor_dom
 eta -hard-> Component3::component3_pushforward_sum
-eta -hard-> Component3::component3_telescoping
 eta -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 eta -hard-> Component3::finset_exists_minimal_subset
 eta -hard-> Component3::upper_erase_minimal_props
@@ -4870,9 +4946,10 @@ eta -hard-> Main::V_one_twoPoint_not_FS
 eta -hard-> Main::prob_retract_of_subprob
 eta -hard-> Misc
 eta -hard-> Misc::mul_log_div_le_sub
-eta -hard-> activeProfiles
 eta -hard-> anchorBound
 eta -hard-> anchorBound::anchorBound.apply
+eta -hard-> anchorBound::anchorBound.apply_eq_sum_active
+eta -hard-> anchorBound::anchorBound.le_capacity
 eta -hard-> anchorCoeff
 eta -hard-> anchorCoeff::anchorCoeff.nonneg
 eta -hard-> approxOp
@@ -4893,8 +4970,10 @@ eta -hard-> coeffMax
 eta -hard-> gridMesh
 eta -hard-> gridVal
 eta -hard-> kappa
+eta -hard-> kappa::kappa.le_linear
 eta -hard-> kappa::kappa.nonneg
 eta -hard-> rawCoeff
+eta -hard-> rawCoeff::rawCoeff.le_beta
 eta -hard-> rawCoeff::rawCoeff.nonneg
 eta -hard-> rawTerm
 eta -hard-> rawTerm::rawTerm.le_anchor
@@ -4904,15 +4983,19 @@ eta -hard-> sqFamily::sqFamily.dominated_pair
 eta -hard-> sqFamily::sqFamily.fs
 eta -hard-> sqFamily::sqFamily.isLUB
 eta -hard-> sqFamily::sqFamily.nonempty
+eta::eta.nonneg -uses-> anchorBound::anchorBound.le_capacity
 eta::eta.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 eta::eta.nonneg -hard-> eta
 eta::eta.nonneg -uses-> eta::eta.one_sub_sq_pos
 eta::eta.nonneg -uses-> kappa::kappa.nonneg
 eta::eta.nonneg -uses-> rawCoeff::rawCoeff.nonneg
+eta::eta.one_sub_pos -uses-> anchorBound::anchorBound.le_capacity
 eta::eta.one_sub_pos -hard-> eta
 eta::eta.one_sub_pos -uses-> kappa::kappa.nonneg
+eta::eta.one_sub_pos -uses-> rawCoeff::rawCoeff.le_beta
 eta::eta.one_sub_pos -uses-> rawCoeff::rawCoeff.nonneg
 eta::eta.one_sub_pos -uses-> rawTerm::rawTerm.le_anchor
+eta::eta.one_sub_sq_pos -uses-> anchorBound::anchorBound.le_capacity
 eta::eta.one_sub_sq_pos -hard-> eta
 eta::eta.pos_of_nonempty -hard-> eta
 gridMesh -hard-> Component1
@@ -4926,7 +5009,6 @@ gridMesh -hard-> Component3
 gridMesh -hard-> Component3::ScottOpen.upper_preimage
 gridMesh -hard-> Component3::component3_anchor_dom
 gridMesh -hard-> Component3::component3_pushforward_sum
-gridMesh -hard-> Component3::component3_telescoping
 gridMesh -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 gridMesh -hard-> Component3::finset_exists_minimal_subset
 gridMesh -hard-> Component3::upper_erase_minimal_props
@@ -4977,7 +5059,6 @@ gridVal -hard-> Component3
 gridVal -hard-> Component3::ScottOpen.upper_preimage
 gridVal -hard-> Component3::component3_anchor_dom
 gridVal -hard-> Component3::component3_pushforward_sum
-gridVal -hard-> Component3::component3_telescoping
 gridVal -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 gridVal -hard-> Component3::finset_exists_minimal_subset
 gridVal -hard-> Component3::upper_erase_minimal_props
@@ -5027,7 +5108,6 @@ indReal -hard-> Component3
 indReal -hard-> Component3::ScottOpen.upper_preimage
 indReal -hard-> Component3::component3_anchor_dom
 indReal -hard-> Component3::component3_pushforward_sum
-indReal -hard-> Component3::component3_telescoping
 indReal -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 indReal -hard-> Component3::finset_exists_minimal_subset
 indReal -hard-> Component3::upper_erase_minimal_props
@@ -5078,7 +5158,6 @@ kappa -hard-> Component3
 kappa -hard-> Component3::ScottOpen.upper_preimage
 kappa -hard-> Component3::component3_anchor_dom
 kappa -hard-> Component3::component3_pushforward_sum
-kappa -hard-> Component3::component3_telescoping
 kappa -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 kappa -hard-> Component3::finset_exists_minimal_subset
 kappa -hard-> Component3::upper_erase_minimal_props
@@ -5111,9 +5190,10 @@ kappa -hard-> Main::V_one_twoPoint_not_FS
 kappa -hard-> Main::prob_retract_of_subprob
 kappa -hard-> Misc
 kappa -hard-> Misc::mul_log_div_le_sub
-kappa -hard-> activeProfiles
 kappa -hard-> anchorBound
 kappa -hard-> anchorBound::anchorBound.apply
+kappa -hard-> anchorBound::anchorBound.apply_eq_sum_active
+kappa -hard-> anchorBound::anchorBound.le_capacity
 kappa -hard-> anchorCoeff
 kappa -hard-> anchorCoeff::anchorCoeff.nonneg
 kappa -hard-> approxOp
@@ -5134,6 +5214,7 @@ kappa -hard-> coeffMax
 kappa -hard-> gridMesh
 kappa -hard-> gridVal
 kappa -hard-> rawCoeff
+kappa -hard-> rawCoeff::rawCoeff.le_beta
 kappa -hard-> rawCoeff::rawCoeff.nonneg
 kappa -hard-> rawTerm
 kappa -hard-> rawTerm::rawTerm.le_anchor
@@ -5143,6 +5224,9 @@ kappa -hard-> sqFamily::sqFamily.dominated_pair
 kappa -hard-> sqFamily::sqFamily.fs
 kappa -hard-> sqFamily::sqFamily.isLUB
 kappa -hard-> sqFamily::sqFamily.nonempty
+kappa::kappa.le_linear -uses-> anchorBound::anchorBound.le_capacity
+kappa::kappa.le_linear -hard-> kappa
+kappa::kappa.nonneg -uses-> anchorBound::anchorBound.le_capacity
 kappa::kappa.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 kappa::kappa.nonneg -uses-> approxOp::approxOp.le_anchorBound
 kappa::kappa.nonneg -hard-> kappa
@@ -5158,7 +5242,6 @@ openA -hard-> Component3
 openA -hard-> Component3::ScottOpen.upper_preimage
 openA -hard-> Component3::component3_anchor_dom
 openA -hard-> Component3::component3_pushforward_sum
-openA -hard-> Component3::component3_telescoping
 openA -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 openA -hard-> Component3::finset_exists_minimal_subset
 openA -hard-> Component3::upper_erase_minimal_props
@@ -5200,7 +5283,6 @@ openA -hard-> TentParams::TentParams.K_pos
 openA -hard-> TentParams::TentParams.a1_pos
 openA -hard-> TentParams::TentParams.a_lt_K0
 openA -hard-> TentParams::TentParams.a_lt_a1
-openA -hard-> activeProfiles
 openA -hard-> anchor
 openA -hard-> anchor::anchor.cell_dom
 openA -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -5210,6 +5292,8 @@ openA -hard-> anchor::cell_dom_aux
 openA -hard-> anchor::upper_dom_aux
 openA -hard-> anchorBound
 openA -hard-> anchorBound::anchorBound.apply
+openA -hard-> anchorBound::anchorBound.apply_eq_sum_active
+openA -hard-> anchorBound::anchorBound.le_capacity
 openA -hard-> anchorCoeff
 openA -hard-> anchorCoeff::anchorCoeff.nonneg
 openA -hard-> approxOp
@@ -5254,6 +5338,7 @@ openA -hard-> eta::eta.pos_of_nonempty
 openA -hard-> gridMesh
 openA -hard-> gridVal
 openA -hard-> kappa
+openA -hard-> kappa::kappa.le_linear
 openA -hard-> kappa::kappa.nonneg
 openA -hard-> openB
 openA -hard-> openB::openB.subset_A
@@ -5266,6 +5351,7 @@ openA -hard-> psiBuf::psiBuf.continuous
 openA -hard-> psiBuf::psiBuf.mono
 openA -hard-> psiBuf::psiBuf.self_taper_comp
 openA -hard-> rawCoeff
+openA -hard-> rawCoeff::rawCoeff.le_beta
 openA -hard-> rawCoeff::rawCoeff.nonneg
 openA -hard-> rawTerm
 openA -hard-> rawTerm::rawTerm.le_anchor
@@ -5286,7 +5372,6 @@ openB -hard-> Component3
 openB -hard-> Component3::ScottOpen.upper_preimage
 openB -hard-> Component3::component3_anchor_dom
 openB -hard-> Component3::component3_pushforward_sum
-openB -hard-> Component3::component3_telescoping
 openB -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 openB -hard-> Component3::finset_exists_minimal_subset
 openB -hard-> Component3::upper_erase_minimal_props
@@ -5328,7 +5413,6 @@ openB -hard-> TentParams::TentParams.K_pos
 openB -hard-> TentParams::TentParams.a1_pos
 openB -hard-> TentParams::TentParams.a_lt_K0
 openB -hard-> TentParams::TentParams.a_lt_a1
-openB -hard-> activeProfiles
 openB -hard-> anchor
 openB -hard-> anchor::anchor.cell_dom
 openB -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -5338,6 +5422,8 @@ openB -hard-> anchor::cell_dom_aux
 openB -hard-> anchor::upper_dom_aux
 openB -hard-> anchorBound
 openB -hard-> anchorBound::anchorBound.apply
+openB -hard-> anchorBound::anchorBound.apply_eq_sum_active
+openB -hard-> anchorBound::anchorBound.le_capacity
 openB -hard-> anchorCoeff
 openB -hard-> anchorCoeff::anchorCoeff.nonneg
 openB -hard-> approxOp
@@ -5382,6 +5468,7 @@ openB -hard-> eta::eta.pos_of_nonempty
 openB -hard-> gridMesh
 openB -hard-> gridVal
 openB -hard-> kappa
+openB -hard-> kappa::kappa.le_linear
 openB -hard-> kappa::kappa.nonneg
 openB -hard-> profileRep
 openB -hard-> profileRep::profileRep.spec
@@ -5392,6 +5479,7 @@ openB -hard-> psiBuf::psiBuf.continuous
 openB -hard-> psiBuf::psiBuf.mono
 openB -hard-> psiBuf::psiBuf.self_taper_comp
 openB -hard-> rawCoeff
+openB -hard-> rawCoeff::rawCoeff.le_beta
 openB -hard-> rawCoeff::rawCoeff.nonneg
 openB -hard-> rawTerm
 openB -hard-> rawTerm::rawTerm.le_anchor
@@ -5496,7 +5584,6 @@ preimageUpperScottOpen -hard-> Component3
 preimageUpperScottOpen -hard-> Component3::ScottOpen.upper_preimage
 preimageUpperScottOpen -hard-> Component3::component3_anchor_dom
 preimageUpperScottOpen -hard-> Component3::component3_pushforward_sum
-preimageUpperScottOpen -hard-> Component3::component3_telescoping
 preimageUpperScottOpen -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 preimageUpperScottOpen -hard-> Component3::finset_exists_minimal_subset
 preimageUpperScottOpen -hard-> Component3::upper_erase_minimal_props
@@ -5538,7 +5625,6 @@ preimageUpperScottOpen -hard-> TentParams::TentParams.K_pos
 preimageUpperScottOpen -hard-> TentParams::TentParams.a1_pos
 preimageUpperScottOpen -hard-> TentParams::TentParams.a_lt_K0
 preimageUpperScottOpen -hard-> TentParams::TentParams.a_lt_a1
-preimageUpperScottOpen -hard-> activeProfiles
 preimageUpperScottOpen -hard-> anchor
 preimageUpperScottOpen -hard-> anchor::anchor.cell_dom
 preimageUpperScottOpen -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -5548,6 +5634,8 @@ preimageUpperScottOpen -hard-> anchor::cell_dom_aux
 preimageUpperScottOpen -hard-> anchor::upper_dom_aux
 preimageUpperScottOpen -hard-> anchorBound
 preimageUpperScottOpen -hard-> anchorBound::anchorBound.apply
+preimageUpperScottOpen -hard-> anchorBound::anchorBound.apply_eq_sum_active
+preimageUpperScottOpen -hard-> anchorBound::anchorBound.le_capacity
 preimageUpperScottOpen -hard-> anchorCoeff
 preimageUpperScottOpen -hard-> anchorCoeff::anchorCoeff.nonneg
 preimageUpperScottOpen -hard-> approxOp
@@ -5592,6 +5680,7 @@ preimageUpperScottOpen -hard-> eta::eta.pos_of_nonempty
 preimageUpperScottOpen -hard-> gridMesh
 preimageUpperScottOpen -hard-> gridVal
 preimageUpperScottOpen -hard-> kappa
+preimageUpperScottOpen -hard-> kappa::kappa.le_linear
 preimageUpperScottOpen -hard-> kappa::kappa.nonneg
 preimageUpperScottOpen -hard-> openA
 preimageUpperScottOpen -hard-> openB
@@ -5605,6 +5694,7 @@ preimageUpperScottOpen -hard-> psiBuf::psiBuf.continuous
 preimageUpperScottOpen -hard-> psiBuf::psiBuf.mono
 preimageUpperScottOpen -hard-> psiBuf::psiBuf.self_taper_comp
 preimageUpperScottOpen -hard-> rawCoeff
+preimageUpperScottOpen -hard-> rawCoeff::rawCoeff.le_beta
 preimageUpperScottOpen -hard-> rawCoeff::rawCoeff.nonneg
 preimageUpperScottOpen -hard-> rawTerm
 preimageUpperScottOpen -hard-> rawTerm::rawTerm.le_anchor
@@ -5625,7 +5715,6 @@ profile -hard-> Component3
 profile -hard-> Component3::ScottOpen.upper_preimage
 profile -hard-> Component3::component3_anchor_dom
 profile -hard-> Component3::component3_pushforward_sum
-profile -hard-> Component3::component3_telescoping
 profile -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 profile -hard-> Component3::finset_exists_minimal_subset
 profile -hard-> Component3::upper_erase_minimal_props
@@ -5667,7 +5756,6 @@ profile -hard-> TentParams::TentParams.K_pos
 profile -hard-> TentParams::TentParams.a1_pos
 profile -hard-> TentParams::TentParams.a_lt_K0
 profile -hard-> TentParams::TentParams.a_lt_a1
-profile -hard-> activeProfiles
 profile -hard-> anchor
 profile -hard-> anchor::anchor.cell_dom
 profile -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -5677,6 +5765,8 @@ profile -hard-> anchor::cell_dom_aux
 profile -hard-> anchor::upper_dom_aux
 profile -hard-> anchorBound
 profile -hard-> anchorBound::anchorBound.apply
+profile -hard-> anchorBound::anchorBound.apply_eq_sum_active
+profile -hard-> anchorBound::anchorBound.le_capacity
 profile -hard-> anchorCoeff
 profile -hard-> anchorCoeff::anchorCoeff.nonneg
 profile -hard-> approxOp
@@ -5721,6 +5811,7 @@ profile -hard-> eta::eta.pos_of_nonempty
 profile -hard-> gridMesh
 profile -hard-> gridVal
 profile -hard-> kappa
+profile -hard-> kappa::kappa.le_linear
 profile -hard-> kappa::kappa.nonneg
 profile -hard-> openA
 profile -hard-> openB
@@ -5737,6 +5828,7 @@ profile -hard-> psiBuf::psiBuf.continuous
 profile -hard-> psiBuf::psiBuf.mono
 profile -hard-> psiBuf::psiBuf.self_taper_comp
 profile -hard-> rawCoeff
+profile -hard-> rawCoeff::rawCoeff.le_beta
 profile -hard-> rawCoeff::rawCoeff.nonneg
 profile -hard-> rawTerm
 profile -hard-> rawTerm::rawTerm.le_anchor
@@ -5786,7 +5878,6 @@ profileRange -hard-> Component3
 profileRange -hard-> Component3::ScottOpen.upper_preimage
 profileRange -hard-> Component3::component3_anchor_dom
 profileRange -hard-> Component3::component3_pushforward_sum
-profileRange -hard-> Component3::component3_telescoping
 profileRange -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 profileRange -hard-> Component3::finset_exists_minimal_subset
 profileRange -hard-> Component3::upper_erase_minimal_props
@@ -5828,7 +5919,6 @@ profileRange -hard-> TentParams::TentParams.K_pos
 profileRange -hard-> TentParams::TentParams.a1_pos
 profileRange -hard-> TentParams::TentParams.a_lt_K0
 profileRange -hard-> TentParams::TentParams.a_lt_a1
-profileRange -hard-> activeProfiles
 profileRange -hard-> anchor
 profileRange -hard-> anchor::anchor.cell_dom
 profileRange -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -5838,6 +5928,8 @@ profileRange -hard-> anchor::cell_dom_aux
 profileRange -hard-> anchor::upper_dom_aux
 profileRange -hard-> anchorBound
 profileRange -hard-> anchorBound::anchorBound.apply
+profileRange -hard-> anchorBound::anchorBound.apply_eq_sum_active
+profileRange -hard-> anchorBound::anchorBound.le_capacity
 profileRange -hard-> anchorCoeff
 profileRange -hard-> anchorCoeff::anchorCoeff.nonneg
 profileRange -hard-> approxOp
@@ -5882,6 +5974,7 @@ profileRange -hard-> eta::eta.pos_of_nonempty
 profileRange -hard-> gridMesh
 profileRange -hard-> gridVal
 profileRange -hard-> kappa
+profileRange -hard-> kappa::kappa.le_linear
 profileRange -hard-> kappa::kappa.nonneg
 profileRange -hard-> openA
 profileRange -hard-> openB
@@ -5896,6 +5989,7 @@ profileRange -hard-> psiBuf::psiBuf.continuous
 profileRange -hard-> psiBuf::psiBuf.mono
 profileRange -hard-> psiBuf::psiBuf.self_taper_comp
 profileRange -hard-> rawCoeff
+profileRange -hard-> rawCoeff::rawCoeff.le_beta
 profileRange -hard-> rawCoeff::rawCoeff.nonneg
 profileRange -hard-> rawTerm
 profileRange -hard-> rawTerm::rawTerm.le_anchor
@@ -5922,7 +6016,6 @@ profileRep -hard-> Component3
 profileRep -hard-> Component3::ScottOpen.upper_preimage
 profileRep -hard-> Component3::component3_anchor_dom
 profileRep -hard-> Component3::component3_pushforward_sum
-profileRep -hard-> Component3::component3_telescoping
 profileRep -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 profileRep -hard-> Component3::finset_exists_minimal_subset
 profileRep -hard-> Component3::upper_erase_minimal_props
@@ -5964,7 +6057,6 @@ profileRep -hard-> TentParams::TentParams.K_pos
 profileRep -hard-> TentParams::TentParams.a1_pos
 profileRep -hard-> TentParams::TentParams.a_lt_K0
 profileRep -hard-> TentParams::TentParams.a_lt_a1
-profileRep -hard-> activeProfiles
 profileRep -hard-> anchor
 profileRep -hard-> anchor::anchor.cell_dom
 profileRep -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -5974,6 +6066,8 @@ profileRep -hard-> anchor::cell_dom_aux
 profileRep -hard-> anchor::upper_dom_aux
 profileRep -hard-> anchorBound
 profileRep -hard-> anchorBound::anchorBound.apply
+profileRep -hard-> anchorBound::anchorBound.apply_eq_sum_active
+profileRep -hard-> anchorBound::anchorBound.le_capacity
 profileRep -hard-> anchorCoeff
 profileRep -hard-> anchorCoeff::anchorCoeff.nonneg
 profileRep -hard-> approxOp
@@ -6012,6 +6106,7 @@ profileRep -hard-> eta::eta.pos_of_nonempty
 profileRep -hard-> gridMesh
 profileRep -hard-> gridVal
 profileRep -hard-> kappa
+profileRep -hard-> kappa::kappa.le_linear
 profileRep -hard-> kappa::kappa.nonneg
 profileRep -hard-> psiBuf
 profileRep -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -6020,6 +6115,7 @@ profileRep -hard-> psiBuf::psiBuf.continuous
 profileRep -hard-> psiBuf::psiBuf.mono
 profileRep -hard-> psiBuf::psiBuf.self_taper_comp
 profileRep -hard-> rawCoeff
+profileRep -hard-> rawCoeff::rawCoeff.le_beta
 profileRep -hard-> rawCoeff::rawCoeff.nonneg
 profileRep -hard-> rawTerm
 profileRep -hard-> rawTerm::rawTerm.le_anchor
@@ -6043,7 +6139,6 @@ psiBuf -hard-> Component3
 psiBuf -hard-> Component3::ScottOpen.upper_preimage
 psiBuf -hard-> Component3::component3_anchor_dom
 psiBuf -hard-> Component3::component3_pushforward_sum
-psiBuf -hard-> Component3::component3_telescoping
 psiBuf -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 psiBuf -hard-> Component3::finset_exists_minimal_subset
 psiBuf -hard-> Component3::upper_erase_minimal_props
@@ -6076,9 +6171,10 @@ psiBuf -hard-> Main::V_one_twoPoint_not_FS
 psiBuf -hard-> Main::prob_retract_of_subprob
 psiBuf -hard-> Misc
 psiBuf -hard-> Misc::mul_log_div_le_sub
-psiBuf -hard-> activeProfiles
 psiBuf -hard-> anchorBound
 psiBuf -hard-> anchorBound::anchorBound.apply
+psiBuf -hard-> anchorBound::anchorBound.apply_eq_sum_active
+psiBuf -hard-> anchorBound::anchorBound.le_capacity
 psiBuf -hard-> anchorCoeff
 psiBuf -hard-> anchorCoeff::anchorCoeff.nonneg
 psiBuf -hard-> approxOp
@@ -6105,8 +6201,10 @@ psiBuf -hard-> eta::eta.pos_of_nonempty
 psiBuf -hard-> gridMesh
 psiBuf -hard-> gridVal
 psiBuf -hard-> kappa
+psiBuf -hard-> kappa::kappa.le_linear
 psiBuf -hard-> kappa::kappa.nonneg
 psiBuf -hard-> rawCoeff
+psiBuf -hard-> rawCoeff::rawCoeff.le_beta
 psiBuf -hard-> rawCoeff::rawCoeff.nonneg
 psiBuf -hard-> rawTerm
 psiBuf -hard-> rawTerm::rawTerm.le_anchor
@@ -6134,7 +6232,6 @@ psiReal -hard-> Component3
 psiReal -hard-> Component3::ScottOpen.upper_preimage
 psiReal -hard-> Component3::component3_anchor_dom
 psiReal -hard-> Component3::component3_pushforward_sum
-psiReal -hard-> Component3::component3_telescoping
 psiReal -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 psiReal -hard-> Component3::finset_exists_minimal_subset
 psiReal -hard-> Component3::upper_erase_minimal_props
@@ -6167,9 +6264,10 @@ psiReal -hard-> Main::V_one_twoPoint_not_FS
 psiReal -hard-> Main::prob_retract_of_subprob
 psiReal -hard-> Misc
 psiReal -hard-> Misc::mul_log_div_le_sub
-psiReal -hard-> activeProfiles
 psiReal -hard-> anchorBound
 psiReal -hard-> anchorBound::anchorBound.apply
+psiReal -hard-> anchorBound::anchorBound.apply_eq_sum_active
+psiReal -hard-> anchorBound::anchorBound.le_capacity
 psiReal -hard-> anchorCoeff
 psiReal -hard-> anchorCoeff::anchorCoeff.nonneg
 psiReal -hard-> approxOp
@@ -6195,6 +6293,7 @@ psiReal -hard-> eta::eta.pos_of_nonempty
 psiReal -hard-> gridMesh
 psiReal -hard-> gridVal
 psiReal -hard-> kappa
+psiReal -hard-> kappa::kappa.le_linear
 psiReal -hard-> kappa::kappa.nonneg
 psiReal -hard-> psiBuf
 psiReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -6203,6 +6302,7 @@ psiReal -hard-> psiBuf::psiBuf.continuous
 psiReal -hard-> psiBuf::psiBuf.mono
 psiReal -hard-> psiBuf::psiBuf.self_taper_comp
 psiReal -hard-> rawCoeff
+psiReal -hard-> rawCoeff::rawCoeff.le_beta
 psiReal -hard-> rawCoeff::rawCoeff.nonneg
 psiReal -hard-> rawTerm
 psiReal -hard-> rawTerm::rawTerm.le_anchor
@@ -6252,7 +6352,6 @@ pushforward -hard-> Component3
 pushforward -hard-> Component3::ScottOpen.upper_preimage
 pushforward -hard-> Component3::component3_anchor_dom
 pushforward -hard-> Component3::component3_pushforward_sum
-pushforward -hard-> Component3::component3_telescoping
 pushforward -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 pushforward -hard-> Component3::finset_exists_minimal_subset
 pushforward -hard-> Component3::upper_erase_minimal_props
@@ -6294,7 +6393,6 @@ pushforward -hard-> TentParams::TentParams.K_pos
 pushforward -hard-> TentParams::TentParams.a1_pos
 pushforward -hard-> TentParams::TentParams.a_lt_K0
 pushforward -hard-> TentParams::TentParams.a_lt_a1
-pushforward -hard-> activeProfiles
 pushforward -hard-> anchor
 pushforward -hard-> anchor::anchor.cell_dom
 pushforward -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
@@ -6304,6 +6402,8 @@ pushforward -hard-> anchor::cell_dom_aux
 pushforward -hard-> anchor::upper_dom_aux
 pushforward -hard-> anchorBound
 pushforward -hard-> anchorBound::anchorBound.apply
+pushforward -hard-> anchorBound::anchorBound.apply_eq_sum_active
+pushforward -hard-> anchorBound::anchorBound.le_capacity
 pushforward -hard-> anchorCoeff
 pushforward -hard-> anchorCoeff::anchorCoeff.nonneg
 pushforward -hard-> approxOp
@@ -6349,6 +6449,7 @@ pushforward -hard-> eta::eta.pos_of_nonempty
 pushforward -hard-> gridMesh
 pushforward -hard-> gridVal
 pushforward -hard-> kappa
+pushforward -hard-> kappa::kappa.le_linear
 pushforward -hard-> kappa::kappa.nonneg
 pushforward -hard-> openA
 pushforward -hard-> openB
@@ -6372,6 +6473,7 @@ pushforward -hard-> psiBuf::psiBuf.continuous
 pushforward -hard-> psiBuf::psiBuf.mono
 pushforward -hard-> psiBuf::psiBuf.self_taper_comp
 pushforward -hard-> rawCoeff
+pushforward -hard-> rawCoeff::rawCoeff.le_beta
 pushforward -hard-> rawCoeff::rawCoeff.nonneg
 pushforward -hard-> rawTerm
 pushforward -hard-> rawTerm::rawTerm.le_anchor
@@ -6394,7 +6496,6 @@ rawCoeff -hard-> Component3
 rawCoeff -hard-> Component3::ScottOpen.upper_preimage
 rawCoeff -hard-> Component3::component3_anchor_dom
 rawCoeff -hard-> Component3::component3_pushforward_sum
-rawCoeff -hard-> Component3::component3_telescoping
 rawCoeff -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 rawCoeff -hard-> Component3::finset_exists_minimal_subset
 rawCoeff -hard-> Component3::upper_erase_minimal_props
@@ -6427,7 +6528,6 @@ rawCoeff -hard-> Main::V_one_twoPoint_not_FS
 rawCoeff -hard-> Main::prob_retract_of_subprob
 rawCoeff -hard-> Misc
 rawCoeff -hard-> Misc::mul_log_div_le_sub
-rawCoeff -hard-> activeProfiles
 rawCoeff -hard-> anchorCoeff
 rawCoeff -hard-> anchorCoeff::anchorCoeff.nonneg
 rawCoeff -hard-> approxOp
@@ -6455,6 +6555,9 @@ rawCoeff -hard-> sqFamily::sqFamily.dominated_pair
 rawCoeff -hard-> sqFamily::sqFamily.fs
 rawCoeff -hard-> sqFamily::sqFamily.isLUB
 rawCoeff -hard-> sqFamily::sqFamily.nonempty
+rawCoeff::rawCoeff.le_beta -uses-> anchorBound::anchorBound.le_capacity
+rawCoeff::rawCoeff.le_beta -hard-> rawCoeff
+rawCoeff::rawCoeff.nonneg -uses-> anchorBound::anchorBound.le_capacity
 rawCoeff::rawCoeff.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 rawCoeff::rawCoeff.nonneg -uses-> approxOp::approxOp.le_anchorBound
 rawCoeff::rawCoeff.nonneg -hard-> rawCoeff
@@ -6469,7 +6572,6 @@ rawTerm -hard-> Component3
 rawTerm -hard-> Component3::ScottOpen.upper_preimage
 rawTerm -hard-> Component3::component3_anchor_dom
 rawTerm -hard-> Component3::component3_pushforward_sum
-rawTerm -hard-> Component3::component3_telescoping
 rawTerm -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 rawTerm -hard-> Component3::finset_exists_minimal_subset
 rawTerm -hard-> Component3::upper_erase_minimal_props
@@ -6502,7 +6604,6 @@ rawTerm -hard-> Main::V_one_twoPoint_not_FS
 rawTerm -hard-> Main::prob_retract_of_subprob
 rawTerm -hard-> Misc
 rawTerm -hard-> Misc::mul_log_div_le_sub
-rawTerm -hard-> activeProfiles
 rawTerm -hard-> anchorCoeff
 rawTerm -hard-> anchorCoeff::anchorCoeff.nonneg
 rawTerm -hard-> approxOp
@@ -6541,7 +6642,6 @@ sqFamily -hard-> Component3
 sqFamily -hard-> Component3::ScottOpen.upper_preimage
 sqFamily -hard-> Component3::component3_anchor_dom
 sqFamily -hard-> Component3::component3_pushforward_sum
-sqFamily -hard-> Component3::component3_telescoping
 sqFamily -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 sqFamily -hard-> Component3::finset_exists_minimal_subset
 sqFamily -hard-> Component3::upper_erase_minimal_props
@@ -6594,7 +6694,6 @@ wPlus -hard-> Component3
 wPlus -hard-> Component3::ScottOpen.upper_preimage
 wPlus -hard-> Component3::component3_anchor_dom
 wPlus -hard-> Component3::component3_pushforward_sum
-wPlus -hard-> Component3::component3_telescoping
 wPlus -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 wPlus -hard-> Component3::finset_exists_minimal_subset
 wPlus -hard-> Component3::upper_erase_minimal_props
@@ -6627,9 +6726,10 @@ wPlus -hard-> Main::V_one_twoPoint_not_FS
 wPlus -hard-> Main::prob_retract_of_subprob
 wPlus -hard-> Misc
 wPlus -hard-> Misc::mul_log_div_le_sub
-wPlus -hard-> activeProfiles
 wPlus -hard-> anchorBound
 wPlus -hard-> anchorBound::anchorBound.apply
+wPlus -hard-> anchorBound::anchorBound.apply_eq_sum_active
+wPlus -hard-> anchorBound::anchorBound.le_capacity
 wPlus -hard-> anchorCoeff
 wPlus -hard-> anchorCoeff::anchorCoeff.nonneg
 wPlus -hard-> approxOp
@@ -6655,6 +6755,7 @@ wPlus -hard-> eta::eta.pos_of_nonempty
 wPlus -hard-> gridMesh
 wPlus -hard-> gridVal
 wPlus -hard-> kappa
+wPlus -hard-> kappa::kappa.le_linear
 wPlus -hard-> kappa::kappa.nonneg
 wPlus -hard-> psiBuf
 wPlus -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -6663,6 +6764,7 @@ wPlus -hard-> psiBuf::psiBuf.continuous
 wPlus -hard-> psiBuf::psiBuf.mono
 wPlus -hard-> psiBuf::psiBuf.self_taper_comp
 wPlus -hard-> rawCoeff
+wPlus -hard-> rawCoeff::rawCoeff.le_beta
 wPlus -hard-> rawCoeff::rawCoeff.nonneg
 wPlus -hard-> rawTerm
 wPlus -hard-> rawTerm::rawTerm.le_anchor
@@ -6692,7 +6794,6 @@ wPlusReal -hard-> Component3
 wPlusReal -hard-> Component3::ScottOpen.upper_preimage
 wPlusReal -hard-> Component3::component3_anchor_dom
 wPlusReal -hard-> Component3::component3_pushforward_sum
-wPlusReal -hard-> Component3::component3_telescoping
 wPlusReal -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 wPlusReal -hard-> Component3::finset_exists_minimal_subset
 wPlusReal -hard-> Component3::upper_erase_minimal_props
@@ -6747,9 +6848,10 @@ wPlusReal -hard-> WPlusReal::WPlusReal.convex_upper
 wPlusReal -hard-> WPlusReal::WPlusReal.eq_of_mem_frontier_Iic
 wPlusReal -hard-> WPlusReal::WPlusReal.eq_zero_of_le_a
 wPlusReal -hard-> WPlusReal::WPlusReal.mul_log_div_le_sub
-wPlusReal -hard-> activeProfiles
 wPlusReal -hard-> anchorBound
 wPlusReal -hard-> anchorBound::anchorBound.apply
+wPlusReal -hard-> anchorBound::anchorBound.apply_eq_sum_active
+wPlusReal -hard-> anchorBound::anchorBound.le_capacity
 wPlusReal -hard-> anchorCoeff
 wPlusReal -hard-> anchorCoeff::anchorCoeff.nonneg
 wPlusReal -hard-> approxOp
@@ -6775,6 +6877,7 @@ wPlusReal -hard-> eta::eta.pos_of_nonempty
 wPlusReal -hard-> gridMesh
 wPlusReal -hard-> gridVal
 wPlusReal -hard-> kappa
+wPlusReal -hard-> kappa::kappa.le_linear
 wPlusReal -hard-> kappa::kappa.nonneg
 wPlusReal -hard-> psiBuf
 wPlusReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -6783,6 +6886,7 @@ wPlusReal -hard-> psiBuf::psiBuf.continuous
 wPlusReal -hard-> psiBuf::psiBuf.mono
 wPlusReal -hard-> psiBuf::psiBuf.self_taper_comp
 wPlusReal -hard-> rawCoeff
+wPlusReal -hard-> rawCoeff::rawCoeff.le_beta
 wPlusReal -hard-> rawCoeff::rawCoeff.nonneg
 wPlusReal -hard-> rawTerm
 wPlusReal -hard-> rawTerm::rawTerm.le_anchor
@@ -6896,7 +7000,6 @@ wTent -hard-> Component3
 wTent -hard-> Component3::ScottOpen.upper_preimage
 wTent -hard-> Component3::component3_anchor_dom
 wTent -hard-> Component3::component3_pushforward_sum
-wTent -hard-> Component3::component3_telescoping
 wTent -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 wTent -hard-> Component3::finset_exists_minimal_subset
 wTent -hard-> Component3::upper_erase_minimal_props
@@ -6934,9 +7037,10 @@ wTent -hard-> Main::V_one_twoPoint_not_FS
 wTent -hard-> Main::prob_retract_of_subprob
 wTent -hard-> Misc
 wTent -hard-> Misc::mul_log_div_le_sub
-wTent -hard-> activeProfiles
 wTent -hard-> anchorBound
 wTent -hard-> anchorBound::anchorBound.apply
+wTent -hard-> anchorBound::anchorBound.apply_eq_sum_active
+wTent -hard-> anchorBound::anchorBound.le_capacity
 wTent -hard-> anchorCoeff
 wTent -hard-> anchorCoeff::anchorCoeff.nonneg
 wTent -hard-> approxOp
@@ -6963,6 +7067,7 @@ wTent -hard-> eta::eta.pos_of_nonempty
 wTent -hard-> gridMesh
 wTent -hard-> gridVal
 wTent -hard-> kappa
+wTent -hard-> kappa::kappa.le_linear
 wTent -hard-> kappa::kappa.nonneg
 wTent -hard-> psiBuf
 wTent -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -6971,6 +7076,7 @@ wTent -hard-> psiBuf::psiBuf.continuous
 wTent -hard-> psiBuf::psiBuf.mono
 wTent -hard-> psiBuf::psiBuf.self_taper_comp
 wTent -hard-> rawCoeff
+wTent -hard-> rawCoeff::rawCoeff.le_beta
 wTent -hard-> rawCoeff::rawCoeff.nonneg
 wTent -hard-> rawTerm
 wTent -hard-> rawTerm::rawTerm.le_anchor
@@ -6986,6 +7092,7 @@ wTent::wTent.continuous -uses-> FPlus::FPlus.continuous
 wTent::wTent.continuous -uses-> psiBuf::psiBuf.continuous
 wTent::wTent.continuous -hard-> wTent
 wTent::wTent.eq_one_on_plateau -hard-> wTent
+wTent::wTent.le_one -uses-> rawCoeff::rawCoeff.le_beta
 wTent::wTent.le_one -hard-> wTent
 wTent::wTent.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 wTent::wTent.nonneg -uses-> eta::eta.nonneg
@@ -7004,7 +7111,6 @@ wTentReal -hard-> Component3
 wTentReal -hard-> Component3::ScottOpen.upper_preimage
 wTentReal -hard-> Component3::component3_anchor_dom
 wTentReal -hard-> Component3::component3_pushforward_sum
-wTentReal -hard-> Component3::component3_telescoping
 wTentReal -hard-> Component3::ennreal_eq_add_tsub_of_add_eq
 wTentReal -hard-> Component3::finset_exists_minimal_subset
 wTentReal -hard-> Component3::upper_erase_minimal_props
@@ -7054,9 +7160,10 @@ wTentReal -hard-> Main::V_one_twoPoint_not_FS
 wTentReal -hard-> Main::prob_retract_of_subprob
 wTentReal -hard-> Misc
 wTentReal -hard-> Misc::mul_log_div_le_sub
-wTentReal -hard-> activeProfiles
 wTentReal -hard-> anchorBound
 wTentReal -hard-> anchorBound::anchorBound.apply
+wTentReal -hard-> anchorBound::anchorBound.apply_eq_sum_active
+wTentReal -hard-> anchorBound::anchorBound.le_capacity
 wTentReal -hard-> anchorCoeff
 wTentReal -hard-> anchorCoeff::anchorCoeff.nonneg
 wTentReal -hard-> approxOp
@@ -7082,6 +7189,7 @@ wTentReal -hard-> eta::eta.pos_of_nonempty
 wTentReal -hard-> gridMesh
 wTentReal -hard-> gridVal
 wTentReal -hard-> kappa
+wTentReal -hard-> kappa::kappa.le_linear
 wTentReal -hard-> kappa::kappa.nonneg
 wTentReal -hard-> psiBuf
 wTentReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
@@ -7100,6 +7208,7 @@ wTentReal -hard-> psiReal::psiReal.mono
 wTentReal -hard-> psiReal::psiReal.nonneg
 wTentReal -hard-> psiReal::psiReal.self_taper
 wTentReal -hard-> rawCoeff
+wTentReal -hard-> rawCoeff::rawCoeff.le_beta
 wTentReal -hard-> rawCoeff::rawCoeff.nonneg
 wTentReal -hard-> rawTerm
 wTentReal -hard-> rawTerm::rawTerm.le_anchor

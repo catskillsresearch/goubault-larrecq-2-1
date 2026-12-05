@@ -43,6 +43,7 @@ public import GoubaultLarrecq21.wTent
 public import GoubaultLarrecq21.FPlus
 public import GoubaultLarrecq21.psiBuf
 public import GoubaultLarrecq21.eta
+public import GoubaultLarrecq21.wTent
 public import GoubaultLarrecq21.kappa
 
 @[expose] public section
@@ -74,6 +75,39 @@ theorem nonneg {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentP
       simpa using (ENNReal.toReal_mono hleμ).trans (ENNReal.toReal_nonneg (μ (P.A S)))
     exact mul_nonneg (mul_nonneg hη.le hw) hβ
   · norm_num
+
+/-- **Subgoal** (rawCoeff): bound by `(1 - η) · (μ A - μ B)` (passs1 `rawCoeff_le_beta`). -/
+theorem le_beta {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (hEta : eta P p < 1 / 2) (μ : ContValuation D) (S : Finset D) :
+    ENNReal.ofReal (rawCoeff P p μ S) ≤
+      ENNReal.ofReal (1 - eta P p) * (μ (P.A S) - μ (P.B S)) := by
+  dsimp [rawCoeff]
+  split_ifs with hfin
+  · set d := μ (P.A S) - μ (P.B S)
+    have hAfin : μ (P.A S) < ⊤ := lt_trans hfin ENNReal.ofReal_lt_top
+    have hsub_ne : d ≠ ⊤ := ENNReal.sub_ne_top hAfin.ne
+    have hmass : d = ENNReal.ofReal d.toReal := (ENNReal.ofReal_toReal hsub_ne).symm
+    have hη : 0 ≤ 1 - eta P p := le_of_lt (eta.one_sub_pos P p hEta)
+    have hw : wTent p (μ (P.A S)) ≤ 1 := wTent.le_one p (μ (P.A S))
+    have hβ : 0 ≤ d.toReal := by
+      simpa using (ENNReal.toReal_mono (μ.mono (P.B S) (P.A S) (ProfileData.B_sub_A P S))).trans
+        ENNReal.toReal_nonneg
+    have hηw : (1 - eta P p) * wTent p (μ (P.A S)) ≤ 1 - eta P p := by
+      simpa [mul_one] using mul_le_mul_of_nonneg_left hw hη
+    have hmul :
+        (1 - eta P p) * wTent p (μ (P.A S)) * d.toReal ≤ (1 - eta P p) * d.toReal :=
+      mul_le_mul_of_nonneg_right hηw hβ
+    have hsplit :
+        ENNReal.ofReal ((1 - eta P p) * d.toReal) =
+          ENNReal.ofReal (1 - eta P p) * ENNReal.ofReal d.toReal :=
+      ENNReal.ofReal_mul hη
+    calc ENNReal.ofReal ((1 - eta P p) * wTent p (μ (P.A S)) * d.toReal)
+        ≤ ENNReal.ofReal ((1 - eta P p) * d.toReal) :=
+          ENNReal.ofReal_le_ofReal hmul
+      _ = ENNReal.ofReal (1 - eta P p) * ENNReal.ofReal d.toReal := hsplit
+      _ = ENNReal.ofReal (1 - eta P p) * d := by rw [← hmass]
+  · have hK : ¬ μ (P.A S) < ENNReal.ofReal p.K := hfin
+    simp [hK]
 
 end rawCoeff
 

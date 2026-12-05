@@ -71,6 +71,12 @@ theorem nonneg {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentP
     Finset.sum_nonneg fun T _ => (FPlus.bound p _ _).1
   exact mul_nonneg hpos.le (add_nonneg hψ hF)
 
+/-- **Subgoal** (kappa): linear mass bound (passs1 `kappa_le_linear`). -/
+theorem le_linear {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (hEta : eta P p < 1 / 2) (μ : ContValuation D) {S : Finset D} (hS : S ∈ P.R) :
+    ENNReal.ofReal (kappa P p μ S) ≤
+      ENNReal.ofReal ((1 - eta P p) * (P.R.card : ℝ) * p.b) * μ (P.A S) := sorry
+
 end kappa
 
 end GoubaultLarrecq21

@@ -110,7 +110,8 @@ theorem le_anchorBound {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p
 theorem le_capacity {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
     (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D)
     (U : ScottOpen D) :
-    approxOp P p hg μ U ≤ ENNReal.ofReal (1 - (eta P p) ^ 2) * μ U := sorry
+    approxOp P p hg μ U ≤ ENNReal.ofReal (1 - (eta P p) ^ 2) * μ U :=
+  (le_anchorBound P p hEta hg μ U).trans (anchorBound.le_capacity P p hEta μ U)
 
 /-- **Subgoal** (approxOp): finite-real formula (passs1 `approxOp_eq_ofReal_of_finite`). -/
 theorem eq_ofReal_of_finite {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)

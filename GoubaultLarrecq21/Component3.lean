@@ -61,6 +61,7 @@ public import GoubaultLarrecq21.Misc
 public import GoubaultLarrecq21.Component1
 public import GoubaultLarrecq21.Component2
 public import GoubaultLarrecq21.cellVal
+public import GoubaultLarrecq21.component3Telescoping
 
 @[expose] public section
 
@@ -75,7 +76,6 @@ theorem component3_anchor_dom {D : Type*} [Dcpo D] {f : D → D} (P : ProfileDat
     pushforward (f ∘ f) hg (cellVal P μ S hfin) U ≤
       (μ (P.A S) - μ (P.B S)) * dirac (P.h S hS) U :=
   anchor_dom P μ S hS hfin hg U
-theorem component3_telescoping {D : Type*} [Dcpo D] : True := sorry
 theorem component3_pushforward_sum {D : Type*} [Dcpo D] : True := sorry
 theorem finset_exists_minimal_subset {D : Type*} : True := sorry
 theorem upper_erase_minimal_props {D : Type*} [Dcpo D] : True := sorry

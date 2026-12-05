@@ -38,9 +38,6 @@
   "Component3::component3_pushforward_sum": [
    "sorryAx"
   ],
-  "Component3::component3_telescoping": [
-   "sorryAx"
-  ],
   "Component3::ennreal_eq_add_tsub_of_add_eq": [
    "sorryAx"
   ],
@@ -619,6 +616,12 @@
   "WayBelow::WayBelow.le": [],
   "WayBelow::WayBelow.le_trans": [],
   "WayBelow::WayBelow.trans_le": [],
+  "activeProfiles::activeProfiles.upperClosure_props": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "anchor::anchor.cell_dom": [
    "propext",
    "Classical.choice",
@@ -651,6 +654,18 @@
   ],
   "anchorBound::anchorBound.apply": [
    "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchorBound::anchorBound.apply_eq_sum_active": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchorBound::anchorBound.le_capacity": [
+   "propext",
+   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -808,6 +823,12 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "component3Telescoping::component3_telescoping": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "diffVal::diffVal.modular": [
    "propext",
    "Classical.choice",
@@ -885,6 +906,12 @@
   ],
   "eta::eta.pos_of_nonempty": [
    "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "kappa::kappa.le_linear": [
+   "propext",
+   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1064,6 +1091,11 @@
    "Quot.sound"
   ],
   "pushforward::pushforward.scott": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "rawCoeff::rawCoeff.le_beta": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -1256,5 +1288,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T06:11:36Z"
+ "generated": "2026-12-05T06:17:59Z"
 }

@@ -55,7 +55,7 @@ def main():
     LEAN_FILE.write_text("\n".join(lines) + "\n", encoding="utf-8")
     res = subprocess.run(["lake", "env", "lean", str(LEAN_FILE)], cwd=ROOT,
                          capture_output=True, text=True)
-    text = res.stdout + res.stderr
+    text = re.sub(r"\n\s+", " ", res.stdout + res.stderr)
     found: dict[str, list[str]] = {}
     for m in DEP_RE.finditer(text):
         found[m.group(1)] = [a.strip() for a in m.group(2).split(",") if a.strip()]
