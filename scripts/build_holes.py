@@ -132,6 +132,7 @@ VERIFIED: set[str] = {
     "atomAddUpdates",
     "upwardMoveUpdates",
     "splittingLemmaSimple",
+    "component6ElementaryTransport",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

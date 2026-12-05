@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T12:35:26Z",
+ "updated": "2026-12-05T12:52:06Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 26,
+ "sorryCount": 24,
  "counts": {
-  "open": 26,
-  "blocked": 11,
+  "open": 24,
+  "blocked": 9,
   "provisional": 5,
-  "done": 406
+  "done": 429
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 11,
-  "provisional": 2,
-  "done": 61
+  "blocked": 9,
+  "provisional": 3,
+  "done": 62
  },
  "subgoalCounts": {
-  "open": 26,
+  "open": 24,
   "blocked": 0,
-  "provisional": 3,
-  "done": 345
+  "provisional": 2,
+  "done": 367
  },
  "untagged": [
   "Component1::component1_square_saturation",
@@ -188,17 +188,15 @@
    "sectionTitle": "Proof components 1–7",
    "paper": "Component 1: square saturation",
    "file": "GoubaultLarrecq21/Component1.lean",
-   "sorryCount": 1,
-   "holes": [
-    "batch_reaching_list"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 2
    },
    "paperGoal": false,
    "verified": false,
    "kind": "goal",
-   "status": "blocked",
+   "status": "provisional",
    "deps": [
     "Component1::batch_reaching_list",
     "Component1::component1_square_saturation",
@@ -257,7 +255,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "Component1::batch_reaching_list",
     "Component1::component1_square_saturation",
     "Misc",
     "approxOp",
@@ -265,7 +262,7 @@
     "gridVal",
     "sqFamily"
    ],
-   "detail": "1 sorry: batch_reaching_list"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · No sorry; not yet in VERIFIED (build + review, then add)."
   },
   {
    "id": "Component1::batch_reaching_list",
@@ -273,43 +270,23 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of batch_reaching_list",
+   "paper": "subgoal of Component 1.3a",
    "parentGoal": "Component1",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component1.lean",
-   "sorryCount": 1,
-   "holes": [
-    "batch_reaching_list"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (batch_reaching_list): open tip — body contains `sorry`.",
-   "axioms": [
-    "sorryAx"
-   ],
-   "status": "open",
+   "doc": "**Subgoal** (Component 1.3a): repackage `Fin n` batch reaching for `List (X × X)`.",
+   "axioms": [],
+   "status": "done",
    "deps": [],
    "blockers": [],
-   "detail": "sorry: batch_reaching_list — subgoal of batch_reaching_list (in Component1) · axioms: sorryAx",
-   "difficulty": {
-    "score": 12.3,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "14 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: batch_reaching_list — subgoal of Component 1.3a (in Component1) · axioms: none"
   },
   {
    "id": "Component1::component1_square_saturation",
@@ -1080,7 +1057,6 @@
     "Component6::component6_scott_continuous",
     "Misc",
     "approxOp",
-    "component6ElementaryTransport",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -6808,9 +6784,7 @@
    "blockers": [
     "approxOp::approxOp.mono",
     "approxOp::approxOp.mono_of_simple_wayBelow",
-    "approxOp::approxOp.mono_simple",
-    "approxOp::approxOp.tendsto_along_directed",
-    "component6ElementaryTransport"
+    "approxOp::approxOp.tendsto_along_directed"
    ],
    "detail": "2 sorry: mono, tendsto_along_directed"
   },
@@ -7194,7 +7168,6 @@
     "approxOp::approxOp.tendsto_along_directed"
    ],
    "blockers": [
-    "approxOp::approxOp.mono_simple",
     "approxOp::approxOp.tendsto_along_directed"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.mono_of_simple_wayBelow — subgoal of approxOp (in approxOp) · axioms: propext, sorryAx, Classical.choice, Quot.sound"
@@ -7219,21 +7192,18 @@
    "doc": "**Subgoal** (approxOp): monotonicity of `Q` on finite simple valuations (passs1 Layer 6.2).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "IsSimpleValuation::IsSimpleValuation.total_lt_top",
     "approxOp::approxOp.mono_atom_add",
     "approxOp::approxOp.mono_upward_move",
     "component6ElementaryTransport::component6_elementary_transport"
    ],
-   "blockers": [
-    "component6ElementaryTransport::component6_elementary_transport"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.mono_simple — subgoal of approxOp (in approxOp) · axioms: propext, sorryAx, Classical.choice, Quot.sound"
+   "blockers": [],
+   "detail": "proved: approxOp.mono_simple — subgoal of approxOp (in approxOp) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "approxOp::approxOp.mono_upward_move",
@@ -8758,30 +8728,609 @@
    "sectionTitle": "component6ElementaryTransport",
    "paper": null,
    "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
-   "sorryCount": 1,
-   "holes": [
-    "component6_elementary_transport"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
-    "theorem": 1
+    "def": 5,
+    "theorem": 20
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
-    "Dcpo",
+    "ContinuousDcpo",
     "IsSimpleValuation",
     "ScottOpen",
+    "component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd",
+    "component6ElementaryTransport::component6ElementaryTransport.edge_index_eq",
+    "component6ElementaryTransport::component6ElementaryTransport.edge_lt_final",
+    "component6ElementaryTransport::component6ElementaryTransport.edge_val",
+    "component6ElementaryTransport::component6ElementaryTransport.eq_simpleSum",
+    "component6ElementaryTransport::component6ElementaryTransport.ite_lt_succ_eq",
+    "component6ElementaryTransport::component6ElementaryTransport.left_remaining_ge",
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_add_coord",
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_isSimple",
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_move_coord",
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final",
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_zero",
+    "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ",
+    "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right",
+    "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_left",
+    "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_right",
+    "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_atom",
+    "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge",
     "component6ElementaryTransport::component6_elementary_transport",
     "dirac",
     "splittingLemmaSimple"
    ],
-   "blockers": [
-    "component6ElementaryTransport::component6_elementary_transport"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd",
+   "label": "castAdd_ne_natAdd",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): `castAdd` never equals `natAdd`.",
+   "axioms": [
+    "propext",
+    "Quot.sound"
    ],
-   "detail": "1 sorry: component6_elementary_transport"
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.castAdd_ne_natAdd — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.edge_index_eq",
+   "label": "edge_index_eq",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): unique `(i,j)` with edge index `k`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.edge_index_eq — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.edge_lt_final",
+   "label": "edge_lt_final",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): every matrix edge index is below the final step.",
+   "axioms": [
+    "propext"
+   ],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.edge_lt_final — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.edge_val",
+   "label": "edge_val",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): edge indices recover `k`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.edge_val — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.eq_simpleSum",
+   "label": "eq_simpleSum",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): unpack a simple valuation as a Dirac sum.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply"
+   ],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.eq_simpleSum — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.ite_lt_succ_eq",
+   "label": "ite_lt_succ_eq",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): `< k+1` splits into `< k` plus equality at `k`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.ite_lt_succ_eq — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.left_remaining_ge",
+   "label": "left_remaining_ge",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): remaining source mass dominates the next edge.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.left_remaining_ge — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_add_coord",
+   "label": "simpleSum_add_coord",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): bumping one coordinate is atom addition.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply"
+   ],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.simpleSum_add_coord — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "label": "simpleSum_apply",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): evaluate a finite Dirac combination.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply"
+   ],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.simpleSum_apply — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_isSimple",
+   "label": "simpleSum_isSimple",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): finite Dirac combinations are simple.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac"
+   ],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.simpleSum_isSimple — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_move_coord",
+   "label": "simpleSum_move_coord",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): moving mass between two coordinates is an upward move.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply"
+   ],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.simpleSum_move_coord — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final",
+   "label": "simpleSum_weightAfter_final",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): after all steps, only `β` mass on `y` remains.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+    "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_left",
+    "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_right"
+   ],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.simpleSum_weightAfter_final — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_zero",
+   "label": "simpleSum_weightAfter_zero",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): initial weights recover `∑ α δ_x`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply"
+   ],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.simpleSum_weightAfter_zero — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ",
+   "label": "sum_ite_edge_succ",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): one edge flips in the left-weight sum.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "component6ElementaryTransport::component6ElementaryTransport.edge_index_eq",
+    "component6ElementaryTransport::component6ElementaryTransport.edge_val",
+    "component6ElementaryTransport::component6ElementaryTransport.ite_lt_succ_eq"
+   ],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.sum_ite_edge_succ — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right",
+   "label": "sum_ite_edge_succ_right",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): one edge flips in the right-weight sum.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "component6ElementaryTransport::component6ElementaryTransport.edge_index_eq",
+    "component6ElementaryTransport::component6ElementaryTransport.edge_val",
+    "component6ElementaryTransport::component6ElementaryTransport.ite_lt_succ_eq"
+   ],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.sum_ite_edge_succ_right — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_left",
+   "label": "weightAfter_final_left",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): left weight vanishes after all edges.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "component6ElementaryTransport::component6ElementaryTransport.edge_lt_final"
+   ],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.weightAfter_final_left — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_right",
+   "label": "weightAfter_final_right",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): right weight equals `β` after all steps.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "component6ElementaryTransport::component6ElementaryTransport.edge_lt_final"
+   ],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.weightAfter_final_right — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_atom",
+   "label": "weightAfter_succ_atom",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): weight after an atom residual step.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd"
+   ],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.weightAfter_succ_atom — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge",
+   "label": "weightAfter_succ_edge",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): weight after an upward edge step.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd",
+    "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ",
+    "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right"
+   ],
+   "blockers": [],
+   "detail": "proved: component6ElementaryTransport.weightAfter_succ_edge — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "component6ElementaryTransport::component6_elementary_transport",
@@ -8793,10 +9342,8 @@
    "parentGoal": "component6ElementaryTransport",
    "tagged": true,
    "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
-   "sorryCount": 1,
-   "holes": [
-    "component6_elementary_transport"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
@@ -8805,33 +9352,27 @@
    "doc": "**Subgoal** (Component 6.1c): finite chain of atom additions and upward moves between finite simple valuations.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd",
+    "component6ElementaryTransport::component6ElementaryTransport.edge_val",
+    "component6ElementaryTransport::component6ElementaryTransport.eq_simpleSum",
+    "component6ElementaryTransport::component6ElementaryTransport.left_remaining_ge",
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_add_coord",
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_isSimple",
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_move_coord",
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final",
+    "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_zero",
+    "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_atom",
+    "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge",
+    "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple"
+   ],
    "blockers": [],
-   "detail": "sorry: component6_elementary_transport — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 80.5,
-    "tier": "T5",
-    "tierName": "major theorem",
-    "reason": "181 tokens; 7 binders; cites 0; heavy: simple valuation, component",
-    "features": {
-     "tokens": 181,
-     "binders": 7,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "simple valuation",
-      "component"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: component6_elementary_transport — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "diffVal",
@@ -16027,6 +16568,11 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "component6ElementaryTransport",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "dirac",
    "kind": "hard"
   },
@@ -16308,11 +16854,6 @@
   {
    "from": "Dcpo",
    "to": "component3Telescoping",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "component6ElementaryTransport",
    "kind": "hard"
   },
   {
@@ -18296,6 +18837,11 @@
    "kind": "uses"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "kind": "uses"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
@@ -18328,6 +18874,11 @@
   {
    "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_isSimple",
    "kind": "uses"
   },
   {
@@ -22721,6 +23272,256 @@
    "kind": "hard"
   },
   {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_atom",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_index_eq",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_index_eq",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_index_eq",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_lt_final",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_lt_final",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_left",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_lt_final",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_right",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_val",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_val",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_val",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_val",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.eq_simpleSum",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.eq_simpleSum",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.ite_lt_succ_eq",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.ite_lt_succ_eq",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.ite_lt_succ_eq",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.left_remaining_ge",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.left_remaining_ge",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_add_coord",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_add_coord",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.eq_simpleSum",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_add_coord",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_move_coord",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_zero",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_isSimple",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_isSimple",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_move_coord",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_move_coord",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_zero",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_zero",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_left",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_left",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_right",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_right",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_atom",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_atom",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "uses"
+  },
+  {
    "from": "component6ElementaryTransport::component6_elementary_transport",
    "to": "approxOp::approxOp.mono_simple",
    "kind": "uses"
@@ -26042,6 +26843,11 @@
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "uses"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
   },
@@ -28829,6 +29635,10 @@
    "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests"
   },
@@ -28839,6 +29649,10 @@
   {
    "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_isSimple"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
@@ -29969,6 +30783,118 @@
    "to": "approxOp"
   },
   {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_atom"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_index_eq",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_index_eq",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_lt_final",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_left"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_lt_final",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_right"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_val",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.edge_val",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.eq_simpleSum",
+   "to": "component6ElementaryTransport::component6_elementary_transport"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.ite_lt_succ_eq",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.ite_lt_succ_eq",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.left_remaining_ge",
+   "to": "component6ElementaryTransport::component6_elementary_transport"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_add_coord",
+   "to": "component6ElementaryTransport::component6_elementary_transport"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.eq_simpleSum"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_add_coord"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_move_coord"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_zero"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_isSimple",
+   "to": "component6ElementaryTransport::component6_elementary_transport"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_move_coord",
+   "to": "component6ElementaryTransport::component6_elementary_transport"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final",
+   "to": "component6ElementaryTransport::component6_elementary_transport"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_zero",
+   "to": "component6ElementaryTransport::component6_elementary_transport"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_left",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_right",
+   "to": "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_atom",
+   "to": "component6ElementaryTransport::component6_elementary_transport"
+  },
+  {
+   "from": "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge",
+   "to": "component6ElementaryTransport::component6_elementary_transport"
+  },
+  {
    "from": "component6ElementaryTransport::component6_elementary_transport",
    "to": "approxOp::approxOp.mono_simple"
   },
@@ -30711,6 +31637,10 @@
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.neighbor_mono",
    "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
+   "to": "component6ElementaryTransport::component6_elementary_transport"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
@@ -31579,11 +32509,11 @@
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 14,
+   "T1": 13,
    "T2": 0,
    "T3": 4,
    "T4": 7,
-   "T5": 1
+   "T5": 0
   },
   "blocked": {
    "T1": 0,

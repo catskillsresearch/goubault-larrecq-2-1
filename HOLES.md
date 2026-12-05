@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T12:35:26Z  
-**`sorry` occurrences:** 26 · 26 open · 11 blocked · 406 done + 5 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 11, 'provisional': 2, 'done': 61} · subgoals {'open': 26, 'blocked': 0, 'provisional': 3, 'done': 345} · 11 file(s) with `sorry`.
+**Updated:** 2026-12-05T12:52:06Z  
+**`sorry` occurrences:** 24 · 24 open · 9 blocked · 429 done + 5 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 9, 'provisional': 3, 'done': 62} · subgoals {'open': 24, 'blocked': 0, 'provisional': 2, 'done': 367} · 9 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -32,7 +32,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 
 | Status | Subgoal | Label | `sorry` |
 |---|---|---|---|
-| open | `Component1::batch_reaching_list` | subgoal of batch_reaching_list | 1 |
+| done | `Component1::batch_reaching_list` | subgoal of Component 1.3a | 0 |
 | provisional | `Component1::component1_square_saturation` | subgoal of Component 1: square saturation (untagged) | 0 |
 | done | `Component2::cell_dom_aux` | subgoal of Component 2 | 0 |
 | done | `Component2::upper_dom_aux` | subgoal of Component 2 | 0 |
@@ -194,7 +194,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | open | `approxOp::approxOp.mono` | subgoal of mono | 1 |
 | done | `approxOp::approxOp.mono_atom_add` | subgoal of approxOp | 0 |
 | provisional | `approxOp::approxOp.mono_of_simple_wayBelow` | subgoal of approxOp | 0 |
-| provisional | `approxOp::approxOp.mono_simple` | subgoal of approxOp | 0 |
+| done | `approxOp::approxOp.mono_simple` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.mono_upward_move` | subgoal of approximating operator Q (Component 5) (untagged) | 0 |
 | open | `approxOp::approxOp.tendsto_along_directed` | subgoal of tendsto_along_directed | 1 |
 | done | `approxOpReal::approxOpReal.indReal_ffx_le_hS` | subgoal of approxOpReal (untagged) | 0 |
@@ -233,7 +233,26 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `clamp::clamp.ofReal_le` | subgoal of clamp | 0 |
 | done | `component3PushforwardSum::component3_pushforward_sum` | subgoal of Component 3 | 0 |
 | done | `component3Telescoping::component3_telescoping` | subgoal of Component 3 | 0 |
-| open | `component6ElementaryTransport::component6_elementary_transport` | subgoal of Component 6.1c | 1 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.edge_index_eq` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.edge_lt_final` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.edge_val` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.eq_simpleSum` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.ite_lt_succ_eq` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.left_remaining_ge` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.simpleSum_add_coord` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.simpleSum_isSimple` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.simpleSum_move_coord` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_zero` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_left` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_right` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_atom` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge` | subgoal of Component 6.1c | 0 |
+| done | `component6ElementaryTransport::component6_elementary_transport` | subgoal of Component 6.1c | 0 |
 | done | `diffVal::diffVal.modular` | subgoal of Component 3 / Layer 3.2b | 0 |
 | done | `diffVal::diffVal.mono` | subgoal of Component 3 / Layer 3.2a | 0 |
 | done | `diffVal::diffVal.scott` | subgoal of Component 3 / Layer 3.2 | 0 |
@@ -475,7 +494,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `activeProfiles` |  | 0 |  |
 | done | `anchorBound` |  | 0 |  |
 | done | `anchorCoeff` |  | 0 |  |
-| blocked | `approxOp` | approximating operator Q (Component 5) | 2 | `approxOp::approxOp.mono`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.tendsto_along_directed`, `component6ElementaryTransport` |
+| blocked | `approxOp` | approximating operator Q (Component 5) | 2 | `approxOp::approxOp.mono`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.tendsto_along_directed` |
 | done | `approxOpReal` |  | 0 |  |
 | done | `cellPushReal` |  | 0 |  |
 | done | `coeffMax` |  | 0 |  |
@@ -492,11 +511,11 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Component1` | Component 1: square saturation | 1 | `Component1::batch_reaching_list`, `Component1::component1_square_saturation`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| provisional | `Component1` | Component 1: square saturation | 0 | `Component1::component1_square_saturation`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 | provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 | blocked | `Component3` | Component 3: cell valuations | 1 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 | blocked | `Component5` | Component 5: capacity & separation | 4 | `Component1`, `Component2`, `Component3`, `Component5::active_upperClosure_props`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Component5::roundGrid_spec`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| blocked | `Component6` | Component 6: Scott continuity of Q | 1 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::component6_scott_continuous`, `Misc`, `approxOp`, `component6ElementaryTransport`, `gridMesh`, `gridVal`, `sqFamily` |
+| blocked | `Component6` | Component 6: Scott continuity of Q | 1 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::component6_scott_continuous`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 | blocked | `Component7` | Component 7: batch reaching | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::TentParams.choose`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::finset_pos_min_and_max`, `Component7::single_fs_pushforward_reach`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 
 ### Main theorems

@@ -1,8 +1,6 @@
 {
  "axioms": {
-  "Component1::batch_reaching_list": [
-   "sorryAx"
-  ],
+  "Component1::batch_reaching_list": [],
   "Component1::component1_square_saturation": [
    "propext",
    "sorryAx",
@@ -723,7 +721,6 @@
   ],
   "approxOp::approxOp.mono_simple": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -863,9 +860,100 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd": [
+   "propext",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.edge_index_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.edge_lt_final": [
+   "propext"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.edge_val": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.eq_simpleSum": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.ite_lt_succ_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.left_remaining_ge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.simpleSum_add_coord": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.simpleSum_apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.simpleSum_isSimple": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.simpleSum_move_coord": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_final": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.simpleSum_weightAfter_zero": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.sum_ite_edge_succ_right": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_left": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.weightAfter_final_right": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_atom": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "component6ElementaryTransport::component6_elementary_transport": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1479,5 +1567,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T12:35:25Z"
+ "generated": "2026-12-05T12:52:05Z"
 }

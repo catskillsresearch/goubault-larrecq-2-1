@@ -355,7 +355,7 @@ theorem mono_upward_move {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
   · exact approxOpReal.mono_upward_ssubset P p hg hfin hfin' hxy hlt hmove U
 
 /-- **Subgoal** (approxOp): monotonicity of `Q` on finite simple valuations (passs1 Layer 6.2). -/
-theorem mono_simple {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+theorem mono_simple {D : Type*} [ContinuousDcpo D] {f : D → D} (P : ProfileData f)
     (p : TentParams) (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f))
     {μ ν : ContValuation D} (hμ : IsSimpleValuation μ) (hν : IsSimpleValuation ν)
     (hle : μ ≤ ν) :
