@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-05T10:31:26Z",
+ "updated": "2026-12-05T10:37:44Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 31,
+ "sorryCount": 28,
  "counts": {
-  "open": 4,
-  "blocked": 36,
-  "provisional": 2,
+  "open": 1,
+  "blocked": 38,
+  "provisional": 5,
   "done": 389
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 11,
+  "blocked": 13,
   "provisional": 1,
   "done": 60
  },
  "subgoalCounts": {
-  "open": 4,
+  "open": 1,
   "blocked": 25,
-  "provisional": 1,
+  "provisional": 4,
   "done": 329
  },
  "untagged": [
@@ -28,10 +28,8 @@
   "Component5::component5_capacity_and_separation",
   "Component5::component5_finite_separation",
   "Component5::roundGrid_spec",
-  "Component6::component6_elementary_transport",
   "Component6::component6_scott_continuous",
   "Component6::eval_tendsto_of_dSup",
-  "Component6::splitting_lemma_simple",
   "Component7::TentParams.choose",
   "Component7::component7_batch_reaching",
   "Component7::fin_batch_fs_pushforward_reach",
@@ -81,8 +79,6 @@
   "anchor::upper_dom_aux",
   "approxOp::approxOp.finset_sum_ofReal",
   "approxOp::approxOp.mono",
-  "approxOp::approxOp.mono_of_simple_wayBelow",
-  "approxOp::approxOp.mono_simple",
   "approxOp::approxOp.mono_upward_move",
   "approxOp::approxOp.tendsto_along_directed",
   "approxOpReal::approxOpReal.indReal_ffx_le_hS",
@@ -1688,15 +1684,12 @@
    "sectionTitle": "Proof components 1–7",
    "paper": "Component 6: Scott continuity of Q",
    "file": "GoubaultLarrecq21/Component6.lean",
-   "sorryCount": 4,
+   "sorryCount": 1,
    "holes": [
-    "component6_elementary_transport",
-    "component6_scott_continuous",
-    "splitting_lemma_simple",
-    "eval_tendsto_of_dSup"
+    "component6_scott_continuous"
    ],
    "declKinds": {
-    "theorem": 5
+    "theorem": 2
    },
    "paperGoal": false,
    "verified": false,
@@ -1707,11 +1700,8 @@
     "Component2",
     "Component3",
     "Component5",
-    "Component6::component6_elementary_transport",
     "Component6::component6_scott_continuous",
-    "Component6::directed_subtype_atTop_neBot",
     "Component6::eval_tendsto_of_dSup",
-    "Component6::splitting_lemma_simple",
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
@@ -1744,6 +1734,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -1762,6 +1753,7 @@
     "pushforward",
     "rawCoeff",
     "rawTerm",
+    "splittingLemmaSimple",
     "sqFamily",
     "upwardMoveUpdates",
     "wPlus",
@@ -1774,134 +1766,16 @@
     "Component2",
     "Component3",
     "Component5",
-    "Component6::component6_elementary_transport",
     "Component6::component6_scott_continuous",
-    "Component6::eval_tendsto_of_dSup",
-    "Component6::splitting_lemma_simple",
     "Misc",
     "approxOp",
+    "component6ElementaryTransport",
     "gridMesh",
     "gridVal",
+    "splittingLemmaSimple",
     "sqFamily"
    ],
-   "detail": "4 sorry: component6_elementary_transport, component6_scott_continuous, splitting_lemma_simple, eval_tendsto_of_dSup"
-  },
-  {
-   "id": "Component6::component6_elementary_transport",
-   "label": "component6_elementary_transport",
-   "kind": "subgoal",
-   "section": "Component",
-   "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of Component 6: Scott continuity of Q",
-   "parentGoal": "Component6",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/Component6.lean",
-   "sorryCount": 1,
-   "holes": [
-    "component6_elementary_transport"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "axioms": [
-    "sorryAx"
-   ],
-   "status": "blocked",
-   "deps": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "atomAddUpdates",
-    "cellC",
-    "cellPushReal",
-    "cellSelfTaperLe",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "upwardMoveUpdates",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "blockers": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "Misc",
-    "approxOp",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
-   ],
-   "detail": "sorry: component6_elementary_transport — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
-   "difficulty": {
-    "score": 42.3,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "14 tokens; 0 binders; cites 0; heavy: component",
-    "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "component"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "1 sorry: component6_scott_continuous"
   },
   {
    "id": "Component6::component6_scott_continuous",
@@ -1967,6 +1841,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -1985,6 +1860,7 @@
     "pushforward",
     "rawCoeff",
     "rawTerm",
+    "splittingLemmaSimple",
     "sqFamily",
     "upwardMoveUpdates",
     "wPlus",
@@ -1999,8 +1875,10 @@
     "Component5",
     "Misc",
     "approxOp",
+    "component6ElementaryTransport",
     "gridMesh",
     "gridVal",
+    "splittingLemmaSimple",
     "sqFamily"
    ],
    "detail": "sorry: component6_scott_continuous — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -2024,14 +1902,14 @@
    }
   },
   {
-   "id": "Component6::directed_subtype_atTop_neBot",
-   "label": "directed_subtype_atTop_neBot",
+   "id": "Component6::eval_tendsto_of_dSup",
+   "label": "eval_tendsto_of_dSup",
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of Component 6",
+   "paper": "subgoal of Component 6: Scott continuity of Q",
    "parentGoal": "Component6",
-   "tagged": true,
+   "tagged": false,
    "file": "GoubaultLarrecq21/Component6.lean",
    "sorryCount": 0,
    "holes": [],
@@ -2040,7 +1918,7 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (Component 6): `Filter.atTop` on a directed subtype is nontrivial (passs1 Layer 6.3).",
+   "doc": "",
    "axioms": [
     "propext",
     "Classical.choice",
@@ -2084,6 +1962,7 @@
     "cellVal",
     "clamp",
     "coeffMax",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -2102,6 +1981,7 @@
     "pushforward",
     "rawCoeff",
     "rawTerm",
+    "splittingLemmaSimple",
     "sqFamily",
     "upwardMoveUpdates",
     "wPlus",
@@ -2110,242 +1990,7 @@
     "wTentReal"
    ],
    "blockers": [],
-   "detail": "proved: directed_subtype_atTop_neBot — subgoal of Component 6 (in Component6) · axioms: propext, Classical.choice, Quot.sound"
-  },
-  {
-   "id": "Component6::eval_tendsto_of_dSup",
-   "label": "eval_tendsto_of_dSup",
-   "kind": "subgoal",
-   "section": "Component",
-   "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of Component 6: Scott continuity of Q",
-   "parentGoal": "Component6",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/Component6.lean",
-   "sorryCount": 1,
-   "holes": [
-    "eval_tendsto_of_dSup"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "status": "blocked",
-   "deps": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "atomAddUpdates",
-    "cellC",
-    "cellPushReal",
-    "cellSelfTaperLe",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "upwardMoveUpdates",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "blockers": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "Misc",
-    "approxOp",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
-   ],
-   "detail": "sorry: eval_tendsto_of_dSup — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 52.7,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "67 tokens; 1 binders; cites 0; heavy: dSup",
-    "features": {
-     "tokens": 67,
-     "binders": 1,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "dSup"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
-  },
-  {
-   "id": "Component6::splitting_lemma_simple",
-   "label": "splitting_lemma_simple",
-   "kind": "subgoal",
-   "section": "Component",
-   "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of Component 6: Scott continuity of Q",
-   "parentGoal": "Component6",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/Component6.lean",
-   "sorryCount": 1,
-   "holes": [
-    "splitting_lemma_simple"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "axioms": [
-    "sorryAx"
-   ],
-   "status": "blocked",
-   "deps": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "atomAddUpdates",
-    "cellC",
-    "cellPushReal",
-    "cellSelfTaperLe",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "upwardMoveUpdates",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "blockers": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "Misc",
-    "approxOp",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
-   ],
-   "detail": "sorry: splitting_lemma_simple — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
-   "difficulty": {
-    "score": 12.3,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "14 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: eval_tendsto_of_dSup — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component7",
@@ -3296,7 +2941,7 @@
    "sorryCount": 0,
    "holes": [],
    "declKinds": {
-    "theorem": 2
+    "theorem": 3
    },
    "paperGoal": false,
    "verified": true,
@@ -3305,7 +2950,8 @@
    "deps": [
     "Dcpo",
     "DirectedHelpers::directedOn_finset_ub",
-    "DirectedHelpers::directed_finset_cover_cofinal"
+    "DirectedHelpers::directed_finset_cover_cofinal",
+    "DirectedHelpers::directed_subtype_atTop_neBot"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -3370,6 +3016,36 @@
    ],
    "blockers": [],
    "detail": "proved: directed_finset_cover_cofinal — subgoal of directed helpers (in DirectedHelpers) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "DirectedHelpers::directed_subtype_atTop_neBot",
+   "label": "directed_subtype_atTop_neBot",
+   "kind": "subgoal",
+   "section": "Core",
+   "sectionTitle": "Domain theory core",
+   "paper": "subgoal of directed helpers",
+   "parentGoal": "DirectedHelpers",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/DirectedHelpers.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (directed helpers): `Filter.atTop` on a directed subtype is nontrivial.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Dcpo"
+   ],
+   "blockers": [],
+   "detail": "proved: directed_subtype_atTop_neBot — subgoal of directed helpers (in DirectedHelpers) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Dissection",
@@ -9811,11 +9487,9 @@
    "sectionTitle": "Approximating operator Q",
    "paper": "approximating operator Q (Component 5)",
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 4,
+   "sorryCount": 2,
    "holes": [
     "mono",
-    "mono_simple",
-    "mono_of_simple_wayBelow",
     "tendsto_along_directed"
    ],
    "declKinds": {
@@ -9871,6 +9545,7 @@
     "clamp",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -9893,12 +9568,14 @@
     "wTentReal"
    ],
    "blockers": [
+    "approxOp::approxOp.finset_sum_ofReal",
     "approxOp::approxOp.mono",
     "approxOp::approxOp.mono_of_simple_wayBelow",
     "approxOp::approxOp.mono_simple",
-    "approxOp::approxOp.tendsto_along_directed"
+    "approxOp::approxOp.tendsto_along_directed",
+    "component6ElementaryTransport"
    ],
-   "detail": "4 sorry: mono, mono_simple, mono_of_simple_wayBelow, tendsto_along_directed"
+   "detail": "2 sorry: mono, tendsto_along_directed"
   },
   {
    "id": "approxOp::approxOp.apply",
@@ -9956,6 +9633,7 @@
     "clamp",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "dirac::dirac.apply",
@@ -10035,6 +9713,7 @@
     "clamp",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -10118,6 +9797,7 @@
     "clamp",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -10167,7 +9847,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10198,6 +9878,7 @@
     "clamp",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -10219,8 +9900,10 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.finset_sum_ofReal — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "blockers": [
+    "component6ElementaryTransport"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.finset_sum_ofReal — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "approxOp::approxOp.ge_on_plateau",
@@ -10280,6 +9963,7 @@
     "coeffMax",
     "component3PushforwardSum",
     "component3PushforwardSum::component3_pushforward_sum",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -10362,6 +10046,7 @@
     "clamp",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -10441,6 +10126,7 @@
     "clamp",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -10524,6 +10210,7 @@
     "clamp",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -10574,7 +10261,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "blocked",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10607,6 +10294,7 @@
     "clamp::clamp.mono",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
     "diffVal",
     "diffVal::diffVal.mono",
     "dirac",
@@ -10633,7 +10321,9 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
+   "blockers": [
+    "component6ElementaryTransport"
+   ],
    "detail": "sorry: approxOp.mono — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 69.5,
@@ -10713,6 +10403,7 @@
     "clamp",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -10746,37 +10437,37 @@
    "kind": "subgoal",
    "section": "Operator",
    "sectionTitle": "Approximating operator Q",
-   "paper": "subgoal of approximating operator Q (Component 5)",
+   "paper": "subgoal of approxOp",
    "parentGoal": "approxOp",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 1,
-   "holes": [
-    "approxOp.mono_of_simple_wayBelow"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (approxOp): `σ` simple and `σ ≪ μ` implies `Q(σ) ≤ Q(μ)` (passs1 Layer 6.4 Stage 1).",
    "axioms": [
     "propext",
     "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
     "DirectedHelpers",
+    "DirectedHelpers::directed_subtype_atTop_neBot",
     "FPlus",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
+    "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
     "ProbValuation",
     "ProfileData",
     "ScottContinuous",
@@ -10789,6 +10480,8 @@
     "anchor",
     "anchorBound",
     "anchorCoeff",
+    "approxOp::approxOp.mono_simple",
+    "approxOp::approxOp.tendsto_along_directed",
     "approxOpReal",
     "atomAddUpdates",
     "cellC",
@@ -10797,6 +10490,7 @@
     "clamp",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -10818,26 +10512,12 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "sorry: approxOp.mono_of_simple_wayBelow — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 53.7,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "82 tokens; 0 binders; cites 0; heavy: approxOp",
-    "features": {
-     "tokens": 82,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "approxOp"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [
+    "approxOp::approxOp.mono_simple",
+    "approxOp::approxOp.tendsto_along_directed",
+    "component6ElementaryTransport"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.mono_of_simple_wayBelow — subgoal of approxOp (in approxOp) · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "approxOp::approxOp.mono_simple",
@@ -10845,27 +10525,25 @@
    "kind": "subgoal",
    "section": "Operator",
    "sectionTitle": "Approximating operator Q",
-   "paper": "subgoal of approximating operator Q (Component 5)",
+   "paper": "subgoal of approxOp",
    "parentGoal": "approxOp",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 1,
-   "holes": [
-    "approxOp.mono_simple"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (approxOp): monotonicity of `Q` on finite simple valuations (passs1 Layer 6.2).",
    "axioms": [
     "propext",
     "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10876,6 +10554,7 @@
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
+    "IsSimpleValuation::IsSimpleValuation.total_lt_top",
     "ProbValuation",
     "ProfileData",
     "ScottContinuous",
@@ -10888,6 +10567,8 @@
     "anchor",
     "anchorBound",
     "anchorCoeff",
+    "approxOp::approxOp.mono_atom_add",
+    "approxOp::approxOp.mono_upward_move",
     "approxOpReal",
     "atomAddUpdates",
     "cellC",
@@ -10896,6 +10577,8 @@
     "clamp",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
+    "component6ElementaryTransport::component6_elementary_transport",
     "diffVal",
     "dirac",
     "eta",
@@ -10917,26 +10600,11 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "sorry: approxOp.mono_simple — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 54.8,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "89 tokens; 0 binders; cites 0; heavy: approxOp",
-    "features": {
-     "tokens": 89,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "approxOp"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [
+    "component6ElementaryTransport",
+    "component6ElementaryTransport::component6_elementary_transport"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.mono_simple — subgoal of approxOp (in approxOp) · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
    "id": "approxOp::approxOp.mono_upward_move",
@@ -10994,6 +10662,7 @@
     "clamp",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -11047,7 +10716,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "blocked",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11078,6 +10747,7 @@
     "clamp",
     "coeffMax",
     "component3PushforwardSum",
+    "component6ElementaryTransport",
     "diffVal",
     "dirac",
     "eta",
@@ -11099,7 +10769,9 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
+   "blockers": [
+    "component6ElementaryTransport"
+   ],
    "detail": "sorry: approxOp.tendsto_along_directed — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 59.0,
@@ -13169,6 +12841,98 @@
    ],
    "blockers": [],
    "detail": "proved: component3_telescoping — subgoal of Component 3 (in component3Telescoping) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "component6ElementaryTransport",
+   "label": "component6ElementaryTransport",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": null,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 1,
+   "holes": [
+    "component6_elementary_transport"
+   ],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": false,
+   "kind": "goal",
+   "status": "blocked",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "IsSimpleValuation",
+    "ScottOpen",
+    "component6ElementaryTransport::component6_elementary_transport",
+    "dirac",
+    "splittingLemmaSimple"
+   ],
+   "blockers": [
+    "component6ElementaryTransport::component6_elementary_transport",
+    "splittingLemmaSimple"
+   ],
+   "detail": "1 sorry: component6_elementary_transport"
+  },
+  {
+   "id": "component6ElementaryTransport::component6_elementary_transport",
+   "label": "component6_elementary_transport",
+   "kind": "subgoal",
+   "section": "component6ElementaryTransport",
+   "sectionTitle": "component6ElementaryTransport",
+   "paper": "subgoal of Component 6.1c",
+   "parentGoal": "component6ElementaryTransport",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/component6ElementaryTransport.lean",
+   "sorryCount": 1,
+   "holes": [
+    "component6_elementary_transport"
+   ],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1c): finite chain of atom additions and upward moves between finite simple valuations.",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "blocked",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "IsSimpleValuation",
+    "ScottOpen",
+    "dirac",
+    "splittingLemmaSimple"
+   ],
+   "blockers": [
+    "splittingLemmaSimple"
+   ],
+   "detail": "sorry: component6_elementary_transport — subgoal of Component 6.1c (in component6ElementaryTransport) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
+   "difficulty": {
+    "score": 80.5,
+    "tier": "T5",
+    "tierName": "major theorem",
+    "reason": "181 tokens; 7 binders; cites 0; heavy: simple valuation, component",
+    "features": {
+     "tokens": 181,
+     "binders": 7,
+     "uses": 0,
+     "deep": 0,
+     "heavy": [
+      "simple valuation",
+      "component"
+     ],
+     "cite": false,
+     "assembly": false,
+     "light": false
+    }
+   }
   },
   {
    "id": "diffVal",
@@ -16967,6 +16731,92 @@
    ],
    "blockers": [],
    "detail": "proved: rawTerm.le_anchor — subgoal of rawTerm (in rawTerm) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "splittingLemmaSimple",
+   "label": "splittingLemmaSimple",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": null,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 1,
+   "holes": [
+    "splitting_lemma_simple"
+   ],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": false,
+   "kind": "goal",
+   "status": "blocked",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "IsSimpleValuation",
+    "ScottOpen",
+    "dirac",
+    "splittingLemmaSimple::splitting_lemma_simple"
+   ],
+   "blockers": [
+    "splittingLemmaSimple::splitting_lemma_simple"
+   ],
+   "detail": "1 sorry: splitting_lemma_simple"
+  },
+  {
+   "id": "splittingLemmaSimple::splitting_lemma_simple",
+   "label": "splitting_lemma_simple",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of Component 6.1b",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 1,
+   "holes": [
+    "splitting_lemma_simple"
+   ],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1b): finite simple transport / splitting (Hall–max-flow).",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "open",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "IsSimpleValuation",
+    "ScottOpen",
+    "dirac"
+   ],
+   "blockers": [],
+   "detail": "sorry: splitting_lemma_simple — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
+   "difficulty": {
+    "score": 80.3,
+    "tier": "T5",
+    "tierName": "major theorem",
+    "reason": "161 tokens; 9 binders; cites 0; heavy: component",
+    "features": {
+     "tokens": 161,
+     "binders": 9,
+     "uses": 0,
+     "deep": 0,
+     "heavy": [
+      "component"
+     ],
+     "cite": false,
+     "assembly": false,
+     "light": false
+    }
+   }
   },
   {
    "id": "sqFamily",
@@ -21107,27 +20957,12 @@
   },
   {
    "from": "Component1",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "Component1",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "Component1",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "Component1",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "Component1",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -21247,27 +21082,12 @@
   },
   {
    "from": "Component2",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "Component2",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "Component2",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "Component2",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "Component2",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -21377,27 +21197,12 @@
   },
   {
    "from": "Component3",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "Component3",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "Component3",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "Component3",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "Component3",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -21477,27 +21282,12 @@
   },
   {
    "from": "Component5",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "Component5",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "Component5",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "Component5",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "Component5",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -21641,27 +21431,12 @@
    "kind": "hard"
   },
   {
-   "from": "Component6::component6_elementary_transport",
-   "to": "Component6",
-   "kind": "subgoal"
-  },
-  {
    "from": "Component6::component6_scott_continuous",
    "to": "Component6",
    "kind": "subgoal"
   },
   {
-   "from": "Component6::directed_subtype_atTop_neBot",
-   "to": "Component6",
-   "kind": "subgoal"
-  },
-  {
    "from": "Component6::eval_tendsto_of_dSup",
-   "to": "Component6",
-   "kind": "subgoal"
-  },
-  {
-   "from": "Component6::splitting_lemma_simple",
    "to": "Component6",
    "kind": "subgoal"
   },
@@ -21802,27 +21577,12 @@
   },
   {
    "from": "ContValuation",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "ContValuation",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -22612,6 +22372,16 @@
   },
   {
    "from": "ContValuation",
+   "to": "component6ElementaryTransport",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "diffVal",
    "kind": "hard"
   },
@@ -22948,6 +22718,16 @@
   {
    "from": "ContValuation",
    "to": "rawTerm::rawTerm.le_anchor",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "splittingLemmaSimple",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "splittingLemmaSimple::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -23457,27 +23237,12 @@
   },
   {
    "from": "ContinuousDcpo",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "ContinuousDcpo",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -24572,27 +24337,12 @@
   },
   {
    "from": "Dcpo",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "Dcpo",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -24668,6 +24418,11 @@
   {
    "from": "Dcpo",
    "to": "DirectedHelpers::directed_finset_cover_cofinal",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "DirectedHelpers::directed_subtype_atTop_neBot",
    "kind": "hard"
   },
   {
@@ -25442,6 +25197,16 @@
   },
   {
    "from": "Dcpo",
+   "to": "component6ElementaryTransport",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "diffVal",
    "kind": "hard"
   },
@@ -25793,6 +25558,16 @@
   {
    "from": "Dcpo",
    "to": "rawTerm::rawTerm.le_anchor",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "splittingLemmaSimple",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "splittingLemmaSimple::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -26267,27 +26042,12 @@
   },
   {
    "from": "DirectedHelpers",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "DirectedHelpers",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -26991,6 +26751,16 @@
    "kind": "uses"
   },
   {
+   "from": "DirectedHelpers::directed_subtype_atTop_neBot",
+   "to": "DirectedHelpers",
+   "kind": "subgoal"
+  },
+  {
+   "from": "DirectedHelpers::directed_subtype_atTop_neBot",
+   "to": "approxOp::approxOp.mono_of_simple_wayBelow",
+   "kind": "uses"
+  },
+  {
    "from": "Dissection",
    "to": "IsSimpleValuation",
    "kind": "hard"
@@ -27582,27 +27352,12 @@
   },
   {
    "from": "FPlus",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "FPlus",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -28127,27 +27882,12 @@
   },
   {
    "from": "FPlusReal",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "FPlusReal",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -28732,27 +28472,12 @@
   },
   {
    "from": "IsFSDomain",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "IsFSDomain",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -29487,27 +29212,12 @@
   },
   {
    "from": "IsFinitelySeparated",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "IsFinitelySeparated",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -30237,27 +29947,12 @@
   },
   {
    "from": "IsSimpleValuation",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "IsSimpleValuation",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -30662,6 +30357,16 @@
   },
   {
    "from": "IsSimpleValuation",
+   "to": "component6ElementaryTransport",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
    "to": "eta",
    "kind": "hard"
   },
@@ -30843,6 +30548,16 @@
   {
    "from": "IsSimpleValuation",
    "to": "rawTerm::rawTerm.le_anchor",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "splittingLemmaSimple",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "splittingLemmaSimple::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -31161,6 +30876,11 @@
    "kind": "uses"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
+   "to": "approxOp::approxOp.mono_simple",
+   "kind": "uses"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
@@ -31178,6 +30898,11 @@
   {
    "from": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
    "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "to": "approxOp::approxOp.mono_of_simple_wayBelow",
    "kind": "uses"
   },
   {
@@ -31297,27 +31022,12 @@
   },
   {
    "from": "Misc",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "Misc",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "Misc",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "Misc",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "Misc",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -31467,27 +31177,12 @@
   },
   {
    "from": "ProbValuation",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "ProbValuation",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -32162,27 +31857,12 @@
   },
   {
    "from": "ProfileData",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "ProfileData",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -33207,27 +32887,12 @@
   },
   {
    "from": "ScottContinuous",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "ScottContinuous",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -34387,27 +34052,12 @@
   },
   {
    "from": "ScottOpen",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "ScottOpen",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -35232,6 +34882,16 @@
   },
   {
    "from": "ScottOpen",
+   "to": "component6ElementaryTransport",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "diffVal",
    "kind": "hard"
   },
@@ -35583,6 +35243,16 @@
   {
    "from": "ScottOpen",
    "to": "rawTerm::rawTerm.le_anchor",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "splittingLemmaSimple",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "splittingLemmaSimple::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -36177,27 +35847,12 @@
   },
   {
    "from": "SubprobSet",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "SubprobSet",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -36907,27 +36562,12 @@
   },
   {
    "from": "SubprobValuation",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "SubprobValuation",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -37627,27 +37267,12 @@
   },
   {
    "from": "TentParams",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "TentParams",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -38682,27 +38307,12 @@
   },
   {
    "from": "WPlusReal",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "WPlusReal",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -39362,27 +38972,12 @@
   },
   {
    "from": "WayBelow",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "WayBelow",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -40582,27 +40177,12 @@
   },
   {
    "from": "activeProfiles",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "activeProfiles",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -40837,27 +40417,12 @@
   },
   {
    "from": "anchor",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "anchor",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -41722,27 +41287,12 @@
   },
   {
    "from": "anchorBound",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "anchorBound",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -42052,27 +41602,12 @@
   },
   {
    "from": "anchorCoeff",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "anchorCoeff",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -42372,27 +41907,12 @@
   },
   {
    "from": "approxOp",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "approxOp",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -42601,6 +42121,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "approxOp::approxOp.mono_atom_add",
+   "to": "approxOp::approxOp.mono_simple",
+   "kind": "uses"
+  },
+  {
    "from": "approxOp::approxOp.mono_of_simple_wayBelow",
    "to": "approxOp",
    "kind": "subgoal"
@@ -42611,14 +42136,29 @@
    "kind": "subgoal"
   },
   {
+   "from": "approxOp::approxOp.mono_simple",
+   "to": "approxOp::approxOp.mono_of_simple_wayBelow",
+   "kind": "uses"
+  },
+  {
    "from": "approxOp::approxOp.mono_upward_move",
    "to": "approxOp",
    "kind": "subgoal"
   },
   {
+   "from": "approxOp::approxOp.mono_upward_move",
+   "to": "approxOp::approxOp.mono_simple",
+   "kind": "uses"
+  },
+  {
    "from": "approxOp::approxOp.tendsto_along_directed",
    "to": "approxOp",
    "kind": "subgoal"
+  },
+  {
+   "from": "approxOp::approxOp.tendsto_along_directed",
+   "to": "approxOp::approxOp.mono_of_simple_wayBelow",
+   "kind": "uses"
   },
   {
    "from": "approxOpReal",
@@ -42702,27 +42242,12 @@
   },
   {
    "from": "approxOpReal",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "approxOpReal",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -42972,27 +42497,12 @@
   },
   {
    "from": "atomAddUpdates",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "atomAddUpdates",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "atomAddUpdates",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "atomAddUpdates",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "atomAddUpdates",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -43202,27 +42712,12 @@
   },
   {
    "from": "cellC",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "cellC",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -43827,27 +43322,12 @@
   },
   {
    "from": "cellPushReal",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "cellPushReal",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -44332,27 +43812,12 @@
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "cellSelfTaperLe",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "cellSelfTaperLe",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "cellSelfTaperLe",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -44577,27 +44042,12 @@
   },
   {
    "from": "cellVal",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "cellVal",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -45457,27 +44907,12 @@
   },
   {
    "from": "clamp",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "clamp",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -46137,27 +45572,12 @@
   },
   {
    "from": "coeffMax",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "coeffMax",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -46511,6 +45931,106 @@
    "kind": "subgoal"
   },
   {
+   "from": "component6ElementaryTransport",
+   "to": "Component6",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "Component6::component6_scott_continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "Component6::eval_tendsto_of_dSup",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.apply",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.dirac_apply_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.ge_on_plateau",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.ge_sum_rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.le_anchorBound",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.le_capacity",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.mono",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.mono_of_simple_wayBelow",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.mono_simple",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.mono_upward_move",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.tendsto_along_directed",
+   "kind": "hard"
+  },
+  {
+   "from": "component6ElementaryTransport::component6_elementary_transport",
+   "to": "approxOp::approxOp.mono_simple",
+   "kind": "uses"
+  },
+  {
+   "from": "component6ElementaryTransport::component6_elementary_transport",
+   "to": "component6ElementaryTransport",
+   "kind": "subgoal"
+  },
+  {
    "from": "diffVal",
    "to": "Component1",
    "kind": "hard"
@@ -46592,27 +46112,12 @@
   },
   {
    "from": "diffVal",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "diffVal",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -47637,27 +47142,12 @@
   },
   {
    "from": "dirac",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "dirac",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -48342,6 +47832,16 @@
   },
   {
    "from": "dirac",
+   "to": "component6ElementaryTransport",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
    "to": "eta",
    "kind": "hard"
   },
@@ -48538,6 +48038,16 @@
   {
    "from": "dirac",
    "to": "rawTerm::rawTerm.le_anchor",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "splittingLemmaSimple",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "splittingLemmaSimple::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -49287,27 +48797,12 @@
   },
   {
    "from": "eta",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "eta",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -49772,27 +49267,12 @@
   },
   {
    "from": "gridMesh",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "gridMesh",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -49982,27 +49462,12 @@
   },
   {
    "from": "gridVal",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "gridVal",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -50187,27 +49652,12 @@
   },
   {
    "from": "indReal",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "indReal",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -50747,27 +50197,12 @@
   },
   {
    "from": "kappa",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "kappa",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -51137,27 +50572,12 @@
   },
   {
    "from": "openA",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "openA",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -51777,27 +51197,12 @@
   },
   {
    "from": "openB",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "openB",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -52827,27 +52232,12 @@
   },
   {
    "from": "preimageUpperScottOpen",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "preimageUpperScottOpen",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -53472,27 +52862,12 @@
   },
   {
    "from": "profile",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "profile",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -54322,27 +53697,12 @@
   },
   {
    "from": "profileRange",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "profileRange",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -55007,27 +54367,12 @@
   },
   {
    "from": "profileRep",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "profileRep",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -55857,27 +55202,12 @@
   },
   {
    "from": "psiBuf",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "psiBuf",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -56362,27 +55692,12 @@
   },
   {
    "from": "psiReal",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "psiReal",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -56932,27 +56247,12 @@
   },
   {
    "from": "pushforward",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "pushforward",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -57987,27 +57287,12 @@
   },
   {
    "from": "rawCoeff",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "rawCoeff",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -58337,27 +57622,12 @@
   },
   {
    "from": "rawTerm",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "rawTerm",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -58586,6 +57856,36 @@
    "kind": "subgoal"
   },
   {
+   "from": "splittingLemmaSimple",
+   "to": "Component6",
+   "kind": "hard"
+  },
+  {
+   "from": "splittingLemmaSimple",
+   "to": "Component6::component6_scott_continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "splittingLemmaSimple",
+   "to": "Component6::eval_tendsto_of_dSup",
+   "kind": "hard"
+  },
+  {
+   "from": "splittingLemmaSimple",
+   "to": "component6ElementaryTransport",
+   "kind": "hard"
+  },
+  {
+   "from": "splittingLemmaSimple",
+   "to": "component6ElementaryTransport::component6_elementary_transport",
+   "kind": "hard"
+  },
+  {
+   "from": "splittingLemmaSimple::splitting_lemma_simple",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
    "from": "sqFamily",
    "to": "Component1",
    "kind": "hard"
@@ -58667,27 +57967,12 @@
   },
   {
    "from": "sqFamily",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "sqFamily",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "sqFamily",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "sqFamily",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "sqFamily",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -58887,27 +58172,12 @@
   },
   {
    "from": "upwardMoveUpdates",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "upwardMoveUpdates",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "upwardMoveUpdates",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "upwardMoveUpdates",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "upwardMoveUpdates",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -59712,27 +58982,12 @@
   },
   {
    "from": "wPlus",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "wPlus",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -60182,27 +59437,12 @@
   },
   {
    "from": "wPlusReal",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "wPlusReal",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -61182,27 +60422,12 @@
   },
   {
    "from": "wTent",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "wTent",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -61797,27 +61022,12 @@
   },
   {
    "from": "wTentReal",
-   "to": "Component6::component6_elementary_transport",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
    "to": "Component6::component6_scott_continuous",
    "kind": "hard"
   },
   {
    "from": "wTentReal",
-   "to": "Component6::directed_subtype_atTop_neBot",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
    "to": "Component6::eval_tendsto_of_dSup",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "Component6::splitting_lemma_simple",
    "kind": "hard"
   },
   {
@@ -62668,23 +61878,11 @@
   },
   {
    "from": "Component5",
-   "to": "Component6::component6_elementary_transport"
-  },
-  {
-   "from": "Component5",
    "to": "Component6::component6_scott_continuous"
   },
   {
    "from": "Component5",
-   "to": "Component6::directed_subtype_atTop_neBot"
-  },
-  {
-   "from": "Component5",
    "to": "Component6::eval_tendsto_of_dSup"
-  },
-  {
-   "from": "Component5",
-   "to": "Component6::splitting_lemma_simple"
   },
   {
    "from": "Component5::active_upperClosure_props",
@@ -62723,23 +61921,11 @@
    "to": "Component7::single_fs_pushforward_reach"
   },
   {
-   "from": "Component6::component6_elementary_transport",
-   "to": "Component6"
-  },
-  {
    "from": "Component6::component6_scott_continuous",
    "to": "Component6"
   },
   {
-   "from": "Component6::directed_subtype_atTop_neBot",
-   "to": "Component6"
-  },
-  {
    "from": "Component6::eval_tendsto_of_dSup",
-   "to": "Component6"
-  },
-  {
-   "from": "Component6::splitting_lemma_simple",
    "to": "Component6"
   },
   {
@@ -62916,6 +62102,10 @@
   },
   {
    "from": "Dcpo",
+   "to": "DirectedHelpers::directed_subtype_atTop_neBot"
+  },
+  {
+   "from": "Dcpo",
    "to": "ScottContinuous::ScottContinuous.comp"
   },
   {
@@ -62980,6 +62170,10 @@
   },
   {
    "from": "DirectedHelpers::directed_finset_cover_cofinal",
+   "to": "DirectedHelpers"
+  },
+  {
+   "from": "DirectedHelpers::directed_subtype_atTop_neBot",
    "to": "DirectedHelpers"
   },
   {
@@ -63289,6 +62483,10 @@
   {
    "from": "IsSimpleValuation",
    "to": "SubprobValuation::SubprobValuation.wayBelow_of_ambient"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "splittingLemmaSimple::splitting_lemma_simple"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
@@ -63872,14 +63070,6 @@
   },
   {
    "from": "anchorBound",
-   "to": "approxOp::approxOp.mono_of_simple_wayBelow"
-  },
-  {
-   "from": "anchorBound",
-   "to": "approxOp::approxOp.mono_simple"
-  },
-  {
-   "from": "anchorBound",
    "to": "approxOp::approxOp.tendsto_along_directed"
   },
   {
@@ -63952,7 +63142,7 @@
   },
   {
    "from": "approxOp::approxOp.mono_atom_add",
-   "to": "approxOp"
+   "to": "approxOp::approxOp.mono_simple"
   },
   {
    "from": "approxOp::approxOp.mono_of_simple_wayBelow",
@@ -63960,15 +63150,15 @@
   },
   {
    "from": "approxOp::approxOp.mono_simple",
-   "to": "approxOp"
+   "to": "approxOp::approxOp.mono_of_simple_wayBelow"
   },
   {
    "from": "approxOp::approxOp.mono_upward_move",
-   "to": "approxOp"
+   "to": "approxOp::approxOp.mono_simple"
   },
   {
    "from": "approxOp::approxOp.tendsto_along_directed",
-   "to": "approxOp"
+   "to": "approxOp::approxOp.mono_of_simple_wayBelow"
   },
   {
    "from": "approxOpReal",
@@ -63989,14 +63179,6 @@
   {
    "from": "approxOpReal",
    "to": "approxOp::approxOp.mono"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "approxOp::approxOp.mono_of_simple_wayBelow"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "approxOp::approxOp.mono_simple"
   },
   {
    "from": "approxOpReal",
@@ -64053,14 +63235,6 @@
   {
    "from": "atomAddUpdates",
    "to": "approxOp::approxOp.mono"
-  },
-  {
-   "from": "atomAddUpdates",
-   "to": "approxOp::approxOp.mono_of_simple_wayBelow"
-  },
-  {
-   "from": "atomAddUpdates",
-   "to": "approxOp::approxOp.mono_simple"
   },
   {
    "from": "atomAddUpdates",
@@ -64404,14 +63578,6 @@
   },
   {
    "from": "component3PushforwardSum",
-   "to": "approxOp::approxOp.mono_of_simple_wayBelow"
-  },
-  {
-   "from": "component3PushforwardSum",
-   "to": "approxOp::approxOp.mono_simple"
-  },
-  {
-   "from": "component3PushforwardSum",
    "to": "approxOp::approxOp.tendsto_along_directed"
   },
   {
@@ -64425,6 +63591,34 @@
   {
    "from": "component3Telescoping::component3_telescoping",
    "to": "component3Telescoping"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.apply"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.dirac_apply_nonneg"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.finset_sum_ofReal"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.le_anchorBound"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.mono"
+  },
+  {
+   "from": "component6ElementaryTransport",
+   "to": "approxOp::approxOp.tendsto_along_directed"
+  },
+  {
+   "from": "component6ElementaryTransport::component6_elementary_transport",
+   "to": "component6ElementaryTransport"
   },
   {
    "from": "diffVal",
@@ -65069,6 +64263,14 @@
   {
    "from": "rawTerm::rawTerm.le_anchor",
    "to": "rawTerm"
+  },
+  {
+   "from": "splittingLemmaSimple",
+   "to": "component6ElementaryTransport::component6_elementary_transport"
+  },
+  {
+   "from": "splittingLemmaSimple::splitting_lemma_simple",
+   "to": "splittingLemmaSimple"
   },
   {
    "from": "sqFamily",
@@ -65811,16 +65013,16 @@
   "open": {
    "T1": 0,
    "T2": 0,
-   "T3": 2,
-   "T4": 2,
-   "T5": 0
+   "T3": 0,
+   "T4": 0,
+   "T5": 1
   },
   "blocked": {
-   "T1": 14,
+   "T1": 13,
    "T2": 0,
-   "T3": 6,
-   "T4": 5,
-   "T5": 0
+   "T3": 4,
+   "T4": 7,
+   "T5": 1
   }
  }
 }

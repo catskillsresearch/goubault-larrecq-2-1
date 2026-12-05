@@ -53,28 +53,16 @@
   "Component5::roundGrid_spec": [
    "sorryAx"
   ],
-  "Component6::component6_elementary_transport": [
-   "sorryAx"
-  ],
   "Component6::component6_scott_continuous": [
    "propext",
    "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
-  "Component6::directed_subtype_atTop_neBot": [
-   "propext",
-   "Classical.choice",
-   "Quot.sound"
-  ],
   "Component6::eval_tendsto_of_dSup": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
-  ],
-  "Component6::splitting_lemma_simple": [
-   "sorryAx"
   ],
   "Component7::TentParams.choose": [
    "propext",
@@ -121,6 +109,11 @@
    "Quot.sound"
   ],
   "DirectedHelpers::directed_finset_cover_cofinal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "DirectedHelpers::directed_subtype_atTop_neBot": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -868,6 +861,12 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "component6ElementaryTransport::component6_elementary_transport": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "diffVal::diffVal.modular": [
    "propext",
    "Classical.choice",
@@ -1188,6 +1187,12 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "splittingLemmaSimple::splitting_lemma_simple": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "sqFamily::sqFamily.directed": [
    "propext",
    "sorryAx",
@@ -1396,5 +1401,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T10:31:24Z"
+ "generated": "2026-12-05T10:37:42Z"
 }

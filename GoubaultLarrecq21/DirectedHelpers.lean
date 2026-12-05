@@ -56,4 +56,14 @@ theorem directed_finset_cover_cofinal {X Y : Type*} [Preorder X]
     Finset.mem_image.mpr ⟨⟨m, hm⟩, Finset.mem_attach M ⟨m, hm⟩, rfl⟩
   exact (Classical.choose_spec (hfail m hm)).2 e he (heub d_m hd_mem) hPm
 
+/-- **Subgoal** (directed helpers): `Filter.atTop` on a directed subtype is nontrivial. -/
+theorem directed_subtype_atTop_neBot {X : Type*} [PartialOrder X] {s : Set X}
+    (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s) :
+    @Filter.NeBot s Filter.atTop := by
+  haveI : Nonempty s := hne.to_subtype
+  haveI : IsDirected s (· ≤ ·) := ⟨fun a b => by
+    obtain ⟨c, hc, hac, hbc⟩ := hdir a.1 a.2 b.1 b.2
+    exact ⟨⟨c, hc⟩, hac, hbc⟩⟩
+  exact Filter.atTop_neBot
+
 end GoubaultLarrecq21

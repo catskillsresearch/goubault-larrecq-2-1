@@ -54,6 +54,7 @@ public import GoubaultLarrecq21.component3PushforwardSum
 public import GoubaultLarrecq21.atomAddUpdates
 public import GoubaultLarrecq21.upwardMoveUpdates
 public import GoubaultLarrecq21.cellSelfTaperLe
+public import GoubaultLarrecq21.component6ElementaryTransport
 
 @[expose] public section
 
@@ -271,12 +272,6 @@ theorem mono {D : Type*} [ContinuousDcpo D] {f : D → D}
     (hg : ScottContinuous (f ∘ f)) :
     Monotone (approxOp P p hg) := sorry
 
-theorem mono_simple {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
-    (p : TentParams) (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f))
-    {μ ν : ContValuation D} (hμ : IsSimpleValuation μ) (hν : IsSimpleValuation ν)
-    (hle : μ ≤ ν) :
-    approxOp P p hg μ ≤ approxOp P p hg ν := sorry
-
 /-- **Subgoal** (approxOp): monotonicity of `Q` under atom addition `μ' = μ + q δ_y`. -/
 theorem mono_atom_add {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     (p : TentParams) (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f))
@@ -358,11 +353,32 @@ theorem mono_upward_move {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     linarith
   · exact approxOpReal.mono_upward_ssubset P p hg hfin hfin' hxy hlt hmove U
 
-theorem mono_of_simple_wayBelow {D : Type*} [ContinuousDcpo D] {f : D → D}
-    (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
-    (hg : ScottContinuous (f ∘ f)) {σ μ : ContValuation D}
-    (hσ : IsSimpleValuation σ) (hwb : σ ≪ μ) :
-    approxOp P p hg σ ≤ approxOp P p hg μ := sorry
+/-- **Subgoal** (approxOp): monotonicity of `Q` on finite simple valuations (passs1 Layer 6.2). -/
+theorem mono_simple {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (p : TentParams) (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f))
+    {μ ν : ContValuation D} (hμ : IsSimpleValuation μ) (hν : IsSimpleValuation ν)
+    (hle : μ ≤ ν) :
+    approxOp P p hg μ ≤ approxOp P p hg ν := by
+  obtain ⟨N, seq, h0, hN, hsimp, hstep⟩ := component6_elementary_transport hμ hν hle
+  suffices ∀ k : ℕ, (hk : k ≤ N) → approxOp P p hg (seq 0) ≤ approxOp P p hg (seq ⟨k, Nat.lt_succ_of_le hk⟩) by
+    rw [← h0, ← hN]
+    exact this N le_rfl
+  intro k
+  induction k with
+  | zero => intro _; exact le_rfl
+  | succ k ih =>
+    intro hk
+    have hk' : k ≤ N := Nat.le_of_succ_le hk
+    have hprev := ih hk'
+    have hfin1 := IsSimpleValuation.total_lt_top (hsimp ⟨k, Nat.lt_succ_of_le hk'⟩)
+    have hfin2 := IsSimpleValuation.total_lt_top (hsimp ⟨k + 1, Nat.lt_succ_of_le hk⟩)
+    have hnext :
+        approxOp P p hg (seq ⟨k, Nat.lt_succ_of_le hk'⟩) ≤
+          approxOp P p hg (seq ⟨k + 1, Nat.lt_succ_of_le hk⟩) := by
+      rcases hstep ⟨k, Nat.lt_of_succ_le hk⟩ with ⟨q, y, hadd⟩ | ⟨q, x, y, hxy, hmove⟩
+      · exact mono_atom_add P p hEta hg hfin1 hfin2 hadd
+      · exact mono_upward_move P p hEta hg hfin1 hfin2 hxy hmove
+    exact hprev.trans hnext
 
 theorem tendsto_along_directed {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     (p : TentParams) (hg : ScottContinuous (f ∘ f))
@@ -370,6 +386,31 @@ theorem tendsto_along_directed {D : Type*} [Dcpo D] {f : D → D} (P : ProfileDa
     (U : ScottOpen D) :
     Filter.Tendsto (fun ν : s => approxOp P p hg ν.1 U) Filter.atTop
       (nhds (approxOp P p hg (Dcpo.dSup s hne hdir) U)) := sorry
+
+/-- **Subgoal** (approxOp): `σ` simple and `σ ≪ μ` implies `Q(σ) ≤ Q(μ)` (passs1 Layer 6.4 Stage 1). -/
+theorem mono_of_simple_wayBelow {D : Type*} [ContinuousDcpo D] {f : D → D}
+    (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
+    (hg : ScottContinuous (f ∘ f)) {σ μ : ContValuation D}
+    (hσ : IsSimpleValuation σ) (hwb : σ ≪ μ) :
+    approxOp P p hg σ ≤ approxOp P p hg μ := by
+  obtain ⟨s, hne, hsmem, hdir, hlub⟩ := IsSimpleValuation.wayBelow_basis μ
+  have hsup : Dcpo.dSup s hne hdir = μ :=
+    IsLUB.unique (Dcpo.isLUB_dSup s hne hdir) hlub
+  haveI : Nonempty s := hne.to_subtype
+  haveI : IsDirected s (· ≤ ·) := ⟨fun a b => by
+    obtain ⟨c, hc, hac, hbc⟩ := hdir a.1 a.2 b.1 b.2
+    exact ⟨⟨c, hc⟩, hac, hbc⟩⟩
+  haveI := directed_subtype_atTop_neBot hne hdir
+  obtain ⟨τ₀, hτ₀s, hστ₀⟩ := hwb s hne hdir (le_of_eq hsup.symm)
+  intro U
+  have htend : Filter.Tendsto (fun τ : s => approxOp P p hg τ.1 U) Filter.atTop
+      (nhds (approxOp P p hg μ U)) := by
+    simpa [hsup] using tendsto_along_directed P p hg hne hdir U
+  have hev : ∀ᶠ τ : s in Filter.atTop, approxOp P p hg σ U ≤ approxOp P p hg τ.1 U := by
+    rw [Filter.eventually_atTop]
+    refine ⟨⟨τ₀, hτ₀s⟩, fun τ hτ => ?_⟩
+    exact mono_simple P p hEta hg hσ (hsmem τ.1 τ.2).1 (hστ₀.trans hτ) U
+  exact ge_of_tendsto htend hev
 
 end approxOp
 

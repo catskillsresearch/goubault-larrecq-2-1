@@ -65,6 +65,8 @@ public import GoubaultLarrecq21.Component5
 public import GoubaultLarrecq21.cellSelfTaperLe
 public import GoubaultLarrecq21.atomAddUpdates
 public import GoubaultLarrecq21.upwardMoveUpdates
+public import GoubaultLarrecq21.splittingLemmaSimple
+public import GoubaultLarrecq21.component6ElementaryTransport
 
 @[expose] public section
 
@@ -72,29 +74,21 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
-theorem component6_elementary_transport {D : Type*} [Dcpo D] : True := sorry
-
 theorem component6_scott_continuous {D : Type*} [ContinuousDcpo D] {f : D → D}
     (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
     (hg : ScottContinuous (f ∘ f)) :
     ScottContinuous (approxOp P p hg) :=
   sorry
 
-theorem splitting_lemma_simple {D : Type*} [Dcpo D] : True := sorry
-
-/-- **Subgoal** (Component 6): `Filter.atTop` on a directed subtype is nontrivial (passs1 Layer 6.3). -/
-theorem directed_subtype_atTop_neBot {X : Type*} [PartialOrder X] {s : Set X}
-    (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s) :
-    @Filter.NeBot s Filter.atTop := by
-  haveI : Nonempty s := hne.to_subtype
-  haveI : IsDirected s (· ≤ ·) := ⟨fun a b => by
-    obtain ⟨c, hc, hac, hbc⟩ := hdir a.1 a.2 b.1 b.2
-    exact ⟨⟨c, hc⟩, hac, hbc⟩⟩
-  exact Filter.atTop_neBot
-
 theorem eval_tendsto_of_dSup {D : Type*} [Dcpo D]
     {s : Set (ContValuation D)} (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s)
     (U : ScottOpen D) :
-    Filter.Tendsto (fun ν : s => ν.1 U) Filter.atTop (nhds (Dcpo.dSup s hne hdir U)) := sorry
+    Filter.Tendsto (fun ν : s => ν.1 U) Filter.atTop (nhds (Dcpo.dSup s hne hdir U)) := by
+  have hsup : Dcpo.dSup s hne hdir U = ⨆ ν : s, (ν : ContValuation D) U := rfl
+  have hmono : Monotone fun ν : s => (ν : ContValuation D) U :=
+    fun a b hab => hab U
+  rw [hsup]
+  simpa using tendsto_atTop_isLUB hmono
+    (isLUB_iSup (f := fun ν : s => (ν : ContValuation D) U))
 
 end GoubaultLarrecq21
