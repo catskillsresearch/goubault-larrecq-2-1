@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T12:18:06Z",
+ "updated": "2026-12-05T12:21:31Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
  "sorryCount": 27,
  "counts": {
   "open": 27,
   "blocked": 12,
   "provisional": 7,
-  "done": 411
+  "done": 392
  },
  "goalCounts": {
   "open": 0,
@@ -18,7 +18,7 @@
   "open": 27,
   "blocked": 0,
   "provisional": 5,
-  "done": 351
+  "done": 332
  },
  "untagged": [
   "Component1::component1_square_saturation",
@@ -26,7 +26,6 @@
   "ContValuation::ContValuation.congr_carrier",
   "ContValuation::ContValuation.finsetSum_apply",
   "ContValuation::ContValuation.finsetSum_exists",
-  "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup_demoted",
   "FPlusReal::FPlusReal.diagonal_le_b_mul_R",
   "FPlusReal::FPlusReal.diagonal_le_cap",
   "FPlusReal::FPlusReal.le_diag",
@@ -39,7 +38,6 @@
   "ProfileData::ProfileData.B_sub_A",
   "ProfileData::ProfileData.k_eq_profile",
   "ProfileData::ProfileData.mem_R",
-  "ScottOpen::ScottOpen.Ici_demoted",
   "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
   "ScottOpen::ScottOpen.finsetInter_carrier",
   "ScottOpen::ScottOpen.finsetUnion_carrier",
@@ -89,20 +87,6 @@
   "pushforward::pushforward.add",
   "pushforward::pushforward.apply_eq_of_forall_eq",
   "pushforward::pushforward.le_apply_of_forall_le",
-  "splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset",
-  "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
-  "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub",
-  "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
-  "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-  "splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le",
-  "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor",
-  "splittingLemmaSimple::splittingLemmaSimple.hall_after_residual_demoted",
-  "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_singleton_le",
-  "splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single",
-  "splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset",
-  "splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset",
-  "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
-  "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
   "sqFamily::sqFamily.nonempty",
   "upwardMoveUpdates::A_lt_top_of_univ_lt",
   "upwardMoveUpdates::A_sub_A_of_subset",
@@ -1645,133 +1629,19 @@
    "holes": [],
    "declKinds": {
     "class": 1,
-    "theorem": 5
+    "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup_demoted",
-    "ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist",
-    "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le",
-    "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le",
     "ContinuousDcpo::WayBelow.interpolation",
     "Dcpo",
     "WayBelow"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
-  },
-  {
-   "id": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup_demoted",
-   "label": "exists_ge_of_le_dSup_demoted",
-   "kind": "subgoal",
-   "section": "Core",
-   "sectionTitle": "Domain theory core",
-   "paper": "subgoal of continuous dcpo",
-   "parentGoal": "ContinuousDcpo",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/ContinuousDcpo.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "**Demoted** (continuous dcpo): `∃ y ∈ s, ∀ u ≪ x, u ≤ y` (and `∃ y ∈ s, x ≤ y`) fail when `{u | u ≪ x}` is infinite — e.g. `[0,1]`, `x = 1`, `s = {1 - 1/n}`. That false claim was only used to pretend principal `↑x` is Scott-open; use `≪` / `ScottOpen.wayBelow` instead.",
-   "axioms": [],
-   "status": "done",
-   "deps": [],
-   "blockers": [],
-   "detail": "proved: ContinuousDcpo.exists_ge_of_le_dSup_demoted — subgoal of continuous dcpo (in ContinuousDcpo) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: none"
-  },
-  {
-   "id": "ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist",
-   "label": "finite_wayBelow_bounds_exist",
-   "kind": "subgoal",
-   "section": "Core",
-   "sectionTitle": "Domain theory core",
-   "paper": "subgoal of continuous dcpo",
-   "parentGoal": "ContinuousDcpo",
-   "tagged": true,
-   "file": "GoubaultLarrecq21/ContinuousDcpo.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "**Subgoal** (continuous dcpo): a finite set of points way-below `x` has a common bound in `s` whenever `x ≤ dSup s` (induction + directedness + definition of `≪`).",
-   "axioms": [
-    "propext",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "status": "done",
-   "deps": [],
-   "blockers": [],
-   "detail": "proved: ContinuousDcpo.finite_wayBelow_bounds_exist — subgoal of continuous dcpo (in ContinuousDcpo) · axioms: propext, Classical.choice, Quot.sound"
-  },
-  {
-   "id": "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le",
-   "label": "not_le_iff_exists_wayBelow_not_le",
-   "kind": "subgoal",
-   "section": "Core",
-   "sectionTitle": "Domain theory core",
-   "paper": "subgoal of continuous dcpo",
-   "parentGoal": "ContinuousDcpo",
-   "tagged": true,
-   "file": "GoubaultLarrecq21/ContinuousDcpo.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "**Subgoal** (continuous dcpo): `¬ x ≤ a` iff some `u ≪ x` escapes `↓a`.",
-   "axioms": [
-    "propext",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "status": "done",
-   "deps": [
-    "Dcpo::Dcpo.dSup_le",
-    "WayBelow::WayBelow.le"
-   ],
-   "blockers": [],
-   "detail": "proved: ContinuousDcpo.not_le_iff_exists_wayBelow_not_le — subgoal of continuous dcpo (in ContinuousDcpo) · axioms: propext, Classical.choice, Quot.sound"
-  },
-  {
-   "id": "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le",
-   "label": "wayBelow_forall_le_iff_le",
-   "kind": "subgoal",
-   "section": "Core",
-   "sectionTitle": "Domain theory core",
-   "paper": "subgoal of continuous dcpo",
-   "parentGoal": "ContinuousDcpo",
-   "tagged": true,
-   "file": "GoubaultLarrecq21/ContinuousDcpo.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "**Subgoal** (continuous dcpo): `x ≤ a` iff every `u ≪ x` satisfies `u ≤ a`.",
-   "axioms": [],
-   "status": "done",
-   "deps": [
-    "Dcpo::Dcpo.dSup_le",
-    "WayBelow::WayBelow.le"
-   ],
-   "blockers": [],
-   "detail": "proved: ContinuousDcpo.wayBelow_forall_le_iff_le — subgoal of continuous dcpo (in ContinuousDcpo) · axioms: none"
   },
   {
    "id": "ContinuousDcpo::WayBelow.interpolation",
@@ -5182,7 +5052,7 @@
    "declKinds": {
     "structure": 1,
     "def": 8,
-    "theorem": 9
+    "theorem": 8
    },
    "paperGoal": false,
    "verified": true,
@@ -5195,7 +5065,6 @@
     "DirectedHelpers",
     "DirectedHelpers::directedOn_finset_ub",
     "ScottContinuous",
-    "ScottOpen::ScottOpen.Ici_demoted",
     "ScottOpen::ScottOpen.compl_finset_Iic",
     "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
     "ScottOpen::ScottOpen.finsetInter_carrier",
@@ -5209,30 +5078,6 @@
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
-  },
-  {
-   "id": "ScottOpen::ScottOpen.Ici_demoted",
-   "label": "Ici_demoted",
-   "kind": "subgoal",
-   "section": "Core",
-   "sectionTitle": "Domain theory core",
-   "paper": "subgoal of Scott topology",
-   "parentGoal": "ScottOpen",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/ScottOpen.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "**Demoted** (Scott topology): principal `↑x₀` is Scott-open iff `x₀` is compact (`x₀ ≪ x₀`), not for every point of a continuous dcpo. Use `ScottOpen.wayBelow` (`↑↑x₀`) instead.",
-   "axioms": [],
-   "status": "done",
-   "deps": [],
-   "blockers": [],
-   "detail": "proved: ScottOpen.Ici_demoted — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: none"
   },
   {
    "id": "ScottOpen::ScottOpen.compl_finset_Iic",
@@ -12024,37 +11869,20 @@
     "transport_of_hall_from_hall"
    ],
    "declKinds": {
-    "def": 8,
-    "theorem": 18
+    "def": 3,
+    "theorem": 4
    },
    "paperGoal": false,
    "verified": false,
    "kind": "goal",
    "status": "blocked",
    "deps": [
-    "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
-    "IsSimpleValuation",
     "ScottOpen",
     "dirac",
-    "ennrealEqAddTsubOfAddEq",
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset",
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub",
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-    "splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le",
-    "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor",
-    "splittingLemmaSimple::splittingLemmaSimple.hall_after_residual_demoted",
     "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
-    "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_singleton_le",
-    "splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single",
-    "splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset",
-    "splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset",
     "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
-    "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
-    "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
     "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
     "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
    ],
@@ -12064,208 +11892,6 @@
     "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
    ],
    "detail": "1 sorry: transport_of_hall_from_hall"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset",
-   "label": "diracSum_mono_of_subset",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [
-    "dirac::dirac.apply_eq"
-   ],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.diracSum_mono_of_subset — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
-   "label": "diracSum_residualα_eq",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [
-    "dirac::dirac.apply_eq"
-   ],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.diracSum_residualα_eq — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub",
-   "label": "diracSum_residualα_sub",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [
-    "WayBelow::WayBelow.le_trans",
-    "dirac::dirac.apply_eq",
-    "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq"
-   ],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.diracSum_residualα_sub — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
-   "label": "diracSum_residualβ_eq",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [
-    "dirac::dirac.apply_eq"
-   ],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.diracSum_residualβ_eq — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-   "label": "diracSum_residualβ_sub",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [
-    "WayBelow::WayBelow.le_trans",
-    "dirac::dirac.apply_eq",
-    "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq"
-   ],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.diracSum_residualβ_sub — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le",
-   "label": "dirac_le_of_elem_le",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [
-    "dirac::dirac.apply_eq"
-   ],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.dirac_le_of_elem_le — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor",
-   "label": "exists_positive_neighbor",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [
-    "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization"
-   ],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.exists_positive_neighbor — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.hall_after_residual_demoted",
-   "label": "hall_after_residual_demoted",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "**Demoted** (Component 6.1b): unrestricted `δ = min(αᵢ,βⱼ)` residual does **not** preserve Hall. Counterexample: `α = (1,1)`, `β = (1,1)`, edges `0→0`, `0→1`, `1→0`; deplete `(0,0)` by `1`. Then `I = {1}` has residual supply `1` but residual demand `0` on `N(I) = {0}`. A correct recursion needs slack-bounded pushes or tight-set decomposition (Strassen / Gale).",
-   "status": "done",
-   "deps": [],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.hall_after_residual_demoted — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
@@ -12300,98 +11926,6 @@
    "detail": "proved: splittingLemmaSimple.hall_of_majorization — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_singleton_le",
-   "label": "mem_neighbor_singleton_le",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.mem_neighbor_singleton_le — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single",
-   "label": "neighbor_mem_of_single",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.neighbor_mem_of_single — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset",
-   "label": "posCols_residual_subset",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.posCols_residual_subset — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset",
-   "label": "posRows_residual_subset",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.posRows_residual_subset — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
    "id": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
    "label": "splitting_lemma_simple",
    "kind": "subgoal",
@@ -12423,57 +11957,6 @@
     "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: splittingLemmaSimple.splitting_lemma_simple — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, sorryAx, Classical.choice, Quot.sound"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
-   "label": "splitting_transport_step",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [
-    "WayBelow::WayBelow.le_trans"
-   ],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.splitting_transport_step — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
-   "label": "transportMeasure_residual_lt",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [
-    "splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset",
-    "splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset"
-   ],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.transportMeasure_residual_lt — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
@@ -12522,7 +12005,7 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (Component 6.1b): Hall supply–demand ⇒ nonnegative transport matrix (Strassen / Gale; implement via tight-set split or slack-bounded edge pushes — not unrestricted `min(αᵢ,βⱼ)` residual).",
+   "doc": "**Subgoal** (Component 6.1b): Hall supply–demand ⇒ nonnegative transport matrix.",
    "status": "open",
    "deps": [],
    "blockers": [],
@@ -15983,11 +15466,6 @@
   },
   {
    "from": "ContValuation",
-   "to": "splittingLemmaSimple",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "sqFamily",
    "kind": "hard"
   },
@@ -16342,26 +15820,6 @@
    "kind": "hard"
   },
   {
-   "from": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup_demoted",
-   "to": "ContinuousDcpo",
-   "kind": "subgoal"
-  },
-  {
-   "from": "ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist",
-   "to": "ContinuousDcpo",
-   "kind": "subgoal"
-  },
-  {
-   "from": "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le",
-   "to": "ContinuousDcpo",
-   "kind": "subgoal"
-  },
-  {
-   "from": "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le",
-   "to": "ContinuousDcpo",
-   "kind": "subgoal"
-  },
-  {
    "from": "ContinuousDcpo::WayBelow.interpolation",
    "to": "ContinuousDcpo",
    "kind": "subgoal"
@@ -16690,16 +16148,6 @@
    "from": "Dcpo",
    "to": "upwardMoveUpdates",
    "kind": "hard"
-  },
-  {
-   "from": "Dcpo::Dcpo.dSup_le",
-   "to": "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le",
-   "kind": "uses"
-  },
-  {
-   "from": "Dcpo::Dcpo.dSup_le",
-   "to": "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le",
-   "kind": "uses"
   },
   {
    "from": "Dcpo::Dcpo.dSup_le",
@@ -18383,11 +17831,6 @@
   },
   {
    "from": "IsSimpleValuation",
-   "to": "splittingLemmaSimple",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
    "to": "sqFamily",
    "kind": "hard"
   },
@@ -19710,11 +19153,6 @@
    "from": "ScottOpen",
    "to": "upwardMoveUpdates",
    "kind": "hard"
-  },
-  {
-   "from": "ScottOpen::ScottOpen.Ici_demoted",
-   "to": "ScottOpen",
-   "kind": "subgoal"
   },
   {
    "from": "ScottOpen::ScottOpen.compl_finset_Iic",
@@ -21058,16 +20496,6 @@
   },
   {
    "from": "WayBelow::WayBelow.le",
-   "to": "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le",
-   "kind": "uses"
-  },
-  {
-   "from": "WayBelow::WayBelow.le",
-   "to": "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le",
-   "kind": "uses"
-  },
-  {
-   "from": "WayBelow::WayBelow.le",
    "to": "ContinuousDcpo::WayBelow.interpolation",
    "kind": "uses"
   },
@@ -21228,22 +20656,7 @@
   },
   {
    "from": "WayBelow::WayBelow.le_trans",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub",
-   "kind": "uses"
-  },
-  {
-   "from": "WayBelow::WayBelow.le_trans",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-   "kind": "uses"
-  },
-  {
-   "from": "WayBelow::WayBelow.le_trans",
    "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
-   "kind": "uses"
-  },
-  {
-   "from": "WayBelow::WayBelow.le_trans",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
    "kind": "uses"
   },
   {
@@ -23543,36 +22956,6 @@
   },
   {
    "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset",
-   "kind": "uses"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
-   "kind": "uses"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub",
-   "kind": "uses"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
-   "kind": "uses"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-   "kind": "uses"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le",
-   "kind": "uses"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
    "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
    "kind": "uses"
   },
@@ -23633,11 +23016,6 @@
   },
   {
    "from": "ennrealEqAddTsubOfAddEq",
-   "to": "splittingLemmaSimple",
-   "kind": "hard"
-  },
-  {
-   "from": "ennrealEqAddTsubOfAddEq",
    "to": "telescopingInter",
    "kind": "hard"
   },
@@ -23650,16 +23028,6 @@
    "from": "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq",
    "to": "ennrealEqAddTsubOfAddEq",
    "kind": "subgoal"
-  },
-  {
-   "from": "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub",
-   "kind": "uses"
-  },
-  {
-   "from": "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-   "kind": "uses"
   },
   {
    "from": "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq",
@@ -26297,54 +25665,9 @@
    "kind": "hard"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_after_residual_demoted",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor",
-   "kind": "uses"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
@@ -26352,47 +25675,7 @@
    "kind": "uses"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_singleton_le",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
-   "kind": "uses"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
-   "kind": "uses"
-  },
-  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
   },
@@ -28644,22 +27927,6 @@
    "to": "ScottOpen"
   },
   {
-   "from": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup_demoted",
-   "to": "ContinuousDcpo"
-  },
-  {
-   "from": "ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist",
-   "to": "ContinuousDcpo"
-  },
-  {
-   "from": "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le",
-   "to": "ContinuousDcpo"
-  },
-  {
-   "from": "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le",
-   "to": "ContinuousDcpo"
-  },
-  {
    "from": "ContinuousDcpo::WayBelow.interpolation",
    "to": "ContinuousDcpo"
   },
@@ -28682,14 +27949,6 @@
   {
    "from": "Dcpo",
    "to": "WayBelow"
-  },
-  {
-   "from": "Dcpo::Dcpo.dSup_le",
-   "to": "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le"
-  },
-  {
-   "from": "Dcpo::Dcpo.dSup_le",
-   "to": "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le"
   },
   {
    "from": "Dcpo::Dcpo.dSup_le",
@@ -29089,7 +28348,7 @@
   },
   {
    "from": "IsSimpleValuation",
-   "to": "splittingLemmaSimple"
+   "to": "component6ElementaryTransport"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
@@ -29386,10 +28645,6 @@
   {
    "from": "ScottOpen",
    "to": "ContValuation"
-  },
-  {
-   "from": "ScottOpen::ScottOpen.Ici_demoted",
-   "to": "ScottOpen"
   },
   {
    "from": "ScottOpen::ScottOpen.compl_finset_Iic",
@@ -29729,14 +28984,6 @@
   },
   {
    "from": "WayBelow::WayBelow.le",
-   "to": "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le"
-  },
-  {
-   "from": "WayBelow::WayBelow.le",
-   "to": "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le"
-  },
-  {
-   "from": "WayBelow::WayBelow.le",
    "to": "ContinuousDcpo::WayBelow.interpolation"
   },
   {
@@ -29801,19 +29048,7 @@
   },
   {
    "from": "WayBelow::WayBelow.le_trans",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub"
-  },
-  {
-   "from": "WayBelow::WayBelow.le_trans",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub"
-  },
-  {
-   "from": "WayBelow::WayBelow.le_trans",
    "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization"
-  },
-  {
-   "from": "WayBelow::WayBelow.le_trans",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step"
   },
   {
    "from": "WayBelow::WayBelow.le_trans",
@@ -30372,6 +29607,10 @@
    "to": "indReal"
   },
   {
+   "from": "dirac",
+   "to": "splittingLemmaSimple"
+  },
+  {
    "from": "dirac::dirac.apply",
    "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple"
   },
@@ -30409,30 +29648,6 @@
   },
   {
    "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
    "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization"
   },
   {
@@ -30461,10 +29676,6 @@
   },
   {
    "from": "ennrealEqAddTsubOfAddEq",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "ennrealEqAddTsubOfAddEq",
    "to": "telescopingInter"
   },
   {
@@ -30474,14 +29685,6 @@
   {
    "from": "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq",
    "to": "ennrealEqAddTsubOfAddEq"
-  },
-  {
-   "from": "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub"
-  },
-  {
-   "from": "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub"
   },
   {
    "from": "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq",
@@ -31060,71 +30263,11 @@
    "to": "component6ElementaryTransport"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_after_residual_demoted",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor"
-  },
-  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
    "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_singleton_le",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt"
-  },
-  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
    "to": "splittingLemmaSimple"
   },
   {

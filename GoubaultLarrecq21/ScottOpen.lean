@@ -193,10 +193,6 @@ theorem wayBelow_mem {D : Type*} [ContinuousDcpo D] (b x : D) :
     x ∈ (wayBelow b).carrier ↔ b ≪ x :=
   Iff.rfl
 
-/-- **Demoted** (Scott topology): principal `↑x₀` is Scott-open iff `x₀` is compact (`x₀ ≪ x₀`),
-not for every point of a continuous dcpo. Use `ScottOpen.wayBelow` (`↑↑x₀`) instead. -/
-theorem Ici_demoted : True := trivial
-
 theorem eq_iUnion_wayBelow {D : Type*} [ContinuousDcpo D] (O : ScottOpen D) :
     O.carrier = ⋃ x ∈ O.carrier, (wayBelow x).carrier := by
   ext y

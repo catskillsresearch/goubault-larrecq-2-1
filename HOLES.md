@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T12:18:06Z  
-**`sorry` occurrences:** 27 · 27 open · 12 blocked · 411 done + 7 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 12, 'provisional': 2, 'done': 60} · subgoals {'open': 27, 'blocked': 0, 'provisional': 5, 'done': 351} · 12 file(s) with `sorry`.
+**Updated:** 2026-12-05T12:21:31Z  
+**`sorry` occurrences:** 27 · 27 open · 12 blocked · 392 done + 7 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 12, 'provisional': 2, 'done': 60} · subgoals {'open': 27, 'blocked': 0, 'provisional': 5, 'done': 332} · 12 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -53,10 +53,6 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `ContValuation::ContValuation.congr_carrier` | subgoal of continuous valuation V (untagged) | 0 |
 | done | `ContValuation::ContValuation.finsetSum_apply` | subgoal of continuous valuation V (untagged) | 0 |
 | done | `ContValuation::ContValuation.finsetSum_exists` | subgoal of continuous valuation V (untagged) | 0 |
-| done | `ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup_demoted` | subgoal of continuous dcpo (untagged) | 0 |
-| done | `ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist` | subgoal of continuous dcpo | 0 |
-| done | `ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le` | subgoal of continuous dcpo | 0 |
-| done | `ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le` | subgoal of continuous dcpo | 0 |
 | done | `ContinuousDcpo::WayBelow.interpolation` | subgoal of continuous dcpo | 0 |
 | done | `Dcpo::Dcpo.dSup_le` | subgoal of dcpo | 0 |
 | done | `Dcpo::Dcpo.le_dSup` | subgoal of dcpo | 0 |
@@ -144,7 +140,6 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `ProfileData::ProfileData.preimage_insert_union_A` | subgoal of ProfileData | 0 |
 | done | `ProfileData::ProfileData.preimage_inter_A_eq_B` | subgoal of ProfileData | 0 |
 | done | `ScottContinuous::ScottContinuous.comp` | subgoal of Scott continuity | 0 |
-| done | `ScottOpen::ScottOpen.Ici_demoted` | subgoal of Scott topology (untagged) | 0 |
 | done | `ScottOpen::ScottOpen.compl_finset_Iic` | subgoal of Scott topology | 0 |
 | done | `ScottOpen::ScottOpen.eq_iUnion_wayBelow` | subgoal of Scott topology (untagged) | 0 |
 | done | `ScottOpen::ScottOpen.finsetInter_carrier` | subgoal of Scott topology (untagged) | 0 |
@@ -305,22 +300,8 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `rawCoeff::rawCoeff.nonneg` | subgoal of rawCoeff | 0 |
 | done | `rawTerm::rawTerm.apply_of_lt_K` | subgoal of rawTerm | 0 |
 | done | `rawTerm::rawTerm.le_anchor` | subgoal of rawTerm | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset` | subgoal of splittingLemmaSimple (untagged) | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq` | subgoal of splittingLemmaSimple (untagged) | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub` | subgoal of splittingLemmaSimple (untagged) | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq` | subgoal of splittingLemmaSimple (untagged) | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub` | subgoal of splittingLemmaSimple (untagged) | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le` | subgoal of splittingLemmaSimple (untagged) | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor` | subgoal of splittingLemmaSimple (untagged) | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.hall_after_residual_demoted` | subgoal of splittingLemmaSimple (untagged) | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization` | subgoal of Component 6.1b | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_singleton_le` | subgoal of splittingLemmaSimple (untagged) | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single` | subgoal of splittingLemmaSimple (untagged) | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset` | subgoal of splittingLemmaSimple (untagged) | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset` | subgoal of splittingLemmaSimple (untagged) | 0 |
 | provisional | `splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple` | subgoal of Component 6.1b | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step` | subgoal of splittingLemmaSimple (untagged) | 0 |
-| done | `splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt` | subgoal of splittingLemmaSimple (untagged) | 0 |
 | provisional | `splittingLemmaSimple::splittingLemmaSimple.transport_of_hall` | subgoal of Component 6.1b | 0 |
 | open | `splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall` | subgoal of Component 6.1b | 1 |
 | open | `sqFamily::sqFamily.directed` | subgoal of directed | 1 |
