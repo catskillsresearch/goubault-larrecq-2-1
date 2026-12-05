@@ -69,7 +69,42 @@ namespace rawTerm
 theorem le_anchor {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
     (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D)
     (S : Finset D) (hS : S ∈ P.R) (U : ScottOpen D) :
-    rawTerm P p hg μ S U ≤ ENNReal.ofReal (rawCoeff P p μ S) * dirac (P.h S hS) U := sorry
+    rawTerm P p hg μ S U ≤ ENNReal.ofReal (rawCoeff P p μ S) * dirac (P.h S hS) U := by
+  classical
+  by_cases hfin : μ (P.A S) < ENNReal.ofReal p.K
+  · have hcell : μ (P.A S) < ⊤ := lt_trans hfin ENNReal.ofReal_lt_top
+    have hη : 0 < 1 - eta P p := eta.one_sub_pos P p hEta
+    have hw : 0 ≤ wTent p (μ (P.A S)) := wTent.nonneg p (μ (P.A S))
+    have hsub_ne : μ (P.A S) - μ (P.B S) ≠ ⊤ := ENNReal.sub_ne_top hcell.ne
+    have hmass : μ (P.A S) - μ (P.B S) =
+        ENNReal.ofReal ((μ (P.A S) - μ (P.B S)).toReal) := by
+      rw [ENNReal.ofReal_toReal hsub_ne]
+    have hfwd : rawTerm P p hg μ S U =
+        ENNReal.ofReal ((1 - eta P p) * wTent p (μ (P.A S))) *
+          pushforward (f ∘ f) hg (cellVal P μ S (lt_trans hfin ENNReal.ofReal_lt_top)) U := by
+      dsimp [rawTerm]
+      simp [hfin, ContValuation.smul, pushforward]
+    rw [hfwd, dirac.apply_eq]
+    by_cases hmem : P.h S hS ∈ U.carrier
+    · simp only [hmem, reduceIte, mul_one]
+      have hdom :=
+        anchor_dom P μ S hS hcell hg U
+      simp only [dirac.apply_eq, hmem, reduceIte, mul_one] at hdom
+      refine le_trans (mul_le_mul le_rfl hdom (by positivity) (by positivity)) ?_
+      rw [hmass, ← ENNReal.ofReal_mul (mul_nonneg hη.le hw)]
+      dsimp [rawCoeff]
+      simp only [hfin, reduceIte]
+      exact le_rfl
+    · simp only [hmem, reduceIte, mul_zero]
+      have hdom :=
+        anchor_dom P μ S hS hcell hg U
+      simp only [dirac.apply_eq, hmem, reduceIte, mul_zero] at hdom
+      have hpush := le_antisymm hdom bot_le
+      dsimp [ContValuation.smul, pushforward] at hpush ⊢
+      rw [hpush, mul_zero]
+  · dsimp [rawTerm, rawCoeff]
+    have hK : ¬ μ (P.A S) < ENNReal.ofReal p.K := hfin
+    simp [hK, ContValuation.zero, dirac.apply_eq]
 
 end rawTerm
 
