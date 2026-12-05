@@ -6,8 +6,14 @@ constant. Usage (from the repo root, after `lake build`):
 
 Edit the `#findsorry` lines at the bottom to the constants you want to audit.
 -/
-import GoubaultLarrecq21
+module
+
+public import GoubaultLarrecq21
+public meta import Lean.Util.FoldConsts
+
 open Lean Elab Command
+
+public meta section
 
 partial def findSorry (root : Name) : CommandElabM Unit := do
   let env ← getEnv
