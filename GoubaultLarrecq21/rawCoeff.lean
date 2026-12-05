@@ -44,7 +44,6 @@ public import GoubaultLarrecq21.FPlus
 public import GoubaultLarrecq21.psiBuf
 public import GoubaultLarrecq21.eta
 public import GoubaultLarrecq21.kappa
-public import GoubaultLarrecq21.rawTerm
 
 @[expose] public section
 
@@ -61,6 +60,20 @@ noncomputable def rawCoeff {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f
   else 0
 
 namespace rawCoeff
+
+/-- **Subgoal** (rawCoeff): nonnegativity when `η < 1/2` (passs1 `rawCoeff_nonneg`). -/
+theorem nonneg {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (hEta : eta P p < 1 / 2) (μ : ContValuation D) (S : Finset D) : 0 ≤ rawCoeff P p μ S := by
+  dsimp [rawCoeff]
+  split_ifs with hfin
+  · have hη : 0 < 1 - eta P p := eta.one_sub_pos P p hEta
+    have hw : 0 ≤ wTent p (μ (P.A S)) := wTent.nonneg p (μ (P.A S))
+    have hβ : 0 ≤ (μ (P.A S) - μ (P.B S)).toReal := by
+      have hleμ : μ (P.B S) ≤ μ (P.A S) :=
+        μ.mono (P.B S) (P.A S) (ProfileData.B_sub_A P S)
+      simpa using (ENNReal.toReal_mono hleμ).trans (ENNReal.toReal_nonneg (μ (P.A S)))
+    exact mul_nonneg (mul_nonneg hη.le hw) hβ
+  · norm_num
 
 end rawCoeff
 
