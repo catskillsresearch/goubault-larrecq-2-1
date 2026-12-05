@@ -3506,6 +3506,7 @@ WayBelow::WayBelow.le_trans -uses-> FPlusReal::FPlusReal.eq_zero_of_le_a
 WayBelow::WayBelow.le_trans -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests
 WayBelow::WayBelow.le_trans -uses-> IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow
 WayBelow::WayBelow.le_trans -hard-> WayBelow
+WayBelow::WayBelow.le_trans -uses-> rawTerm::rawTerm.le_anchor
 WayBelow::WayBelow.trans_le -uses-> ContinuousDcpo::WayBelow.interpolation
 WayBelow::WayBelow.trans_le -uses-> IsSimpleValuation::IsSimpleValuation.basis_interpolation
 WayBelow::WayBelow.trans_le -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open
@@ -4249,6 +4250,7 @@ cellVal -hard-> sqFamily::sqFamily.isLUB
 cellVal -hard-> sqFamily::sqFamily.nonempty
 cellVal::anchor_dom -uses-> Component3::component3_anchor_dom
 cellVal::anchor_dom -hard-> cellVal
+cellVal::anchor_dom -uses-> rawTerm::rawTerm.le_anchor
 cellVal::cellVal.le_A -hard-> cellVal
 cellVal::cellVal.univ -hard-> cellVal
 cellVal::cellVal.univ -uses-> cellVal::anchor_dom
@@ -4812,6 +4814,7 @@ dirac::dirac.apply -uses-> dirac::dirac.le_dSup_image
 dirac::dirac.apply -uses-> dirac::dirac.smul_wayBelow_of_wayBelow
 dirac::dirac.apply_eq -uses-> cellVal::anchor_dom
 dirac::dirac.apply_eq -hard-> dirac
+dirac::dirac.apply_eq -uses-> rawTerm::rawTerm.le_anchor
 dirac::dirac.directed_image -hard-> dirac
 dirac::dirac.directed_image -uses-> dirac::dirac.le_dSup_image
 dirac::dirac.directed_image -uses-> dirac::dirac.wayBelow_of_smul_wayBelow
@@ -4909,6 +4912,7 @@ eta::eta.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 eta::eta.one_sub_pos -hard-> eta
 eta::eta.one_sub_pos -uses-> kappa::kappa.nonneg
 eta::eta.one_sub_pos -uses-> rawCoeff::rawCoeff.nonneg
+eta::eta.one_sub_pos -uses-> rawTerm::rawTerm.le_anchor
 eta::eta.one_sub_sq_pos -hard-> eta
 eta::eta.pos_of_nonempty -hard-> eta
 gridMesh -hard-> Component1
@@ -6987,6 +6991,7 @@ wTent::wTent.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 wTent::wTent.nonneg -uses-> eta::eta.nonneg
 wTent::wTent.nonneg -uses-> kappa::kappa.nonneg
 wTent::wTent.nonneg -uses-> rawCoeff::rawCoeff.nonneg
+wTent::wTent.nonneg -uses-> rawTerm::rawTerm.le_anchor
 wTent::wTent.nonneg -hard-> wTent
 wTentReal -hard-> Component1
 wTentReal -hard-> Component1::batch_reaching_list
