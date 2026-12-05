@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T13:30:50Z",
+ "updated": "2026-12-05T13:51:02Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 11,
+ "sorryCount": 9,
  "counts": {
-  "open": 11,
-  "blocked": 4,
-  "provisional": 6,
-  "done": 452
+  "open": 10,
+  "blocked": 3,
+  "provisional": 4,
+  "done": 461
  },
  "goalCounts": {
-  "open": 0,
-  "blocked": 4,
-  "provisional": 5,
-  "done": 65
+  "open": 1,
+  "blocked": 3,
+  "provisional": 4,
+  "done": 66
  },
  "subgoalCounts": {
-  "open": 11,
+  "open": 9,
   "blocked": 0,
-  "provisional": 1,
-  "done": 387
+  "provisional": 0,
+  "done": 395
  },
  "untagged": [
   "Component1::component1_square_saturation",
@@ -61,8 +61,6 @@
   "activeProfiles::activeProfiles.mem_iff",
   "anchor::cell_dom_aux",
   "anchor::upper_dom_aux",
-  "approxOp::approxOp.finset_sum_ofReal",
-  "approxOp::approxOp.mono_upward_move",
   "approxOpReal::approxOpReal.indReal_ffx_le_hS",
   "approxOpReal::approxOpReal.indReal_le_of_le",
   "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
@@ -256,8 +254,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "Misc",
-    "approxOp"
+    "Misc"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
   },
@@ -377,8 +374,7 @@
    ],
    "blockers": [
     "Component1",
-    "Misc",
-    "approxOp"
+    "Misc"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
   },
@@ -554,8 +550,7 @@
    "blockers": [
     "Component1",
     "Component2",
-    "Misc",
-    "approxOp"
+    "Misc"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
   },
@@ -710,8 +705,7 @@
     "Component1",
     "Component2",
     "Component3",
-    "Misc",
-    "approxOp"
+    "Misc"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
   },
@@ -932,8 +926,7 @@
     "Component3",
     "Component5",
     "Component6::component6_scott_continuous",
-    "Misc",
-    "approxOp"
+    "Misc"
    ],
    "detail": "1 sorry: component6_scott_continuous"
   },
@@ -1108,8 +1101,7 @@
     "Component7::component7_batch_reaching",
     "Component7::fin_batch_fs_pushforward_reach",
     "Component7::single_fs_pushforward_reach",
-    "Misc",
-    "approxOp"
+    "Misc"
    ],
    "detail": "3 sorry: single_fs_pushforward_reach, fin_batch_fs_pushforward_reach, component7_batch_reaching"
   },
@@ -4244,8 +4236,7 @@
     "Main::V_one_isFS_of_pointed",
     "Main::V_one_twoPoint_not_FS",
     "Main::prob_retract_of_subprob",
-    "Misc",
-    "approxOp"
+    "Misc"
    ],
    "detail": "5 sorry: V_isFS, V_le_one_isFS, prob_retract_of_subprob, V_one_isFS_of_pointed, V_one_twoPoint_not_FS"
   },
@@ -4501,7 +4492,7 @@
    "paperGoal": false,
    "verified": false,
    "kind": "goal",
-   "status": "provisional",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -4557,10 +4548,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "approxOp"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · No sorry; not yet in VERIFIED (build + review, then add)."
+   "blockers": [],
+   "detail": "No sorry; not yet in VERIFIED (build + review, then add)."
   },
   {
    "id": "Misc::mul_log_div_le_sub",
@@ -6587,20 +6576,17 @@
    "sectionTitle": "Approximating operator Q",
    "paper": "approximating operator Q (Component 5)",
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 2,
-   "holes": [
-    "mono",
-    "tendsto_along_directed"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 13,
+    "theorem": 18,
     "lemma": 1
    },
    "paperGoal": true,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -6626,9 +6612,11 @@
     "approxOp::approxOp.apply",
     "approxOp::approxOp.dirac_apply_nonneg",
     "approxOp::approxOp.eq_ofReal_of_finite",
+    "approxOp::approxOp.eval_tendsto",
     "approxOp::approxOp.finset_sum_ofReal",
     "approxOp::approxOp.ge_on_plateau",
     "approxOp::approxOp.ge_sum_rawTerm",
+    "approxOp::approxOp.kappa_term_tendsto",
     "approxOp::approxOp.le_anchorBound",
     "approxOp::approxOp.le_capacity",
     "approxOp::approxOp.mono",
@@ -6636,7 +6624,10 @@
     "approxOp::approxOp.mono_of_simple_wayBelow",
     "approxOp::approxOp.mono_simple",
     "approxOp::approxOp.mono_upward_move",
+    "approxOp::approxOp.rawTerm_apply_eq",
+    "approxOp::approxOp.rawTerm_tendsto",
     "approxOp::approxOp.tendsto_along_directed",
+    "approxOp::approxOp.tendsto_on_finset_sum",
     "approxOpReal",
     "atomAddUpdates",
     "cellC",
@@ -6667,12 +6658,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "approxOp::approxOp.mono",
-    "approxOp::approxOp.mono_of_simple_wayBelow",
-    "approxOp::approxOp.tendsto_along_directed"
-   ],
-   "detail": "2 sorry: mono, tendsto_along_directed"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "approxOp::approxOp.apply",
@@ -6776,14 +6763,14 @@
    "detail": "proved: approxOp.eq_ofReal_of_finite — subgoal of approxOp (in approxOp) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
-   "id": "approxOp::approxOp.finset_sum_ofReal",
-   "label": "finset_sum_ofReal",
+   "id": "approxOp::approxOp.eval_tendsto",
+   "label": "eval_tendsto",
    "kind": "subgoal",
    "section": "Operator",
    "sectionTitle": "Approximating operator Q",
-   "paper": "subgoal of approximating operator Q (Component 5)",
+   "paper": "subgoal of tendsto_along_directed",
    "parentGoal": "approxOp",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/approxOp.lean",
    "sorryCount": 0,
    "holes": [],
@@ -6792,11 +6779,39 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (tendsto_along_directed): evaluation converges to the directed supremum.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [],
    "blockers": [],
-   "detail": "proved: approxOp.finset_sum_ofReal — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "proved: approxOp.eval_tendsto — subgoal of tendsto_along_directed (in approxOp) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "approxOp::approxOp.finset_sum_ofReal",
+   "label": "finset_sum_ofReal",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of approxOp",
+   "parentGoal": "approxOp",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/approxOp.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (approxOp): finite sums of nonnegative `ofReal` values.",
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: approxOp.finset_sum_ofReal — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.ge_on_plateau",
@@ -6863,6 +6878,40 @@
    ],
    "blockers": [],
    "detail": "proved: approxOp.ge_sum_rawTerm — subgoal of approxOp (in approxOp) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "approxOp::approxOp.kappa_term_tendsto",
+   "label": "kappa_term_tendsto",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of tendsto_along_directed",
+   "parentGoal": "approxOp",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/approxOp.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (tendsto_along_directed): buffer term converges along a directed net.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "FPlus::FPlus.continuous",
+    "approxOp::approxOp.eval_tendsto",
+    "approxOp::approxOp.tendsto_on_finset_sum",
+    "dirac::dirac.apply_eq",
+    "psiBuf::psiBuf.continuous"
+   ],
+   "blockers": [],
+   "detail": "proved: approxOp.kappa_term_tendsto — subgoal of tendsto_along_directed (in approxOp) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "approxOp::approxOp.le_anchorBound",
@@ -6938,25 +6987,27 @@
    "parentGoal": "approxOp",
    "tagged": true,
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 1,
-   "holes": [
-    "approxOp.mono"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (mono): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (mono): `Q` is monotone on all of `V(D)` (passs1 Layer 6.4 Stage 2).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
+    "DirectedHelpers::directed_subtype_atTop_neBot",
     "FPlus::FPlus.mono",
+    "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+    "WayBelow::WayBelow.trans_le",
+    "approxOp::approxOp.mono_of_simple_wayBelow",
+    "approxOp::approxOp.tendsto_along_directed",
     "clamp::clamp.mono",
     "diffVal::diffVal.mono",
     "profile::profile.mono",
@@ -6965,25 +7016,7 @@
     "wPlusReal::wPlusReal.mono"
    ],
    "blockers": [],
-   "detail": "sorry: approxOp.mono — subgoal of mono (in approxOp) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 69.5,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "57 tokens; 0 binders; cites 7; heavy: approxOp",
-    "features": {
-     "tokens": 57,
-     "binders": 0,
-     "uses": 7,
-     "deep": 0,
-     "heavy": [
-      "approxOp"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: approxOp.mono — subgoal of mono (in approxOp) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "approxOp::approxOp.mono_atom_add",
@@ -7042,21 +7075,18 @@
    "doc": "**Subgoal** (approxOp): `σ` simple and `σ ≪ μ` implies `Q(σ) ≤ Q(μ)` (passs1 Layer 6.4 Stage 1).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "DirectedHelpers::directed_subtype_atTop_neBot",
     "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
     "approxOp::approxOp.mono_simple",
     "approxOp::approxOp.tendsto_along_directed"
    ],
-   "blockers": [
-    "approxOp::approxOp.tendsto_along_directed"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.mono_of_simple_wayBelow — subgoal of approxOp (in approxOp) · axioms: propext, sorryAx, Classical.choice, Quot.sound"
+   "blockers": [],
+   "detail": "proved: approxOp.mono_of_simple_wayBelow — subgoal of approxOp (in approxOp) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "approxOp::approxOp.mono_simple",
@@ -7097,9 +7127,9 @@
    "kind": "subgoal",
    "section": "Operator",
    "sectionTitle": "Approximating operator Q",
-   "paper": "subgoal of approximating operator Q (Component 5)",
+   "paper": "subgoal of approxOp",
    "parentGoal": "approxOp",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/approxOp.lean",
    "sorryCount": 0,
    "holes": [],
@@ -7108,7 +7138,7 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (approxOp): monotonicity of `Q` under an upward move.",
    "axioms": [
     "propext",
     "Classical.choice",
@@ -7123,7 +7153,71 @@
     "wTent::wTent.nonneg"
    ],
    "blockers": [],
-   "detail": "proved: approxOp.mono_upward_move — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+   "detail": "proved: approxOp.mono_upward_move — subgoal of approxOp (in approxOp) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "approxOp::approxOp.rawTerm_apply_eq",
+   "label": "rawTerm_apply_eq",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of tendsto_along_directed",
+   "parentGoal": "approxOp",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/approxOp.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (tendsto_along_directed): `rawTerm` as a continuous function of cell masses.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "rawTerm::rawTerm.apply_of_lt_K",
+    "wTent::wTent.eq_zero_of_ofReal_K_le"
+   ],
+   "blockers": [],
+   "detail": "proved: approxOp.rawTerm_apply_eq — subgoal of tendsto_along_directed (in approxOp) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "approxOp::approxOp.rawTerm_tendsto",
+   "label": "rawTerm_tendsto",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of tendsto_along_directed",
+   "parentGoal": "approxOp",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/approxOp.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (tendsto_along_directed): `rawTerm` converges along a directed net.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "approxOp::approxOp.eval_tendsto",
+    "approxOp::approxOp.rawTerm_apply_eq",
+    "wTent::wTent.continuous",
+    "wTent::wTent.eq_zero_of_ofReal_K_le"
+   ],
+   "blockers": [],
+   "detail": "proved: approxOp.rawTerm_tendsto — subgoal of tendsto_along_directed (in approxOp) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "approxOp::approxOp.tendsto_along_directed",
@@ -7135,44 +7229,56 @@
    "parentGoal": "approxOp",
    "tagged": true,
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 1,
-   "holes": [
-    "approxOp.tendsto_along_directed"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (tendsto_along_directed): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (tendsto_along_directed): `Q` converges along every directed net in `V(D)`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
+   "deps": [
+    "approxOp::approxOp.apply",
+    "approxOp::approxOp.kappa_term_tendsto",
+    "approxOp::approxOp.rawTerm_tendsto",
+    "approxOp::approxOp.tendsto_on_finset_sum"
+   ],
+   "blockers": [],
+   "detail": "proved: approxOp.tendsto_along_directed — subgoal of tendsto_along_directed (in approxOp) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "approxOp::approxOp.tendsto_on_finset_sum",
+   "label": "tendsto_on_finset_sum",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of tendsto_along_directed",
+   "parentGoal": "approxOp",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/approxOp.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (tendsto_along_directed): finite sums preserve filter limits.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
    "deps": [],
    "blockers": [],
-   "detail": "sorry: approxOp.tendsto_along_directed — subgoal of tendsto_along_directed (in approxOp) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 59.0,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "105 tokens; 1 binders; cites 0; heavy: approxOp",
-    "features": {
-     "tokens": 105,
-     "binders": 1,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "approxOp"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: approxOp.tendsto_on_finset_sum — subgoal of tendsto_along_directed (in approxOp) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "approxOpReal",
@@ -17066,6 +17172,11 @@
   },
   {
    "from": "DirectedHelpers::directed_subtype_atTop_neBot",
+   "to": "approxOp::approxOp.mono",
+   "kind": "uses"
+  },
+  {
+   "from": "DirectedHelpers::directed_subtype_atTop_neBot",
    "to": "approxOp::approxOp.mono_of_simple_wayBelow",
    "kind": "uses"
   },
@@ -17573,6 +17684,11 @@
    "from": "FPlus::FPlus.continuous",
    "to": "FPlus",
    "kind": "subgoal"
+  },
+  {
+   "from": "FPlus::FPlus.continuous",
+   "to": "approxOp::approxOp.kappa_term_tendsto",
+   "kind": "uses"
   },
   {
    "from": "FPlus::FPlus.continuous",
@@ -18722,6 +18838,11 @@
   {
    "from": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
    "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "to": "approxOp::approxOp.mono",
    "kind": "uses"
   },
   {
@@ -21170,6 +21291,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "WayBelow::WayBelow.trans_le",
+   "to": "approxOp::approxOp.mono",
+   "kind": "uses"
+  },
+  {
    "from": "activeProfiles",
    "to": "Component1",
    "kind": "hard"
@@ -21670,6 +21796,11 @@
    "kind": "uses"
   },
   {
+   "from": "approxOp::approxOp.apply",
+   "to": "approxOp::approxOp.tendsto_along_directed",
+   "kind": "uses"
+  },
+  {
    "from": "approxOp::approxOp.dirac_apply_nonneg",
    "to": "approxOp",
    "kind": "subgoal"
@@ -21695,6 +21826,21 @@
    "kind": "uses"
   },
   {
+   "from": "approxOp::approxOp.eval_tendsto",
+   "to": "approxOp",
+   "kind": "subgoal"
+  },
+  {
+   "from": "approxOp::approxOp.eval_tendsto",
+   "to": "approxOp::approxOp.kappa_term_tendsto",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.eval_tendsto",
+   "to": "approxOp::approxOp.rawTerm_tendsto",
+   "kind": "uses"
+  },
+  {
    "from": "approxOp::approxOp.finset_sum_ofReal",
    "to": "approxOp",
    "kind": "subgoal"
@@ -21717,6 +21863,16 @@
   {
    "from": "approxOp::approxOp.ge_sum_rawTerm",
    "to": "approxOp::approxOp.ge_on_plateau",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.kappa_term_tendsto",
+   "to": "approxOp",
+   "kind": "subgoal"
+  },
+  {
+   "from": "approxOp::approxOp.kappa_term_tendsto",
+   "to": "approxOp::approxOp.tendsto_along_directed",
    "kind": "uses"
   },
   {
@@ -21765,6 +21921,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "approxOp::approxOp.mono_of_simple_wayBelow",
+   "to": "approxOp::approxOp.mono",
+   "kind": "uses"
+  },
+  {
    "from": "approxOp::approxOp.mono_simple",
    "to": "approxOp",
    "kind": "subgoal"
@@ -21785,13 +21946,53 @@
    "kind": "uses"
   },
   {
+   "from": "approxOp::approxOp.rawTerm_apply_eq",
+   "to": "approxOp",
+   "kind": "subgoal"
+  },
+  {
+   "from": "approxOp::approxOp.rawTerm_apply_eq",
+   "to": "approxOp::approxOp.rawTerm_tendsto",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.rawTerm_tendsto",
+   "to": "approxOp",
+   "kind": "subgoal"
+  },
+  {
+   "from": "approxOp::approxOp.rawTerm_tendsto",
+   "to": "approxOp::approxOp.tendsto_along_directed",
+   "kind": "uses"
+  },
+  {
    "from": "approxOp::approxOp.tendsto_along_directed",
    "to": "approxOp",
    "kind": "subgoal"
   },
   {
    "from": "approxOp::approxOp.tendsto_along_directed",
+   "to": "approxOp::approxOp.mono",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.tendsto_along_directed",
    "to": "approxOp::approxOp.mono_of_simple_wayBelow",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.tendsto_on_finset_sum",
+   "to": "approxOp",
+   "kind": "subgoal"
+  },
+  {
+   "from": "approxOp::approxOp.tendsto_on_finset_sum",
+   "to": "approxOp::approxOp.kappa_term_tendsto",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.tendsto_on_finset_sum",
+   "to": "approxOp::approxOp.tendsto_along_directed",
    "kind": "uses"
   },
   {
@@ -23527,6 +23728,11 @@
   {
    "from": "dirac::dirac.apply_eq",
    "to": "anchorBound::anchorBound.apply_eq_sum_active",
+   "kind": "uses"
+  },
+  {
+   "from": "dirac::dirac.apply_eq",
+   "to": "approxOp::approxOp.kappa_term_tendsto",
    "kind": "uses"
   },
   {
@@ -25431,6 +25637,11 @@
   },
   {
    "from": "psiBuf::psiBuf.continuous",
+   "to": "approxOp::approxOp.kappa_term_tendsto",
+   "kind": "uses"
+  },
+  {
+   "from": "psiBuf::psiBuf.continuous",
    "to": "psiBuf",
    "kind": "subgoal"
   },
@@ -26077,6 +26288,11 @@
   {
    "from": "rawTerm::rawTerm.apply_of_lt_K",
    "to": "approxOp::approxOp.ge_on_plateau",
+   "kind": "uses"
+  },
+  {
+   "from": "rawTerm::rawTerm.apply_of_lt_K",
+   "to": "approxOp::approxOp.rawTerm_apply_eq",
    "kind": "uses"
   },
   {
@@ -27776,6 +27992,11 @@
   },
   {
    "from": "wTent::wTent.continuous",
+   "to": "approxOp::approxOp.rawTerm_tendsto",
+   "kind": "uses"
+  },
+  {
+   "from": "wTent::wTent.continuous",
    "to": "psiBuf::psiBuf.continuous",
    "kind": "uses"
   },
@@ -27797,6 +28018,16 @@
   {
    "from": "wTent::wTent.eq_zero_of_ofReal_K_le",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
+  },
+  {
+   "from": "wTent::wTent.eq_zero_of_ofReal_K_le",
+   "to": "approxOp::approxOp.rawTerm_apply_eq",
+   "kind": "uses"
+  },
+  {
+   "from": "wTent::wTent.eq_zero_of_ofReal_K_le",
+   "to": "approxOp::approxOp.rawTerm_tendsto",
    "kind": "uses"
   },
   {
@@ -29782,6 +30013,10 @@
    "to": "approxOp::approxOp.ge_sum_rawTerm"
   },
   {
+   "from": "approxOp::approxOp.apply",
+   "to": "approxOp::approxOp.tendsto_along_directed"
+  },
+  {
    "from": "approxOp::approxOp.dirac_apply_nonneg",
    "to": "approxOp::approxOp.ge_sum_rawTerm"
   },
@@ -29794,6 +30029,14 @@
    "to": "approxOp::approxOp.mono_upward_move"
   },
   {
+   "from": "approxOp::approxOp.eval_tendsto",
+   "to": "approxOp::approxOp.kappa_term_tendsto"
+  },
+  {
+   "from": "approxOp::approxOp.eval_tendsto",
+   "to": "approxOp::approxOp.rawTerm_tendsto"
+  },
+  {
    "from": "approxOp::approxOp.finset_sum_ofReal",
    "to": "approxOp::approxOp.eq_ofReal_of_finite"
   },
@@ -29804,6 +30047,10 @@
   {
    "from": "approxOp::approxOp.ge_sum_rawTerm",
    "to": "approxOp::approxOp.ge_on_plateau"
+  },
+  {
+   "from": "approxOp::approxOp.kappa_term_tendsto",
+   "to": "approxOp::approxOp.tendsto_along_directed"
   },
   {
    "from": "approxOp::approxOp.le_anchorBound",
@@ -29831,7 +30078,7 @@
   },
   {
    "from": "approxOp::approxOp.mono_of_simple_wayBelow",
-   "to": "approxOp"
+   "to": "approxOp::approxOp.mono"
   },
   {
    "from": "approxOp::approxOp.mono_simple",
@@ -29842,8 +30089,20 @@
    "to": "approxOp::approxOp.mono_simple"
   },
   {
+   "from": "approxOp::approxOp.rawTerm_apply_eq",
+   "to": "approxOp::approxOp.rawTerm_tendsto"
+  },
+  {
+   "from": "approxOp::approxOp.rawTerm_tendsto",
+   "to": "approxOp::approxOp.tendsto_along_directed"
+  },
+  {
    "from": "approxOp::approxOp.tendsto_along_directed",
    "to": "approxOp::approxOp.mono_of_simple_wayBelow"
+  },
+  {
+   "from": "approxOp::approxOp.tendsto_on_finset_sum",
+   "to": "approxOp::approxOp.kappa_term_tendsto"
   },
   {
    "from": "approxOpReal",
@@ -30387,6 +30646,10 @@
   },
   {
    "from": "dirac::dirac.apply_eq",
+   "to": "approxOp::approxOp.kappa_term_tendsto"
+  },
+  {
+   "from": "dirac::dirac.apply_eq",
    "to": "cellVal::anchor_dom"
   },
   {
@@ -30879,11 +31142,11 @@
   },
   {
    "from": "psiBuf::psiBuf.continuous",
-   "to": "psiBuf"
+   "to": "approxOp::approxOp.kappa_term_tendsto"
   },
   {
-   "from": "psiBuf::psiBuf.mono",
-   "to": "approxOp::approxOp.mono"
+   "from": "psiBuf::psiBuf.continuous",
+   "to": "psiBuf"
   },
   {
    "from": "psiBuf::psiBuf.mono",
@@ -31084,6 +31347,10 @@
   {
    "from": "rawTerm::rawTerm.apply_of_lt_K",
    "to": "approxOp::approxOp.ge_on_plateau"
+  },
+  {
+   "from": "rawTerm::rawTerm.apply_of_lt_K",
+   "to": "approxOp::approxOp.rawTerm_apply_eq"
   },
   {
    "from": "rawTerm::rawTerm.apply_of_lt_K",
@@ -31803,6 +32070,10 @@
   },
   {
    "from": "wTent::wTent.continuous",
+   "to": "approxOp::approxOp.rawTerm_tendsto"
+  },
+  {
+   "from": "wTent::wTent.continuous",
    "to": "wTent"
   },
   {
@@ -31816,6 +32087,10 @@
   {
    "from": "wTent::wTent.eq_zero_of_ofReal_K_le",
    "to": "approxOp::approxOp.eq_ofReal_of_finite"
+  },
+  {
+   "from": "wTent::wTent.eq_zero_of_ofReal_K_le",
+   "to": "approxOp::approxOp.rawTerm_apply_eq"
   },
   {
    "from": "wTent::wTent.eq_zero_of_ofReal_K_le",
@@ -32027,7 +32302,7 @@
    "T1": 4,
    "T2": 0,
    "T3": 2,
-   "T4": 4,
+   "T4": 2,
    "T5": 1
   },
   "blocked": {

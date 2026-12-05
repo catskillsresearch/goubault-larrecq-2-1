@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T13:30:50Z  
-**`sorry` occurrences:** 11 · 11 open · 4 blocked · 452 done + 6 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 4, 'provisional': 5, 'done': 65} · subgoals {'open': 11, 'blocked': 0, 'provisional': 1, 'done': 387} · 4 file(s) with `sorry`.
+**Updated:** 2026-12-05T13:51:02Z  
+**`sorry` occurrences:** 9 · 10 open · 3 blocked · 461 done + 4 provisional (goals + subgoals) · goals {'open': 1, 'blocked': 3, 'provisional': 4, 'done': 66} · subgoals {'open': 9, 'blocked': 0, 'provisional': 0, 'done': 395} · 3 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -20,11 +20,13 @@ scripts/serve_holes.sh           # http://127.0.0.1:8772/holes.html
 | blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `V_isFS`, `V_le_one_isFS`, `prob_retract_of_subprob`, `V_one_isFS_of_pointed`, `V_one_twoPoint_not_FS` |
 | done | `IsFSDomain` | FS-domain | 0 |  |
 | done | `ContValuation` | continuous valuation V | 0 |  |
-| blocked | `approxOp` | approximating operator Q (Component 5) | 2 | `mono`, `tendsto_along_directed` |
+| done | `approxOp` | approximating operator Q (Component 5) | 0 |  |
 
 ## Open now
 
-_None._
+| Module | Paper | `sorry` | Holes |
+|---|---|---|---|
+| `Misc` |  | 0 | (review → VERIFIED) |
 
 ## Subgoals (helper lemmas/defs)
 
@@ -186,17 +188,22 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `approxOp::approxOp.apply` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.dirac_apply_nonneg` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.eq_ofReal_of_finite` | subgoal of approxOp | 0 |
-| done | `approxOp::approxOp.finset_sum_ofReal` | subgoal of approximating operator Q (Component 5) (untagged) | 0 |
+| done | `approxOp::approxOp.eval_tendsto` | subgoal of tendsto_along_directed | 0 |
+| done | `approxOp::approxOp.finset_sum_ofReal` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.ge_on_plateau` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.ge_sum_rawTerm` | subgoal of approxOp | 0 |
+| done | `approxOp::approxOp.kappa_term_tendsto` | subgoal of tendsto_along_directed | 0 |
 | done | `approxOp::approxOp.le_anchorBound` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.le_capacity` | subgoal of approxOp | 0 |
-| open | `approxOp::approxOp.mono` | subgoal of mono | 1 |
+| done | `approxOp::approxOp.mono` | subgoal of mono | 0 |
 | done | `approxOp::approxOp.mono_atom_add` | subgoal of approxOp | 0 |
-| provisional | `approxOp::approxOp.mono_of_simple_wayBelow` | subgoal of approxOp | 0 |
+| done | `approxOp::approxOp.mono_of_simple_wayBelow` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.mono_simple` | subgoal of approxOp | 0 |
-| done | `approxOp::approxOp.mono_upward_move` | subgoal of approximating operator Q (Component 5) (untagged) | 0 |
-| open | `approxOp::approxOp.tendsto_along_directed` | subgoal of tendsto_along_directed | 1 |
+| done | `approxOp::approxOp.mono_upward_move` | subgoal of approxOp | 0 |
+| done | `approxOp::approxOp.rawTerm_apply_eq` | subgoal of tendsto_along_directed | 0 |
+| done | `approxOp::approxOp.rawTerm_tendsto` | subgoal of tendsto_along_directed | 0 |
+| done | `approxOp::approxOp.tendsto_along_directed` | subgoal of tendsto_along_directed | 0 |
+| done | `approxOp::approxOp.tendsto_on_finset_sum` | subgoal of tendsto_along_directed | 0 |
 | done | `approxOpReal::approxOpReal.indReal_ffx_le_hS` | subgoal of approxOpReal (untagged) | 0 |
 | done | `approxOpReal::approxOpReal.indReal_le_of_le` | subgoal of approxOpReal (untagged) | 0 |
 | done | `approxOpReal::approxOpReal.mono_upward_ssubset` | subgoal of approxOpReal | 0 |
@@ -500,7 +507,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `activeProfiles` |  | 0 |  |
 | done | `anchorBound` |  | 0 |  |
 | done | `anchorCoeff` |  | 0 |  |
-| blocked | `approxOp` | approximating operator Q (Component 5) | 2 | `approxOp::approxOp.mono`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.tendsto_along_directed` |
+| done | `approxOp` | approximating operator Q (Component 5) | 0 |  |
 | done | `approxOpReal` |  | 0 |  |
 | done | `cellPushReal` |  | 0 |  |
 | done | `coeffMax` |  | 0 |  |
@@ -517,22 +524,22 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| provisional | `Component1` | Component 1: square saturation | 0 | `Misc`, `approxOp` |
-| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc`, `approxOp` |
-| provisional | `Component3` | Component 3: cell valuations | 0 | `Component1`, `Component2`, `Misc`, `approxOp` |
-| provisional | `Component5` | Component 5: capacity & separation | 0 | `Component1`, `Component2`, `Component3`, `Misc`, `approxOp` |
-| blocked | `Component6` | Component 6: Scott continuity of Q | 1 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::component6_scott_continuous`, `Misc`, `approxOp` |
-| blocked | `Component7` | Component 7: batch reaching | 3 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::single_fs_pushforward_reach`, `Misc`, `approxOp` |
+| provisional | `Component1` | Component 1: square saturation | 0 | `Misc` |
+| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc` |
+| provisional | `Component3` | Component 3: cell valuations | 0 | `Component1`, `Component2`, `Misc` |
+| provisional | `Component5` | Component 5: capacity & separation | 0 | `Component1`, `Component2`, `Component3`, `Misc` |
+| blocked | `Component6` | Component 6: Scott continuity of Q | 1 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::component6_scott_continuous`, `Misc` |
+| blocked | `Component7` | Component 7: batch reaching | 3 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::single_fs_pushforward_reach`, `Misc` |
 
 ### Main theorems
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7`, `Main::V_isFS`, `Main::V_le_one_isFS`, `Main::V_one_isFS_of_pointed`, `Main::V_one_twoPoint_not_FS`, `Main::prob_retract_of_subprob`, `Misc`, `approxOp` |
+| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7`, `Main::V_isFS`, `Main::V_le_one_isFS`, `Main::V_one_isFS_of_pointed`, `Main::V_one_twoPoint_not_FS`, `Main::prob_retract_of_subprob`, `Misc` |
 
 ### Auxiliary
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| provisional | `Misc` |  | 0 | `approxOp` |
+| open | `Misc` |  | 0 |  |
 

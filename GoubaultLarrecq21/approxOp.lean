@@ -60,6 +60,9 @@ public import GoubaultLarrecq21.component6ElementaryTransport
 
 open scoped ENNReal BigOperators
 
+-- Directed-limit proofs are kernel-heavy; the default budget times out while checking them.
+set_option maxHeartbeats 4000000
+
 namespace GoubaultLarrecq21
 
 /-- Approximating operator `Q(μ)` (passs1 Layer 5.2). -/
@@ -71,6 +74,7 @@ noncomputable def approxOp {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f
 
 namespace approxOp
 
+/-- **Subgoal** (approxOp): finite sums of nonnegative `ofReal` values. -/
 private theorem finset_sum_ofReal {ι} (t : Finset ι) (f : ι → ℝ) (hf : ∀ i ∈ t, 0 ≤ f i) :
     ∑ i ∈ t, ENNReal.ofReal (f i) = ENNReal.ofReal (∑ i ∈ t, f i) := by
   classical
@@ -266,13 +270,6 @@ theorem ge_on_plateau {D : Type*} [Dcpo D] [DecidableEq D] {f : D → D}
   · have hw1 : wTent p (ν (P.A S)) = 1 :=
       wTent.eq_one_on_plateau p hge_a1 (le_of_lt (hupper S hS))
     rw [hw1, mul_one]
-/-- **Subgoal** (mono): open tip — body contains `sorry`. -/
-
-theorem mono {D : Type*} [ContinuousDcpo D] {f : D → D}
-    (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
-    (hg : ScottContinuous (f ∘ f)) :
-    Monotone (approxOp P p hg) := sorry
-
 /-- **Subgoal** (approxOp): monotonicity of `Q` under atom addition `μ' = μ + q δ_y`. -/
 theorem mono_atom_add {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     (p : TentParams) (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f))
@@ -325,6 +322,7 @@ theorem mono_atom_add {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     exact Finset.sum_le_sum fun W _ => FPlus.mono p (hr_le S) (hr_le W)
   linarith
 
+/-- **Subgoal** (approxOp): monotonicity of `Q` under an upward move. -/
 theorem mono_upward_move {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     (p : TentParams) (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f))
     {μ μ' : ContValuation D}
@@ -380,14 +378,179 @@ theorem mono_simple {D : Type*} [ContinuousDcpo D] {f : D → D} (P : ProfileDat
       · exact mono_atom_add P p hEta hg hfin1 hfin2 hadd
       · exact mono_upward_move P p hEta hg hfin1 hfin2 hxy hmove
     exact hprev.trans hnext
-/-- **Subgoal** (tendsto_along_directed): open tip — body contains `sorry`. -/
+/-- **Subgoal** (tendsto_along_directed): finite sums preserve filter limits. -/
+theorem tendsto_on_finset_sum {ι α β : Type*} [AddCommMonoid β] [TopologicalSpace β]
+    [ContinuousAdd β] {t : Finset ι} {f : ι → α → β} {g : ι → β} {l : Filter α}
+    (h : ∀ i ∈ t, Filter.Tendsto (f i) l (nhds (g i))) :
+    Filter.Tendsto (fun x => ∑ i ∈ t, f i x) l (nhds (∑ i ∈ t, g i)) := by
+  classical
+  induction t using Finset.induction with
+  | empty =>
+    simp only [Finset.sum_empty]
+    exact tendsto_const_nhds
+  | insert a s ha ih =>
+    simp only [Finset.sum_insert ha]
+    exact (h a (Finset.mem_insert_self a s)).add
+      (ih fun i hi => h i (Finset.mem_insert_of_mem hi))
 
+/-- **Subgoal** (tendsto_along_directed): evaluation converges to the directed supremum. -/
+theorem eval_tendsto {D : Type*} [Dcpo D] {s : Set (ContValuation D)}
+    (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s) (U : ScottOpen D) :
+    Filter.Tendsto (fun ν : s => (ν : ContValuation D) U) Filter.atTop
+      (nhds (Dcpo.dSup s hne hdir U)) := by
+  have hsup : Dcpo.dSup s hne hdir U = ⨆ ν : s, (ν : ContValuation D) U := rfl
+  have hmono : Monotone fun ν : s => (ν : ContValuation D) U :=
+    fun a b hab => hab U
+  rw [hsup]
+  simpa using tendsto_atTop_isLUB hmono
+    (isLUB_iSup (f := fun ν : s => (ν : ContValuation D) U))
+
+/-- **Subgoal** (tendsto_along_directed): `rawTerm` as a continuous function of cell masses. -/
+theorem rawTerm_apply_eq {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (p : TentParams) (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D)
+    (S : Finset D) (U : ScottOpen D) :
+    rawTerm P p hg μ S U =
+      ENNReal.ofReal ((1 - eta P p) * wTent p (μ (P.A S))) *
+        (μ (ScottOpen.inter (P.A S) (ScottOpen.preimage (f ∘ f) hg U)) -
+          μ (ScottOpen.inter (P.B S) (ScottOpen.preimage (f ∘ f) hg U))) := by
+  classical
+  by_cases hfin : μ (P.A S) < ENNReal.ofReal p.K
+  · rw [rawTerm.apply_of_lt_K P p hg μ S hfin U]
+    congr 1
+  · have hw : wTent p (μ (P.A S)) = 0 :=
+      wTent.eq_zero_of_ofReal_K_le p (le_of_not_gt hfin)
+    rw [hw, mul_zero, ENNReal.ofReal_zero, zero_mul]
+    dsimp only [rawTerm]
+    rw [dite_eq_right hfin]
+    simp [ContValuation.zero]
+
+/-- **Subgoal** (tendsto_along_directed): `rawTerm` converges along a directed net. -/
+theorem rawTerm_tendsto {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (p : TentParams) (hg : ScottContinuous (f ∘ f))
+    {s : Set (ContValuation D)} (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s)
+    (S : Finset D) (U : ScottOpen D) :
+    Filter.Tendsto (fun ν : s => rawTerm P p hg ν.1 S U) Filter.atTop
+      (nhds (rawTerm P p hg (Dcpo.dSup s hne hdir) S U)) := by
+  classical
+  set μsup := Dcpo.dSup s hne hdir
+  refine (Filter.tendsto_congr (fun ν : s => rawTerm_apply_eq P p hg ν.1 S U)).mpr ?_
+  rw [rawTerm_apply_eq P p hg μsup S U]
+  set pre := ScottOpen.preimage (f ∘ f) hg U
+  by_cases htop : μsup (P.A S) = ⊤
+  · have hwSup : wTent p (μsup (P.A S)) = 0 :=
+      wTent.eq_zero_of_ofReal_K_le p (htop.symm ▸ le_top)
+    rw [hwSup, mul_zero, ENNReal.ofReal_zero, zero_mul]
+    have hr : Filter.Tendsto (fun ν : s => ν.1 (P.A S)) Filter.atTop (nhds ⊤) := by
+      simpa [μsup, htop] using eval_tendsto hne hdir (P.A S)
+    have hev : ∀ᶠ ν : s in Filter.atTop, ↑(Real.toNNReal p.K) < ν.1 (P.A S) :=
+      (ENNReal.tendsto_nhds_top_iff_nnreal.mp hr) (Real.toNNReal p.K)
+    refine (Filter.tendsto_congr' ?_).mpr tendsto_const_nhds
+    filter_upwards [hev] with ν hν
+    have hw : wTent p (ν.1 (P.A S)) = 0 :=
+      wTent.eq_zero_of_ofReal_K_le p (le_of_lt (by
+        simpa [ENNReal.ofNNReal_toNNReal] using hν))
+    simp [hw]
+  · have hr : Filter.Tendsto (fun ν : s => ν.1 (P.A S)) Filter.atTop
+        (nhds (μsup (P.A S))) := eval_tendsto hne hdir (P.A S)
+    have hα : Filter.Tendsto (fun ν : s => ν.1 (ScottOpen.inter (P.A S) pre)) Filter.atTop
+        (nhds (μsup (ScottOpen.inter (P.A S) pre))) :=
+      eval_tendsto hne hdir (ScottOpen.inter (P.A S) pre)
+    have hβ : Filter.Tendsto (fun ν : s => ν.1 (ScottOpen.inter (P.B S) pre)) Filter.atTop
+        (nhds (μsup (ScottOpen.inter (P.B S) pre))) :=
+      eval_tendsto hne hdir (ScottOpen.inter (P.B S) pre)
+    have hαfin : μsup (ScottOpen.inter (P.A S) pre) ≠ ⊤ :=
+      ne_top_of_le_ne_top htop (μsup.mono _ _ Set.inter_subset_left)
+    have hsub : Filter.Tendsto
+        (fun ν : s =>
+          ν.1 (ScottOpen.inter (P.A S) pre) - ν.1 (ScottOpen.inter (P.B S) pre))
+        Filter.atTop
+        (nhds (μsup (ScottOpen.inter (P.A S) pre) -
+          μsup (ScottOpen.inter (P.B S) pre))) :=
+      ENNReal.Tendsto.sub hα hβ (Or.inl hαfin)
+    have hw : Filter.Tendsto (fun ν : s => wTent p (ν.1 (P.A S))) Filter.atTop
+        (nhds (wTent p (μsup (P.A S)))) :=
+      ((wTent.continuous p).tendsto (μsup (P.A S))).comp hr
+    have hcoeff : Filter.Tendsto
+        (fun ν : s => ENNReal.ofReal ((1 - eta P p) * wTent p (ν.1 (P.A S))))
+        Filter.atTop
+        (nhds (ENNReal.ofReal ((1 - eta P p) * wTent p (μsup (P.A S))))) :=
+      ENNReal.tendsto_ofReal (Filter.Tendsto.const_mul (1 - eta P p) hw)
+    change Filter.Tendsto
+      (fun ν : s => ENNReal.ofReal ((1 - eta P p) * wTent p (ν.1 (P.A S))) *
+        (ν.1 (ScottOpen.inter (P.A S) pre) - ν.1 (ScottOpen.inter (P.B S) pre)))
+      Filter.atTop
+      (nhds (ENNReal.ofReal ((1 - eta P p) * wTent p (μsup (P.A S))) *
+        (μsup (ScottOpen.inter (P.A S) pre) - μsup (ScottOpen.inter (P.B S) pre))))
+    exact ENNReal.Tendsto.mul hcoeff
+      (Or.inr (ne_top_of_le_ne_top hαfin tsub_le_self)) hsub (Or.inr ENNReal.ofReal_ne_top)
+
+/-- **Subgoal** (tendsto_along_directed): buffer term converges along a directed net. -/
+theorem kappa_term_tendsto {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (p : TentParams) {s : Set (ContValuation D)} (hne : s.Nonempty)
+    (hdir : DirectedOn (· ≤ ·) s) (S : Finset D) (hS : S ∈ P.R) (U : ScottOpen D) :
+    Filter.Tendsto (fun ν : s => ENNReal.ofReal (kappa P p ν.1 S) * dirac (P.h S hS) U)
+      Filter.atTop
+      (nhds (ENNReal.ofReal (kappa P p (Dcpo.dSup s hne hdir) S) * dirac (P.h S hS) U)) := by
+  classical
+  set μsup := Dcpo.dSup s hne hdir
+  have hκ (ν : ContValuation D) :
+      kappa P p ν S =
+        (1 - eta P p) * (psiBuf p (ν (P.A S)) +
+          ∑ T ∈ P.R.filter (fun T => S ⊂ T), FPlus p (ν (P.A S)) (ν (P.A T))) := by
+    unfold kappa
+    rfl
+  rw [hκ μsup]
+  have hpoint (ν : s) :
+      ENNReal.ofReal (kappa P p ν.1 S) * dirac (P.h S hS) U =
+        ENNReal.ofReal ((1 - eta P p) * (psiBuf p (ν.1 (P.A S)) +
+          ∑ T ∈ P.R.filter (fun T => S ⊂ T),
+            FPlus p (ν.1 (P.A S)) (ν.1 (P.A T)))) * dirac (P.h S hS) U := by
+    rw [hκ ν.1]
+  refine (Filter.tendsto_congr hpoint).mpr ?_
+  set J := P.R.filter (fun T => S ⊂ T)
+  have hmass (T : Finset D) :
+      Filter.Tendsto (fun ν : s => ν.1 (P.A T)) Filter.atTop (nhds (μsup (P.A T))) :=
+    eval_tendsto hne hdir (P.A T)
+  have hψ : Filter.Tendsto (fun ν : s => psiBuf p (ν.1 (P.A S))) Filter.atTop
+      (nhds (psiBuf p (μsup (P.A S)))) :=
+    ((psiBuf.continuous p).tendsto (μsup (P.A S))).comp (hmass S)
+  have hsum : Filter.Tendsto
+      (fun ν : s => ∑ T ∈ J, FPlus p (ν.1 (P.A S)) (ν.1 (P.A T))) Filter.atTop
+      (nhds (∑ T ∈ J, FPlus p (μsup (P.A S)) (μsup (P.A T)))) :=
+    tendsto_on_finset_sum fun T _ =>
+      ((FPlus.continuous p).tendsto (μsup (P.A S), μsup (P.A T))).comp
+        ((hmass S).prodMk_nhds (hmass T))
+  have hscale : Filter.Tendsto
+      (fun ν : s => (1 - eta P p) *
+        (psiBuf p (ν.1 (P.A S)) + ∑ T ∈ J, FPlus p (ν.1 (P.A S)) (ν.1 (P.A T))))
+      Filter.atTop
+      (nhds ((1 - eta P p) *
+        (psiBuf p (μsup (P.A S)) + ∑ T ∈ J, FPlus p (μsup (P.A S)) (μsup (P.A T))))) :=
+    Filter.Tendsto.const_mul (1 - eta P p) (hψ.add hsum)
+  have hdirac : dirac (P.h S hS) U ≠ ⊤ := by
+    rw [dirac.apply_eq]
+    split_ifs <;> simp
+  change Filter.Tendsto
+      (fun ν : s => ENNReal.ofReal ((1 - eta P p) *
+          (psiBuf p (ν.1 (P.A S)) + ∑ T ∈ J, FPlus p (ν.1 (P.A S)) (ν.1 (P.A T)))) *
+        dirac (P.h S hS) U)
+      Filter.atTop
+      (nhds (ENNReal.ofReal ((1 - eta P p) *
+          (psiBuf p (μsup (P.A S)) + ∑ T ∈ J, FPlus p (μsup (P.A S)) (μsup (P.A T)))) *
+        dirac (P.h S hS) U))
+  exact ENNReal.Tendsto.mul_const (ENNReal.tendsto_ofReal hscale) (Or.inr hdirac)
+
+/-- **Subgoal** (tendsto_along_directed): `Q` converges along every directed net in `V(D)`. -/
 theorem tendsto_along_directed {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     (p : TentParams) (hg : ScottContinuous (f ∘ f))
     {s : Set (ContValuation D)} (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s)
     (U : ScottOpen D) :
     Filter.Tendsto (fun ν : s => approxOp P p hg ν.1 U) Filter.atTop
-      (nhds (approxOp P p hg (Dcpo.dSup s hne hdir) U)) := sorry
+      (nhds (approxOp P p hg (Dcpo.dSup s hne hdir) U)) := by
+  classical
+  simp_rw [apply]
+  exact tendsto_on_finset_sum fun S _ =>
+    (rawTerm_tendsto P p hg hne hdir S.1 U).add (kappa_term_tendsto P p hne hdir S.1 S.2 U)
 
 /-- **Subgoal** (approxOp): `σ` simple and `σ ≪ μ` implies `Q(σ) ≤ Q(μ)` (passs1 Layer 6.4 Stage 1). -/
 theorem mono_of_simple_wayBelow {D : Type*} [ContinuousDcpo D] {f : D → D}
@@ -413,6 +576,30 @@ theorem mono_of_simple_wayBelow {D : Type*} [ContinuousDcpo D] {f : D → D}
     refine ⟨⟨τ₀, hτ₀s⟩, fun τ hτ => ?_⟩
     exact mono_simple P p hEta hg hσ (hsmem τ.1 τ.2).1 (hστ₀.trans hτ) U
   exact ge_of_tendsto htend hev
+
+/-- **Subgoal** (mono): `Q` is monotone on all of `V(D)` (passs1 Layer 6.4 Stage 2). -/
+theorem mono {D : Type*} [ContinuousDcpo D] {f : D → D}
+    (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
+    (hg : ScottContinuous (f ∘ f)) :
+    Monotone (approxOp P p hg) := by
+  intro μ ν hμν
+  obtain ⟨s, hne, hsmem, hdir, hlub⟩ := IsSimpleValuation.wayBelow_basis μ
+  have hsup : Dcpo.dSup s hne hdir = μ :=
+    IsLUB.unique (Dcpo.isLUB_dSup s hne hdir) hlub
+  haveI : Nonempty s := hne.to_subtype
+  haveI : IsDirected s (· ≤ ·) := ⟨fun a b => by
+    obtain ⟨c, hc, hac, hbc⟩ := hdir a.1 a.2 b.1 b.2
+    exact ⟨⟨c, hc⟩, hac, hbc⟩⟩
+  haveI : Filter.NeBot (Filter.atTop : Filter s) := directed_subtype_atTop_neBot hne hdir
+  intro U
+  have htend : Filter.Tendsto (fun σ : s => approxOp P p hg σ.1 U) Filter.atTop
+      (nhds (approxOp P p hg μ U)) := by
+    simpa [hsup] using tendsto_along_directed P p hg hne hdir U
+  have hev : ∀ᶠ σ : s in Filter.atTop, approxOp P p hg σ.1 U ≤ approxOp P p hg ν U :=
+    Filter.Eventually.of_forall fun σ => by
+      exact mono_of_simple_wayBelow P p hEta hg (hsmem σ.1 σ.2).1
+        (WayBelow.trans_le (hsmem σ.1 σ.2).2 hμν) U
+  exact le_of_tendsto htend hev
 
 end approxOp
 

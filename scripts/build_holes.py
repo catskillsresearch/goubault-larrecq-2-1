@@ -126,6 +126,7 @@ VERIFIED: set[str] = {
     "coeffMax",
     "anchorBound",
     "indReal",
+    "approxOp",
     "approxOpReal",
     "cellPushReal",
     "cellSelfTaperLe",
