@@ -538,7 +538,7 @@ theorem component6_elementary_transport {D : Type*} [ContinuousDcpo D]
     · intro i; exact component6ElementaryTransport.simpleSum_isSimple _ _
     · intro step
       have hsucc : step.succ.val = step.val + 1 := Fin.val_succ step
-      have hcast : step.castSucc.val = step.val := Fin.coe_castSucc step
+      have hcast : step.castSucc.val = step.val := Fin.val_castSucc step
       by_cases hk : step.val < r * s
       · set i := component6ElementaryTransport.edgeRow (r := r) hs hk
         set j := component6ElementaryTransport.edgeCol (r := r) hs hk
