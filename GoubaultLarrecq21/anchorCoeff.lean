@@ -53,9 +53,13 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
-noncomputable def anchorCoeff {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) : True := sorry
+/-- Total anchor coefficient `c_S(μ) = rawCoeff + κ` (passs1 Layer 5.2). -/
+noncomputable def anchorCoeff {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (μ : ContValuation D) (S : Finset D) : ℝ :=
+  rawCoeff P p μ S + kappa P p μ S
+
 namespace anchorCoeff
--- associated lemmas postponed
+
 end anchorCoeff
 
 end GoubaultLarrecq21

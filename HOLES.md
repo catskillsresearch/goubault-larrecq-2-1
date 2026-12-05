@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T05:51:47Z  
-**`sorry` occurrences:** 58 · 1 open · 66 blocked · 262 done + 2 provisional (goals + subgoals) · goals {'open': 1, 'blocked': 18, 'provisional': 1, 'done': 42} · subgoals {'open': 0, 'blocked': 48, 'provisional': 1, 'done': 220} · 18 file(s) with `sorry`.
+**Updated:** 2026-12-05T05:51:50Z  
+**`sorry` occurrences:** 58 · 1 open · 65 blocked · 263 done + 2 provisional (goals + subgoals) · goals {'open': 1, 'blocked': 17, 'provisional': 1, 'done': 43} · subgoals {'open': 0, 'blocked': 48, 'provisional': 1, 'done': 220} · 18 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -26,7 +26,7 @@ scripts/serve_holes.sh           # http://127.0.0.1:8772/holes.html
 
 | Module | Paper | `sorry` | Holes |
 |---|---|---|---|
-| `rawCoeff` |  | 0 | (review → VERIFIED) |
+| `anchorCoeff` |  | 1 | `anchorCoeff` |
 
 ## Subgoals (helper lemmas/defs)
 
@@ -369,42 +369,42 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `activeProfiles` |  | 1 | `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `rawCoeff` |
-| blocked | `anchorBound` |  | 1 | `anchorCoeff`, `approxOp`, `coeffMax`, `rawCoeff` |
-| blocked | `anchorCoeff` |  | 1 | `rawCoeff` |
-| blocked | `approxOp` | approximating operator Q (Component 5) | 13 | `anchorCoeff`, `approxOp::approxOp.apply`, `approxOp::approxOp.eq_ofReal_of_finite`, `approxOp::approxOp.ge_on_plateau`, `approxOp::approxOp.ge_sum_rawTerm`, `approxOp::approxOp.le_anchorBound`, `approxOp::approxOp.le_capacity`, `approxOp::approxOp.mono`, `approxOp::approxOp.mono_atom_add`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.mono_upward_move`, `approxOp::approxOp.tendsto_along_directed`, `coeffMax`, `rawCoeff` |
-| blocked | `approxOpReal` |  | 1 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `gridMesh`, `gridVal`, `rawCoeff` |
-| blocked | `cellPushReal` |  | 1 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `coeffMax`, `gridMesh`, `gridVal`, `rawCoeff` |
-| blocked | `coeffMax` |  | 1 | `anchorCoeff`, `rawCoeff` |
+| blocked | `activeProfiles` |  | 1 | `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax` |
+| blocked | `anchorBound` |  | 1 | `anchorCoeff`, `approxOp`, `coeffMax` |
+| open | `anchorCoeff` |  | 1 |  |
+| blocked | `approxOp` | approximating operator Q (Component 5) | 13 | `anchorCoeff`, `approxOp::approxOp.apply`, `approxOp::approxOp.eq_ofReal_of_finite`, `approxOp::approxOp.ge_on_plateau`, `approxOp::approxOp.ge_sum_rawTerm`, `approxOp::approxOp.le_anchorBound`, `approxOp::approxOp.le_capacity`, `approxOp::approxOp.mono`, `approxOp::approxOp.mono_atom_add`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.mono_upward_move`, `approxOp::approxOp.tendsto_along_directed`, `coeffMax` |
+| blocked | `approxOpReal` |  | 1 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `gridMesh`, `gridVal` |
+| blocked | `cellPushReal` |  | 1 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `coeffMax`, `gridMesh`, `gridVal` |
+| blocked | `coeffMax` |  | 1 | `anchorCoeff` |
 | done | `eta` |  | 0 |  |
-| blocked | `gridMesh` |  | 1 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `rawCoeff` |
-| blocked | `gridVal` |  | 1 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `gridMesh`, `rawCoeff` |
-| blocked | `indReal` |  | 1 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `rawCoeff` |
+| blocked | `gridMesh` |  | 1 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax` |
+| blocked | `gridVal` |  | 1 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `coeffMax`, `gridMesh` |
+| blocked | `indReal` |  | 1 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal` |
 | done | `kappa` |  | 0 |  |
-| open | `rawCoeff` |  | 0 |  |
+| done | `rawCoeff` |  | 0 |  |
 | done | `rawTerm` |  | 0 |  |
-| blocked | `sqFamily` | square family {h²} | 4 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `rawCoeff`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB` |
+| blocked | `sqFamily` | square family {h²} | 4 | `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB` |
 
 ### Proof components 1–7
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Component1` | Component 1: square saturation | 1 | `Component1::batch_reaching_list`, `Component1::component1_square_saturation`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `rawCoeff`, `sqFamily` |
-| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `rawCoeff`, `sqFamily` |
-| blocked | `Component3` | Component 3: cell valuations | 7 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Component3::component3_anchor_dom`, `Component3::component3_pushforward_sum`, `Component3::component3_telescoping`, `Component3::ennreal_eq_add_tsub_of_add_eq`, `Component3::finset_exists_minimal_subset`, `Component3::upper_erase_minimal_props`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `rawCoeff`, `sqFamily` |
-| blocked | `Component5` | Component 5: capacity & separation | 4 | `Component1`, `Component2`, `Component3`, `Component5::active_upperClosure_props`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Component5::roundGrid_spec`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `rawCoeff`, `sqFamily` |
-| blocked | `Component6` | Component 6: Scott continuity of Q | 9 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::atom_add_updates`, `Component6::cell_self_taper_le`, `Component6::component6_elementary_transport`, `Component6::component6_scott_continuous`, `Component6::directed_subtype_atTop_neBot`, `Component6::eval_tendsto_of_dSup`, `Component6::splitting_lemma_simple`, `Component6::upward_move_updates_eq`, `Component6::upward_move_updates_ssubset`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `rawCoeff`, `sqFamily` |
-| blocked | `Component7` | Component 7: batch reaching | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::TentParams.choose`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::finset_pos_min_and_max`, `Component7::single_fs_pushforward_reach`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `rawCoeff`, `sqFamily` |
+| blocked | `Component1` | Component 1: square saturation | 1 | `Component1::batch_reaching_list`, `Component1::component1_square_saturation`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `sqFamily` |
+| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `sqFamily` |
+| blocked | `Component3` | Component 3: cell valuations | 7 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Component3::component3_anchor_dom`, `Component3::component3_pushforward_sum`, `Component3::component3_telescoping`, `Component3::ennreal_eq_add_tsub_of_add_eq`, `Component3::finset_exists_minimal_subset`, `Component3::upper_erase_minimal_props`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `sqFamily` |
+| blocked | `Component5` | Component 5: capacity & separation | 4 | `Component1`, `Component2`, `Component3`, `Component5::active_upperClosure_props`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Component5::roundGrid_spec`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `sqFamily` |
+| blocked | `Component6` | Component 6: Scott continuity of Q | 9 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::atom_add_updates`, `Component6::cell_self_taper_le`, `Component6::component6_elementary_transport`, `Component6::component6_scott_continuous`, `Component6::directed_subtype_atTop_neBot`, `Component6::eval_tendsto_of_dSup`, `Component6::splitting_lemma_simple`, `Component6::upward_move_updates_eq`, `Component6::upward_move_updates_ssubset`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `sqFamily` |
+| blocked | `Component7` | Component 7: batch reaching | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::TentParams.choose`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::finset_pos_min_and_max`, `Component7::single_fs_pushforward_reach`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `sqFamily` |
 
 ### Main theorems
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7`, `Main::V_isFS`, `Main::V_le_one_isFS`, `Main::V_one_isFS_of_pointed`, `Main::V_one_twoPoint_not_FS`, `Main::prob_retract_of_subprob`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `rawCoeff`, `sqFamily` |
+| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7`, `Main::V_isFS`, `Main::V_le_one_isFS`, `Main::V_one_isFS_of_pointed`, `Main::V_one_twoPoint_not_FS`, `Main::prob_retract_of_subprob`, `Misc`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `sqFamily` |
 
 ### Auxiliary
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Misc` |  | 1 | `Misc::mul_log_div_le_sub`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `rawCoeff`, `sqFamily` |
+| blocked | `Misc` |  | 1 | `Misc::mul_log_div_le_sub`, `activeProfiles`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellPushReal`, `coeffMax`, `gridMesh`, `gridVal`, `indReal`, `sqFamily` |
 

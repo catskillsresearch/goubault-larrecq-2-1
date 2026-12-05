@@ -54,9 +54,12 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
-noncomputable def coeffMax {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) : True := sorry
+/-- Uniform upper bound `C_max` on anchor coefficients (passs1 Layer 5.2). -/
+noncomputable def coeffMax {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams) : ℝ :=
+  (1 - eta P p) * (p.K + p.b * (p.K - p.K0) + (P.R.card : ℝ) * p.b * (p.a1 - p.a))
+
 namespace coeffMax
--- associated lemmas postponed
+
 end coeffMax
 
 end GoubaultLarrecq21
