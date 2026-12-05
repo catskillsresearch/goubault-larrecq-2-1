@@ -1,112 +1,144 @@
 {
- "updated": "2026-12-05T04:32:20Z",
+ "updated": "2026-12-05T04:34:35Z",
  "formula": "Quick heuristic difficulty ranking of unfinished subgoals (no proving, no Lean runs).\n\nEach open or blocked subgoal gets a 0–100 score from cheap static features of its Lean statement\nand docstring, and a tier T1 (trivial) … T5 (major theorem):\n\n  score = 10 (base)\n        + length   min(30, tokens / 6)          statement size\n        + binders  min(15, 1.5 · #∀∃∑∫⨆⨅⋃fun)   quantifier / binder load\n        + uses     min(20, 4 · #cited subgoals)  how many other subgoals it assembles\n        + depth    min(15, 1.5 · #unfinished subgoals reachable only transitively through cited\n                   subgoals)  how much unfinished theory sits underneath it\n        + heavy    30 if it names a big theorem or theory (BDG, Fukushima, Riesz, Hausdorff,\n                   stopping times / first exit times, joint measurability, …),\n                   +10 more if the docstring cites a reference ([AM71], [Fuk93], …) or says\n                   \"standard\"; +10 for an assembly step (\"assembly\", \"proof\")\n        − light    15 if it looks like bookkeeping (coord, mono, congr, measurable, a.e.\n                   transfer, linearity, monotonicity, subsequence, trivial cases) and names no\n                   heavy theory\n  clamped to [0, 100].  Tiers: T1 < 20 ≤ T2 < 35 ≤ T3 < 55 ≤ T4 < 75 ≤ T5.",
  "counts": {
   "open": {
-   "T1": 5,
+   "T1": 0,
    "T2": 0,
-   "T3": 0,
-   "T4": 0,
+   "T3": 5,
+   "T4": 1,
    "T5": 0
   },
   "blocked": {
    "T1": 51,
    "T2": 9,
-   "T3": 32,
-   "T4": 9,
+   "T3": 27,
+   "T4": 8,
    "T5": 0
   }
  },
  "open": [
   {
-   "id": "diffVal::diffVal.mono",
-   "score": 0.0,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "27 tokens; 0 binders; cites 0; looks like bookkeeping",
+   "id": "profile::profile.subset_sep",
+   "score": 46.2,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "37 tokens; 0 binders; cites 0; heavy: profile",
    "features": {
-    "tokens": 27,
+    "tokens": 37,
     "binders": 0,
     "uses": 0,
     "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": true
-   },
-   "paper": "subgoal of diffVal"
-  },
-  {
-   "id": "diffVal::diffVal.modular",
-   "score": 14.5,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "27 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 27,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
+    "heavy": [
+     "profile"
+    ],
     "cite": false,
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of diffVal"
+   "paper": "subgoal of profile"
   },
   {
-   "id": "diffVal::diffVal.strict",
-   "score": 14.5,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "27 tokens; 0 binders; cites 0",
+   "id": "profile::profile.mem_iff",
+   "score": 48.0,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "48 tokens; 0 binders; cites 0; heavy: profile",
    "features": {
-    "tokens": 27,
+    "tokens": 48,
     "binders": 0,
     "uses": 0,
     "deep": 0,
-    "heavy": [],
+    "heavy": [
+     "profile"
+    ],
     "cite": false,
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of diffVal"
+   "paper": "subgoal of profile"
   },
   {
-   "id": "diffVal::diffVal.telescoping_inter",
-   "score": 14.5,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "27 tokens; 0 binders; cites 0",
+   "id": "profile::profile.not_mem_iff",
+   "score": 49.0,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "54 tokens; 0 binders; cites 0; heavy: profile",
    "features": {
-    "tokens": 27,
+    "tokens": 54,
     "binders": 0,
     "uses": 0,
     "deep": 0,
-    "heavy": [],
+    "heavy": [
+     "profile"
+    ],
     "cite": false,
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of diffVal"
+   "paper": "subgoal of profile"
   },
   {
-   "id": "diffVal::diffVal.scott",
-   "score": 18.5,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "27 tokens; 0 binders; cites 1",
+   "id": "profile::profile.mono",
+   "score": 50.3,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "38 tokens; 0 binders; cites 1; heavy: profile",
    "features": {
-    "tokens": 27,
+    "tokens": 38,
     "binders": 0,
     "uses": 1,
     "deep": 0,
-    "heavy": [],
+    "heavy": [
+     "profile"
+    ],
     "cite": false,
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of diffVal"
+   "paper": "subgoal of profile"
+  },
+  {
+   "id": "profile::profile.attains_dSup",
+   "score": 53.7,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "73 tokens; 1 binders; cites 0; heavy: profile, dSup",
+   "features": {
+    "tokens": 73,
+    "binders": 1,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "profile",
+     "dSup"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of profile"
+  },
+  {
+   "id": "profile::profile.exists_mem_of_dSup",
+   "score": 55.7,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "85 tokens; 1 binders; cites 0; heavy: profile, dSup",
+   "features": {
+    "tokens": 85,
+    "binders": 1,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "profile",
+     "dSup"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of profile"
   }
  ],
  "blocked": [
@@ -1615,46 +1647,6 @@
    "paper": "subgoal of wTent"
   },
   {
-   "id": "profile::profile.subset_sep",
-   "score": 46.2,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "37 tokens; 0 binders; cites 0; heavy: profile",
-   "features": {
-    "tokens": 37,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "profile"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of profile"
-  },
-  {
-   "id": "profile::profile.mem_iff",
-   "score": 48.0,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "48 tokens; 0 binders; cites 0; heavy: profile",
-   "features": {
-    "tokens": 48,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "profile"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of profile"
-  },
-  {
    "id": "profileRep::profileRep.spec",
    "score": 48.8,
    "tier": "T3",
@@ -1673,26 +1665,6 @@
     "light": false
    },
    "paper": "subgoal of profileRep"
-  },
-  {
-   "id": "profile::profile.not_mem_iff",
-   "score": 49.0,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "54 tokens; 0 binders; cites 0; heavy: profile",
-   "features": {
-    "tokens": 54,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "profile"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of profile"
   },
   {
    "id": "Component6::component6_scott_continuous",
@@ -1735,26 +1707,6 @@
    "paper": "subgoal of square family {h²}"
   },
   {
-   "id": "profile::profile.mono",
-   "score": 50.3,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "38 tokens; 0 binders; cites 1; heavy: profile",
-   "features": {
-    "tokens": 38,
-    "binders": 0,
-    "uses": 1,
-    "deep": 0,
-    "heavy": [
-     "profile"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of profile"
-  },
-  {
    "id": "approxOp::approxOp.apply",
    "score": 51.0,
    "tier": "T3",
@@ -1795,27 +1747,6 @@
    "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
   },
   {
-   "id": "profile::profile.attains_dSup",
-   "score": 53.7,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "73 tokens; 1 binders; cites 0; heavy: profile, dSup",
-   "features": {
-    "tokens": 73,
-    "binders": 1,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "profile",
-     "dSup"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of profile"
-  },
-  {
    "id": "profileRange::profileRange.mem_iff",
    "score": 53.7,
    "tier": "T3",
@@ -1834,27 +1765,6 @@
     "light": false
    },
    "paper": "subgoal of profileRange"
-  },
-  {
-   "id": "profile::profile.exists_mem_of_dSup",
-   "score": 55.7,
-   "tier": "T4",
-   "tierName": "hard",
-   "reason": "85 tokens; 1 binders; cites 0; heavy: profile, dSup",
-   "features": {
-    "tokens": 85,
-    "binders": 1,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "profile",
-     "dSup"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of profile"
   },
   {
    "id": "anchor::anchor.upper_dom",

@@ -87,6 +87,7 @@ VERIFIED: set[str] = {
     "Dissection",
     "IsSimpleValuation",
     "SubprobValuation",
+    "diffVal",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

@@ -678,31 +678,21 @@
   ],
   "diffVal::diffVal.modular": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "diffVal::diffVal.mono": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "diffVal::diffVal.scott": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "diffVal::diffVal.strict": [
    "propext",
-   "sorryAx",
-   "Classical.choice",
-   "Quot.sound"
-  ],
-  "diffVal::diffVal.telescoping_inter": [
-   "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1021,5 +1011,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T04:32:18Z"
+ "generated": "2026-12-05T04:34:34Z"
 }

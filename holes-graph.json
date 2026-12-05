@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T04:32:20Z",
+ "updated": "2026-12-05T04:34:35Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 140,
+ "sorryCount": 134,
  "counts": {
-  "open": 5,
-  "blocked": 144,
+  "open": 6,
+  "blocked": 137,
   "provisional": 7,
-  "done": 116
+  "done": 121
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 43,
+  "blocked": 42,
   "provisional": 2,
-  "done": 17
+  "done": 18
  },
  "subgoalCounts": {
-  "open": 5,
-  "blocked": 101,
+  "open": 6,
+  "blocked": 95,
   "provisional": 5,
-  "done": 99
+  "done": 103
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -102,11 +102,6 @@
   "cellVal::cellVal.univ",
   "clamp::clamp.continuous",
   "clamp::clamp.ofReal_le",
-  "diffVal::diffVal.modular",
-  "diffVal::diffVal.mono",
-  "diffVal::diffVal.scott",
-  "diffVal::diffVal.strict",
-  "diffVal::diffVal.telescoping_inter",
   "eta::eta.nonneg",
   "eta::eta.one_sub_pos",
   "eta::eta.one_sub_sq_pos",
@@ -262,7 +257,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -383,7 +377,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -525,7 +518,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -655,7 +647,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -778,7 +769,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -917,7 +907,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -1056,7 +1045,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -1213,7 +1201,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -1341,7 +1328,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -1482,7 +1468,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -1626,7 +1611,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -1769,7 +1753,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -1912,7 +1895,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -2053,7 +2035,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -2194,7 +2175,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -2342,7 +2322,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -2469,7 +2448,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -2615,7 +2593,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -2765,7 +2742,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -2911,7 +2887,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -3076,7 +3051,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -3205,7 +3179,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -3353,7 +3326,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -3498,7 +3470,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -3648,7 +3619,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -3795,7 +3765,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -3940,7 +3909,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -4087,7 +4055,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -4232,7 +4199,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -4377,7 +4343,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -4532,7 +4497,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -4666,7 +4630,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -4817,7 +4780,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -4966,7 +4928,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -5113,7 +5074,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -5260,7 +5220,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -6566,7 +6525,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -6654,7 +6612,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -6769,7 +6726,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -6878,7 +6834,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -6984,8 +6939,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
-    "diffVal::diffVal.mono",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -7080,7 +7033,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -7166,7 +7118,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -8719,7 +8670,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -8855,7 +8805,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -9007,7 +8956,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -9159,7 +9107,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -9308,7 +9255,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -9460,7 +9406,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -9593,7 +9538,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -9712,7 +9656,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -9828,7 +9771,6 @@
     "anchor::anchor.cell_dom",
     "anchor::anchor.upper_dom",
     "cellC",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -10516,7 +10458,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -10586,7 +10527,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -10670,7 +10610,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -10738,7 +10677,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -10806,7 +10744,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -10874,7 +10811,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -10944,7 +10880,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -11031,7 +10966,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -11113,7 +11047,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -11327,7 +11260,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -11405,7 +11337,6 @@
     "anchor::anchor.not_mem_scottOpen_imp_C_disjoint",
     "anchor::anchor.upper_dom",
     "cellC",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -11469,7 +11400,6 @@
    ],
    "blockers": [
     "cellC",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -11550,7 +11480,6 @@
    ],
    "blockers": [
     "cellC",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -11631,7 +11560,6 @@
    ],
    "blockers": [
     "cellC",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -11713,7 +11641,6 @@
    ],
    "blockers": [
     "cellC",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -11818,7 +11745,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -11909,7 +11835,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -12041,7 +11966,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -12146,7 +12070,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -12268,7 +12191,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -12390,7 +12312,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -12513,7 +12434,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -12635,7 +12555,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -12758,7 +12677,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -12886,8 +12804,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
-    "diffVal::diffVal.mono",
     "eta",
     "kappa",
     "openA",
@@ -13011,7 +12927,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -13133,7 +13048,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -13255,7 +13169,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -13377,7 +13290,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -13499,7 +13411,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -13620,7 +13531,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -13682,7 +13592,6 @@
     "pushforward"
    ],
    "blockers": [
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -13776,7 +13685,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -13854,7 +13762,6 @@
     "cellC",
     "cellVal::cellVal.le_A",
     "cellVal::cellVal.univ",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -13922,7 +13829,6 @@
     "ProfileData",
     "anchor",
     "cellC",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -14006,7 +13912,6 @@
     "ProfileData",
     "anchor",
     "cellC",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -14092,7 +13997,6 @@
     "cellVal",
     "clamp::clamp.continuous",
     "clamp::clamp.ofReal_le",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -14164,7 +14068,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -14252,7 +14155,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -14351,7 +14253,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -14378,53 +14279,27 @@
    "sectionTitle": "Continuous valuations",
    "paper": null,
    "file": "GoubaultLarrecq21/diffVal.lean",
-   "sorryCount": 6,
-   "holes": [
-    "diffVal",
-    "strict",
-    "mono",
-    "modular",
-    "scott",
-    "telescoping_inter"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
-    "def": 1,
-    "theorem": 5
+    "theorem": 4,
+    "def": 1
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
-    "ContinuousDcpo",
     "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
     "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
     "diffVal::diffVal.modular",
     "diffVal::diffVal.mono",
     "diffVal::diffVal.scott",
-    "diffVal::diffVal.strict",
-    "diffVal::diffVal.telescoping_inter",
-    "dirac",
-    "pushforward"
+    "diffVal::diffVal.strict"
    ],
-   "blockers": [
-    "diffVal::diffVal.modular",
-    "diffVal::diffVal.mono",
-    "diffVal::diffVal.scott",
-    "diffVal::diffVal.strict",
-    "diffVal::diffVal.telescoping_inter"
-   ],
-   "detail": "6 sorry: diffVal, strict, mono, modular, scott, telescoping_inter"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "diffVal::diffVal.modular",
@@ -14432,62 +14307,31 @@
    "kind": "subgoal",
    "section": "Valuation",
    "sectionTitle": "Continuous valuations",
-   "paper": "subgoal of diffVal",
+   "paper": "subgoal of Component 3 / Layer 3.2b",
    "parentGoal": "diffVal",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/diffVal.lean",
-   "sorryCount": 1,
-   "holes": [
-    "diffVal.modular"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (Component 3 / Layer 3.2b): modularity of `U ↦ μ(A ∩ U) - μ(B ∩ U)` when `B ⊆ A` and `μ A < ⊤`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
-    "ContinuousDcpo",
     "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "dirac",
-    "pushforward"
+    "ScottOpen"
    ],
    "blockers": [],
-   "detail": "sorry: diffVal.modular — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 14.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "27 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 27,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: diffVal.modular — subgoal of Component 3 / Layer 3.2b (in diffVal) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "diffVal::diffVal.mono",
@@ -14495,62 +14339,32 @@
    "kind": "subgoal",
    "section": "Valuation",
    "sectionTitle": "Continuous valuations",
-   "paper": "subgoal of diffVal",
+   "paper": "subgoal of Component 3 / Layer 3.2a",
    "parentGoal": "diffVal",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/diffVal.lean",
-   "sorryCount": 1,
-   "holes": [
-    "diffVal.mono"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (Component 3 / Layer 3.2a): monotonicity of `U ↦ μ(A ∩ U) - μ(B ∩ U)` when `B ⊆ A` and `μ A < ⊤`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
-    "ContinuousDcpo",
+    "ContValuation::ContValuation.congr_carrier",
     "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "dirac",
-    "pushforward"
+    "ScottOpen"
    ],
    "blockers": [],
-   "detail": "sorry: diffVal.mono — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 0.0,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "27 tokens; 0 binders; cites 0; looks like bookkeeping",
-    "features": {
-     "tokens": 27,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": true
-    }
-   }
+   "detail": "proved: diffVal.mono — subgoal of Component 3 / Layer 3.2a (in diffVal) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "diffVal::diffVal.scott",
@@ -14558,63 +14372,32 @@
    "kind": "subgoal",
    "section": "Valuation",
    "sectionTitle": "Continuous valuations",
-   "paper": "subgoal of diffVal",
+   "paper": "subgoal of Component 3 / Layer 3.2",
    "parentGoal": "diffVal",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/diffVal.lean",
-   "sorryCount": 1,
-   "holes": [
-    "diffVal.scott"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (Component 3 / Layer 3.2): Scott-continuity of `U ↦ μ(A ∩ U) - μ(B ∩ U)` when `B ⊆ A` and `μ A < ⊤`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
-    "ContinuousDcpo",
     "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
     "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "dirac",
-    "pushforward",
-    "pushforward::pushforward.scott"
+    "diffVal::diffVal.mono"
    ],
    "blockers": [],
-   "detail": "sorry: diffVal.scott — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 18.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "27 tokens; 0 binders; cites 1",
-    "features": {
-     "tokens": 27,
-     "binders": 0,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: diffVal.scott — subgoal of Component 3 / Layer 3.2 (in diffVal) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "diffVal::diffVal.strict",
@@ -14622,125 +14405,31 @@
    "kind": "subgoal",
    "section": "Valuation",
    "sectionTitle": "Continuous valuations",
-   "paper": "subgoal of diffVal",
+   "paper": "subgoal of Component 3 / Layer 3.2",
    "parentGoal": "diffVal",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/diffVal.lean",
-   "sorryCount": 1,
-   "holes": [
-    "diffVal.strict"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (Component 3 / Layer 3.2): difference mass vanishes on the empty open.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
-    "ContinuousDcpo",
     "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "dirac",
-    "pushforward"
+    "ScottOpen"
    ],
    "blockers": [],
-   "detail": "sorry: diffVal.strict — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 14.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "27 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 27,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
-  },
-  {
-   "id": "diffVal::diffVal.telescoping_inter",
-   "label": "telescoping_inter",
-   "kind": "subgoal",
-   "section": "Valuation",
-   "sectionTitle": "Continuous valuations",
-   "paper": "subgoal of diffVal",
-   "parentGoal": "diffVal",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/diffVal.lean",
-   "sorryCount": 1,
-   "holes": [
-    "diffVal.telescoping_inter"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "status": "open",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "dirac",
-    "pushforward"
-   ],
-   "blockers": [],
-   "detail": "sorry: diffVal.telescoping_inter — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 14.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "27 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 27,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: diffVal.strict — subgoal of Component 3 / Layer 3.2 (in diffVal) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "dirac",
@@ -15102,7 +14791,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "eta::eta.nonneg",
     "eta::eta.one_sub_pos",
     "eta::eta.one_sub_sq_pos",
@@ -15200,7 +14888,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -15310,7 +14997,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -15418,7 +15104,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -15526,7 +15211,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -15639,7 +15323,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -15741,7 +15424,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "kappa",
@@ -15849,7 +15531,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -15939,7 +15620,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "eta",
     "openA",
     "openB",
@@ -16007,7 +15687,6 @@
     "pushforward"
    ],
    "blockers": [
-    "diffVal",
     "openA::openA.antitone",
     "openA::openA.preimage_insert_union",
     "openA::openA.preimage_inter_eq_B",
@@ -16067,7 +15746,6 @@
     "pushforward"
    ],
    "blockers": [
-    "diffVal",
     "preimageUpperScottOpen",
     "profile",
     "profileRange"
@@ -16138,7 +15816,6 @@
     "pushforward"
    ],
    "blockers": [
-    "diffVal",
     "preimageUpperScottOpen",
     "profile",
     "profileRange"
@@ -16209,7 +15886,6 @@
     "pushforward"
    ],
    "blockers": [
-    "diffVal",
     "preimageUpperScottOpen",
     "profile",
     "profileRange"
@@ -16280,7 +15956,6 @@
     "pushforward"
    ],
    "blockers": [
-    "diffVal",
     "preimageUpperScottOpen",
     "profile",
     "profileRange"
@@ -16351,7 +16026,6 @@
     "pushforward"
    ],
    "blockers": [
-    "diffVal",
     "preimageUpperScottOpen",
     "profile",
     "profileRange"
@@ -16418,7 +16092,6 @@
     "pushforward"
    ],
    "blockers": [
-    "diffVal",
     "openA",
     "openB::openB.subset_A",
     "preimageUpperScottOpen",
@@ -16476,7 +16149,6 @@
     "pushforward"
    ],
    "blockers": [
-    "diffVal",
     "openA",
     "preimageUpperScottOpen",
     "profile",
@@ -16940,7 +16612,6 @@
     "pushforward"
    ],
    "blockers": [
-    "diffVal",
     "profile",
     "profileRange"
    ],
@@ -16996,7 +16667,6 @@
     "pushforward"
    ],
    "blockers": [
-    "diffVal",
     "profile::profile.attains_dSup",
     "profile::profile.exists_mem_of_dSup",
     "profile::profile.mem_iff",
@@ -17031,7 +16701,7 @@
     "sorryAx",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -17050,9 +16720,7 @@
     "dirac",
     "pushforward"
    ],
-   "blockers": [
-    "diffVal"
-   ],
+   "blockers": [],
    "detail": "sorry: profile.attains_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
    "difficulty": {
     "score": 53.7,
@@ -17100,7 +16768,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -17119,9 +16787,7 @@
     "dirac",
     "pushforward"
    ],
-   "blockers": [
-    "diffVal"
-   ],
+   "blockers": [],
    "detail": "sorry: profile.exists_mem_of_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 55.7,
@@ -17169,7 +16835,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -17188,9 +16854,7 @@
     "dirac",
     "pushforward"
    ],
-   "blockers": [
-    "diffVal"
-   ],
+   "blockers": [],
    "detail": "sorry: profile.mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 48.0,
@@ -17237,7 +16901,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -17257,10 +16921,7 @@
     "dirac",
     "pushforward"
    ],
-   "blockers": [
-    "diffVal",
-    "diffVal::diffVal.mono"
-   ],
+   "blockers": [],
    "detail": "sorry: profile.mono — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 50.3,
@@ -17307,7 +16968,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -17326,9 +16987,7 @@
     "dirac",
     "pushforward"
    ],
-   "blockers": [
-    "diffVal"
-   ],
+   "blockers": [],
    "detail": "sorry: profile.not_mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 49.0,
@@ -17375,7 +17034,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -17394,9 +17053,7 @@
     "dirac",
     "pushforward"
    ],
-   "blockers": [
-    "diffVal"
-   ],
+   "blockers": [],
    "detail": "sorry: profile.subset_sep — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 46.2,
@@ -17458,7 +17115,6 @@
     "pushforward"
    ],
    "blockers": [
-    "diffVal",
     "profile",
     "profileRange::profileRange.mem_iff"
    ],
@@ -17512,7 +17168,6 @@
     "pushforward"
    ],
    "blockers": [
-    "diffVal",
     "profile",
     "profile::profile.mem_iff"
    ],
@@ -17583,7 +17238,6 @@
    ],
    "blockers": [
     "cellC",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -17646,7 +17300,6 @@
    ],
    "blockers": [
     "cellC",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -17750,7 +17403,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -17845,7 +17497,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -17953,7 +17604,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -18072,7 +17722,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -18187,8 +17836,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
-    "diffVal::diffVal.mono",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -18295,7 +17942,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -18390,7 +18036,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -18481,7 +18126,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -18641,7 +18285,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -18729,7 +18372,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "eta",
     "kappa",
     "openA",
@@ -18844,7 +18486,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -18968,7 +18609,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -19103,7 +18743,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -19241,7 +18880,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -19379,7 +19017,6 @@
     "cellVal",
     "clamp",
     "coeffMax",
-    "diffVal",
     "eta",
     "gridMesh",
     "gridVal",
@@ -19567,7 +19204,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -19664,7 +19300,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -19767,7 +19402,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -19869,7 +19503,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -19969,7 +19602,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -20056,7 +19688,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -20133,7 +19764,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -20231,7 +19861,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -20331,7 +19960,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -20438,7 +20066,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -20544,7 +20171,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -20648,7 +20274,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -20738,7 +20363,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -20818,7 +20442,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "diffVal",
     "openA",
     "openB",
     "preimageUpperScottOpen",
@@ -22480,11 +22103,6 @@
   },
   {
    "from": "ContValuation",
-   "to": "diffVal::diffVal.telescoping_inter",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "dirac",
    "kind": "hard"
   },
@@ -22946,6 +22564,11 @@
   {
    "from": "ContValuation::ContValuation.congr_carrier",
    "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "diffVal::diffVal.mono",
    "kind": "uses"
   },
   {
@@ -23816,36 +23439,6 @@
   {
    "from": "ContinuousDcpo",
    "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "diffVal::diffVal.modular",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "diffVal::diffVal.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "diffVal::diffVal.scott",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "diffVal::diffVal.strict",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "diffVal::diffVal.telescoping_inter",
    "kind": "hard"
   },
   {
@@ -25030,11 +24623,6 @@
   },
   {
    "from": "Dcpo",
-   "to": "diffVal::diffVal.telescoping_inter",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
    "to": "dirac",
    "kind": "hard"
   },
@@ -26051,36 +25639,6 @@
   {
    "from": "DirectedHelpers",
    "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "diffVal::diffVal.modular",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "diffVal::diffVal.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "diffVal::diffVal.scott",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "diffVal::diffVal.strict",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "diffVal::diffVal.telescoping_inter",
    "kind": "hard"
   },
   {
@@ -28430,36 +27988,6 @@
   },
   {
    "from": "IsFSDomain",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "diffVal::diffVal.modular",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "diffVal::diffVal.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "diffVal::diffVal.scott",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "diffVal::diffVal.strict",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "diffVal::diffVal.telescoping_inter",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
    "to": "eta",
    "kind": "hard"
   },
@@ -29270,36 +28798,6 @@
   },
   {
    "from": "IsFinitelySeparated",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "diffVal::diffVal.modular",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "diffVal::diffVal.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "diffVal::diffVal.scott",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "diffVal::diffVal.strict",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "diffVal::diffVal.telescoping_inter",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
    "to": "eta",
    "kind": "hard"
   },
@@ -30101,36 +29599,6 @@
   {
    "from": "IsSimpleValuation",
    "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "diffVal::diffVal.modular",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "diffVal::diffVal.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "diffVal::diffVal.scott",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "diffVal::diffVal.strict",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "diffVal::diffVal.telescoping_inter",
    "kind": "hard"
   },
   {
@@ -31441,36 +30909,6 @@
   {
    "from": "ProbValuation",
    "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "diffVal::diffVal.modular",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "diffVal::diffVal.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "diffVal::diffVal.scott",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "diffVal::diffVal.strict",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "diffVal::diffVal.telescoping_inter",
    "kind": "hard"
   },
   {
@@ -32945,36 +32383,6 @@
   },
   {
    "from": "ScottContinuous",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "diffVal::diffVal.modular",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "diffVal::diffVal.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "diffVal::diffVal.scott",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "diffVal::diffVal.strict",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "diffVal::diffVal.telescoping_inter",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
    "to": "eta",
    "kind": "hard"
   },
@@ -34095,11 +33503,6 @@
   },
   {
    "from": "ScottOpen",
-   "to": "diffVal::diffVal.telescoping_inter",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
    "to": "dirac",
    "kind": "hard"
   },
@@ -35205,36 +34608,6 @@
   },
   {
    "from": "SubprobSet",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "diffVal::diffVal.modular",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "diffVal::diffVal.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "diffVal::diffVal.scott",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "diffVal::diffVal.strict",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "diffVal::diffVal.telescoping_inter",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
    "to": "eta",
    "kind": "hard"
   },
@@ -35996,36 +35369,6 @@
   {
    "from": "SubprobValuation",
    "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "diffVal::diffVal.modular",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "diffVal::diffVal.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "diffVal::diffVal.scott",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "diffVal::diffVal.strict",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "diffVal::diffVal.telescoping_inter",
    "kind": "hard"
   },
   {
@@ -38231,36 +37574,6 @@
   {
    "from": "WayBelow",
    "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "diffVal::diffVal.modular",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "diffVal::diffVal.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "diffVal::diffVal.scott",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "diffVal::diffVal.strict",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "diffVal::diffVal.telescoping_inter",
    "kind": "hard"
   },
   {
@@ -44215,6 +43528,11 @@
   },
   {
    "from": "diffVal::diffVal.mono",
+   "to": "diffVal::diffVal.scott",
+   "kind": "uses"
+  },
+  {
+   "from": "diffVal::diffVal.mono",
    "to": "profile::profile.mono",
    "kind": "uses"
   },
@@ -44230,11 +43548,6 @@
   },
   {
    "from": "diffVal::diffVal.strict",
-   "to": "diffVal",
-   "kind": "subgoal"
-  },
-  {
-   "from": "diffVal::diffVal.telescoping_inter",
    "to": "diffVal",
    "kind": "subgoal"
   },
@@ -44946,36 +44259,6 @@
   {
    "from": "dirac",
    "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "diffVal::diffVal.modular",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "diffVal::diffVal.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "diffVal::diffVal.scott",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "diffVal::diffVal.strict",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "diffVal::diffVal.telescoping_inter",
    "kind": "hard"
   },
   {
@@ -52960,36 +52243,6 @@
   },
   {
    "from": "pushforward",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "diffVal::diffVal.modular",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "diffVal::diffVal.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "diffVal::diffVal.scott",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "diffVal::diffVal.strict",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "diffVal::diffVal.telescoping_inter",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
    "to": "eta",
    "kind": "hard"
   },
@@ -53282,11 +52535,6 @@
    "from": "pushforward",
    "to": "wTentReal::wTentReal.continuous",
    "kind": "hard"
-  },
-  {
-   "from": "pushforward::pushforward.scott",
-   "to": "diffVal::diffVal.scott",
-   "kind": "uses"
   },
   {
    "from": "pushforward::pushforward.scott",
@@ -56737,6 +55985,18 @@
   },
   {
    "from": "ContValuation",
+   "to": "diffVal::diffVal.modular"
+  },
+  {
+   "from": "ContValuation",
+   "to": "diffVal::diffVal.mono"
+  },
+  {
+   "from": "ContValuation",
+   "to": "diffVal::diffVal.strict"
+  },
+  {
+   "from": "ContValuation",
    "to": "dirac::dirac.apply"
   },
   {
@@ -57305,23 +56565,27 @@
   },
   {
    "from": "ProbValuation",
-   "to": "diffVal::diffVal.modular"
+   "to": "profile::profile.attains_dSup"
   },
   {
    "from": "ProbValuation",
-   "to": "diffVal::diffVal.mono"
+   "to": "profile::profile.exists_mem_of_dSup"
   },
   {
    "from": "ProbValuation",
-   "to": "diffVal::diffVal.scott"
+   "to": "profile::profile.mem_iff"
   },
   {
    "from": "ProbValuation",
-   "to": "diffVal::diffVal.strict"
+   "to": "profile::profile.mono"
   },
   {
    "from": "ProbValuation",
-   "to": "diffVal::diffVal.telescoping_inter"
+   "to": "profile::profile.not_mem_iff"
+  },
+  {
+   "from": "ProbValuation",
+   "to": "profile::profile.subset_sep"
   },
   {
    "from": "ProfileData",
@@ -57429,23 +56693,27 @@
   },
   {
    "from": "SubprobValuation",
-   "to": "diffVal::diffVal.modular"
+   "to": "profile::profile.attains_dSup"
   },
   {
    "from": "SubprobValuation",
-   "to": "diffVal::diffVal.mono"
+   "to": "profile::profile.exists_mem_of_dSup"
   },
   {
    "from": "SubprobValuation",
-   "to": "diffVal::diffVal.scott"
+   "to": "profile::profile.mem_iff"
   },
   {
    "from": "SubprobValuation",
-   "to": "diffVal::diffVal.strict"
+   "to": "profile::profile.mono"
   },
   {
    "from": "SubprobValuation",
-   "to": "diffVal::diffVal.telescoping_inter"
+   "to": "profile::profile.not_mem_iff"
+  },
+  {
+   "from": "SubprobValuation",
+   "to": "profile::profile.subset_sep"
   },
   {
    "from": "SubprobValuation::SubprobSet.closed_dSup",
@@ -57745,7 +57013,7 @@
   },
   {
    "from": "diffVal::diffVal.mono",
-   "to": "diffVal"
+   "to": "diffVal::diffVal.scott"
   },
   {
    "from": "diffVal::diffVal.scott",
@@ -57753,10 +57021,6 @@
   },
   {
    "from": "diffVal::diffVal.strict",
-   "to": "diffVal"
-  },
-  {
-   "from": "diffVal::diffVal.telescoping_inter",
    "to": "diffVal"
   },
   {
@@ -58157,23 +57421,27 @@
   },
   {
    "from": "pushforward",
-   "to": "diffVal::diffVal.modular"
+   "to": "profile::profile.attains_dSup"
   },
   {
    "from": "pushforward",
-   "to": "diffVal::diffVal.mono"
+   "to": "profile::profile.exists_mem_of_dSup"
   },
   {
    "from": "pushforward",
-   "to": "diffVal::diffVal.scott"
+   "to": "profile::profile.mem_iff"
   },
   {
    "from": "pushforward",
-   "to": "diffVal::diffVal.strict"
+   "to": "profile::profile.mono"
   },
   {
    "from": "pushforward",
-   "to": "diffVal::diffVal.telescoping_inter"
+   "to": "profile::profile.not_mem_iff"
+  },
+  {
+   "from": "pushforward",
+   "to": "profile::profile.subset_sep"
   },
   {
    "from": "pushforward::pushforward.scott",
@@ -58294,17 +57562,17 @@
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 5,
+   "T1": 0,
    "T2": 0,
-   "T3": 0,
-   "T4": 0,
+   "T3": 5,
+   "T4": 1,
    "T5": 0
   },
   "blocked": {
    "T1": 51,
    "T2": 9,
-   "T3": 32,
-   "T4": 9,
+   "T3": 27,
+   "T4": 8,
    "T5": 0
   }
  }
