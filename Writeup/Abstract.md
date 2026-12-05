@@ -14,4 +14,6 @@ $\omega\mathbf{FVA}$ (arXiv:2608.03073) is cited as related Jung–Tix backgroun
 as a compared Main theorem. The development is organized as a five-act blueprint:
 square saturation; profile–cell geometry; two-sided log tent and buffers; Scott
 continuity of $Q$ via elementary transport; batch reaching and readout. The library
-is sorry-free.
+is sorry-free. Palomar registry:
+[`PALOMAR-2026-12-05-000089`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000089&version=1)
+(version 1).

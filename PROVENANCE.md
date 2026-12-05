@@ -20,6 +20,12 @@ Whether Xi–Shen–Zhao were first to prove the pointed theorems informally, or
 - Lean / Mathlib only (`lake-manifest.json`). **No `vendor/` tree.**
 - Challenge packaging follows the Mathlib-only Palomar template of `archive/scott1982`.
 
+## Palomar registration
+
+- ID: `PALOMAR-2026-12-05-000089`
+- Version: `1`
+- Entry: <https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000089&version=1>
+
 ## Endorsement
 
 Jean Goubault-Larrecq, Xi–Shen–Zhao, and Chen–Kou–Lyu did not participate in, review, or endorse this formalization.

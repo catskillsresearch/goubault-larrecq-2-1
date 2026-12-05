@@ -100,7 +100,9 @@ Where a declaration is tied to Goubault-Larrecq's Problem 2.1 statement or to a
 reference theorem we formalize, a green box quotes that source **exactly**. Material
 absent from a cited preprint is marked comparatively in the English account (not as
 an absolute novelty claim). The complete Lean source of each module is reproduced
-with a link to GitHub [@gh-goubault-larrecq-2-1].
+with a link to GitHub [@gh-goubault-larrecq-2-1]. This development is registered as
+Palomar entry [@palomar-goubault-larrecq-2-1]
+(`PALOMAR-2026-12-05-000089`, version 1).
 
 The library `GoubaultLarrecq21` is sorry-free and declares no Lean `axiom` beyond Lean's
 standard `propext`, `Classical.choice` and `Quot.sound`. Jean Goubault-Larrecq, Xi–Shen–Zhao,

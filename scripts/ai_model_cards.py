@@ -230,6 +230,9 @@ this formalization.
 
 The development is at
 [`github.com/catskillsresearch/goubault-larrecq-2-1`](https://github.com/catskillsresearch/goubault-larrecq-2-1).
+Palomar registry entry:
+[`PALOMAR-2026-12-05-000089`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000089&version=1)
+(version 1) [@palomar-goubault-larrecq-2-1].
 
 ```bash
 lake build

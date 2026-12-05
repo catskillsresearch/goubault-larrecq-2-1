@@ -19,6 +19,10 @@ Main theorems.
 Mathlib is the only Lake dependency. **No `vendor/` tree.** Palomar packaging
 follows the Mathlib-only template of `archive/scott1982`.
 
+**Palomar registry:**
+[`PALOMAR-2026-12-05-000089`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000089&version=1)
+(version 1).
+
 ## Files (Palomar)
 
 | File | Role |

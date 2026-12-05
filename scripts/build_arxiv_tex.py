@@ -43,7 +43,10 @@ AUTHOR = "Lars Warren Ericson"
 COMPANY = "Catskills Research Company"
 GITHUB_URL = r"https://github.com/catskillsresearch/goubault-larrecq-2-1"
 # Palomar registry entry URL (title page). Empty → omit the registration line.
-PALOMAR_URL = ""
+PALOMAR_URL = (
+    r"https://palomar-registry.org/entry.html"
+    r"?id=PALOMAR-2026-12-05-000089&version=1"
+)
 ORCID = "0000-0001-8299-9361"
 EMAIL = "lars.ericson@catskillsresearch.com"
 
