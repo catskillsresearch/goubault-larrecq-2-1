@@ -734,13 +734,22 @@
   ],
   "approxOp::approxOp.mono_upward_move": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "approxOp::approxOp.tendsto_along_directed": [
    "propext",
    "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOpReal::approxOpReal.mono_upward_ssubset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOpReal::approxOpReal.realSum_eq": [
+   "propext",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1387,5 +1396,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T09:48:10Z"
+ "generated": "2026-12-05T10:31:24Z"
 }

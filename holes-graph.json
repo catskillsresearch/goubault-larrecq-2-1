@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T09:48:12Z",
+ "updated": "2026-12-05T10:31:26Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 32,
+ "sorryCount": 31,
  "counts": {
-  "open": 5,
+  "open": 4,
   "blocked": 36,
   "provisional": 2,
-  "done": 380
+  "done": 389
  },
  "goalCounts": {
   "open": 0,
@@ -15,10 +15,10 @@
   "done": 60
  },
  "subgoalCounts": {
-  "open": 5,
+  "open": 4,
   "blocked": 25,
   "provisional": 1,
-  "done": 320
+  "done": 329
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -85,6 +85,12 @@
   "approxOp::approxOp.mono_simple",
   "approxOp::approxOp.mono_upward_move",
   "approxOp::approxOp.tendsto_along_directed",
+  "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+  "approxOpReal::approxOpReal.indReal_le_of_le",
+  "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+  "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+  "approxOpReal::approxOpReal.moved_mass_nonneg",
+  "approxOpReal::approxOpReal.realSum_eq",
   "atomAddUpdates::A_lt_top_of_univ_lt",
   "atomAddUpdates::cellVal_le_atom_add",
   "atomAddUpdates::diffVal_le_atom_add",
@@ -9805,11 +9811,10 @@
    "sectionTitle": "Approximating operator Q",
    "paper": "approximating operator Q (Component 5)",
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 5,
+   "sorryCount": 4,
    "holes": [
     "mono",
     "mono_simple",
-    "mono_upward_move",
     "mono_of_simple_wayBelow",
     "tendsto_along_directed"
    ],
@@ -9891,10 +9896,9 @@
     "approxOp::approxOp.mono",
     "approxOp::approxOp.mono_of_simple_wayBelow",
     "approxOp::approxOp.mono_simple",
-    "approxOp::approxOp.mono_upward_move",
     "approxOp::approxOp.tendsto_along_directed"
    ],
-   "detail": "5 sorry: mono, mono_simple, mono_upward_move, mono_of_simple_wayBelow, tendsto_along_directed"
+   "detail": "4 sorry: mono, mono_simple, mono_of_simple_wayBelow, tendsto_along_directed"
   },
   {
    "id": "approxOp::approxOp.apply",
@@ -10944,10 +10948,8 @@
    "parentGoal": "approxOp",
    "tagged": false,
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 1,
-   "holes": [
-    "approxOp.mono_upward_move"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
@@ -10956,11 +10958,10 @@
    "doc": "",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10985,6 +10986,7 @@
     "anchorCoeff",
     "approxOp::approxOp.eq_ofReal_of_finite",
     "approxOpReal",
+    "approxOpReal::approxOpReal.mono_upward_ssubset",
     "atomAddUpdates",
     "cellC",
     "cellSelfTaperLe",
@@ -11017,25 +11019,7 @@
     "wTentReal"
    ],
    "blockers": [],
-   "detail": "sorry: approxOp.mono_upward_move — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 82.2,
-    "tier": "T5",
-    "tierName": "major theorem",
-    "reason": "148 tokens; 1 binders; cites 4; heavy: approxOp",
-    "features": {
-     "tokens": 148,
-     "binders": 1,
-     "uses": 4,
-     "deep": 0,
-     "heavy": [
-      "approxOp"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: approxOp.mono_upward_move — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "approxOp::approxOp.tendsto_along_directed",
@@ -11146,11 +11130,101 @@
    "sorryCount": 0,
    "holes": [],
    "declKinds": {
-    "def": 1
+    "def": 3,
+    "theorem": 8
    },
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "FPlus",
+    "FPlus::FPlus.cross_transport_comp",
+    "FPlus::FPlus.mono",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "TentParams",
+    "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+    "approxOpReal::approxOpReal.indReal_le_of_le",
+    "approxOpReal::approxOpReal.mono_upward_ssubset",
+    "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+    "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+    "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+    "approxOpReal::approxOpReal.moved_mass_nonneg",
+    "approxOpReal::approxOpReal.realSum_eq",
+    "cellPushReal",
+    "cellPushReal::cellPushReal.bounds",
+    "cellSelfTaperLe",
+    "cellSelfTaperLe::cell_self_taper_le",
+    "indReal",
+    "indReal::indReal.nonneg",
+    "psiBuf",
+    "upwardMoveUpdates",
+    "wTent",
+    "wTent::wTent.nonneg"
+   ],
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "label": "indReal_ffx_le_hS",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of approxOpReal",
+   "parentGoal": "approxOpReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/approxOpReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "FPlus",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "TentParams",
+    "approxOpReal::approxOpReal.indReal_le_of_le",
+    "cellPushReal",
+    "cellSelfTaperLe",
+    "indReal",
+    "psiBuf",
+    "upwardMoveUpdates",
+    "wTent"
+   ],
+   "blockers": [],
+   "detail": "proved: approxOpReal.indReal_ffx_le_hS — subgoal of approxOpReal (in approxOpReal) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "label": "indReal_le_of_le",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of approxOpReal",
+   "parentGoal": "approxOpReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/approxOpReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
    "status": "done",
    "deps": [
     "ContValuation",
@@ -11161,12 +11235,255 @@
     "ScottOpen",
     "TentParams",
     "cellPushReal",
+    "cellSelfTaperLe",
     "indReal",
     "psiBuf",
+    "upwardMoveUpdates",
     "wTent"
    ],
    "blockers": [],
-   "detail": "Verified (builds, no sorry)."
+   "detail": "proved: approxOpReal.indReal_le_of_le — subgoal of approxOpReal (in approxOpReal) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "label": "mono_upward_ssubset",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of approxOpReal",
+   "parentGoal": "approxOpReal",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/approxOpReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (approxOpReal): monotonicity under strict upward move `k x ⊂ k y` (passs1 Layer 6.2e).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "FPlus",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "TentParams",
+    "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+    "cellPushReal",
+    "cellSelfTaperLe",
+    "indReal",
+    "psiBuf",
+    "upwardMoveUpdates",
+    "wTent"
+   ],
+   "blockers": [],
+   "detail": "proved: approxOpReal.mono_upward_ssubset — subgoal of approxOpReal (in approxOpReal) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "label": "mono_upward_ssubset_ST",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of approxOpReal",
+   "parentGoal": "approxOpReal",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/approxOpReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (approxOpReal): combined `S`/`T` rows (cross-transport on `(S,T)`).",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "FPlus",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "TentParams",
+    "cellPushReal",
+    "cellSelfTaperLe",
+    "indReal",
+    "psiBuf",
+    "upwardMoveUpdates",
+    "wTent"
+   ],
+   "blockers": [],
+   "detail": "proved: approxOpReal.mono_upward_ssubset_ST — subgoal of approxOpReal (in approxOpReal)"
+  },
+  {
+   "id": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "label": "mono_upward_ssubset_neutral",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of approxOpReal",
+   "parentGoal": "approxOpReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/approxOpReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "Neutral cells (`V ∉ {S,T}`) in the strict upward-move case.",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "FPlus",
+    "FPlus::FPlus.mono",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "TentParams",
+    "cellPushReal",
+    "cellPushReal::cellPushReal.bounds",
+    "cellSelfTaperLe",
+    "cellSelfTaperLe::cell_self_taper_le",
+    "indReal",
+    "indReal::indReal.nonneg",
+    "psiBuf",
+    "upwardMoveUpdates",
+    "wTent",
+    "wTent::wTent.nonneg"
+   ],
+   "blockers": [],
+   "detail": "proved: approxOpReal.mono_upward_ssubset_neutral — subgoal of approxOpReal (in approxOpReal) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "label": "mono_upward_ssubset_realSum",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of approxOpReal",
+   "parentGoal": "approxOpReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/approxOpReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "Helper: monotonicity on `realSum` under strict upward move.",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "FPlus",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "TentParams",
+    "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+    "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+    "cellPushReal",
+    "cellSelfTaperLe",
+    "indReal",
+    "psiBuf",
+    "upwardMoveUpdates",
+    "upwardMoveUpdates::upward_move_updates_ssubset",
+    "wTent"
+   ],
+   "blockers": [],
+   "detail": "proved: approxOpReal.mono_upward_ssubset_realSum — subgoal of approxOpReal (in approxOpReal) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "label": "moved_mass_nonneg",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of approxOpReal",
+   "parentGoal": "approxOpReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/approxOpReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "Moved-mass compensation on indicators (passs1: `g(x)∈U ⇒ g(y)∈U ∧ h_S∈U`).",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "FPlus",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "TentParams",
+    "cellPushReal",
+    "cellSelfTaperLe",
+    "indReal",
+    "psiBuf",
+    "upwardMoveUpdates",
+    "wTent"
+   ],
+   "blockers": [],
+   "detail": "proved: approxOpReal.moved_mass_nonneg — subgoal of approxOpReal (in approxOpReal) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "approxOpReal::approxOpReal.realSum_eq",
+   "label": "realSum_eq",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of approxOpReal",
+   "parentGoal": "approxOpReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/approxOpReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "FPlus",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "TentParams",
+    "cellPushReal",
+    "cellSelfTaperLe",
+    "indReal",
+    "psiBuf",
+    "upwardMoveUpdates",
+    "wTent"
+   ],
+   "blockers": [],
+   "detail": "proved: approxOpReal.realSum_eq — subgoal of approxOpReal (in approxOpReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "atomAddUpdates",
@@ -22080,6 +22397,46 @@
   },
   {
    "from": "ContValuation",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "approxOpReal::approxOpReal.realSum_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "atomAddUpdates",
    "kind": "hard"
   },
@@ -24870,6 +25227,46 @@
   },
   {
    "from": "Dcpo",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "approxOpReal::approxOpReal.realSum_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "atomAddUpdates",
    "kind": "hard"
   },
@@ -27390,6 +27787,46 @@
   },
   {
    "from": "FPlus",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "hard"
+  },
+  {
+   "from": "FPlus",
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "FPlus",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "FPlus",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "kind": "hard"
+  },
+  {
+   "from": "FPlus",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "hard"
+  },
+  {
+   "from": "FPlus",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "hard"
+  },
+  {
+   "from": "FPlus",
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "FPlus",
+   "to": "approxOpReal::approxOpReal.realSum_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "FPlus",
    "to": "coeffMax",
    "kind": "hard"
   },
@@ -27574,6 +28011,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "FPlus::FPlus.cross_transport_comp",
+   "to": "approxOpReal",
+   "kind": "uses"
+  },
+  {
    "from": "FPlus::FPlus.mono",
    "to": "FPlus",
    "kind": "subgoal"
@@ -27586,6 +28028,16 @@
   {
    "from": "FPlus::FPlus.mono",
    "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "FPlus::FPlus.mono",
+   "to": "approxOpReal",
+   "kind": "uses"
+  },
+  {
+   "from": "FPlus::FPlus.mono",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
    "kind": "uses"
   },
   {
@@ -31965,6 +32417,46 @@
   },
   {
    "from": "ProfileData",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "approxOpReal::approxOpReal.realSum_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
    "to": "atomAddUpdates",
    "kind": "hard"
   },
@@ -33111,6 +33603,46 @@
   {
    "from": "ScottContinuous",
    "to": "approxOpReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "approxOpReal::approxOpReal.realSum_eq",
    "kind": "hard"
   },
   {
@@ -34481,6 +35013,46 @@
   {
    "from": "ScottOpen",
    "to": "approxOpReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "approxOpReal::approxOpReal.realSum_eq",
    "kind": "hard"
   },
   {
@@ -37391,6 +37963,46 @@
   {
    "from": "TentParams",
    "to": "approxOpReal",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "approxOpReal::approxOpReal.realSum_eq",
    "kind": "hard"
   },
   {
@@ -42289,6 +42901,71 @@
    "kind": "hard"
   },
   {
+   "from": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "to": "approxOpReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "to": "approxOpReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "to": "approxOp::approxOp.mono_upward_move",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "to": "approxOpReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "to": "approxOpReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "to": "approxOpReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "to": "approxOpReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "to": "approxOpReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.realSum_eq",
+   "to": "approxOpReal",
+   "kind": "subgoal"
+  },
+  {
    "from": "atomAddUpdates",
    "to": "Component6",
    "kind": "hard"
@@ -43250,6 +43927,46 @@
   },
   {
    "from": "cellPushReal",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "approxOpReal::approxOpReal.realSum_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
    "to": "atomAddUpdates",
    "kind": "hard"
   },
@@ -43560,6 +44277,16 @@
   },
   {
    "from": "cellPushReal::cellPushReal.bounds",
+   "to": "approxOpReal",
+   "kind": "uses"
+  },
+  {
+   "from": "cellPushReal::cellPushReal.bounds",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "uses"
+  },
+  {
+   "from": "cellPushReal::cellPushReal.bounds",
    "to": "cellPushReal",
    "kind": "subgoal"
   },
@@ -43704,8 +44431,63 @@
    "kind": "hard"
   },
   {
+   "from": "cellSelfTaperLe",
+   "to": "approxOpReal",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOpReal::approxOpReal.realSum_eq",
+   "kind": "hard"
+  },
+  {
    "from": "cellSelfTaperLe::cell_self_taper_le",
    "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "cellSelfTaperLe::cell_self_taper_le",
+   "to": "approxOpReal",
+   "kind": "uses"
+  },
+  {
+   "from": "cellSelfTaperLe::cell_self_taper_le",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
    "kind": "uses"
   },
   {
@@ -49505,6 +50287,46 @@
   },
   {
    "from": "indReal",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "hard"
+  },
+  {
+   "from": "indReal",
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "indReal",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "indReal",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "kind": "hard"
+  },
+  {
+   "from": "indReal",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "hard"
+  },
+  {
+   "from": "indReal",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "hard"
+  },
+  {
+   "from": "indReal",
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "indReal",
+   "to": "approxOpReal::approxOpReal.realSum_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "indReal",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -49821,6 +50643,16 @@
   {
    "from": "indReal::indReal.nonneg",
    "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "indReal::indReal.nonneg",
+   "to": "approxOpReal",
+   "kind": "uses"
+  },
+  {
+   "from": "indReal::indReal.nonneg",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
    "kind": "uses"
   },
   {
@@ -55230,6 +56062,46 @@
   },
   {
    "from": "psiBuf",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "hard"
+  },
+  {
+   "from": "psiBuf",
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "psiBuf",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "psiBuf",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "kind": "hard"
+  },
+  {
+   "from": "psiBuf",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "hard"
+  },
+  {
+   "from": "psiBuf",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "hard"
+  },
+  {
+   "from": "psiBuf",
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "psiBuf",
+   "to": "approxOpReal::approxOpReal.realSum_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "psiBuf",
    "to": "cellSelfTaperLe",
    "kind": "hard"
   },
@@ -58114,6 +58986,51 @@
    "kind": "hard"
   },
   {
+   "from": "upwardMoveUpdates",
+   "to": "approxOpReal",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "approxOpReal::approxOpReal.realSum_eq",
+   "kind": "hard"
+  },
+  {
    "from": "upwardMoveUpdates::A_lt_top_of_univ_lt",
    "to": "upwardMoveUpdates",
    "kind": "subgoal"
@@ -58662,6 +59579,11 @@
    "from": "upwardMoveUpdates::upward_move_updates_eq",
    "to": "upwardMoveUpdates",
    "kind": "subgoal"
+  },
+  {
+   "from": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "uses"
   },
   {
    "from": "upwardMoveUpdates::upward_move_updates_ssubset",
@@ -60490,6 +61412,46 @@
   },
   {
    "from": "wTent",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "kind": "hard"
+  },
+  {
+   "from": "wTent",
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "kind": "hard"
+  },
+  {
+   "from": "wTent",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "wTent",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "kind": "hard"
+  },
+  {
+   "from": "wTent",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "kind": "hard"
+  },
+  {
+   "from": "wTent",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "kind": "hard"
+  },
+  {
+   "from": "wTent",
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "wTent",
+   "to": "approxOpReal::approxOpReal.realSum_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "wTent",
    "to": "cellSelfTaperLe",
    "kind": "hard"
   },
@@ -60716,6 +61678,16 @@
   {
    "from": "wTent::wTent.nonneg",
    "to": "approxOp::approxOp.mono_upward_move",
+   "kind": "uses"
+  },
+  {
+   "from": "wTent::wTent.nonneg",
+   "to": "approxOpReal",
+   "kind": "uses"
+  },
+  {
+   "from": "wTent::wTent.nonneg",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
    "kind": "uses"
   },
   {
@@ -63031,6 +64003,38 @@
    "to": "approxOp::approxOp.tendsto_along_directed"
   },
   {
+   "from": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
+   "to": "approxOpReal"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.indReal_le_of_le",
+   "to": "approxOpReal::approxOpReal.indReal_ffx_le_hS"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.mono_upward_ssubset",
+   "to": "approxOpReal"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.mono_upward_ssubset_ST",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.mono_upward_ssubset_realSum",
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.moved_mass_nonneg",
+   "to": "approxOpReal"
+  },
+  {
+   "from": "approxOpReal::approxOpReal.realSum_eq",
+   "to": "approxOpReal"
+  },
+  {
    "from": "atomAddUpdates",
    "to": "approxOp::approxOp.apply"
   },
@@ -63105,10 +64109,6 @@
   {
    "from": "cellC::openA.subset_B_of_ssubset",
    "to": "cellC"
-  },
-  {
-   "from": "cellPushReal",
-   "to": "approxOpReal"
   },
   {
    "from": "cellPushReal",
@@ -63232,35 +64232,23 @@
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "approxOp::approxOp.apply"
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le"
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "approxOp::approxOp.dirac_apply_nonneg"
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST"
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "approxOp::approxOp.finset_sum_ofReal"
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral"
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "approxOp::approxOp.le_anchorBound"
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg"
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "approxOp::approxOp.mono"
-  },
-  {
-   "from": "cellSelfTaperLe",
-   "to": "approxOp::approxOp.mono_of_simple_wayBelow"
-  },
-  {
-   "from": "cellSelfTaperLe",
-   "to": "approxOp::approxOp.mono_simple"
-  },
-  {
-   "from": "cellSelfTaperLe",
-   "to": "approxOp::approxOp.tendsto_along_directed"
+   "to": "approxOpReal::approxOpReal.realSum_eq"
   },
   {
    "from": "cellSelfTaperLe::cell_self_taper_le",
@@ -63932,10 +64920,6 @@
   },
   {
    "from": "psiBuf",
-   "to": "approxOpReal"
-  },
-  {
-   "from": "psiBuf",
    "to": "cellSelfTaperLe::cell_self_taper_le"
   },
   {
@@ -64140,35 +65124,23 @@
   },
   {
    "from": "upwardMoveUpdates",
-   "to": "approxOp::approxOp.apply"
+   "to": "approxOpReal::approxOpReal.indReal_le_of_le"
   },
   {
    "from": "upwardMoveUpdates",
-   "to": "approxOp::approxOp.dirac_apply_nonneg"
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_ST"
   },
   {
    "from": "upwardMoveUpdates",
-   "to": "approxOp::approxOp.finset_sum_ofReal"
+   "to": "approxOpReal::approxOpReal.mono_upward_ssubset_neutral"
   },
   {
    "from": "upwardMoveUpdates",
-   "to": "approxOp::approxOp.le_anchorBound"
+   "to": "approxOpReal::approxOpReal.moved_mass_nonneg"
   },
   {
    "from": "upwardMoveUpdates",
-   "to": "approxOp::approxOp.mono"
-  },
-  {
-   "from": "upwardMoveUpdates",
-   "to": "approxOp::approxOp.mono_of_simple_wayBelow"
-  },
-  {
-   "from": "upwardMoveUpdates",
-   "to": "approxOp::approxOp.mono_simple"
-  },
-  {
-   "from": "upwardMoveUpdates",
-   "to": "approxOp::approxOp.tendsto_along_directed"
+   "to": "approxOpReal::approxOpReal.realSum_eq"
   },
   {
    "from": "upwardMoveUpdates::A_lt_top_of_univ_lt",
@@ -64841,7 +65813,7 @@
    "T2": 0,
    "T3": 2,
    "T4": 2,
-   "T5": 1
+   "T5": 0
   },
   "blocked": {
    "T1": 14,

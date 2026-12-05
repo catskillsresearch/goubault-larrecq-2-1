@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T09:48:12Z  
-**`sorry` occurrences:** 32 · 5 open · 36 blocked · 380 done + 2 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 11, 'provisional': 1, 'done': 60} · subgoals {'open': 5, 'blocked': 25, 'provisional': 1, 'done': 320} · 11 file(s) with `sorry`.
+**Updated:** 2026-12-05T10:31:26Z  
+**`sorry` occurrences:** 31 · 4 open · 36 blocked · 389 done + 2 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 11, 'provisional': 1, 'done': 60} · subgoals {'open': 4, 'blocked': 25, 'provisional': 1, 'done': 329} · 11 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -20,7 +20,7 @@ scripts/serve_holes.sh           # http://127.0.0.1:8772/holes.html
 | blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `V_isFS`, `V_le_one_isFS`, `prob_retract_of_subprob`, `V_one_isFS_of_pointed`, `V_one_twoPoint_not_FS` |
 | done | `IsFSDomain` | FS-domain | 0 |  |
 | done | `ContValuation` | continuous valuation V | 0 |  |
-| blocked | `approxOp` | approximating operator Q (Component 5) | 5 | `mono`, `mono_simple`, `mono_upward_move`, `mono_of_simple_wayBelow`, `tendsto_along_directed` |
+| blocked | `approxOp` | approximating operator Q (Component 5) | 4 | `mono`, `mono_simple`, `mono_of_simple_wayBelow`, `tendsto_along_directed` |
 
 ## Open now
 
@@ -197,8 +197,16 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `approxOp::approxOp.mono_atom_add` | subgoal of approxOp | 0 |
 | open | `approxOp::approxOp.mono_of_simple_wayBelow` | subgoal of approximating operator Q (Component 5) (untagged) | 1 |
 | open | `approxOp::approxOp.mono_simple` | subgoal of approximating operator Q (Component 5) (untagged) | 1 |
-| open | `approxOp::approxOp.mono_upward_move` | subgoal of approximating operator Q (Component 5) (untagged) | 1 |
+| done | `approxOp::approxOp.mono_upward_move` | subgoal of approximating operator Q (Component 5) (untagged) | 0 |
 | open | `approxOp::approxOp.tendsto_along_directed` | subgoal of approximating operator Q (Component 5) (untagged) | 1 |
+| done | `approxOpReal::approxOpReal.indReal_ffx_le_hS` | subgoal of approxOpReal (untagged) | 0 |
+| done | `approxOpReal::approxOpReal.indReal_le_of_le` | subgoal of approxOpReal (untagged) | 0 |
+| done | `approxOpReal::approxOpReal.mono_upward_ssubset` | subgoal of approxOpReal | 0 |
+| done | `approxOpReal::approxOpReal.mono_upward_ssubset_ST` | subgoal of approxOpReal | 0 |
+| done | `approxOpReal::approxOpReal.mono_upward_ssubset_neutral` | subgoal of approxOpReal (untagged) | 0 |
+| done | `approxOpReal::approxOpReal.mono_upward_ssubset_realSum` | subgoal of approxOpReal (untagged) | 0 |
+| done | `approxOpReal::approxOpReal.moved_mass_nonneg` | subgoal of approxOpReal (untagged) | 0 |
+| done | `approxOpReal::approxOpReal.realSum_eq` | subgoal of approxOpReal (untagged) | 0 |
 | done | `atomAddUpdates::A_lt_top_of_univ_lt` | subgoal of atomAddUpdates (untagged) | 0 |
 | done | `atomAddUpdates::atom_add_updates` | subgoal of Component 6 | 0 |
 | done | `atomAddUpdates::cellVal_le_atom_add` | subgoal of atomAddUpdates (untagged) | 0 |
@@ -452,7 +460,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `activeProfiles` |  | 0 |  |
 | done | `anchorBound` |  | 0 |  |
 | done | `anchorCoeff` |  | 0 |  |
-| blocked | `approxOp` | approximating operator Q (Component 5) | 5 | `approxOp::approxOp.mono`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.mono_upward_move`, `approxOp::approxOp.tendsto_along_directed` |
+| blocked | `approxOp` | approximating operator Q (Component 5) | 4 | `approxOp::approxOp.mono`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.tendsto_along_directed` |
 | done | `approxOpReal` |  | 0 |  |
 | done | `cellPushReal` |  | 0 |  |
 | done | `coeffMax` |  | 0 |  |

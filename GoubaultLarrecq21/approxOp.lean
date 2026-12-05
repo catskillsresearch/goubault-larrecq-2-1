@@ -356,7 +356,7 @@ theorem mono_upward_move {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     have hψ : psiBuf p (μ (P.A V.1)) = psiBuf p (μ' (P.A V.1)) := by rw [hr_eq V.1]
     rw [hψ, h2]
     linarith
-  · sorry
+  · exact approxOpReal.mono_upward_ssubset P p hg hfin hfin' hxy hlt hmove U
 
 theorem mono_of_simple_wayBelow {D : Type*} [ContinuousDcpo D] {f : D → D}
     (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
