@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T05:08:18Z",
+ "updated": "2026-12-05T05:16:11Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 87,
+ "sorryCount": 77,
  "counts": {
   "open": 4,
-  "blocked": 91,
+  "blocked": 81,
   "provisional": 2,
-  "done": 188
+  "done": 206
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 26,
+  "blocked": 24,
   "provisional": 1,
-  "done": 35
+  "done": 37
  },
  "subgoalCounts": {
   "open": 4,
-  "blocked": 65,
+  "blocked": 57,
   "provisional": 1,
-  "done": 153
+  "done": 169
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -94,6 +94,7 @@
   "approxOp::approxOp.mono_simple",
   "approxOp::approxOp.mono_upward_move",
   "approxOp::approxOp.tendsto_along_directed",
+  "clamp::clamp.clamp_eq_of_ofReal_le",
   "clamp::clamp.min_ofReal_ne_top",
   "eta::eta.nonneg",
   "eta::eta.one_sub_pos",
@@ -109,19 +110,22 @@
   "sqFamily::sqFamily.fs",
   "sqFamily::sqFamily.isLUB",
   "sqFamily::sqFamily.nonempty",
-  "wPlus::wPlus.continuous",
-  "wPlus::wPlus.eq_one_on_plateau",
   "wPlus::wPlus.le_one",
   "wPlus::wPlus.nonneg",
   "wPlusReal::wPlusReal.b_mul_log_a1_a",
   "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic",
-  "wTent::wTent.continuous",
-  "wTent::wTent.eq_one_on_plateau",
+  "wPlusReal::wPlusReal.eq_one_of_ge_a1",
+  "wPlusReal::wPlusReal.le_one",
+  "wPlusReal::wPlusReal.nonneg",
+  "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
   "wTent::wTent.le_one",
   "wTent::wTent.nonneg",
   "wTentReal::wTentReal.a1_le_K0",
   "wTentReal::wTentReal.b_mul_log_K_K0",
   "wTentReal::wTentReal.eq_of_mem_frontier_Iic",
+  "wTentReal::wTentReal.eq_one_of_mem_plateau",
+  "wTentReal::wTentReal.le_one",
+  "wTentReal::wTentReal.nonneg",
   "wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1"
  ],
  "legend": {
@@ -239,9 +243,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "1 sorry: batch_reaching_list"
   },
@@ -342,9 +344,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: batch_reaching_list — subgoal of Component 1: square saturation (in Component1) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -469,9 +469,7 @@
     "sqFamily",
     "sqFamily::sqFamily.directed",
     "sqFamily::sqFamily.fs",
-    "sqFamily::sqFamily.isLUB",
-    "wPlus",
-    "wTent"
+    "sqFamily::sqFamily.isLUB"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: component1_square_saturation — subgoal of Component 1: square saturation (in Component1) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
@@ -575,9 +573,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
   },
@@ -950,9 +946,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "7 sorry: component3_anchor_dom, component3_telescoping, component3_pushforward_sum, finset_exists_minimal_subset, upper_erase_minimal_props, ennreal_eq_add_tsub_of_add_eq, upper_preimage"
   },
@@ -1060,9 +1054,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: ScottOpen.upper_preimage — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -1183,9 +1175,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: component3_anchor_dom — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -1309,9 +1299,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: component3_pushforward_sum — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -1434,9 +1422,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: component3_telescoping — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -1559,9 +1545,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: ennreal_eq_add_tsub_of_add_eq — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -1682,9 +1666,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: finset_exists_minimal_subset — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -1805,9 +1787,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: upper_erase_minimal_props — subgoal of Component 3: cell valuations (in Component3) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -1935,9 +1915,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "4 sorry: component5_capacity_and_separation, component5_finite_separation, active_upperClosure_props, roundGrid_spec"
   },
@@ -2044,9 +2022,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: active_upperClosure_props — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -2172,9 +2148,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: component5_capacity_and_separation — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -2304,9 +2278,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: component5_finite_separation — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -2432,9 +2404,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: roundGrid_spec — subgoal of Component 5: capacity & separation (in Component5) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -2579,9 +2549,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "9 sorry: component6_elementary_transport, component6_scott_continuous, splitting_lemma_simple, cell_self_taper_le, atom_add_updates, upward_move_updates_eq, upward_move_updates_ssubset, directed_subtype_atTop_neBot, eval_tendsto_of_dSup"
   },
@@ -2690,9 +2658,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: atom_add_updates — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -2820,9 +2786,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: cell_self_taper_le — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -2947,9 +2911,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: component6_elementary_transport — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -3079,9 +3041,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: component6_scott_continuous — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -3208,9 +3168,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: directed_subtype_atTop_neBot — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -3335,9 +3293,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: eval_tendsto_of_dSup — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -3464,9 +3420,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: splitting_lemma_simple — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -3591,9 +3545,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: upward_move_updates_eq — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -3718,9 +3670,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: upward_move_updates_ssubset — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -3855,9 +3805,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "5 sorry: component7_batch_reaching, single_fs_pushforward_reach, fin_batch_fs_pushforward_reach, finset_pos_min_and_max, choose"
   },
@@ -3971,9 +3919,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: TentParams.choose — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -4104,9 +4050,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: component7_batch_reaching — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -4235,9 +4179,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: fin_batch_fs_pushforward_reach — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -4364,9 +4306,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: finset_pos_min_and_max — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -4493,9 +4433,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: single_fs_pushforward_reach — subgoal of Component 7: batch reaching (in Component7) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -5772,9 +5710,7 @@
     "FPlus::FPlus.bound",
     "FPlus::FPlus.continuous",
     "FPlus::FPlus.cross_transport_comp",
-    "FPlus::FPlus.mono",
-    "wPlus",
-    "wTent"
+    "FPlus::FPlus.mono"
    ],
    "detail": "5 sorry: FPlus, bound, cross_transport_comp, continuous, mono"
   },
@@ -5804,7 +5740,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -5842,10 +5778,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "wPlus",
-    "wTent"
-   ],
+   "blockers": [],
    "detail": "sorry: FPlus.bound — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 12.8,
@@ -5890,7 +5823,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -5936,12 +5869,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "blockers": [
-    "wPlus",
-    "wPlus::wPlus.continuous",
-    "wTent",
-    "wTent::wTent.continuous"
-   ],
+   "blockers": [],
    "detail": "sorry: FPlus.continuous — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 31.5,
@@ -5986,7 +5914,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -6024,10 +5952,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "wPlus",
-    "wTent"
-   ],
+   "blockers": [],
    "detail": "sorry: FPlus.cross_transport_comp — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 11.5,
@@ -6072,7 +5997,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -6112,10 +6037,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "wPlus",
-    "wTent"
-   ],
+   "blockers": [],
    "detail": "sorry: FPlus.mono — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 4.5,
@@ -7717,9 +7639,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "5 sorry: V_isFS, V_le_one_isFS, prob_retract_of_subprob, V_one_isFS_of_pointed, V_one_twoPoint_not_FS"
   },
@@ -7835,9 +7755,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: V_isFS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -7969,9 +7887,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: V_le_one_isFS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -8103,9 +8019,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: V_one_isFS_of_pointed — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -8234,9 +8148,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: V_one_twoPoint_not_FS — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -8368,9 +8280,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: prob_retract_of_subprob — subgoal of Main theorems (V, V_≤1, V_1) (in Main) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -8483,9 +8393,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "1 sorry: mul_log_div_le_sub"
   },
@@ -8584,9 +8492,7 @@
     "psiBuf",
     "rawCoeff",
     "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wTent"
+    "sqFamily"
    ],
    "detail": "sorry: mul_log_div_le_sub — subgoal of Misc (in Misc) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -10091,9 +9997,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "1 sorry: activeProfiles"
   },
@@ -10541,9 +10445,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "1 sorry: anchorBound"
   },
@@ -10614,9 +10516,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "1 sorry: anchorCoeff"
   },
@@ -10728,9 +10628,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "13 sorry: approxOp, mono, apply, le_anchorBound, le_capacity, ge_sum_rawTerm, ge_on_plateau, mono_simple, mono_atom_add, mono_upward_move, mono_of_simple_wayBelow, tendsto_along_directed, eq_ofReal_of_finite"
   },
@@ -10815,9 +10713,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: approxOp.apply — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -10919,9 +10815,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: approxOp.eq_ofReal_of_finite — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11023,9 +10917,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: approxOp.ge_on_plateau — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11128,9 +11020,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: approxOp.ge_sum_rawTerm — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11232,9 +11122,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: approxOp.le_anchorBound — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11337,9 +11225,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: approxOp.le_capacity — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11448,9 +11334,7 @@
     "psiBuf",
     "psiBuf::psiBuf.mono",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: approxOp.mono — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11552,9 +11436,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: approxOp.mono_atom_add — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11656,9 +11538,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: approxOp.mono_of_simple_wayBelow — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11760,9 +11640,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: approxOp.mono_simple — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11864,9 +11742,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: approxOp.mono_upward_move — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -11968,9 +11844,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: approxOp.tendsto_along_directed — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -12073,9 +11947,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "1 sorry: approxOpReal"
   },
@@ -12462,9 +12334,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "1 sorry: cellPushReal"
   },
@@ -12637,7 +12507,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 3
+    "theorem": 4
    },
    "paperGoal": false,
    "verified": true,
@@ -12662,6 +12532,7 @@
     "anchor",
     "cellC",
     "cellVal",
+    "clamp::clamp.clamp_eq_of_ofReal_le",
     "clamp::clamp.continuous",
     "clamp::clamp.min_ofReal_ne_top",
     "clamp::clamp.ofReal_le",
@@ -12677,6 +12548,62 @@
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "label": "clamp_eq_of_ofReal_le",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of clamp",
+   "parentGoal": "clamp",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/clamp.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "TentParams",
+    "WayBelow",
+    "anchor",
+    "cellC",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "profileRep",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: clamp.clamp_eq_of_ofReal_le — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "clamp::clamp.continuous",
@@ -12912,9 +12839,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "1 sorry: coeffMax"
   },
@@ -13433,9 +13358,7 @@
     "eta::eta.one_sub_pos",
     "eta::eta.one_sub_sq_pos",
     "eta::eta.pos_of_nonempty",
-    "psiBuf",
-    "wPlus",
-    "wTent"
+    "psiBuf"
    ],
    "detail": "5 sorry: eta, nonneg, pos_of_nonempty, one_sub_pos, one_sub_sq_pos"
   },
@@ -13503,28 +13426,26 @@
     "wPlus",
     "wPlus::wPlus.nonneg",
     "wPlusReal",
+    "wPlusReal::wPlusReal.nonneg",
     "wTent",
     "wTent::wTent.nonneg",
-    "wTentReal"
+    "wTentReal",
+    "wTentReal::wTentReal.nonneg"
    ],
    "blockers": [
     "FPlus",
-    "psiBuf",
-    "wPlus",
-    "wPlus::wPlus.nonneg",
-    "wTent",
-    "wTent::wTent.nonneg"
+    "psiBuf"
    ],
    "detail": "sorry: eta.nonneg — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
-    "score": 23.8,
+    "score": 31.8,
     "tier": "T2",
     "tierName": "easy",
-    "reason": "35 tokens; 0 binders; cites 2",
+    "reason": "35 tokens; 0 binders; cites 4",
     "features": {
      "tokens": 35,
      "binders": 0,
-     "uses": 2,
+     "uses": 4,
      "deep": 0,
      "heavy": [],
      "cite": false,
@@ -13601,9 +13522,7 @@
    ],
    "blockers": [
     "FPlus",
-    "psiBuf",
-    "wPlus",
-    "wTent"
+    "psiBuf"
    ],
    "detail": "sorry: eta.one_sub_pos — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -13691,9 +13610,7 @@
    ],
    "blockers": [
     "FPlus",
-    "psiBuf",
-    "wPlus",
-    "wTent"
+    "psiBuf"
    ],
    "detail": "sorry: eta.one_sub_sq_pos — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -13781,9 +13698,7 @@
    ],
    "blockers": [
     "FPlus",
-    "psiBuf",
-    "wPlus",
-    "wTent"
+    "psiBuf"
    ],
    "detail": "sorry: eta.pos_of_nonempty — subgoal of eta (in eta) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -13880,9 +13795,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "1 sorry: gridMesh"
   },
@@ -13965,9 +13878,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "1 sorry: gridVal"
   },
@@ -14056,9 +13967,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "1 sorry: indReal"
   },
@@ -14123,9 +14032,7 @@
    "blockers": [
     "FPlus",
     "eta",
-    "psiBuf",
-    "wPlus",
-    "wTent"
+    "psiBuf"
    ],
    "detail": "1 sorry: kappa"
   },
@@ -15288,9 +15195,7 @@
     "psiBuf::psiBuf.bound",
     "psiBuf::psiBuf.continuous",
     "psiBuf::psiBuf.mono",
-    "psiBuf::psiBuf.self_taper_comp",
-    "wPlus",
-    "wTent"
+    "psiBuf::psiBuf.self_taper_comp"
    ],
    "detail": "6 sorry: psiBuf, bound, self_taper_comp, continuous, mono, zero_le_a_vanishes"
   },
@@ -15360,9 +15265,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlus",
-    "wPlus",
-    "wTent"
+    "FPlus"
    ],
    "detail": "sorry: TentParams.zero_le_a_vanishes — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -15450,9 +15353,7 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlus::FPlus.bound",
-    "wPlus",
-    "wTent"
+    "FPlus::FPlus.bound"
    ],
    "detail": "sorry: psiBuf.bound — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -15548,11 +15449,7 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlus::FPlus.continuous",
-    "wPlus",
-    "wPlus::wPlus.continuous",
-    "wTent",
-    "wTent::wTent.continuous"
+    "FPlus::FPlus.continuous"
    ],
    "detail": "sorry: psiBuf.continuous — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -15642,9 +15539,7 @@
    ],
    "blockers": [
     "FPlus",
-    "FPlus::FPlus.mono",
-    "wPlus",
-    "wTent"
+    "FPlus::FPlus.mono"
    ],
    "detail": "sorry: psiBuf.mono — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -15730,9 +15625,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "FPlus",
-    "wPlus",
-    "wTent"
+    "FPlus"
    ],
    "detail": "sorry: psiBuf.self_taper_comp — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -15931,9 +15824,7 @@
     "eta",
     "kappa",
     "psiBuf",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "1 sorry: rawCoeff"
   },
@@ -16000,9 +15891,7 @@
     "FPlus",
     "eta",
     "kappa",
-    "psiBuf",
-    "wPlus",
-    "wTent"
+    "psiBuf"
    ],
    "detail": "1 sorry: rawTerm"
   },
@@ -16106,9 +15995,7 @@
     "sqFamily::sqFamily.directed",
     "sqFamily::sqFamily.dominated_pair",
     "sqFamily::sqFamily.fs",
-    "sqFamily::sqFamily.isLUB",
-    "wPlus",
-    "wTent"
+    "sqFamily::sqFamily.isLUB"
    ],
    "detail": "4 sorry: fs, dominated_pair, directed, isLUB"
   },
@@ -16208,9 +16095,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: sqFamily.directed — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -16325,9 +16210,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: sqFamily.dominated_pair — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: sorryAx",
    "difficulty": {
@@ -16445,9 +16328,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: sqFamily.fs — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -16565,9 +16446,7 @@
     "kappa",
     "psiBuf",
     "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wTent"
+    "rawTerm"
    ],
    "detail": "sorry: sqFamily.isLUB — subgoal of square family {h²} (in sqFamily) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -16672,68 +16551,27 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": null,
    "file": "GoubaultLarrecq21/wPlus.lean",
-   "sorryCount": 5,
-   "holes": [
-    "wPlus",
-    "nonneg",
-    "le_one",
-    "continuous",
-    "eq_one_on_plateau"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
     "theorem": 4
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
     "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "pushforward",
     "wPlus::wPlus.continuous",
     "wPlus::wPlus.eq_one_on_plateau",
     "wPlus::wPlus.le_one",
     "wPlus::wPlus.nonneg",
-    "wPlusReal",
-    "wTentReal"
+    "wPlusReal"
    ],
-   "blockers": [
-    "wPlus::wPlus.continuous",
-    "wPlus::wPlus.eq_one_on_plateau",
-    "wPlus::wPlus.le_one",
-    "wPlus::wPlus.nonneg"
-   ],
-   "detail": "5 sorry: wPlus, nonneg, le_one, continuous, eq_one_on_plateau"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "wPlus::wPlus.continuous",
@@ -16743,84 +16581,31 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "subgoal of wPlus",
    "parentGoal": "wPlus",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/wPlus.lean",
-   "sorryCount": 1,
-   "holes": [
-    "wPlus.continuous"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (wPlus): continuity on `ℝ≥0∞`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlusReal",
-    "FPlusReal::FPlusReal.continuous",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
-    "WPlusReal",
-    "WPlusReal::WPlusReal.continuous",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "psiReal::psiReal.continuous",
-    "pushforward",
     "wPlusReal",
-    "wPlusReal::wPlusReal.continuous",
-    "wTentReal",
-    "wTentReal::wTentReal.continuous"
+    "wPlusReal::wPlusReal.continuous"
    ],
    "blockers": [],
-   "detail": "sorry: wPlus.continuous — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 31.5,
-    "tier": "T2",
-    "tierName": "easy",
-    "reason": "9 tokens; 0 binders; cites 6",
-    "features": {
-     "tokens": 9,
-     "binders": 0,
-     "uses": 6,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: wPlus.continuous — subgoal of wPlus (in wPlus) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "wPlus::wPlus.eq_one_on_plateau",
@@ -16830,80 +16615,31 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "subgoal of wPlus",
    "parentGoal": "wPlus",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/wPlus.lean",
-   "sorryCount": 1,
-   "holes": [
-    "wPlus.eq_one_on_plateau"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (wPlus): unit value on the plateau `r ≥ a₁`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
     "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "pushforward",
+    "clamp::clamp.clamp_eq_of_ofReal_le",
     "wPlusReal",
-    "wTentReal"
+    "wPlusReal::wPlusReal.eq_one_of_ge_a1"
    ],
    "blockers": [],
-   "detail": "sorry: wPlus.eq_one_on_plateau — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 41.5,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "9 tokens; 0 binders; cites 0; heavy: plateau",
-    "features": {
-     "tokens": 9,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "plateau"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: wPlus.eq_one_on_plateau — subgoal of wPlus (in wPlus) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "wPlus::wPlus.le_one",
@@ -16915,10 +16651,8 @@
    "parentGoal": "wPlus",
    "tagged": false,
    "file": "GoubaultLarrecq21/wPlus.lean",
-   "sorryCount": 1,
-   "holes": [
-    "wPlus.le_one"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
@@ -16927,64 +16661,18 @@
    "doc": "",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
     "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "pushforward",
     "wPlusReal",
-    "wTentReal"
+    "wPlusReal::wPlusReal.le_one"
    ],
    "blockers": [],
-   "detail": "sorry: wPlus.le_one — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 13.2,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "19 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 19,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: wPlus.le_one — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "wPlus::wPlus.nonneg",
@@ -16996,10 +16684,8 @@
    "parentGoal": "wPlus",
    "tagged": false,
    "file": "GoubaultLarrecq21/wPlus.lean",
-   "sorryCount": 1,
-   "holes": [
-    "wPlus.nonneg"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
@@ -17008,64 +16694,18 @@
    "doc": "",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
     "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "pushforward",
     "wPlusReal",
-    "wTentReal"
+    "wPlusReal::wPlusReal.nonneg"
    ],
    "blockers": [],
-   "detail": "sorry: wPlus.nonneg — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 13.2,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "19 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 19,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: wPlus.nonneg — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "wPlusReal",
@@ -17078,7 +16718,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 3
+    "theorem": 6
    },
    "paperGoal": false,
    "verified": true,
@@ -17088,7 +16728,10 @@
     "TentParams",
     "wPlusReal::wPlusReal.b_mul_log_a1_a",
     "wPlusReal::wPlusReal.continuous",
-    "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic"
+    "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic",
+    "wPlusReal::wPlusReal.eq_one_of_ge_a1",
+    "wPlusReal::wPlusReal.le_one",
+    "wPlusReal::wPlusReal.nonneg"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -17182,436 +16825,106 @@
    "detail": "proved: wPlusReal.eq_of_mem_frontier_Iic — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
+   "id": "wPlusReal::wPlusReal.eq_one_of_ge_a1",
+   "label": "eq_one_of_ge_a1",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wPlusReal",
+   "parentGoal": "wPlusReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/wPlusReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "TentParams::TentParams.a_lt_a1",
+    "wPlusReal::wPlusReal.b_mul_log_a1_a"
+   ],
+   "blockers": [],
+   "detail": "proved: wPlusReal.eq_one_of_ge_a1 — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "wPlusReal::wPlusReal.le_one",
+   "label": "le_one",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wPlusReal",
+   "parentGoal": "wPlusReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/wPlusReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "TentParams::TentParams.a1_pos",
+    "wPlusReal::wPlusReal.b_mul_log_a1_a"
+   ],
+   "blockers": [],
+   "detail": "proved: wPlusReal.le_one — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "wPlusReal::wPlusReal.nonneg",
+   "label": "nonneg",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wPlusReal",
+   "parentGoal": "wPlusReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/wPlusReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams"
+   ],
+   "blockers": [],
+   "detail": "proved: wPlusReal.nonneg — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
    "id": "wTent",
    "label": "wTent",
    "section": "Tent",
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": null,
    "file": "GoubaultLarrecq21/wTent.lean",
-   "sorryCount": 5,
-   "holes": [
-    "wTent",
-    "nonneg",
-    "le_one",
-    "continuous",
-    "eq_one_on_plateau"
-   ],
-   "declKinds": {
-    "def": 1,
-    "theorem": 4
-   },
-   "paperGoal": false,
-   "verified": false,
-   "kind": "goal",
-   "status": "blocked",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent::wTent.continuous",
-    "wTent::wTent.eq_one_on_plateau",
-    "wTent::wTent.le_one",
-    "wTent::wTent.nonneg",
-    "wTentReal"
-   ],
-   "blockers": [
-    "wPlus",
-    "wTent::wTent.continuous",
-    "wTent::wTent.eq_one_on_plateau",
-    "wTent::wTent.le_one",
-    "wTent::wTent.nonneg"
-   ],
-   "detail": "5 sorry: wTent, nonneg, le_one, continuous, eq_one_on_plateau"
-  },
-  {
-   "id": "wTent::wTent.continuous",
-   "label": "continuous",
-   "kind": "subgoal",
-   "section": "Tent",
-   "sectionTitle": "Logarithmic tent & buffers",
-   "paper": "subgoal of wTent",
-   "parentGoal": "wTent",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/wTent.lean",
-   "sorryCount": 1,
-   "holes": [
-    "wTent.continuous"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "status": "blocked",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlusReal",
-    "FPlusReal::FPlusReal.continuous",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WPlusReal::WPlusReal.continuous",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "clamp::clamp.continuous",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "psiReal::psiReal.continuous",
-    "pushforward",
-    "wPlus",
-    "wPlus::wPlus.continuous",
-    "wPlusReal",
-    "wPlusReal::wPlusReal.continuous",
-    "wTentReal",
-    "wTentReal::wTentReal.continuous"
-   ],
-   "blockers": [
-    "wPlus",
-    "wPlus::wPlus.continuous"
-   ],
-   "detail": "sorry: wTent.continuous — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 31.5,
-    "tier": "T2",
-    "tierName": "easy",
-    "reason": "9 tokens; 0 binders; cites 7",
-    "features": {
-     "tokens": 9,
-     "binders": 0,
-     "uses": 7,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
-  },
-  {
-   "id": "wTent::wTent.eq_one_on_plateau",
-   "label": "eq_one_on_plateau",
-   "kind": "subgoal",
-   "section": "Tent",
-   "sectionTitle": "Logarithmic tent & buffers",
-   "paper": "subgoal of wTent",
-   "parentGoal": "wTent",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/wTent.lean",
-   "sorryCount": 1,
-   "holes": [
-    "wTent.eq_one_on_plateau"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "status": "blocked",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlus::wPlus.eq_one_on_plateau",
-    "wPlusReal",
-    "wTentReal"
-   ],
-   "blockers": [
-    "wPlus",
-    "wPlus::wPlus.eq_one_on_plateau"
-   ],
-   "detail": "sorry: wTent.eq_one_on_plateau — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 45.5,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "9 tokens; 0 binders; cites 1; heavy: plateau",
-    "features": {
-     "tokens": 9,
-     "binders": 0,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [
-      "plateau"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
-  },
-  {
-   "id": "wTent::wTent.le_one",
-   "label": "le_one",
-   "kind": "subgoal",
-   "section": "Tent",
-   "sectionTitle": "Logarithmic tent & buffers",
-   "paper": "subgoal of wTent",
-   "parentGoal": "wTent",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/wTent.lean",
-   "sorryCount": 1,
-   "holes": [
-    "wTent.le_one"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "status": "blocked",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlus::wPlus.le_one",
-    "wPlusReal",
-    "wTentReal"
-   ],
-   "blockers": [
-    "wPlus",
-    "wPlus::wPlus.le_one"
-   ],
-   "detail": "sorry: wTent.le_one — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 17.2,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "19 tokens; 0 binders; cites 1",
-    "features": {
-     "tokens": 19,
-     "binders": 0,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
-  },
-  {
-   "id": "wTent::wTent.nonneg",
-   "label": "nonneg",
-   "kind": "subgoal",
-   "section": "Tent",
-   "sectionTitle": "Logarithmic tent & buffers",
-   "paper": "subgoal of wTent",
-   "parentGoal": "wTent",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/wTent.lean",
-   "sorryCount": 1,
-   "holes": [
-    "wTent.nonneg"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "status": "blocked",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlus::wPlus.nonneg",
-    "wPlusReal",
-    "wTentReal"
-   ],
-   "blockers": [
-    "wPlus",
-    "wPlus::wPlus.nonneg"
-   ],
-   "detail": "sorry: wTent.nonneg — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 17.2,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "19 tokens; 0 binders; cites 1",
-    "features": {
-     "tokens": 19,
-     "binders": 0,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
-  },
-  {
-   "id": "wTentReal",
-   "label": "wTentReal",
-   "section": "Tent",
-   "sectionTitle": "Logarithmic tent & buffers",
-   "paper": null,
-   "file": "GoubaultLarrecq21/wTentReal.lean",
    "sorryCount": 0,
    "holes": [],
    "declKinds": {
@@ -17624,11 +16937,209 @@
    "status": "done",
    "deps": [
     "TentParams",
+    "clamp",
+    "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
+    "wTent::wTent.continuous",
+    "wTent::wTent.eq_one_on_plateau",
+    "wTent::wTent.le_one",
+    "wTent::wTent.nonneg",
+    "wTentReal"
+   ],
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
+   "label": "clamp_eq_toReal_of_le_ofReal_K0",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wTent",
+   "parentGoal": "wTent",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/wTent.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "TentParams::TentParams.K0_lt_K",
+    "clamp",
+    "wTentReal"
+   ],
+   "blockers": [],
+   "detail": "proved: wTent.clamp_eq_toReal_of_le_ofReal_K0 — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "wTent::wTent.continuous",
+   "label": "continuous",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wTent",
+   "parentGoal": "wTent",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/wTent.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (wTent): continuity on `ℝ≥0∞`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "clamp",
+    "clamp::clamp.continuous",
+    "wPlusReal::wPlusReal.continuous",
+    "wTentReal",
+    "wTentReal::wTentReal.continuous"
+   ],
+   "blockers": [],
+   "detail": "proved: wTent.continuous — subgoal of wTent (in wTent) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "wTent::wTent.eq_one_on_plateau",
+   "label": "eq_one_on_plateau",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wTent",
+   "parentGoal": "wTent",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/wTent.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (wTent): unit value on the plateau `a₁ ≤ r ≤ K₀`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "clamp",
+    "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
+    "wTentReal",
+    "wTentReal::wTentReal.eq_one_of_mem_plateau"
+   ],
+   "blockers": [],
+   "detail": "proved: wTent.eq_one_on_plateau — subgoal of wTent (in wTent) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "wTent::wTent.le_one",
+   "label": "le_one",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wTent",
+   "parentGoal": "wTent",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/wTent.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "clamp",
+    "wPlusReal::wPlusReal.le_one",
+    "wTentReal",
+    "wTentReal::wTentReal.le_one"
+   ],
+   "blockers": [],
+   "detail": "proved: wTent.le_one — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "wTent::wTent.nonneg",
+   "label": "nonneg",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wTent",
+   "parentGoal": "wTent",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/wTent.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "clamp",
+    "wPlusReal::wPlusReal.nonneg",
+    "wTentReal",
+    "wTentReal::wTentReal.nonneg"
+   ],
+   "blockers": [],
+   "detail": "proved: wTent.nonneg — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "wTentReal",
+   "label": "wTentReal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": null,
+   "file": "GoubaultLarrecq21/wTentReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "def": 1,
+    "theorem": 8
+   },
+   "paperGoal": false,
+   "verified": true,
+   "kind": "goal",
+   "status": "done",
+   "deps": [
+    "TentParams",
     "wPlusReal",
     "wTentReal::wTentReal.a1_le_K0",
     "wTentReal::wTentReal.b_mul_log_K_K0",
     "wTentReal::wTentReal.continuous",
     "wTentReal::wTentReal.eq_of_mem_frontier_Iic",
+    "wTentReal::wTentReal.eq_one_of_mem_plateau",
+    "wTentReal::wTentReal.le_one",
+    "wTentReal::wTentReal.nonneg",
     "wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1"
    ],
    "blockers": [],
@@ -17759,6 +17270,105 @@
    ],
    "blockers": [],
    "detail": "proved: wTentReal.eq_of_mem_frontier_Iic — subgoal of wTentReal (in wTentReal) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "wTentReal::wTentReal.eq_one_of_mem_plateau",
+   "label": "eq_one_of_mem_plateau",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wTentReal",
+   "parentGoal": "wTentReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/wTentReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "wPlusReal",
+    "wPlusReal::wPlusReal.eq_one_of_ge_a1"
+   ],
+   "blockers": [],
+   "detail": "proved: wTentReal.eq_one_of_mem_plateau — subgoal of wTentReal (in wTentReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "wTentReal::wTentReal.le_one",
+   "label": "le_one",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wTentReal",
+   "parentGoal": "wTentReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/wTentReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "TentParams::TentParams.K0_pos",
+    "wPlusReal",
+    "wPlusReal::wPlusReal.le_one",
+    "wTentReal::wTentReal.b_mul_log_K_K0"
+   ],
+   "blockers": [],
+   "detail": "proved: wTentReal.le_one — subgoal of wTentReal (in wTentReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "wTentReal::wTentReal.nonneg",
+   "label": "nonneg",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wTentReal",
+   "parentGoal": "wTentReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/wTentReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "TentParams::TentParams.K0_pos",
+    "wPlusReal",
+    "wPlusReal::wPlusReal.nonneg"
+   ],
+   "blockers": [],
+   "detail": "proved: wTentReal.nonneg — subgoal of wTentReal (in wTentReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1",
@@ -19402,6 +19012,11 @@
   },
   {
    "from": "ContValuation",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -19743,56 +19358,6 @@
   {
    "from": "ContValuation",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -20737,6 +20302,11 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -20983,56 +20553,6 @@
   {
    "from": "ContinuousDcpo",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -21862,6 +21382,11 @@
   },
   {
    "from": "Dcpo",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -22203,56 +21728,6 @@
   {
    "from": "Dcpo",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -22882,6 +22357,11 @@
   },
   {
    "from": "DirectedHelpers",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -23088,56 +22568,6 @@
   {
    "from": "DirectedHelpers",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -24611,56 +24041,6 @@
    "kind": "hard"
   },
   {
-   "from": "FPlusReal",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "wTent::wTent.nonneg",
-   "kind": "hard"
-  },
-  {
    "from": "FPlusReal::FPlusReal.continuous",
    "to": "FPlus::FPlus.continuous",
    "kind": "uses"
@@ -24673,16 +24053,6 @@
   {
    "from": "FPlusReal::FPlusReal.continuous",
    "to": "psiBuf::psiBuf.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "FPlusReal::FPlusReal.continuous",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "FPlusReal::FPlusReal.continuous",
-   "to": "wTent::wTent.continuous",
    "kind": "uses"
   },
   {
@@ -25187,6 +24557,11 @@
   },
   {
    "from": "IsFSDomain",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -25393,56 +24768,6 @@
   {
    "from": "IsFSDomain",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -25967,6 +25292,11 @@
   },
   {
    "from": "IsFinitelySeparated",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -26173,56 +25503,6 @@
   {
    "from": "IsFinitelySeparated",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -26742,6 +26022,11 @@
   },
   {
    "from": "IsSimpleValuation",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -26948,56 +26233,6 @@
   {
    "from": "IsSimpleValuation",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -28022,6 +27257,11 @@
   },
   {
    "from": "ProbValuation",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -28228,56 +27468,6 @@
   {
    "from": "ProbValuation",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -28672,6 +27862,11 @@
   },
   {
    "from": "ProfileData",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -28803,56 +27998,6 @@
   {
    "from": "ProfileData",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -29427,6 +28572,11 @@
   },
   {
    "from": "ScottContinuous",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -29643,56 +28793,6 @@
   {
    "from": "ScottContinuous",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -30492,6 +29592,11 @@
   },
   {
    "from": "ScottOpen",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -30833,56 +29938,6 @@
   {
    "from": "ScottOpen",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -31592,6 +30647,11 @@
   },
   {
    "from": "SubprobSet",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -31798,56 +30858,6 @@
   {
    "from": "SubprobSet",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -32327,6 +31337,11 @@
   },
   {
    "from": "SubprobValuation",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -32533,56 +31548,6 @@
   {
    "from": "SubprobValuation",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -32992,6 +31957,11 @@
   },
   {
    "from": "TentParams",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -33182,7 +32152,27 @@
   },
   {
    "from": "TentParams",
+   "to": "wPlusReal::wPlusReal.eq_one_of_ge_a1",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "wPlusReal::wPlusReal.le_one",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "wPlusReal::wPlusReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
    "to": "wTent",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
    "kind": "hard"
   },
   {
@@ -33232,6 +32222,21 @@
   },
   {
    "from": "TentParams",
+   "to": "wTentReal::wTentReal.eq_one_of_mem_plateau",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "wTentReal::wTentReal.le_one",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "wTentReal::wTentReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
    "to": "wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1",
    "kind": "hard"
   },
@@ -33239,6 +32244,11 @@
    "from": "TentParams::TentParams.K0_lt_K",
    "to": "TentParams",
    "kind": "subgoal"
+  },
+  {
+   "from": "TentParams::TentParams.K0_lt_K",
+   "to": "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
+   "kind": "uses"
   },
   {
    "from": "TentParams::TentParams.K0_lt_K",
@@ -33256,6 +32266,16 @@
    "kind": "uses"
   },
   {
+   "from": "TentParams::TentParams.K0_pos",
+   "to": "wTentReal::wTentReal.le_one",
+   "kind": "uses"
+  },
+  {
+   "from": "TentParams::TentParams.K0_pos",
+   "to": "wTentReal::wTentReal.nonneg",
+   "kind": "uses"
+  },
+  {
    "from": "TentParams::TentParams.K_pos",
    "to": "TentParams",
    "kind": "subgoal"
@@ -33264,6 +32284,11 @@
    "from": "TentParams::TentParams.a1_pos",
    "to": "TentParams",
    "kind": "subgoal"
+  },
+  {
+   "from": "TentParams::TentParams.a1_pos",
+   "to": "wPlusReal::wPlusReal.le_one",
+   "kind": "uses"
   },
   {
    "from": "TentParams::TentParams.a_lt_K0",
@@ -33288,6 +32313,11 @@
   {
    "from": "TentParams::TentParams.a_lt_a1",
    "to": "wPlusReal::wPlusReal.continuous",
+   "kind": "uses"
+  },
+  {
+   "from": "TentParams::TentParams.a_lt_a1",
+   "to": "wPlusReal::wPlusReal.eq_one_of_ge_a1",
    "kind": "uses"
   },
   {
@@ -33761,56 +32791,6 @@
    "kind": "hard"
   },
   {
-   "from": "WPlusReal",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "wTent::wTent.nonneg",
-   "kind": "hard"
-  },
-  {
    "from": "WPlusReal::WPlusReal.WPlusReal_at_a1",
    "to": "WPlusReal",
    "kind": "subgoal"
@@ -33858,16 +32838,6 @@
   {
    "from": "WPlusReal::WPlusReal.continuous",
    "to": "psiBuf::psiBuf.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "WPlusReal::WPlusReal.continuous",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "WPlusReal::WPlusReal.continuous",
-   "to": "wTent::wTent.continuous",
    "kind": "uses"
   },
   {
@@ -34612,6 +33582,11 @@
   },
   {
    "from": "WayBelow",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -34858,56 +33833,6 @@
   {
    "from": "WayBelow",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -35767,6 +34692,11 @@
   },
   {
    "from": "anchor",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "anchor",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -35898,56 +34828,6 @@
   {
    "from": "anchor",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -37712,6 +36592,11 @@
   },
   {
    "from": "cellC",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "cellC",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -37853,56 +36738,6 @@
   {
    "from": "cellC",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -38562,6 +37397,11 @@
   },
   {
    "from": "cellVal",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -38693,56 +37533,6 @@
   {
    "from": "cellVal",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -39242,6 +38032,11 @@
   },
   {
    "from": "clamp",
+   "to": "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
+   "kind": "hard"
+  },
+  {
+   "from": "clamp",
    "to": "wTent::wTent.continuous",
    "kind": "hard"
   },
@@ -39259,6 +38054,16 @@
    "from": "clamp",
    "to": "wTent::wTent.nonneg",
    "kind": "hard"
+  },
+  {
+   "from": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "to": "clamp",
+   "kind": "subgoal"
+  },
+  {
+   "from": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "to": "wPlus::wPlus.eq_one_on_plateau",
+   "kind": "uses"
   },
   {
    "from": "clamp::clamp.continuous",
@@ -40122,6 +38927,11 @@
   },
   {
    "from": "diffVal",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -40328,56 +39138,6 @@
   {
    "from": "diffVal",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -41147,6 +39907,11 @@
   },
   {
    "from": "dirac",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -41353,56 +40118,6 @@
   {
    "from": "dirac",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -43512,6 +42227,11 @@
   },
   {
    "from": "openA",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -43663,56 +42383,6 @@
   {
    "from": "openA",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -44182,6 +42852,11 @@
   },
   {
    "from": "openB",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -44323,56 +42998,6 @@
   {
    "from": "openB",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -45257,6 +43882,11 @@
   },
   {
    "from": "preimageUpperScottOpen",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -45413,56 +44043,6 @@
   {
    "from": "preimageUpperScottOpen",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -45932,6 +44512,11 @@
   },
   {
    "from": "profile",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -46103,56 +44688,6 @@
   {
    "from": "profile",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -46752,6 +45287,11 @@
   },
   {
    "from": "profileRange",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -46913,56 +45453,6 @@
   {
    "from": "profileRange",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -47432,6 +45922,11 @@
   },
   {
    "from": "profileRep",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRep",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -47563,56 +46058,6 @@
   {
    "from": "profileRep",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -48516,56 +46961,6 @@
    "kind": "hard"
   },
   {
-   "from": "psiReal",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "wTent::wTent.nonneg",
-   "kind": "hard"
-  },
-  {
    "from": "psiReal::psiReal.continuous",
    "to": "FPlus::FPlus.continuous",
    "kind": "uses"
@@ -48579,16 +46974,6 @@
    "from": "psiReal::psiReal.continuous",
    "to": "psiReal",
    "kind": "subgoal"
-  },
-  {
-   "from": "psiReal::psiReal.continuous",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "psiReal::psiReal.continuous",
-   "to": "wTent::wTent.continuous",
-   "kind": "uses"
   },
   {
    "from": "pushforward",
@@ -49057,6 +47442,11 @@
   },
   {
    "from": "pushforward",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
    "to": "clamp::clamp.continuous",
    "kind": "hard"
   },
@@ -49263,56 +47653,6 @@
   {
    "from": "pushforward",
    "to": "sqFamily::sqFamily.nonempty",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "wTent::wTent.nonneg",
    "kind": "hard"
   },
   {
@@ -50771,31 +49111,6 @@
    "kind": "hard"
   },
   {
-   "from": "wPlus",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "wTent::wTent.nonneg",
-   "kind": "hard"
-  },
-  {
    "from": "wPlus::wPlus.continuous",
    "to": "FPlus::FPlus.continuous",
    "kind": "uses"
@@ -50811,29 +49126,14 @@
    "kind": "subgoal"
   },
   {
-   "from": "wPlus::wPlus.continuous",
-   "to": "wTent::wTent.continuous",
-   "kind": "uses"
-  },
-  {
    "from": "wPlus::wPlus.eq_one_on_plateau",
    "to": "wPlus",
    "kind": "subgoal"
   },
   {
-   "from": "wPlus::wPlus.eq_one_on_plateau",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "uses"
-  },
-  {
    "from": "wPlus::wPlus.le_one",
    "to": "wPlus",
    "kind": "subgoal"
-  },
-  {
-   "from": "wPlus::wPlus.le_one",
-   "to": "wTent::wTent.le_one",
-   "kind": "uses"
   },
   {
    "from": "wPlus::wPlus.nonneg",
@@ -50844,11 +49144,6 @@
    "from": "wPlus::wPlus.nonneg",
    "to": "wPlus",
    "kind": "subgoal"
-  },
-  {
-   "from": "wPlus::wPlus.nonneg",
-   "to": "wTent::wTent.nonneg",
-   "kind": "uses"
   },
   {
    "from": "wPlusReal",
@@ -51372,31 +49667,6 @@
   },
   {
    "from": "wPlusReal",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "wTent::wTent.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "wTent::wTent.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "wTent::wTent.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "wTent::wTent.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
    "to": "wTentReal",
    "kind": "hard"
   },
@@ -51422,6 +49692,21 @@
   },
   {
    "from": "wPlusReal",
+   "to": "wTentReal::wTentReal.eq_one_of_mem_plateau",
+   "kind": "hard"
+  },
+  {
+   "from": "wPlusReal",
+   "to": "wTentReal::wTentReal.le_one",
+   "kind": "hard"
+  },
+  {
+   "from": "wPlusReal",
+   "to": "wTentReal::wTentReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "wPlusReal",
    "to": "wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1",
    "kind": "hard"
   },
@@ -51438,6 +49723,16 @@
   {
    "from": "wPlusReal::wPlusReal.b_mul_log_a1_a",
    "to": "wPlusReal::wPlusReal.continuous",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.b_mul_log_a1_a",
+   "to": "wPlusReal::wPlusReal.eq_one_of_ge_a1",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.b_mul_log_a1_a",
+   "to": "wPlusReal::wPlusReal.le_one",
    "kind": "uses"
   },
   {
@@ -51503,6 +49798,66 @@
   {
    "from": "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic",
    "to": "wTentReal::wTentReal.eq_of_mem_frontier_Iic",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.eq_one_of_ge_a1",
+   "to": "wPlus::wPlus.eq_one_on_plateau",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.eq_one_of_ge_a1",
+   "to": "wPlusReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.eq_one_of_ge_a1",
+   "to": "wTentReal::wTentReal.eq_one_of_mem_plateau",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.le_one",
+   "to": "wPlus::wPlus.le_one",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.le_one",
+   "to": "wPlusReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.le_one",
+   "to": "wTent::wTent.le_one",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.le_one",
+   "to": "wTentReal::wTentReal.le_one",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.nonneg",
+   "to": "eta::eta.nonneg",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.nonneg",
+   "to": "wPlus::wPlus.nonneg",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.nonneg",
+   "to": "wPlusReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.nonneg",
+   "to": "wTent::wTent.nonneg",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.nonneg",
+   "to": "wTentReal::wTentReal.nonneg",
    "kind": "uses"
   },
   {
@@ -51959,6 +50314,16 @@
    "from": "wTent",
    "to": "sqFamily::sqFamily.nonempty",
    "kind": "hard"
+  },
+  {
+   "from": "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
+   "to": "wTent",
+   "kind": "subgoal"
+  },
+  {
+   "from": "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
+   "to": "wTent::wTent.eq_one_on_plateau",
+   "kind": "uses"
   },
   {
    "from": "wTent::wTent.continuous",
@@ -52452,32 +50817,12 @@
   },
   {
    "from": "wTentReal",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "wPlus::wPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "wPlus::wPlus.eq_one_on_plateau",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "wPlus::wPlus.le_one",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "wPlus::wPlus.nonneg",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
    "to": "wTent",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
+   "to": "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
    "kind": "hard"
   },
   {
@@ -52521,6 +50866,11 @@
    "kind": "uses"
   },
   {
+   "from": "wTentReal::wTentReal.b_mul_log_K_K0",
+   "to": "wTentReal::wTentReal.le_one",
+   "kind": "uses"
+  },
+  {
    "from": "wTentReal::wTentReal.continuous",
    "to": "FPlus::FPlus.continuous",
    "kind": "uses"
@@ -52528,11 +50878,6 @@
   {
    "from": "wTentReal::wTentReal.continuous",
    "to": "psiBuf::psiBuf.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "wTentReal::wTentReal.continuous",
-   "to": "wPlus::wPlus.continuous",
    "kind": "uses"
   },
   {
@@ -52554,6 +50899,41 @@
    "from": "wTentReal::wTentReal.eq_of_mem_frontier_Iic",
    "to": "wTentReal::wTentReal.continuous",
    "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_one_of_mem_plateau",
+   "to": "wTent::wTent.eq_one_on_plateau",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_one_of_mem_plateau",
+   "to": "wTentReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "wTentReal::wTentReal.le_one",
+   "to": "wTent::wTent.le_one",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.le_one",
+   "to": "wTentReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "wTentReal::wTentReal.nonneg",
+   "to": "eta::eta.nonneg",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.nonneg",
+   "to": "wTent::wTent.nonneg",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.nonneg",
+   "to": "wTentReal",
+   "kind": "subgoal"
   },
   {
    "from": "wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1",
@@ -53193,19 +51573,19 @@
   },
   {
    "from": "FPlusReal",
-   "to": "wPlus::wPlus.continuous"
+   "to": "FPlus::FPlus.bound"
   },
   {
    "from": "FPlusReal",
-   "to": "wPlus::wPlus.eq_one_on_plateau"
+   "to": "FPlus::FPlus.continuous"
   },
   {
    "from": "FPlusReal",
-   "to": "wPlus::wPlus.le_one"
+   "to": "FPlus::FPlus.cross_transport_comp"
   },
   {
    "from": "FPlusReal",
-   "to": "wPlus::wPlus.nonneg"
+   "to": "FPlus::FPlus.mono"
   },
   {
    "from": "FPlusReal::FPlusReal.continuous",
@@ -53553,6 +51933,10 @@
   },
   {
    "from": "TentParams",
+   "to": "clamp::clamp.clamp_eq_of_ofReal_le"
+  },
+  {
+   "from": "TentParams",
    "to": "clamp::clamp.min_ofReal_ne_top"
   },
   {
@@ -53566,6 +51950,10 @@
   {
    "from": "TentParams",
    "to": "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic"
+  },
+  {
+   "from": "TentParams",
+   "to": "wPlusReal::wPlusReal.nonneg"
   },
   {
    "from": "TentParams::TentParams.K0_lt_K",
@@ -53810,6 +52198,26 @@
   {
    "from": "clamp",
    "to": "wPlus::wPlus.nonneg"
+  },
+  {
+   "from": "clamp",
+   "to": "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0"
+  },
+  {
+   "from": "clamp",
+   "to": "wTent::wTent.continuous"
+  },
+  {
+   "from": "clamp",
+   "to": "wTent::wTent.le_one"
+  },
+  {
+   "from": "clamp",
+   "to": "wTent::wTent.nonneg"
+  },
+  {
+   "from": "clamp::clamp.clamp_eq_of_ofReal_le",
+   "to": "clamp"
   },
   {
    "from": "clamp::clamp.continuous",
@@ -54253,19 +52661,19 @@
   },
   {
    "from": "psiReal",
-   "to": "wPlus::wPlus.continuous"
+   "to": "FPlus::FPlus.bound"
   },
   {
    "from": "psiReal",
-   "to": "wPlus::wPlus.eq_one_on_plateau"
+   "to": "FPlus::FPlus.continuous"
   },
   {
    "from": "psiReal",
-   "to": "wPlus::wPlus.le_one"
+   "to": "FPlus::FPlus.cross_transport_comp"
   },
   {
    "from": "psiReal",
-   "to": "wPlus::wPlus.nonneg"
+   "to": "FPlus::FPlus.mono"
   },
   {
    "from": "psiReal::psiReal.continuous",
@@ -54313,19 +52721,19 @@
   },
   {
    "from": "wPlus",
-   "to": "wTent::wTent.continuous"
+   "to": "FPlus::FPlus.bound"
   },
   {
    "from": "wPlus",
-   "to": "wTent::wTent.eq_one_on_plateau"
+   "to": "FPlus::FPlus.continuous"
   },
   {
    "from": "wPlus",
-   "to": "wTent::wTent.le_one"
+   "to": "FPlus::FPlus.cross_transport_comp"
   },
   {
    "from": "wPlus",
-   "to": "wTent::wTent.nonneg"
+   "to": "FPlus::FPlus.mono"
   },
   {
    "from": "wPlus::wPlus.continuous",
@@ -54357,6 +52765,22 @@
   },
   {
    "from": "wPlusReal",
+   "to": "wPlus::wPlus.continuous"
+  },
+  {
+   "from": "wPlusReal",
+   "to": "wPlus::wPlus.eq_one_on_plateau"
+  },
+  {
+   "from": "wPlusReal",
+   "to": "wPlus::wPlus.le_one"
+  },
+  {
+   "from": "wPlusReal",
+   "to": "wPlus::wPlus.nonneg"
+  },
+  {
+   "from": "wPlusReal",
    "to": "wTentReal::wTentReal.a1_le_K0"
   },
   {
@@ -54369,11 +52793,27 @@
   },
   {
    "from": "wPlusReal",
+   "to": "wTentReal::wTentReal.eq_one_of_mem_plateau"
+  },
+  {
+   "from": "wPlusReal",
+   "to": "wTentReal::wTentReal.nonneg"
+  },
+  {
+   "from": "wPlusReal",
    "to": "wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1"
   },
   {
    "from": "wPlusReal::wPlusReal.b_mul_log_a1_a",
    "to": "wPlusReal::wPlusReal.continuous"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.b_mul_log_a1_a",
+   "to": "wPlusReal::wPlusReal.eq_one_of_ge_a1"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.b_mul_log_a1_a",
+   "to": "wPlusReal::wPlusReal.le_one"
   },
   {
    "from": "wPlusReal::wPlusReal.continuous",
@@ -54382,6 +52822,18 @@
   {
    "from": "wPlusReal::wPlusReal.eq_of_mem_frontier_Iic",
    "to": "wPlusReal::wPlusReal.continuous"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.eq_one_of_ge_a1",
+   "to": "wPlusReal"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.le_one",
+   "to": "wPlusReal"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.nonneg",
+   "to": "wPlusReal"
   },
   {
    "from": "wTent",
@@ -54398,6 +52850,10 @@
   {
    "from": "wTent",
    "to": "FPlus::FPlus.mono"
+  },
+  {
+   "from": "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
+   "to": "wTent::wTent.eq_one_on_plateau"
   },
   {
    "from": "wTent::wTent.continuous",
@@ -54417,19 +52873,19 @@
   },
   {
    "from": "wTentReal",
-   "to": "wPlus::wPlus.continuous"
+   "to": "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0"
   },
   {
    "from": "wTentReal",
-   "to": "wPlus::wPlus.eq_one_on_plateau"
+   "to": "wTent::wTent.continuous"
   },
   {
    "from": "wTentReal",
-   "to": "wPlus::wPlus.le_one"
+   "to": "wTent::wTent.le_one"
   },
   {
    "from": "wTentReal",
-   "to": "wPlus::wPlus.nonneg"
+   "to": "wTent::wTent.nonneg"
   },
   {
    "from": "wTentReal::wTentReal.a1_le_K0",
@@ -54440,6 +52896,10 @@
    "to": "wTentReal::wTentReal.continuous"
   },
   {
+   "from": "wTentReal::wTentReal.b_mul_log_K_K0",
+   "to": "wTentReal::wTentReal.le_one"
+  },
+  {
    "from": "wTentReal::wTentReal.continuous",
    "to": "wTentReal"
   },
@@ -54448,22 +52908,34 @@
    "to": "wTentReal::wTentReal.continuous"
   },
   {
+   "from": "wTentReal::wTentReal.eq_one_of_mem_plateau",
+   "to": "wTentReal"
+  },
+  {
+   "from": "wTentReal::wTentReal.le_one",
+   "to": "wTentReal"
+  },
+  {
+   "from": "wTentReal::wTentReal.nonneg",
+   "to": "wTentReal"
+  },
+  {
    "from": "wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1",
    "to": "wTentReal::wTentReal.continuous"
   }
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 2,
+   "T1": 3,
    "T2": 1,
-   "T3": 1,
+   "T3": 0,
    "T4": 0,
    "T5": 0
   },
   "blocked": {
-   "T1": 34,
-   "T2": 4,
-   "T3": 21,
+   "T1": 29,
+   "T2": 2,
+   "T3": 20,
    "T4": 6,
    "T5": 0
   }

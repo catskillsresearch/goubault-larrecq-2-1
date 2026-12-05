@@ -61,6 +61,15 @@ theorem continuous (C : ℝ) : Continuous (clamp C) := by
     ContinuousAt.comp htoNNReal_at hmin
   exact ContinuousAt.comp NNReal.continuous_coe.continuousAt hcompose
 
+theorem clamp_eq_of_ofReal_le {C : ℝ} (hC : 0 ≤ C) {r : ℝ≥0∞} (hr : ENNReal.ofReal C ≤ r) :
+    clamp C r = C := by
+  dsimp [clamp]
+  rcases eq_top_or_lt_top r with htop | _
+  · rw [htop, min_eq_right (le_of_lt ENNReal.ofReal_lt_top)]
+    exact ENNReal.toReal_ofReal hC
+  · rw [min_eq_right hr]
+    exact ENNReal.toReal_ofReal hC
+
 /-- **Subgoal** (clamp): `ofReal (clamp C r) ≤ r`. -/
 theorem ofReal_le (C : ℝ) (r : ℝ≥0∞) : ENNReal.ofReal (clamp C r) ≤ r := by
   dsimp [clamp]

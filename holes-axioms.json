@@ -703,6 +703,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "clamp::clamp.clamp_eq_of_ofReal_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "clamp::clamp.continuous": [
    "propext",
    "Classical.choice",
@@ -956,25 +961,21 @@
   "sqFamily::sqFamily.nonempty": [],
   "wPlus::wPlus.continuous": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "wPlus::wPlus.eq_one_on_plateau": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "wPlus::wPlus.le_one": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "wPlus::wPlus.nonneg": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -988,27 +989,38 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "wPlusReal::wPlusReal.eq_one_of_ge_a1": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.le_one": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "wTent::wTent.continuous": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "wTent::wTent.eq_one_on_plateau": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "wTent::wTent.le_one": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "wTent::wTent.nonneg": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1026,7 +1038,22 @@
    "propext",
    "Classical.choice",
    "Quot.sound"
+  ],
+  "wTentReal::wTentReal.eq_one_of_mem_plateau": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.le_one": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
   ]
  },
- "generated": "2026-12-05T05:08:17Z"
+ "generated": "2026-12-05T05:16:10Z"
 }

@@ -85,6 +85,39 @@ theorem continuous (p : TentParams) : Continuous (wTentReal p) := by
   subst hx'
   simp [g1, not_le.mpr (TentParams.K0_lt_K p), div_self p.K_pos.ne']
 
+theorem nonneg (p : TentParams) (x : ℝ) : 0 ≤ wTentReal p x := by
+  unfold wTentReal
+  split_ifs with h1 h2
+  · exact wPlusReal.nonneg p x
+  · have hx : p.K0 < x := lt_of_not_ge h1
+    have hxpos : 0 < x := lt_trans (TentParams.K0_pos p) hx
+    have hdiv : 1 ≤ p.K / x := (one_le_div hxpos).2 h2
+    exact mul_nonneg p.hb.le (Real.log_nonneg hdiv)
+  · norm_num
+
+theorem le_one (p : TentParams) (x : ℝ) : wTentReal p x ≤ 1 := by
+  unfold wTentReal
+  split_ifs with h1 h2
+  · exact wPlusReal.le_one p x
+  · have hx : p.K0 < x := lt_of_not_ge h1
+    have hxpos : 0 < x := lt_trans (TentParams.K0_pos p) hx
+    have hdiv : p.K / x ≤ p.K / p.K0 := by
+      rw [div_le_div_iff₀ hxpos (TentParams.K0_pos p)]
+      exact mul_le_mul_of_nonneg_left (le_of_lt hx) (le_of_lt p.K_pos)
+    have log_le : Real.log (p.K / x) ≤ Real.log (p.K / p.K0) := by
+      rw [Real.log_le_log_iff (div_pos p.K_pos hxpos) (div_pos p.K_pos (TentParams.K0_pos p))]
+      exact hdiv
+    calc p.b * Real.log (p.K / x) ≤ p.b * Real.log (p.K / p.K0) :=
+        mul_le_mul_of_nonneg_left log_le p.hb.le
+      _ = 1 := b_mul_log_K_K0 p
+  · norm_num
+
+theorem eq_one_of_mem_plateau (p : TentParams) {x : ℝ} (ha1 : p.a1 ≤ x) (hK0 : x ≤ p.K0) :
+    wTentReal p x = 1 := by
+  unfold wTentReal
+  simp only [hK0, ↓reduceIte]
+  exact wPlusReal.eq_one_of_ge_a1 p ha1
+
 end wTentReal
 
 end GoubaultLarrecq21

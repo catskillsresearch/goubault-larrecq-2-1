@@ -5,52 +5,41 @@ Released under Apache 2.0 license as described in the file LICENSE.
 module
 
 public import Mathlib
-public import GoubaultLarrecq21.Dcpo
-public import GoubaultLarrecq21.DirectedHelpers
-public import GoubaultLarrecq21.ScottContinuous
-public import GoubaultLarrecq21.WayBelow
-public import GoubaultLarrecq21.ContinuousDcpo
-public import GoubaultLarrecq21.IsFinitelySeparated
-public import GoubaultLarrecq21.IsFSDomain
-public import GoubaultLarrecq21.ScottOpen
-public import GoubaultLarrecq21.ContValuation
-public import GoubaultLarrecq21.SubprobSet
-public import GoubaultLarrecq21.SubprobValuation
-public import GoubaultLarrecq21.ProbValuation
-public import GoubaultLarrecq21.dirac
-public import GoubaultLarrecq21.IsSimpleValuation
-public import GoubaultLarrecq21.pushforward
-public import GoubaultLarrecq21.diffVal
-public import GoubaultLarrecq21.profile
-public import GoubaultLarrecq21.profileRange
-public import GoubaultLarrecq21.preimageUpperScottOpen
-public import GoubaultLarrecq21.openA
-public import GoubaultLarrecq21.openB
-public import GoubaultLarrecq21.cellC
-public import GoubaultLarrecq21.profileRep
-public import GoubaultLarrecq21.anchor
-public import GoubaultLarrecq21.ProfileData
-public import GoubaultLarrecq21.cellVal
 public import GoubaultLarrecq21.TentParams
 public import GoubaultLarrecq21.clamp
 public import GoubaultLarrecq21.wPlusReal
-public import GoubaultLarrecq21.wTentReal
-public import GoubaultLarrecq21.WPlusReal
-public import GoubaultLarrecq21.FPlusReal
-public import GoubaultLarrecq21.psiReal
 
 @[expose] public section
 
-open scoped ENNReal BigOperators
+open scoped ENNReal BigOperators Topology
 
 namespace GoubaultLarrecq21
 
-noncomputable def wPlus (p : TentParams) (r : ℝ≥0∞) : ℝ := sorry
+/-- Lifted ramp `w_+` on `ℝ≥0∞` (passs1 Layer 4.5). -/
+noncomputable def wPlus (p : TentParams) (r : ℝ≥0∞) : ℝ :=
+  wPlusReal p (clamp p.a1 r)
+
 namespace wPlus
-theorem nonneg (p : TentParams) (r : ℝ≥0∞) : 0 ≤ wPlus p r := sorry
-theorem le_one (p : TentParams) (r : ℝ≥0∞) : wPlus p r ≤ 1 := sorry
-theorem continuous (p : TentParams) : True := sorry
-theorem eq_one_on_plateau (p : TentParams) : True := sorry
+
+theorem nonneg (p : TentParams) (r : ℝ≥0∞) : 0 ≤ wPlus p r := by
+  unfold wPlus
+  exact wPlusReal.nonneg p _
+
+theorem le_one (p : TentParams) (r : ℝ≥0∞) : wPlus p r ≤ 1 := by
+  unfold wPlus
+  exact wPlusReal.le_one p _
+
+/-- **Subgoal** (wPlus): continuity on `ℝ≥0∞`. -/
+theorem continuous (p : TentParams) : Continuous (wPlus p) :=
+  (wPlusReal.continuous p).comp (clamp.continuous p.a1)
+
+/-- **Subgoal** (wPlus): unit value on the plateau `r ≥ a₁`. -/
+theorem eq_one_on_plateau (p : TentParams) {r : ℝ≥0∞} (hr : ENNReal.ofReal p.a1 ≤ r) :
+    wPlus p r = 1 := by
+  unfold wPlus
+  rw [clamp.clamp_eq_of_ofReal_le (le_of_lt p.a1_pos) hr]
+  exact wPlusReal.eq_one_of_ge_a1 p (le_rfl : p.a1 ≤ p.a1)
+
 end wPlus
 
 end GoubaultLarrecq21

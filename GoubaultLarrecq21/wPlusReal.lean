@@ -70,6 +70,35 @@ theorem continuous (p : TentParams) : Continuous (wPlusReal p) := by
   subst hx'
   simp [g0, not_le.mpr (TentParams.a_lt_a1 p), b_mul_log_a1_a]
 
+theorem nonneg (p : TentParams) (x : ℝ) : 0 ≤ wPlusReal p x := by
+  unfold wPlusReal
+  split_ifs with h1 h2
+  · norm_num
+  · have ha : p.a < x := lt_of_not_ge h1
+    have hdiv : 1 ≤ x / p.a := (one_le_div p.ha).2 (le_of_lt ha)
+    exact mul_nonneg p.hb.le (Real.log_nonneg hdiv)
+  · norm_num
+
+theorem le_one (p : TentParams) (x : ℝ) : wPlusReal p x ≤ 1 := by
+  unfold wPlusReal
+  split_ifs with h1 h2
+  · norm_num
+  · have ha : p.a < x := lt_of_not_ge h1
+    have hxpos : 0 < x := lt_trans p.ha ha
+    have ha1pos : 0 < p.a1 := TentParams.a1_pos p
+    have log_le : Real.log (x / p.a) ≤ Real.log (p.a1 / p.a) := by
+      rw [Real.log_le_log_iff (div_pos hxpos p.ha) (div_pos ha1pos p.ha)]
+      exact div_le_div_of_nonneg_right h2 p.ha.le
+    calc p.b * Real.log (x / p.a) ≤ p.b * Real.log (p.a1 / p.a) := mul_le_mul_of_nonneg_left log_le p.hb.le
+      _ = 1 := b_mul_log_a1_a p
+  · norm_num
+
+theorem eq_one_of_ge_a1 (p : TentParams) {x : ℝ} (hx : p.a1 ≤ x) : wPlusReal p x = 1 := by
+  unfold wPlusReal
+  rcases eq_or_lt_of_le hx with rfl | hxgt
+  · simp [not_le.mpr (TentParams.a_lt_a1 p), b_mul_log_a1_a]
+  · simp [not_le.mpr (lt_trans (TentParams.a_lt_a1 p) hxgt), not_le.mpr hxgt]
+
 end wPlusReal
 
 end GoubaultLarrecq21
