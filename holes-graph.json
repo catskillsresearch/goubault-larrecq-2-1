@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T05:16:11Z",
+ "updated": "2026-12-05T05:17:29Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 77,
+ "sorryCount": 75,
  "counts": {
-  "open": 4,
+  "open": 3,
   "blocked": 81,
   "provisional": 2,
-  "done": 206
+  "done": 207
  },
  "goalCounts": {
   "open": 0,
@@ -15,10 +15,10 @@
   "done": 37
  },
  "subgoalCounts": {
-  "open": 4,
+  "open": 3,
   "blocked": 57,
   "provisional": 1,
-  "done": 169
+  "done": 170
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -52,7 +52,6 @@
   "ContValuation::ContValuation.finsetSum_apply",
   "ContValuation::ContValuation.finsetSum_exists",
   "FPlus::FPlus.bound",
-  "FPlus::FPlus.continuous",
   "FPlus::FPlus.cross_transport_comp",
   "FPlus::FPlus.mono",
   "IsFSDomain::IsFSDomain.closed_under_retract",
@@ -5649,12 +5648,10 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": null,
    "file": "GoubaultLarrecq21/FPlus.lean",
-   "sorryCount": 5,
+   "sorryCount": 3,
    "holes": [
-    "FPlus",
     "bound",
     "cross_transport_comp",
-    "continuous",
     "mono"
    ],
    "declKinds": {
@@ -5666,53 +5663,20 @@
    "kind": "goal",
    "status": "blocked",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
     "FPlus::FPlus.bound",
     "FPlus::FPlus.continuous",
     "FPlus::FPlus.cross_transport_comp",
     "FPlus::FPlus.mono",
     "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "clamp"
    ],
    "blockers": [
     "FPlus::FPlus.bound",
-    "FPlus::FPlus.continuous",
     "FPlus::FPlus.cross_transport_comp",
     "FPlus::FPlus.mono"
    ],
-   "detail": "5 sorry: FPlus, bound, cross_transport_comp, continuous, mono"
+   "detail": "3 sorry: bound, cross_transport_comp, mono"
   },
   {
    "id": "FPlus::FPlus.bound",
@@ -5742,41 +5706,9 @@
    ],
    "status": "open",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
     "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "clamp"
    ],
    "blockers": [],
    "detail": "sorry: FPlus.bound — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -5805,88 +5737,33 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "subgoal of FPlus",
    "parentGoal": "FPlus",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/FPlus.lean",
-   "sorryCount": 1,
-   "holes": [
-    "FPlus.continuous"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (FPlus): continuity on `ℝ≥0∞ × ℝ≥0∞`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
-    "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "psiReal::psiReal.continuous",
-    "pushforward",
-    "wPlus",
-    "wPlus::wPlus.continuous",
-    "wPlusReal",
-    "wPlusReal::wPlusReal.continuous",
-    "wTent",
-    "wTent::wTent.continuous",
-    "wTentReal",
-    "wTentReal::wTentReal.continuous"
+    "wPlusReal::wPlusReal.continuous"
    ],
    "blockers": [],
-   "detail": "sorry: FPlus.continuous — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 31.5,
-    "tier": "T2",
-    "tierName": "easy",
-    "reason": "9 tokens; 0 binders; cites 8",
-    "features": {
-     "tokens": 9,
-     "binders": 0,
-     "uses": 8,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: FPlus.continuous — subgoal of FPlus (in FPlus) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "FPlus::FPlus.cross_transport_comp",
@@ -5916,41 +5793,9 @@
    ],
    "status": "open",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
     "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "clamp"
    ],
    "blockers": [],
    "detail": "sorry: FPlus.cross_transport_comp — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -5999,43 +5844,11 @@
    ],
    "status": "open",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
     "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
     "clamp",
-    "diffVal",
     "diffVal::diffVal.mono",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profile::profile.mono",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "profile::profile.mono"
    ],
    "blockers": [],
    "detail": "sorry: FPlus.mono — subgoal of FPlus (in FPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -15448,8 +15261,7 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "FPlus",
-    "FPlus::FPlus.continuous"
+    "FPlus"
    ],
    "detail": "sorry: psiBuf.continuous — subgoal of psiBuf (in psiBuf) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -18552,31 +18364,6 @@
   },
   {
    "from": "ContValuation",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "IsSimpleValuation",
    "kind": "hard"
   },
@@ -19782,31 +19569,6 @@
   },
   {
    "from": "ContinuousDcpo",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
    "to": "IsFSDomain",
    "kind": "hard"
   },
@@ -20803,31 +20565,6 @@
   {
    "from": "Dcpo",
    "to": "DirectedHelpers::directed_finset_cover_cofinal",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -21993,31 +21730,6 @@
   {
    "from": "DirectedHelpers",
    "to": "Component7::single_fs_pushforward_reach",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -24237,31 +23949,6 @@
   },
   {
    "from": "IsFSDomain",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
    "to": "Main",
    "kind": "hard"
   },
@@ -24977,31 +24664,6 @@
   },
   {
    "from": "IsFinitelySeparated",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
    "to": "IsFSDomain",
    "kind": "hard"
   },
@@ -25708,31 +25370,6 @@
   {
    "from": "IsSimpleValuation",
    "to": "Component7::single_fs_pushforward_reach",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -26972,31 +26609,6 @@
   },
   {
    "from": "ProbValuation",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
    "to": "Main",
    "kind": "hard"
   },
@@ -27652,31 +27264,6 @@
   },
   {
    "from": "ProfileData",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
    "to": "Main",
    "kind": "hard"
   },
@@ -28188,31 +27775,6 @@
   {
    "from": "ScottContinuous",
    "to": "Component7::single_fs_pushforward_reach",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -29128,31 +28690,6 @@
   {
    "from": "ScottOpen",
    "to": "Dissection::Dissection.wayBelow_subset_of_mem",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -30337,31 +29874,6 @@
   },
   {
    "from": "SubprobSet",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
    "to": "Main",
    "kind": "hard"
   },
@@ -31048,31 +30560,6 @@
   {
    "from": "SubprobValuation",
    "to": "Component7::single_fs_pushforward_reach",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -32507,31 +31994,6 @@
   },
   {
    "from": "WPlusReal",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
    "to": "FPlusReal",
    "kind": "hard"
   },
@@ -33038,31 +32500,6 @@
   {
    "from": "WayBelow",
    "to": "ContinuousDcpo::WayBelow.interpolation",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -34468,31 +33905,6 @@
   {
    "from": "anchor",
    "to": "Component7::single_fs_pushforward_reach",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -36337,31 +35749,6 @@
   },
   {
    "from": "cellC",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
    "to": "Main",
    "kind": "hard"
   },
@@ -37198,31 +36585,6 @@
   {
    "from": "cellVal",
    "to": "Component7::single_fs_pushforward_reach",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -38642,31 +38004,6 @@
   },
   {
    "from": "diffVal",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
    "to": "Main",
    "kind": "hard"
   },
@@ -39483,31 +38820,6 @@
   {
    "from": "dirac",
    "to": "Dissection::Dissection.wayBelow_subset_of_mem",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -41942,31 +41254,6 @@
   },
   {
    "from": "openA",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
    "to": "Main",
    "kind": "hard"
   },
@@ -42563,31 +41850,6 @@
   {
    "from": "openB",
    "to": "Component7::single_fs_pushforward_reach",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -43597,31 +42859,6 @@
   },
   {
    "from": "preimageUpperScottOpen",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
    "to": "Main",
    "kind": "hard"
   },
@@ -44223,31 +43460,6 @@
   {
    "from": "profile",
    "to": "Component7::single_fs_pushforward_reach",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -45002,31 +44214,6 @@
   },
   {
    "from": "profileRange",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
    "to": "Main",
    "kind": "hard"
   },
@@ -45663,31 +44850,6 @@
   {
    "from": "profileRep",
    "to": "Component7::single_fs_pushforward_reach",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -46687,31 +45849,6 @@
   },
   {
    "from": "psiReal",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
    "to": "Main",
    "kind": "hard"
   },
@@ -46962,11 +46099,6 @@
   },
   {
    "from": "psiReal::psiReal.continuous",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "psiReal::psiReal.continuous",
    "to": "psiBuf::psiBuf.continuous",
    "kind": "uses"
   },
@@ -47153,31 +46285,6 @@
   {
    "from": "pushforward",
    "to": "Component7::single_fs_pushforward_reach",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -48837,31 +47944,6 @@
   },
   {
    "from": "wPlus",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
    "to": "Main",
    "kind": "hard"
   },
@@ -49112,11 +48194,6 @@
   },
   {
    "from": "wPlus::wPlus.continuous",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "wPlus::wPlus.continuous",
    "to": "psiBuf::psiBuf.continuous",
    "kind": "uses"
   },
@@ -49323,31 +48400,6 @@
   {
    "from": "wPlusReal",
    "to": "Component7::single_fs_pushforward_reach",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -50042,31 +49094,6 @@
   },
   {
    "from": "wTent",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "FPlus::FPlus.mono",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
    "to": "Main",
    "kind": "hard"
   },
@@ -50327,11 +49354,6 @@
   },
   {
    "from": "wTent::wTent.continuous",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "wTent::wTent.continuous",
    "to": "psiBuf::psiBuf.continuous",
    "kind": "uses"
   },
@@ -50538,31 +49560,6 @@
   {
    "from": "wTentReal",
    "to": "Component7::single_fs_pushforward_reach",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "FPlus::FPlus.bound",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "FPlus::FPlus.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "FPlus::FPlus.cross_transport_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "FPlus::FPlus.mono",
    "kind": "hard"
   },
   {
@@ -50868,11 +49865,6 @@
   {
    "from": "wTentReal::wTentReal.b_mul_log_K_K0",
    "to": "wTentReal::wTentReal.le_one",
-   "kind": "uses"
-  },
-  {
-   "from": "wTentReal::wTentReal.continuous",
-   "to": "FPlus::FPlus.continuous",
    "kind": "uses"
   },
   {
@@ -52185,6 +51177,22 @@
   },
   {
    "from": "clamp",
+   "to": "FPlus::FPlus.bound"
+  },
+  {
+   "from": "clamp",
+   "to": "FPlus::FPlus.continuous"
+  },
+  {
+   "from": "clamp",
+   "to": "FPlus::FPlus.cross_transport_comp"
+  },
+  {
+   "from": "clamp",
+   "to": "FPlus::FPlus.mono"
+  },
+  {
+   "from": "clamp",
    "to": "wPlus::wPlus.continuous"
   },
   {
@@ -52661,19 +51669,23 @@
   },
   {
    "from": "psiReal",
-   "to": "FPlus::FPlus.bound"
+   "to": "psiBuf::TentParams.zero_le_a_vanishes"
   },
   {
    "from": "psiReal",
-   "to": "FPlus::FPlus.continuous"
+   "to": "psiBuf::psiBuf.bound"
   },
   {
    "from": "psiReal",
-   "to": "FPlus::FPlus.cross_transport_comp"
+   "to": "psiBuf::psiBuf.continuous"
   },
   {
    "from": "psiReal",
-   "to": "FPlus::FPlus.mono"
+   "to": "psiBuf::psiBuf.mono"
+  },
+  {
+   "from": "psiReal",
+   "to": "psiBuf::psiBuf.self_taper_comp"
   },
   {
    "from": "psiReal::psiReal.continuous",
@@ -52721,19 +51733,23 @@
   },
   {
    "from": "wPlus",
-   "to": "FPlus::FPlus.bound"
+   "to": "psiBuf::TentParams.zero_le_a_vanishes"
   },
   {
    "from": "wPlus",
-   "to": "FPlus::FPlus.continuous"
+   "to": "psiBuf::psiBuf.bound"
   },
   {
    "from": "wPlus",
-   "to": "FPlus::FPlus.cross_transport_comp"
+   "to": "psiBuf::psiBuf.continuous"
   },
   {
    "from": "wPlus",
-   "to": "FPlus::FPlus.mono"
+   "to": "psiBuf::psiBuf.mono"
+  },
+  {
+   "from": "wPlus",
+   "to": "psiBuf::psiBuf.self_taper_comp"
   },
   {
    "from": "wPlus::wPlus.continuous",
@@ -52837,19 +51853,23 @@
   },
   {
    "from": "wTent",
-   "to": "FPlus::FPlus.bound"
+   "to": "psiBuf::TentParams.zero_le_a_vanishes"
   },
   {
    "from": "wTent",
-   "to": "FPlus::FPlus.continuous"
+   "to": "psiBuf::psiBuf.bound"
   },
   {
    "from": "wTent",
-   "to": "FPlus::FPlus.cross_transport_comp"
+   "to": "psiBuf::psiBuf.continuous"
   },
   {
    "from": "wTent",
-   "to": "FPlus::FPlus.mono"
+   "to": "psiBuf::psiBuf.mono"
+  },
+  {
+   "from": "wTent",
+   "to": "psiBuf::psiBuf.self_taper_comp"
   },
   {
    "from": "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
@@ -52927,7 +51947,7 @@
  "difficultyCounts": {
   "open": {
    "T1": 3,
-   "T2": 1,
+   "T2": 0,
    "T3": 0,
    "T4": 0,
    "T5": 0

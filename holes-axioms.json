@@ -258,7 +258,6 @@
   ],
   "FPlus::FPlus.continuous": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1055,5 +1054,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T05:16:10Z"
+ "generated": "2026-12-05T05:17:28Z"
 }

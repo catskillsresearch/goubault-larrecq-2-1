@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T05:16:11Z  
-**`sorry` occurrences:** 77 · 4 open · 81 blocked · 206 done + 2 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 24, 'provisional': 1, 'done': 37} · subgoals {'open': 4, 'blocked': 57, 'provisional': 1, 'done': 169} · 24 file(s) with `sorry`.
+**Updated:** 2026-12-05T05:17:29Z  
+**`sorry` occurrences:** 75 · 3 open · 81 blocked · 207 done + 2 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 24, 'provisional': 1, 'done': 37} · subgoals {'open': 3, 'blocked': 57, 'provisional': 1, 'done': 170} · 24 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -93,7 +93,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `Dissection::Dissection.union_eq_crescent_wayBelow` | subgoal of Jones Lemma 5.3 / errata | 0 |
 | done | `Dissection::Dissection.wayBelow_subset_of_mem` | subgoal of Jones §5.1 | 0 |
 | open | `FPlus::FPlus.bound` | subgoal of FPlus (untagged) | 1 |
-| open | `FPlus::FPlus.continuous` | subgoal of FPlus (untagged) | 1 |
+| done | `FPlus::FPlus.continuous` | subgoal of FPlus | 0 |
 | open | `FPlus::FPlus.cross_transport_comp` | subgoal of FPlus (untagged) | 1 |
 | open | `FPlus::FPlus.mono` | subgoal of FPlus (untagged) | 1 |
 | done | `FPlusReal::FPlusReal.continuous` | subgoal of FPlusReal | 0 |
@@ -313,7 +313,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `FPlus` |  | 5 | `FPlus::FPlus.bound`, `FPlus::FPlus.continuous`, `FPlus::FPlus.cross_transport_comp`, `FPlus::FPlus.mono` |
+| blocked | `FPlus` |  | 3 | `FPlus::FPlus.bound`, `FPlus::FPlus.cross_transport_comp`, `FPlus::FPlus.mono` |
 | done | `FPlusReal` |  | 0 |  |
 | done | `TentParams` | log-tent parameters (Component 4) | 0 |  |
 | done | `WPlusReal` |  | 0 |  |
