@@ -6,6 +6,7 @@ Component1 -hard-> Component6
 Component1 -hard-> Component7
 Component1 -hard-> Main
 Component1::component1_square_saturation -hard-> Component1
+Component1::component1_square_saturation -uses-> Main::V_isFS
 Component2 -hard-> Component3
 Component2 -hard-> Component5
 Component2 -hard-> Component6
@@ -27,19 +28,27 @@ Component5::active_upperClosure_props -hard-> Component5
 Component5::component5_capacity_and_separation -hard-> Component5
 Component5::component5_finite_separation -hard-> Component5
 Component5::component5_finite_separation -uses-> Component5::component5_capacity_and_separation
+Component5::component5_finite_separation -uses-> Main::V_isFS
 Component5::roundGrid_spec -hard-> Component5
 Component5::roundGrid_spec -uses-> Component5::component5_finite_separation
 Component6 -hard-> Component7
 Component6 -hard-> Main
 Component6::component6_scott_continuous -hard-> Component6
+Component6::component6_scott_continuous -uses-> Component7::component7_batch_reaching
+Component6::component6_scott_continuous -uses-> Main::V_isFS
 Component6::eval_tendsto_of_dSup -hard-> Component6
 Component7 -hard-> Main
 Component7::TentParams.choose -hard-> Component7
+Component7::TentParams.choose -uses-> Component7::component7_batch_reaching
+Component7::TentParams.choose -uses-> Component7::fin_batch_fs_pushforward_reach
 Component7::component7_batch_reaching -hard-> Component7
+Component7::component7_batch_reaching -uses-> Main::V_isFS
 Component7::fin_batch_fs_pushforward_reach -hard-> Component7
+Component7::fin_batch_fs_pushforward_reach -uses-> Component7::component7_batch_reaching
 Component7::finset_pos_min_and_max -hard-> Component7
 Component7::finset_pos_min_and_max -uses-> Component7::TentParams.choose
 Component7::single_fs_pushforward_reach -hard-> Component7
+Component7::single_fs_pushforward_reach -uses-> Component7::fin_batch_fs_pushforward_reach
 ContValuation -hard-> Component1
 ContValuation -hard-> Component2
 ContValuation -hard-> Component3
@@ -271,6 +280,7 @@ DirectedHelpers -hard-> profileRange
 DirectedHelpers -hard-> profileRep
 DirectedHelpers -hard-> psiBuf
 DirectedHelpers -hard-> rawTerm
+DirectedHelpers::directedOn_finset_ub -uses-> Component7::fin_batch_fs_pushforward_reach
 DirectedHelpers::directedOn_finset_ub -hard-> DirectedHelpers
 DirectedHelpers::directedOn_finset_ub -uses-> DirectedHelpers::directed_finset_cover_cofinal
 DirectedHelpers::directedOn_finset_ub -uses-> ScottOpen
@@ -481,6 +491,7 @@ IsFSDomain::IsFSDomain.dcpo_of_isLowerSet -hard-> IsFSDomain
 IsFSDomain::IsFSDomain.dcpo_of_isLowerSet -uses-> IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet
 IsFSDomain::IsFSDomain.dcpo_of_isLowerSet -uses-> SubprobValuation::SubprobSet.closed_dSup
 IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet -hard-> IsFSDomain
+IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet -uses-> Main::V_le_one_isFS
 IsFinitelySeparated -hard-> Component1
 IsFinitelySeparated -hard-> Component2
 IsFinitelySeparated -hard-> Component3
@@ -514,6 +525,7 @@ IsFinitelySeparated -hard-> rawTerm
 IsFinitelySeparated -hard-> sqFamily
 IsFinitelySeparated::IsFinitelySeparated.comp_self -hard-> IsFinitelySeparated
 IsFinitelySeparated::IsFinitelySeparated.comp_self -uses-> sqFamily::sqFamily.fs
+IsFinitelySeparated::IsFinitelySeparated.le_id -uses-> Component7::single_fs_pushforward_reach
 IsFinitelySeparated::IsFinitelySeparated.le_id -hard-> IsFinitelySeparated
 IsFinitelySeparated::IsFinitelySeparated.le_id -uses-> IsFinitelySeparated::IsFinitelySeparated.comp_self
 IsFinitelySeparated::IsFinitelySeparated.le_id -uses-> sqFamily::sqFamily.isLUB
@@ -550,6 +562,7 @@ IsSimpleValuation -hard-> profileRange
 IsSimpleValuation -hard-> profileRep
 IsSimpleValuation -hard-> psiBuf
 IsSimpleValuation -hard-> rawTerm
+IsSimpleValuation::IsSimpleValuation.basis_interpolation -uses-> Component7::component7_batch_reaching
 IsSimpleValuation::IsSimpleValuation.basis_interpolation -hard-> IsSimpleValuation
 IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis -hard-> IsSimpleValuation
 IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis -uses-> SubprobValuation
@@ -607,6 +620,7 @@ IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow -uses-> IsSimpleValuat
 IsSimpleValuation::IsSimpleValuation.toValuation_isSimple -hard-> IsSimpleValuation
 IsSimpleValuation::IsSimpleValuation.toValuation_isSimple -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open
 IsSimpleValuation::IsSimpleValuation.toValuation_isSimple -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent
+IsSimpleValuation::IsSimpleValuation.total_lt_top -uses-> Component7::component7_batch_reaching
 IsSimpleValuation::IsSimpleValuation.total_lt_top -hard-> IsSimpleValuation
 IsSimpleValuation::IsSimpleValuation.total_lt_top -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests
 IsSimpleValuation::IsSimpleValuation.total_lt_top -uses-> approxOp::approxOp.mono_simple
@@ -619,6 +633,7 @@ IsSimpleValuation::IsSimpleValuation.wayBelow_basis -uses-> approxOp::approxOp.m
 IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests -hard-> IsSimpleValuation
 IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join
 Main::V_isFS -hard-> Main
+Main::V_isFS -uses-> Main::V_le_one_isFS
 Main::V_le_one_isFS -hard-> Main
 Main::V_one_isFS_of_pointed -hard-> Main
 Main::V_one_twoPoint_not_FS -hard-> Main
@@ -755,6 +770,7 @@ ScottContinuous::ScottContinuous.comp -uses-> Component7::fin_batch_fs_pushforwa
 ScottContinuous::ScottContinuous.comp -uses-> Component7::single_fs_pushforward_reach
 ScottContinuous::ScottContinuous.comp -uses-> IsFSDomain::IsFSDomain.closed_under_retract
 ScottContinuous::ScottContinuous.comp -uses-> IsFinitelySeparated::IsFinitelySeparated.comp_self
+ScottContinuous::ScottContinuous.comp -uses-> Main::V_isFS
 ScottContinuous::ScottContinuous.comp -hard-> ScottContinuous
 ScottOpen -hard-> Component1
 ScottOpen -hard-> Component2
@@ -881,6 +897,7 @@ SubprobSet -hard-> profileRange
 SubprobSet -hard-> profileRep
 SubprobSet -hard-> psiBuf
 SubprobSet -hard-> rawTerm
+SubprobSet::SubprobSet.isLowerSet -uses-> Main::V_le_one_isFS
 SubprobSet::SubprobSet.isLowerSet -hard-> SubprobSet
 SubprobSet::SubprobSet.isLowerSet -uses-> SubprobValuation::SubprobValuation.wayBelow_basis
 SubprobValuation -hard-> Component1
@@ -911,7 +928,9 @@ SubprobValuation -hard-> profileRange
 SubprobValuation -hard-> profileRep
 SubprobValuation -hard-> psiBuf
 SubprobValuation -hard-> rawTerm
+SubprobValuation::SubprobSet.closed_dSup -uses-> Main::V_le_one_isFS
 SubprobValuation::SubprobSet.closed_dSup -hard-> SubprobValuation
+SubprobValuation::SubprobValuation.eq_subtype -uses-> Main::V_le_one_isFS
 SubprobValuation::SubprobValuation.eq_subtype -hard-> SubprobValuation
 SubprobValuation::SubprobValuation.wayBelow_basis -hard-> SubprobValuation
 SubprobValuation::SubprobValuation.wayBelow_of_ambient -hard-> SubprobValuation
@@ -1216,6 +1235,7 @@ approxOp::approxOp.eval_tendsto -uses-> approxOp::approxOp.kappa_term_tendsto
 approxOp::approxOp.eval_tendsto -uses-> approxOp::approxOp.rawTerm_tendsto
 approxOp::approxOp.finset_sum_ofReal -hard-> approxOp
 approxOp::approxOp.finset_sum_ofReal -uses-> approxOp::approxOp.eq_ofReal_of_finite
+approxOp::approxOp.ge_on_plateau -uses-> Component7::component7_batch_reaching
 approxOp::approxOp.ge_on_plateau -hard-> approxOp
 approxOp::approxOp.ge_sum_rawTerm -hard-> approxOp
 approxOp::approxOp.ge_sum_rawTerm -uses-> approxOp::approxOp.ge_on_plateau
@@ -2160,6 +2180,7 @@ sqFamily::sqFamily.directed -hard-> sqFamily
 sqFamily::sqFamily.dominated_pair -hard-> sqFamily
 sqFamily::sqFamily.dominated_pair -uses-> sqFamily::sqFamily.directed
 sqFamily::sqFamily.fs -uses-> Component1::component1_square_saturation
+sqFamily::sqFamily.fs -uses-> Component7::fin_batch_fs_pushforward_reach
 sqFamily::sqFamily.fs -hard-> sqFamily
 sqFamily::sqFamily.fs -uses-> sqFamily::sqFamily.isLUB
 sqFamily::sqFamily.isLUB -uses-> Component1::component1_square_saturation

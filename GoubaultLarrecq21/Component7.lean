@@ -81,7 +81,153 @@ theorem single_fs_pushforward_reach {D : Type*} [ContinuousDcpo D]
       ∀ U : ScottOpen D,
         σ U ≤ ENNReal.ofReal (1 - ε) *
           pushforward (f ∘ f) (ScottContinuous.comp (hFfs f hf).1 (hFfs f hf).1) ν U := by
-  sorry
+  -- Coefficients `1 - 1/(n+3)` increase to `1`, so scaling does not drop the supremum.
+  have hscale : ⨆ n : ℕ, ENNReal.ofReal (1 - 1 / ((n : ℝ) + 3)) = 1 := by
+    refine le_antisymm (iSup_le fun n => (ENNReal.ofReal_le_one).2 ?_) ?_
+    · have : 0 ≤ 1 / ((n : ℝ) + 3) := by positivity
+      linarith
+    · by_contra h
+      let s : ℝ≥0∞ := ⨆ n : ℕ, ENNReal.ofReal (1 - 1 / ((n : ℝ) + 3))
+      have hs_lt : s < 1 := lt_of_not_ge h
+      have hs_top : s ≠ ⊤ := (hs_lt.trans ENNReal.one_lt_top).ne
+      have hreal : s.toReal < 1 := by
+        simpa using ENNReal.toReal_strict_mono (by simp) hs_lt
+      have hgap : 0 < 1 - s.toReal := sub_pos.mpr hreal
+      obtain ⟨n, hn⟩ := exists_nat_gt (1 / (1 - s.toReal))
+      have hden : 1 / (1 - s.toReal) < (n : ℝ) + 3 := by linarith
+      have hfrac : 1 / ((n : ℝ) + 3) < 1 - s.toReal :=
+        (one_div_lt hgap (by positivity)).1 hden
+      have hgt : s.toReal < 1 - 1 / ((n : ℝ) + 3) := by linarith
+      have hle : ENNReal.ofReal (1 - 1 / ((n : ℝ) + 3)) ≤ s :=
+        le_iSup (fun n : ℕ => ENNReal.ofReal (1 - 1 / ((n : ℝ) + 3))) n
+      have hle' : 1 - 1 / ((n : ℝ) + 3) ≤ s.toReal :=
+        (ENNReal.ofReal_le_iff_le_toReal hs_top).1 hle
+      linarith
+  -- Scott openness hits the image of some `f ∈ F`.
+  have hhit (U : ScottOpen D) {x : D} (hx : x ∈ U) : ∃ f, f ∈ F ∧ f x ∈ U := by
+    have hneImg : ((fun f : D → D => f x) '' F).Nonempty := hFne.image _
+    have hdirImg : DirectedOn (· ≤ ·) ((fun f : D → D => f x) '' F) := by
+      intro a ha b hb
+      obtain ⟨f, hf, rfl⟩ := ha
+      obtain ⟨g, hg, rfl⟩ := hb
+      obtain ⟨h, hh, hfh, hgh⟩ := hFdir f hf g hg
+      exact ⟨h x, Set.mem_image_of_mem _ hh, hfh x, hgh x⟩
+    have hsup : Dcpo.dSup ((fun f : D → D => f x) '' F) hneImg hdirImg = x :=
+      IsLUB.unique (Dcpo.isLUB_dSup _ hneImg hdirImg) (hFlub x)
+    obtain ⟨_, ⟨f, hf, rfl⟩, hfU⟩ :=
+      U.scott ((fun f : D → D => f x) '' F) hneImg hdirImg (by rwa [hsup])
+    exact ⟨f, hf, hfU⟩
+  -- A larger map and a smaller `ε` dominate the scaled squared pushforward.
+  have hle_smul {ε δ : ℝ} {f h : D → D} (hf : f ∈ F) (hh : h ∈ F) (hδε : δ ≤ ε) (hfh : f ≤ h) :
+      ContValuation.smul (ENNReal.ofReal (1 - ε))
+          (pushforward (f ∘ f) (ScottContinuous.comp (hFfs f hf).1 (hFfs f hf).1) ν) ≤
+        ContValuation.smul (ENNReal.ofReal (1 - δ))
+          (pushforward (h ∘ h) (ScottContinuous.comp (hFfs h hh).1 (hFfs h hh).1) ν) := by
+    intro U
+    refine mul_le_mul' (ENNReal.ofReal_le_ofReal (by linarith)) ?_
+    refine ν.mono _ _ fun x hx => ?_
+    exact U.isUpper
+      (show (f ∘ f) x ≤ (h ∘ h) x from
+        calc
+          f (f x) ≤ h (f x) := hfh (f x)
+          _ ≤ h (h x) := (hFfs h hh).1.1 (hfh x)) hx
+  let S : Set (ContValuation D) :=
+    { μ | ∃ (ε : ℝ) (f : D → D) (hf : f ∈ F), 0 < ε ∧ ε < 1 / 2 ∧
+        μ = ContValuation.smul (ENNReal.ofReal (1 - ε))
+          (pushforward (f ∘ f) (ScottContinuous.comp (hFfs f hf).1 (hFfs f hf).1) ν) }
+  have hSne : S.Nonempty := by
+    obtain ⟨f, hf⟩ := hFne
+    exact ⟨ContValuation.smul (ENNReal.ofReal (1 - (1 : ℝ) / 4))
+        (pushforward (f ∘ f) (ScottContinuous.comp (hFfs f hf).1 (hFfs f hf).1) ν),
+      ⟨(1 : ℝ) / 4, f, hf, by norm_num, by norm_num, rfl⟩⟩
+  have hSdir : DirectedOn (· ≤ ·) S := by
+    intro μ hμ ρ hρ
+    obtain ⟨ε, f, hf, hε0, hεhalf, rfl⟩ := hμ
+    obtain ⟨δ, g, hg, hδ0, hδhalf, rfl⟩ := hρ
+    obtain ⟨h, hh, hfh, hgh⟩ := hFdir f hf g hg
+    let ε' : ℝ := min ε δ
+    have hε'0 : 0 < ε' := lt_min hε0 hδ0
+    have hε'half : ε' < 1 / 2 := lt_of_le_of_lt (min_le_left ε δ) hεhalf
+    let κ : ContValuation D :=
+      ContValuation.smul (ENNReal.ofReal (1 - ε'))
+        (pushforward (h ∘ h) (ScottContinuous.comp (hFfs h hh).1 (hFfs h hh).1) ν)
+    exact ⟨κ, ⟨ε', h, hh, hε'0, hε'half, rfl⟩,
+      hle_smul hf hh (min_le_left ε δ) hfh,
+      hle_smul hg hh (min_le_right ε δ) hgh⟩
+  -- `U = ⋃_f (f∘f)⁻¹ U`, so `ν` is the directed supremum of the scaled pushforwards.
+  have hνle : ν ≤ Dcpo.dSup S hSne hSdir := by
+    intro U
+    have hdSupU : Dcpo.dSup S hSne hSdir U = ⨆ μ : S, (μ : ContValuation D) U := rfl
+    rw [hdSupU]
+    let ι := {f : D → D // f ∈ F}
+    obtain ⟨f0, hf0⟩ := hFne
+    have hι : Nonempty ι := ⟨⟨f0, hf0⟩⟩
+    let V : ι → ScottOpen D := fun i =>
+      ScottOpen.preimage (i.1 ∘ i.1)
+        (ScottContinuous.comp (hFfs i.1 i.2).1 (hFfs i.1 i.2).1) U
+    have hdirV : Directed (· ⊆ ·) (fun i => (V i).carrier) := by
+      intro i j
+      obtain ⟨k, hk, hik, hjk⟩ := hFdir i.1 i.2 j.1 j.2
+      refine ⟨⟨k, hk⟩, ?_, ?_⟩
+      · intro x hx
+        exact U.isUpper
+          (show (i.1 ∘ i.1) x ≤ (k ∘ k) x from
+            calc
+              i.1 (i.1 x) ≤ k (i.1 x) := hik (i.1 x)
+              _ ≤ k (k x) := (hFfs k hk).1.1 (hik x)) hx
+      · intro x hx
+        exact U.isUpper
+          (show (j.1 ∘ j.1) x ≤ (k ∘ k) x from
+            calc
+              j.1 (j.1 x) ≤ k (j.1 x) := hjk (j.1 x)
+              _ ≤ k (k x) := (hFfs k hk).1.1 (hjk x)) hx
+    have hUnion : U.carrier = ⋃ i, (V i).carrier := by
+      ext x
+      constructor
+      · intro hx
+        obtain ⟨f, hf, hfx⟩ := hhit U hx
+        obtain ⟨h, hh, hhfx⟩ := hhit U hfx
+        obtain ⟨k, hk, hfk, hhk⟩ := hFdir f hf h hh
+        have hkU : (k ∘ k) x ∈ U :=
+          U.isUpper
+            (show h (f x) ≤ k (k x) from
+              calc
+                h (f x) ≤ h (k x) := (hFfs h hh).1.1 (hfk x)
+                _ ≤ k (k x) := hhk (k x)) hhfx
+        exact Set.mem_iUnion.mpr ⟨⟨k, hk⟩, hkU⟩
+      · intro hx
+        obtain ⟨i, hi⟩ := Set.mem_iUnion.mp hx
+        exact U.isUpper
+          ((IsFinitelySeparated.le_id (hFfs i.1 i.2) (i.1 x)).trans
+            (IsFinitelySeparated.le_id (hFfs i.1 i.2) x)) hi
+    rw [ν.scott ι V U hι hdirV hUnion]
+    refine iSup_le fun i => ?_
+    have ha : ν (V i) =
+        ⨆ n : ℕ, ENNReal.ofReal (1 - 1 / ((n : ℝ) + 3)) * ν (V i) := by
+      calc
+        ν (V i) = 1 * ν (V i) := (one_mul _).symm
+        _ = (⨆ n : ℕ, ENNReal.ofReal (1 - 1 / ((n : ℝ) + 3))) * ν (V i) := by
+          rw [hscale]
+        _ = ⨆ n : ℕ, ENNReal.ofReal (1 - 1 / ((n : ℝ) + 3)) * ν (V i) :=
+          ENNReal.iSup_mul _ _
+    rw [ha]
+    refine iSup_le fun n => ?_
+    have hεpos : 0 < 1 / ((n : ℝ) + 3) := by positivity
+    have hεlt : 1 / ((n : ℝ) + 3) < 1 / 2 := by
+      rw [div_lt_div_iff₀ (by positivity) (by norm_num)]
+      have : (0 : ℝ) ≤ n := Nat.cast_nonneg n
+      linarith
+    let μn : ContValuation D :=
+      ContValuation.smul (ENNReal.ofReal (1 - 1 / ((n : ℝ) + 3)))
+        (pushforward (i.1 ∘ i.1)
+          (ScottContinuous.comp (hFfs i.1 i.2).1 (hFfs i.1 i.2).1) ν)
+    have hmem : μn ∈ S := ⟨1 / ((n : ℝ) + 3), i.1, i.2, hεpos, hεlt, rfl⟩
+    have hval : μn U = ENNReal.ofReal (1 - 1 / ((n : ℝ) + 3)) * ν (V i) := rfl
+    rw [← hval]
+    exact le_iSup (fun μ : S => (μ : ContValuation D) U) ⟨μn, hmem⟩
+  obtain ⟨μ, hμ, hσμ⟩ := hwb S hSne hSdir hνle
+  obtain ⟨ε, f, hf, hε0, hεhalf, rfl⟩ := hμ
+  exact ⟨ε, f, hf, hε0, hεhalf, fun U => hσμ U⟩
 
 /-- **Subgoal** (Component 7.1b): finite batch of way-below pairs reached by one scaled FS pushforward. -/
 theorem fin_batch_fs_pushforward_reach {D : Type*} [ContinuousDcpo D]
@@ -92,7 +238,51 @@ theorem fin_batch_fs_pushforward_reach {D : Type*} [ContinuousDcpo D]
       ∀ (i : Fin L) (U : ScottOpen D),
         σ i U ≤ ENNReal.ofReal (1 - ε) *
           pushforward (f ∘ f) (ScottContinuous.comp hf.1 hf.1) (ν i) U := by
-  sorry
+  classical
+  obtain ⟨F, hFne, hFdir, hFfs, hFlub⟩ := hFS
+  by_cases hL : L = 0
+  · subst hL
+    obtain ⟨f, hf⟩ := hFne
+    refine ⟨(1 : ℝ) / 4, f, hFfs f hf, by norm_num, by norm_num, ?_⟩
+    intro i
+    nomatch i
+  · haveI : DecidableEq (D → D) := Classical.typeDecidableEq (D → D)
+    have hsingle : ∀ i : Fin L,
+        ∃ ε : ℝ, ∃ f : D → D, ∃ hf : f ∈ F,
+          0 < ε ∧ ε < 1 / 2 ∧ ∀ U : ScottOpen D,
+            σ i U ≤ ENNReal.ofReal (1 - ε) *
+              pushforward (f ∘ f) (ScottContinuous.comp (hFfs f hf).1 (hFfs f hf).1) (ν i) U :=
+      fun i => single_fs_pushforward_reach F hFne hFdir hFfs hFlub (hwb i)
+    choose ε f hf hε0 hεhalf hreach using hsingle
+    have hpos : 0 < L := Nat.pos_of_ne_zero hL
+    haveI : Nonempty (Fin L) := ⟨⟨0, hpos⟩⟩
+    obtain ⟨i0, -, hi0⟩ :=
+      Finset.exists_min_image (Finset.univ : Finset (Fin L)) ε Finset.univ_nonempty
+    let ε0 : ℝ := ε i0
+    have hε0le : ∀ i, ε0 ≤ ε i := fun i => hi0 i (Finset.mem_univ _)
+    let fs : Finset (D → D) := Finset.univ.image f
+    have hfs : ∀ a ∈ fs, a ∈ F := by
+      intro a ha
+      obtain ⟨i, -, rfl⟩ := Finset.mem_image.mp ha
+      exact hf i
+    obtain ⟨g, hg, hgub⟩ := directedOn_finset_ub hFne hFdir fs hfs
+    refine ⟨ε0, g, hFfs g hg, hε0 i0, hεhalf i0, ?_⟩
+    intro i U
+    have hfg : f i ≤ g := hgub (f i) (Finset.mem_image.mpr ⟨i, Finset.mem_univ _, rfl⟩)
+    have hsc : ENNReal.ofReal (1 - ε i) ≤ ENNReal.ofReal (1 - ε0) :=
+      ENNReal.ofReal_le_ofReal (by linarith [hε0le i])
+    have hpush :
+        pushforward ((f i) ∘ (f i))
+            (ScottContinuous.comp (hFfs (f i) (hf i)).1 (hFfs (f i) (hf i)).1) (ν i) U ≤
+          pushforward (g ∘ g)
+            (ScottContinuous.comp (hFfs g hg).1 (hFfs g hg).1) (ν i) U := by
+      refine (ν i).mono _ _ fun x hx => ?_
+      exact U.isUpper
+        (show ((f i) ∘ (f i)) x ≤ (g ∘ g) x from
+          calc
+            f i (f i x) ≤ g (f i x) := hfg (f i x)
+            _ ≤ g (g x) := (hFfs g hg).1.1 (hfg x)) hx
+    exact (hreach i U).trans (mul_le_mul' hsc hpush)
 
 /-- **Subgoal** (Component 7.2b): positive floor and finite ceiling for nonzero cell masses. -/
 theorem finset_pos_min_and_max {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
@@ -201,6 +391,31 @@ theorem component7_batch_reaching {D : Type*} [ContinuousDcpo D]
       (hEta : eta (component2_profile_anchor hf) p < 1 / 2),
       ∀ i, u i ≤ approxOp (component2_profile_anchor hf) p
         (ScottContinuous.comp hf.1 hf.1) (x i) := by
-  sorry
+  classical
+  haveI : DecidableEq D := Classical.typeDecidableEq D
+  let ν : Fin n → ContValuation D :=
+    fun i => Classical.choose (IsSimpleValuation.basis_interpolation (hwb i))
+  have hν : ∀ i, IsSimpleValuation (ν i) ∧ u i ≪ ν i ∧ ν i ≤ x i :=
+    fun i => Classical.choose_spec (IsSimpleValuation.basis_interpolation (hwb i))
+  have hfin : ∀ i, ν i (ScottOpen.univ D) < ⊤ :=
+    fun i => IsSimpleValuation.total_lt_top (hν i).1
+  obtain ⟨ε, f, hf, hε0, hεhalf, hreach⟩ :=
+    fin_batch_fs_pushforward_reach hFS n u ν fun i => (hν i).2.1
+  set P := component2_profile_anchor hf
+  have hg : ScottContinuous (f ∘ f) := ScottContinuous.comp hf.1 hf.1
+  obtain ⟨p, heta_le, hEta, hupper, hlower⟩ :=
+    TentParams.choose P hε0 hεhalf n ν hfin
+  refine ⟨f, hf, p, hEta, fun i => ?_⟩
+  intro U
+  have h1 : u i U ≤ ENNReal.ofReal (1 - ε) * pushforward (f ∘ f) hg (ν i) U := hreach i U
+  have h2 : ENNReal.ofReal (1 - ε) * pushforward (f ∘ f) hg (ν i) U ≤
+      ENNReal.ofReal (1 - eta P p) * pushforward (f ∘ f) hg (ν i) U :=
+    mul_le_mul_left (ENNReal.ofReal_le_ofReal (by linarith)) _
+  have h3 : ENNReal.ofReal (1 - eta P p) * pushforward (f ∘ f) hg (ν i) U ≤
+      approxOp P p hg (ν i) U :=
+    approxOp.ge_on_plateau P p hg (ν i) (hfin i) (hupper i) (hlower i) U
+  have h4 : approxOp P p hg (ν i) U ≤ approxOp P p hg (x i) U :=
+    (component6_scott_continuous P p hEta hg).1 (hν i).2.2 U
+  exact h1.trans (h2.trans (h3.trans h4))
 
 end GoubaultLarrecq21

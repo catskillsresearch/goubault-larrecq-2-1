@@ -67,13 +67,11 @@
   ],
   "Component7::component7_batch_reaching": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "Component7::fin_batch_fs_pushforward_reach": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -84,7 +82,6 @@
   ],
   "Component7::single_fs_pushforward_reach": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -447,13 +444,11 @@
   ],
   "Main::V_isFS": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "Main::V_le_one_isFS": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1625,5 +1620,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T13:52:33Z"
+ "generated": "2026-12-05T14:16:16Z"
 }

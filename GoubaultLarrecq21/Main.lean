@@ -85,16 +85,40 @@ See `passs1.md` § “Relation to Xi–Shen–Zhao (2026): intersection vs. exte
 open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
-/-- **Subgoal** (V_isFS): open tip — body contains `sorry`. -/
-
+/-- **Subgoal** (Main Theorem A): `V(D)` is an FS-domain. -/
 theorem V_isFS {D : Type*} [Dcpo D] (hFS : IsFSDomain D) :
-    IsFSDomain (ContValuation D) :=
-  sorry
-/-- **Subgoal** (V_le_one_isFS): open tip — body contains `sorry`. -/
+    IsFSDomain (ContValuation D) := by
+  classical
+  letI : ContinuousDcpo D := IsFSDomain.implies_continuous hFS
+  letI : ContinuousDcpo (ContValuation D) :=
+    IsSimpleValuation.instContinuousDcpoContValuation D
+  let H : Set (ContValuation D → ContValuation D) :=
+    { Q | ∃ (f : D → D) (hf : IsFinitelySeparated f) (p : TentParams)
+            (_hEta : eta (component2_profile_anchor hf) p < 1 / 2),
+            Q = approxOp (component2_profile_anchor hf) p
+              (ScottContinuous.comp hf.1 hf.1) }
+  have hH_nonempty : H.Nonempty := by
+    obtain ⟨f, hf, p, hEta, _⟩ :=
+      component7_batch_reaching hFS 0 Fin.elim0 Fin.elim0 (fun i => i.elim0)
+    exact ⟨_, f, hf, p, hEta, rfl⟩
+  have hH_fs : ∀ Q ∈ H, IsFinitelySeparated Q := by
+    rintro _ ⟨f, hf, p, hEta, rfl⟩
+    exact ⟨component6_scott_continuous _ p hEta (ScottContinuous.comp hf.1 hf.1),
+           component5_finite_separation _ p hEta (ScottContinuous.comp hf.1 hf.1)⟩
+  have hH_batch : ∀ (n : ℕ) (u x : Fin n → ContValuation D),
+      (∀ i, u i ≪ x i) → ∃ Q ∈ H, ∀ i, u i ≤ Q (x i) := by
+    intro n u x hwb
+    obtain ⟨f, hf, p, hEta, hreach⟩ := component7_batch_reaching hFS n u x hwb
+    exact ⟨_, ⟨f, hf, p, hEta, rfl⟩, hreach⟩
+  exact component1_square_saturation H hH_nonempty hH_fs hH_batch
 
+/-- **Subgoal** (Main Theorem B): `V_≤1(D)` is an FS-domain. -/
 theorem V_le_one_isFS {D : Type*} [Dcpo D] (hFS : IsFSDomain D) :
-    IsFSDomain (SubprobValuation D) :=
-  sorry
+    IsFSDomain (SubprobValuation D) := by
+  classical
+  simpa [SubprobValuation.eq_subtype] using
+    IsFSDomain.subdcpo_of_isLowerSet (V_isFS hFS) (SubprobSet D)
+      (SubprobSet.isLowerSet D) (SubprobSet.closed_dSup D)
 /-- **Subgoal** (prob_retract_of_subprob): open tip — body contains `sorry`. -/
 
 lemma prob_retract_of_subprob {D : Type*} [Dcpo D] [OrderBot D] :

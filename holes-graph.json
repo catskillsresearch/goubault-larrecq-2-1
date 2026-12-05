@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T13:52:34Z",
+ "updated": "2026-12-05T14:16:16Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 8,
+ "sorryCount": 3,
  "counts": {
-  "open": 9,
-  "blocked": 2,
-  "provisional": 5,
-  "done": 462
+  "open": 3,
+  "blocked": 1,
+  "provisional": 0,
+  "done": 474
  },
  "goalCounts": {
-  "open": 1,
-  "blocked": 2,
-  "provisional": 5,
-  "done": 66
+  "open": 0,
+  "blocked": 1,
+  "provisional": 0,
+  "done": 73
  },
  "subgoalCounts": {
-  "open": 8,
+  "open": 3,
   "blocked": 0,
   "provisional": 0,
-  "done": 396
+  "done": 401
  },
  "untagged": [
   "Component1::component1_square_saturation",
@@ -195,7 +195,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "Component1::component1_square_saturation",
     "ContValuation",
@@ -253,10 +253,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "Misc"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "Component1::component1_square_saturation",
@@ -307,7 +305,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "Component1",
     "Component2::cell_dom_aux",
@@ -372,11 +370,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "Component1",
-    "Misc"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "Component2::cell_dom_aux",
@@ -485,7 +480,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "Component1",
     "Component2",
@@ -547,12 +542,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "Component1",
-    "Component2",
-    "Misc"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "Component3::ScottOpen.upper_preimage",
@@ -629,7 +620,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "Component1",
     "Component2",
@@ -701,13 +692,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Misc"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "Component5::active_upperClosure_props",
@@ -851,7 +837,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "Component1",
     "Component2",
@@ -918,14 +904,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "Misc"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "Component6::component6_scott_continuous",
@@ -994,19 +974,15 @@
    "sectionTitle": "Proof components 1–7",
    "paper": "Component 7: batch reaching",
    "file": "GoubaultLarrecq21/Component7.lean",
-   "sorryCount": 3,
-   "holes": [
-    "single_fs_pushforward_reach",
-    "fin_batch_fs_pushforward_reach",
-    "component7_batch_reaching"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 5
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "Component1",
     "Component2",
@@ -1072,18 +1048,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "Component6",
-    "Component7::component7_batch_reaching",
-    "Component7::fin_batch_fs_pushforward_reach",
-    "Component7::single_fs_pushforward_reach",
-    "Misc"
-   ],
-   "detail": "3 sorry: single_fs_pushforward_reach, fin_batch_fs_pushforward_reach, component7_batch_reaching"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "Component7::TentParams.choose",
@@ -1125,10 +1091,8 @@
    "parentGoal": "Component7",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component7.lean",
-   "sorryCount": 1,
-   "holes": [
-    "component7_batch_reaching"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
@@ -1137,37 +1101,21 @@
    "doc": "**Subgoal** (Component 7): finite-batch reaching via profile approxOp.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
-    "ScottContinuous::ScottContinuous.comp"
+    "Component6::component6_scott_continuous",
+    "Component7::TentParams.choose",
+    "Component7::fin_batch_fs_pushforward_reach",
+    "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
+    "IsSimpleValuation::IsSimpleValuation.total_lt_top",
+    "ScottContinuous::ScottContinuous.comp",
+    "approxOp::approxOp.ge_on_plateau"
    ],
    "blockers": [],
-   "detail": "sorry: component7_batch_reaching — subgoal of Component 7 (in Component7) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 65.0,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "99 tokens; 3 binders; cites 1; heavy: approxOp, profile, batch reaching",
-    "features": {
-     "tokens": 99,
-     "binders": 3,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [
-      "approxOp",
-      "profile",
-      "batch reaching",
-      "component"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: component7_batch_reaching — subgoal of Component 7 (in Component7) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component7::fin_batch_fs_pushforward_reach",
@@ -1179,10 +1127,8 @@
    "parentGoal": "Component7",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component7.lean",
-   "sorryCount": 1,
-   "holes": [
-    "fin_batch_fs_pushforward_reach"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
@@ -1191,35 +1137,19 @@
    "doc": "**Subgoal** (Component 7.1b): finite batch of way-below pairs reached by one scaled FS pushforward.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
-    "ScottContinuous::ScottContinuous.comp"
+    "Component7::TentParams.choose",
+    "Component7::single_fs_pushforward_reach",
+    "DirectedHelpers::directedOn_finset_ub",
+    "ScottContinuous::ScottContinuous.comp",
+    "sqFamily::sqFamily.fs"
    ],
    "blockers": [],
-   "detail": "sorry: fin_batch_fs_pushforward_reach — subgoal of Component 7.1b (in Component7) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 67.3,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "113 tokens; 3 binders; cites 1; heavy: way-below, component",
-    "features": {
-     "tokens": 113,
-     "binders": 3,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [
-      "way-below",
-      "component"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: fin_batch_fs_pushforward_reach — subgoal of Component 7.1b (in Component7) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component7::finset_pos_min_and_max",
@@ -1259,10 +1189,8 @@
    "parentGoal": "Component7",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component7.lean",
-   "sorryCount": 1,
-   "holes": [
-    "single_fs_pushforward_reach"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
@@ -1271,35 +1199,16 @@
    "doc": "**Subgoal** (Component 7.1a): single way-below pair reached by scaled FS pushforward.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
+    "IsFinitelySeparated::IsFinitelySeparated.le_id",
     "ScottContinuous::ScottContinuous.comp"
    ],
    "blockers": [],
-   "detail": "sorry: single_fs_pushforward_reach — subgoal of Component 7.1a (in Component7) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 77.8,
-    "tier": "T5",
-    "tierName": "major theorem",
-    "reason": "158 tokens; 5 binders; cites 1; heavy: way-below, component",
-    "features": {
-     "tokens": 158,
-     "binders": 5,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [
-      "way-below",
-      "component"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: single_fs_pushforward_reach — subgoal of Component 7.1a (in Component7) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "ContValuation",
@@ -4122,10 +4031,8 @@
    "sectionTitle": "Main theorems",
    "paper": "Main theorems (V, V_≤1, V_1)",
    "file": "GoubaultLarrecq21/Main.lean",
-   "sorryCount": 5,
+   "sorryCount": 3,
    "holes": [
-    "V_isFS",
-    "V_le_one_isFS",
     "prob_retract_of_subprob",
     "V_one_isFS_of_pointed",
     "V_one_twoPoint_not_FS"
@@ -4205,20 +4112,11 @@
     "wTentReal"
    ],
    "blockers": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "Component6",
-    "Component7",
-    "Main::V_isFS",
-    "Main::V_le_one_isFS",
     "Main::V_one_isFS_of_pointed",
     "Main::V_one_twoPoint_not_FS",
-    "Main::prob_retract_of_subprob",
-    "Misc"
+    "Main::prob_retract_of_subprob"
    ],
-   "detail": "5 sorry: V_isFS, V_le_one_isFS, prob_retract_of_subprob, V_one_isFS_of_pointed, V_one_twoPoint_not_FS"
+   "detail": "3 sorry: prob_retract_of_subprob, V_one_isFS_of_pointed, V_one_twoPoint_not_FS"
   },
   {
    "id": "Main::V_isFS",
@@ -4226,46 +4124,33 @@
    "kind": "subgoal",
    "section": "Main",
    "sectionTitle": "Main theorems",
-   "paper": "subgoal of V_isFS",
+   "paper": "subgoal of Main Theorem A",
    "parentGoal": "Main",
    "tagged": true,
    "file": "GoubaultLarrecq21/Main.lean",
-   "sorryCount": 1,
-   "holes": [
-    "V_isFS"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (V_isFS): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Main Theorem A): `V(D)` is an FS-domain.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "Component1::component1_square_saturation",
+    "Component5::component5_finite_separation",
+    "Component6::component6_scott_continuous",
+    "Component7::component7_batch_reaching",
+    "ScottContinuous::ScottContinuous.comp"
+   ],
    "blockers": [],
-   "detail": "sorry: V_isFS — subgoal of V_isFS (in Main) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 14.0,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "24 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 24,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: V_isFS — subgoal of Main Theorem A (in Main) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Main::V_le_one_isFS",
@@ -4273,46 +4158,33 @@
    "kind": "subgoal",
    "section": "Main",
    "sectionTitle": "Main theorems",
-   "paper": "subgoal of V_le_one_isFS",
+   "paper": "subgoal of Main Theorem B",
    "parentGoal": "Main",
    "tagged": true,
    "file": "GoubaultLarrecq21/Main.lean",
-   "sorryCount": 1,
-   "holes": [
-    "V_le_one_isFS"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (V_le_one_isFS): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Main Theorem B): `V_≤1(D)` is an FS-domain.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet",
+    "Main::V_isFS",
+    "SubprobSet::SubprobSet.isLowerSet",
+    "SubprobValuation::SubprobSet.closed_dSup",
+    "SubprobValuation::SubprobValuation.eq_subtype"
+   ],
    "blockers": [],
-   "detail": "sorry: V_le_one_isFS — subgoal of V_le_one_isFS (in Main) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 14.0,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "24 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 24,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: V_le_one_isFS — subgoal of Main Theorem B (in Main) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Main::V_one_isFS_of_pointed",
@@ -4470,9 +4342,9 @@
     "theorem": 1
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -4529,7 +4401,7 @@
     "wTentReal"
    ],
    "blockers": [],
-   "detail": "No sorry; not yet in VERIFIED (build + review, then add)."
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "Misc::mul_log_div_le_sub",
@@ -15786,6 +15658,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "Component1::component1_square_saturation",
+   "to": "Main::V_isFS",
+   "kind": "uses"
+  },
+  {
    "from": "Component2",
    "to": "Component3",
    "kind": "hard"
@@ -15891,6 +15768,11 @@
    "kind": "uses"
   },
   {
+   "from": "Component5::component5_finite_separation",
+   "to": "Main::V_isFS",
+   "kind": "uses"
+  },
+  {
    "from": "Component5::roundGrid_spec",
    "to": "Component5",
    "kind": "subgoal"
@@ -15916,6 +15798,16 @@
    "kind": "subgoal"
   },
   {
+   "from": "Component6::component6_scott_continuous",
+   "to": "Component7::component7_batch_reaching",
+   "kind": "uses"
+  },
+  {
+   "from": "Component6::component6_scott_continuous",
+   "to": "Main::V_isFS",
+   "kind": "uses"
+  },
+  {
    "from": "Component6::eval_tendsto_of_dSup",
    "to": "Component6",
    "kind": "subgoal"
@@ -15931,14 +15823,34 @@
    "kind": "subgoal"
   },
   {
+   "from": "Component7::TentParams.choose",
+   "to": "Component7::component7_batch_reaching",
+   "kind": "uses"
+  },
+  {
+   "from": "Component7::TentParams.choose",
+   "to": "Component7::fin_batch_fs_pushforward_reach",
+   "kind": "uses"
+  },
+  {
    "from": "Component7::component7_batch_reaching",
    "to": "Component7",
    "kind": "subgoal"
   },
   {
+   "from": "Component7::component7_batch_reaching",
+   "to": "Main::V_isFS",
+   "kind": "uses"
+  },
+  {
    "from": "Component7::fin_batch_fs_pushforward_reach",
    "to": "Component7",
    "kind": "subgoal"
+  },
+  {
+   "from": "Component7::fin_batch_fs_pushforward_reach",
+   "to": "Component7::component7_batch_reaching",
+   "kind": "uses"
   },
   {
    "from": "Component7::finset_pos_min_and_max",
@@ -15954,6 +15866,11 @@
    "from": "Component7::single_fs_pushforward_reach",
    "to": "Component7",
    "kind": "subgoal"
+  },
+  {
+   "from": "Component7::single_fs_pushforward_reach",
+   "to": "Component7::fin_batch_fs_pushforward_reach",
+   "kind": "uses"
   },
   {
    "from": "ContValuation",
@@ -17112,6 +17029,11 @@
   },
   {
    "from": "DirectedHelpers::directedOn_finset_ub",
+   "to": "Component7::fin_batch_fs_pushforward_reach",
+   "kind": "uses"
+  },
+  {
+   "from": "DirectedHelpers::directedOn_finset_ub",
    "to": "DirectedHelpers",
    "kind": "subgoal"
   },
@@ -18161,6 +18083,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet",
+   "to": "Main::V_le_one_isFS",
+   "kind": "uses"
+  },
+  {
    "from": "IsFinitelySeparated",
    "to": "Component1",
    "kind": "hard"
@@ -18323,6 +18250,11 @@
   {
    "from": "IsFinitelySeparated::IsFinitelySeparated.comp_self",
    "to": "sqFamily::sqFamily.fs",
+   "kind": "uses"
+  },
+  {
+   "from": "IsFinitelySeparated::IsFinitelySeparated.le_id",
+   "to": "Component7::single_fs_pushforward_reach",
    "kind": "uses"
   },
   {
@@ -18504,6 +18436,11 @@
    "from": "IsSimpleValuation",
    "to": "rawTerm",
    "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
+   "to": "Component7::component7_batch_reaching",
+   "kind": "uses"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
@@ -18792,6 +18729,11 @@
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
+   "to": "Component7::component7_batch_reaching",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
   },
@@ -18849,6 +18791,11 @@
    "from": "Main::V_isFS",
    "to": "Main",
    "kind": "subgoal"
+  },
+  {
+   "from": "Main::V_isFS",
+   "to": "Main::V_le_one_isFS",
+   "kind": "uses"
   },
   {
    "from": "Main::V_le_one_isFS",
@@ -19532,6 +19479,11 @@
   },
   {
    "from": "ScottContinuous::ScottContinuous.comp",
+   "to": "Main::V_isFS",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottContinuous::ScottContinuous.comp",
    "to": "ScottContinuous",
    "kind": "subgoal"
   },
@@ -20162,6 +20114,11 @@
   },
   {
    "from": "SubprobSet::SubprobSet.isLowerSet",
+   "to": "Main::V_le_one_isFS",
+   "kind": "uses"
+  },
+  {
+   "from": "SubprobSet::SubprobSet.isLowerSet",
    "to": "SubprobSet",
    "kind": "subgoal"
   },
@@ -20312,8 +20269,18 @@
   },
   {
    "from": "SubprobValuation::SubprobSet.closed_dSup",
+   "to": "Main::V_le_one_isFS",
+   "kind": "uses"
+  },
+  {
+   "from": "SubprobValuation::SubprobSet.closed_dSup",
    "to": "SubprobValuation",
    "kind": "subgoal"
+  },
+  {
+   "from": "SubprobValuation::SubprobValuation.eq_subtype",
+   "to": "Main::V_le_one_isFS",
+   "kind": "uses"
   },
   {
    "from": "SubprobValuation::SubprobValuation.eq_subtype",
@@ -21833,6 +21800,11 @@
   {
    "from": "approxOp::approxOp.finset_sum_ofReal",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.ge_on_plateau",
+   "to": "Component7::component7_batch_reaching",
    "kind": "uses"
   },
   {
@@ -26557,6 +26529,11 @@
   },
   {
    "from": "sqFamily::sqFamily.fs",
+   "to": "Component7::fin_batch_fs_pushforward_reach",
+   "kind": "uses"
+  },
+  {
+   "from": "sqFamily::sqFamily.fs",
    "to": "sqFamily",
    "kind": "subgoal"
   },
@@ -28516,6 +28493,10 @@
    "to": "Component1"
   },
   {
+   "from": "Component1::component1_square_saturation",
+   "to": "Main::V_isFS"
+  },
+  {
    "from": "Component2",
    "to": "Component3"
   },
@@ -28560,6 +28541,10 @@
    "to": "Component5::component5_capacity_and_separation"
   },
   {
+   "from": "Component5::component5_finite_separation",
+   "to": "Main::V_isFS"
+  },
+  {
    "from": "Component5::roundGrid_spec",
    "to": "Component5::component5_finite_separation"
   },
@@ -28572,6 +28557,10 @@
    "to": "Component6"
   },
   {
+   "from": "Component6::component6_scott_continuous",
+   "to": "Component7::component7_batch_reaching"
+  },
+  {
    "from": "Component6::eval_tendsto_of_dSup",
    "to": "Component6"
   },
@@ -28581,15 +28570,19 @@
   },
   {
    "from": "Component7::TentParams.choose",
-   "to": "Component7"
+   "to": "Component7::fin_batch_fs_pushforward_reach"
   },
   {
    "from": "Component7::component7_batch_reaching",
    "to": "Component7"
   },
   {
+   "from": "Component7::component7_batch_reaching",
+   "to": "Main::V_isFS"
+  },
+  {
    "from": "Component7::fin_batch_fs_pushforward_reach",
-   "to": "Component7"
+   "to": "Component7::component7_batch_reaching"
   },
   {
    "from": "Component7::finset_pos_min_and_max",
@@ -28597,7 +28590,7 @@
   },
   {
    "from": "Component7::single_fs_pushforward_reach",
-   "to": "Component7"
+   "to": "Component7::fin_batch_fs_pushforward_reach"
   },
   {
    "from": "ContValuation",
@@ -28782,6 +28775,10 @@
   {
    "from": "DirectedHelpers",
    "to": "ScottOpen"
+  },
+  {
+   "from": "DirectedHelpers::directedOn_finset_ub",
+   "to": "Component7::fin_batch_fs_pushforward_reach"
   },
   {
    "from": "DirectedHelpers::directedOn_finset_ub",
@@ -29124,6 +29121,10 @@
    "to": "IsFSDomain"
   },
   {
+   "from": "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet",
+   "to": "Main::V_le_one_isFS"
+  },
+  {
    "from": "IsFinitelySeparated",
    "to": "IsFSDomain"
   },
@@ -29138,6 +29139,10 @@
   {
    "from": "IsFinitelySeparated::IsFinitelySeparated.comp_self",
    "to": "sqFamily::sqFamily.fs"
+  },
+  {
+   "from": "IsFinitelySeparated::IsFinitelySeparated.le_id",
+   "to": "Component7::single_fs_pushforward_reach"
   },
   {
    "from": "IsFinitelySeparated::IsFinitelySeparated.le_id",
@@ -29158,6 +29163,10 @@
   {
    "from": "IsSimpleValuation",
    "to": "component6ElementaryTransport"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
+   "to": "Component7::component7_batch_reaching"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
@@ -29309,7 +29318,7 @@
   },
   {
    "from": "Main::V_isFS",
-   "to": "Main"
+   "to": "Main::V_le_one_isFS"
   },
   {
    "from": "Main::V_le_one_isFS",
@@ -29442,14 +29451,6 @@
   {
    "from": "ScottContinuous",
    "to": "ScottOpen"
-  },
-  {
-   "from": "ScottContinuous::ScottContinuous.comp",
-   "to": "Component7::component7_batch_reaching"
-  },
-  {
-   "from": "ScottContinuous::ScottContinuous.comp",
-   "to": "Component7::fin_batch_fs_pushforward_reach"
   },
   {
    "from": "ScottContinuous::ScottContinuous.comp",
@@ -29589,6 +29590,10 @@
   },
   {
    "from": "SubprobSet::SubprobSet.isLowerSet",
+   "to": "Main::V_le_one_isFS"
+  },
+  {
+   "from": "SubprobSet::SubprobSet.isLowerSet",
    "to": "SubprobSet"
   },
   {
@@ -29601,7 +29606,15 @@
   },
   {
    "from": "SubprobValuation::SubprobSet.closed_dSup",
+   "to": "Main::V_le_one_isFS"
+  },
+  {
+   "from": "SubprobValuation::SubprobSet.closed_dSup",
    "to": "SubprobValuation"
+  },
+  {
+   "from": "SubprobValuation::SubprobValuation.eq_subtype",
+   "to": "Main::V_le_one_isFS"
   },
   {
    "from": "SubprobValuation::SubprobValuation.eq_subtype",
@@ -30034,6 +30047,10 @@
   {
    "from": "approxOp::approxOp.finset_sum_ofReal",
    "to": "approxOp::approxOp.eq_ofReal_of_finite"
+  },
+  {
+   "from": "approxOp::approxOp.ge_on_plateau",
+   "to": "Component7::component7_batch_reaching"
   },
   {
    "from": "approxOp::approxOp.ge_on_plateau",
@@ -31465,6 +31482,10 @@
   },
   {
    "from": "sqFamily::sqFamily.fs",
+   "to": "Component7::fin_batch_fs_pushforward_reach"
+  },
+  {
+   "from": "sqFamily::sqFamily.fs",
    "to": "sqFamily::sqFamily.isLUB"
   },
   {
@@ -32298,11 +32319,11 @@
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 4,
+   "T1": 2,
    "T2": 0,
    "T3": 1,
-   "T4": 2,
-   "T5": 1
+   "T4": 0,
+   "T5": 0
   },
   "blocked": {
    "T1": 0,

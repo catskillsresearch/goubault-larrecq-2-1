@@ -141,6 +141,8 @@ VERIFIED: set[str] = {
     "Component3",
     "Component5",
     "Component6",
+    "Component7",
+    "Misc",
 }
 
 # Paper labels for modules that carry a numbered result or definition.
