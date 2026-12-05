@@ -1201,14 +1201,73 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "splittingLemmaSimple::splittingLemmaSimple.demand_mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "splittingLemmaSimple::splittingLemmaSimple.hall_after_slack_push": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_left": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_of_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "splittingLemmaSimple::splittingLemmaSimple.neighbor_mono": [
    "propext",
    "Classical.choice",
    "Quot.sound"
   ],
   "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple": [
    "propext",
-   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "splittingLemmaSimple::splittingLemmaSimple.transportSupport_exhaust_lt": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "splittingLemmaSimple::splittingLemmaSimple.transportSupport_tight_lt": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "splittingLemmaSimple::splittingLemmaSimple.transport_of_blocks": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall": [
+   "propext",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1420,5 +1479,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T12:21:30Z"
+ "generated": "2026-12-05T12:35:25Z"
 }

@@ -131,6 +131,7 @@ VERIFIED: set[str] = {
     "cellSelfTaperLe",
     "atomAddUpdates",
     "upwardMoveUpdates",
+    "splittingLemmaSimple",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

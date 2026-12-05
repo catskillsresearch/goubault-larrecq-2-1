@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T12:21:31Z",
+ "updated": "2026-12-05T12:35:26Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 27,
+ "sorryCount": 26,
  "counts": {
-  "open": 27,
-  "blocked": 12,
-  "provisional": 7,
-  "done": 392
+  "open": 26,
+  "blocked": 11,
+  "provisional": 5,
+  "done": 406
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 12,
+  "blocked": 11,
   "provisional": 2,
-  "done": 60
+  "done": 61
  },
  "subgoalCounts": {
-  "open": 27,
+  "open": 26,
   "blocked": 0,
-  "provisional": 5,
-  "done": 332
+  "provisional": 3,
+  "done": 345
  },
  "untagged": [
   "Component1::component1_square_saturation",
@@ -1083,7 +1083,6 @@
     "component6ElementaryTransport",
     "gridMesh",
     "gridVal",
-    "splittingLemmaSimple",
     "sqFamily"
    ],
    "detail": "1 sorry: component6_scott_continuous"
@@ -8780,8 +8779,7 @@
     "splittingLemmaSimple"
    ],
    "blockers": [
-    "component6ElementaryTransport::component6_elementary_transport",
-    "splittingLemmaSimple"
+    "component6ElementaryTransport::component6_elementary_transport"
    ],
    "detail": "1 sorry: component6_elementary_transport"
   },
@@ -11864,34 +11862,96 @@
    "sectionTitle": "splittingLemmaSimple",
    "paper": null,
    "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 1,
-   "holes": [
-    "transport_of_hall_from_hall"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
-    "def": 3,
-    "theorem": 4
+    "def": 12,
+    "theorem": 14
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContinuousDcpo",
     "Dcpo",
     "ScottOpen",
     "dirac",
+    "splittingLemmaSimple::splittingLemmaSimple.demand_mono",
+    "splittingLemmaSimple::splittingLemmaSimple.hall_after_slack_push",
     "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
+    "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_left",
+    "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right",
+    "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_of_le",
+    "splittingLemmaSimple::splittingLemmaSimple.neighbor_mono",
     "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
+    "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
+    "splittingLemmaSimple::splittingLemmaSimple.transportSupport_exhaust_lt",
+    "splittingLemmaSimple::splittingLemmaSimple.transportSupport_tight_lt",
+    "splittingLemmaSimple::splittingLemmaSimple.transport_of_blocks",
     "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
     "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
    ],
-   "blockers": [
-    "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
-    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
-    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.demand_mono",
+   "label": "demand_mono",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of Component 6.1b",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1b): demand is monotone in the column set.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "detail": "1 sorry: transport_of_hall_from_hall"
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: splittingLemmaSimple.demand_mono — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.hall_after_slack_push",
+   "label": "hall_after_slack_push",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of Component 6.1b",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1b): slack-bounded edge push preserves Hall.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_of_le"
+   ],
+   "blockers": [],
+   "detail": "proved: splittingLemmaSimple.hall_after_slack_push — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
@@ -11926,6 +11986,125 @@
    "detail": "proved: splittingLemmaSimple.hall_of_majorization — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_left",
+   "label": "hall_of_tight_left",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of Component 6.1b",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1b): Hall on the left block of a tight cut.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "splittingLemmaSimple::splittingLemmaSimple.demand_mono",
+    "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_of_le"
+   ],
+   "blockers": [],
+   "detail": "proved: splittingLemmaSimple.hall_of_tight_left — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right",
+   "label": "hall_of_tight_right",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of Component 6.1b",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1b): Hall on the right block of a tight cut.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "splittingLemmaSimple::splittingLemmaSimple.demand_mono",
+    "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_of_le",
+    "splittingLemmaSimple::splittingLemmaSimple.neighbor_mono"
+   ],
+   "blockers": [],
+   "detail": "proved: splittingLemmaSimple.hall_of_tight_right — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_of_le",
+   "label": "mem_neighbor_of_le",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of Component 6.1b",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1b): a comparable column sits in the neighbor set.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: splittingLemmaSimple.mem_neighbor_of_le — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.neighbor_mono",
+   "label": "neighbor_mono",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of Component 6.1b",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1b): neighbors are monotone in the row set.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: splittingLemmaSimple.neighbor_mono — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
    "id": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
    "label": "splitting_lemma_simple",
    "kind": "subgoal",
@@ -11945,18 +12124,129 @@
    "doc": "**Subgoal** (Component 6.1b): finite simple transport / splitting (Hall–max-flow).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
    ],
-   "blockers": [
-    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
+   "blockers": [],
+   "detail": "proved: splittingLemmaSimple.splitting_lemma_simple — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
+   "label": "splitting_transport_step",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of Component 6.1b",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1b): assemble one edge push into a residual transport.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: splittingLemmaSimple.splitting_lemma_simple — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, sorryAx, Classical.choice, Quot.sound"
+   "status": "done",
+   "deps": [
+    "WayBelow::WayBelow.le_trans"
+   ],
+   "blockers": [],
+   "detail": "proved: splittingLemmaSimple.splitting_transport_step — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.transportSupport_exhaust_lt",
+   "label": "transportSupport_exhaust_lt",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of Component 6.1b",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1b): exhausting a row or column drops support.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: splittingLemmaSimple.transportSupport_exhaust_lt — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.transportSupport_tight_lt",
+   "label": "transportSupport_tight_lt",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of Component 6.1b",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1b): each side of a nontrivial tight cut has smaller support.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: splittingLemmaSimple.transportSupport_tight_lt — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.transport_of_blocks",
+   "label": "transport_of_blocks",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of Component 6.1b",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1b): combine complementary block transports.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: splittingLemmaSimple.transport_of_blocks — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
@@ -11976,15 +12266,18 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Component 6.1b): transport matrix from Scott-open majorization via Hall.",
-   "status": "provisional",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
    "deps": [
     "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
     "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
    ],
-   "blockers": [
-    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: splittingLemmaSimple.transport_of_hall — subgoal of Component 6.1b (in splittingLemmaSimple)"
+   "blockers": [],
+   "detail": "proved: splittingLemmaSimple.transport_of_hall — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall",
@@ -11996,38 +12289,31 @@
    "parentGoal": "splittingLemmaSimple",
    "tagged": true,
    "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 1,
-   "holes": [
-    "splittingLemmaSimple.transport_of_hall_from_hall"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (Component 6.1b): Hall supply–demand ⇒ nonnegative transport matrix.",
-   "status": "open",
-   "deps": [],
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "splittingLemmaSimple::splittingLemmaSimple.hall_after_slack_push",
+    "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_left",
+    "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right",
+    "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
+    "splittingLemmaSimple::splittingLemmaSimple.transportSupport_exhaust_lt",
+    "splittingLemmaSimple::splittingLemmaSimple.transportSupport_tight_lt",
+    "splittingLemmaSimple::splittingLemmaSimple.transport_of_blocks"
+   ],
    "blockers": [],
-   "detail": "sorry: splittingLemmaSimple.transport_of_hall_from_hall — subgoal of Component 6.1b (in splittingLemmaSimple)",
-   "difficulty": {
-    "score": 40.0,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "0 tokens; 0 binders; cites 0; heavy: component",
-    "features": {
-     "tokens": 0,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "component"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: splittingLemmaSimple.transport_of_hall_from_hall — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "sqFamily",
@@ -20661,6 +20947,11 @@
   },
   {
    "from": "WayBelow::WayBelow.le_trans",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le_trans",
    "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
    "kind": "uses"
   },
@@ -25665,6 +25956,31 @@
    "kind": "hard"
   },
   {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.demand_mono",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.demand_mono",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_left",
+   "kind": "uses"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.demand_mono",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right",
+   "kind": "uses"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_after_slack_push",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_after_slack_push",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall",
+   "kind": "uses"
+  },
+  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
@@ -25675,9 +25991,99 @@
    "kind": "uses"
   },
   {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_left",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_left",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall",
+   "kind": "uses"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall",
+   "kind": "uses"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_of_le",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_of_le",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.hall_after_slack_push",
+   "kind": "uses"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_of_le",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_left",
+   "kind": "uses"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_of_le",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right",
+   "kind": "uses"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.neighbor_mono",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.neighbor_mono",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right",
+   "kind": "uses"
+  },
+  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall",
+   "kind": "uses"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transportSupport_exhaust_lt",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transportSupport_exhaust_lt",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall",
+   "kind": "uses"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transportSupport_tight_lt",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transportSupport_tight_lt",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall",
+   "kind": "uses"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transport_of_blocks",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transport_of_blocks",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall",
+   "kind": "uses"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
@@ -29052,6 +29458,10 @@
   },
   {
    "from": "WayBelow::WayBelow.le_trans",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step"
+  },
+  {
+   "from": "WayBelow::WayBelow.le_trans",
    "to": "upwardMoveUpdates::diffVal_le_upward_k_eq"
   },
   {
@@ -30263,12 +30673,64 @@
    "to": "component6ElementaryTransport"
   },
   {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.demand_mono",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_left"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.demand_mono",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_after_slack_push",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
+  },
+  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
    "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
   },
   {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_left",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_of_le",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.hall_after_slack_push"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_of_le",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_left"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_of_le",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.neighbor_mono",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.hall_of_tight_right"
+  },
+  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
    "to": "splittingLemmaSimple"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transportSupport_exhaust_lt",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transportSupport_tight_lt",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transport_of_blocks",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
@@ -31119,7 +31581,7 @@
   "open": {
    "T1": 14,
    "T2": 0,
-   "T3": 5,
+   "T3": 4,
    "T4": 7,
    "T5": 1
   },
