@@ -380,8 +380,6 @@ ContValuation -hard-> psiBuf::psiBuf.bound
 ContValuation -hard-> psiBuf::psiBuf.continuous
 ContValuation -hard-> psiBuf::psiBuf.mono
 ContValuation -hard-> psiBuf::psiBuf.self_taper_comp
-ContValuation -hard-> psiReal
-ContValuation -hard-> psiReal::psiReal.continuous
 ContValuation -hard-> pushforward
 ContValuation -hard-> pushforward::pushforward.scott
 ContValuation -hard-> rawCoeff
@@ -632,8 +630,6 @@ ContinuousDcpo -hard-> psiBuf::psiBuf.bound
 ContinuousDcpo -hard-> psiBuf::psiBuf.continuous
 ContinuousDcpo -hard-> psiBuf::psiBuf.mono
 ContinuousDcpo -hard-> psiBuf::psiBuf.self_taper_comp
-ContinuousDcpo -hard-> psiReal
-ContinuousDcpo -hard-> psiReal::psiReal.continuous
 ContinuousDcpo -hard-> rawCoeff
 ContinuousDcpo -hard-> rawTerm
 ContinuousDcpo -hard-> sqFamily
@@ -876,8 +872,6 @@ Dcpo -hard-> psiBuf::psiBuf.bound
 Dcpo -hard-> psiBuf::psiBuf.continuous
 Dcpo -hard-> psiBuf::psiBuf.mono
 Dcpo -hard-> psiBuf::psiBuf.self_taper_comp
-Dcpo -hard-> psiReal
-Dcpo -hard-> psiReal::psiReal.continuous
 Dcpo -hard-> pushforward
 Dcpo -hard-> pushforward::pushforward.scott
 Dcpo -hard-> rawCoeff
@@ -1057,8 +1051,6 @@ DirectedHelpers -hard-> psiBuf::psiBuf.bound
 DirectedHelpers -hard-> psiBuf::psiBuf.continuous
 DirectedHelpers -hard-> psiBuf::psiBuf.mono
 DirectedHelpers -hard-> psiBuf::psiBuf.self_taper_comp
-DirectedHelpers -hard-> psiReal
-DirectedHelpers -hard-> psiReal::psiReal.continuous
 DirectedHelpers -hard-> rawCoeff
 DirectedHelpers -hard-> rawTerm
 DirectedHelpers -hard-> sqFamily
@@ -1363,8 +1355,6 @@ FPlusReal -hard-> psiBuf::psiBuf.bound
 FPlusReal -hard-> psiBuf::psiBuf.continuous
 FPlusReal -hard-> psiBuf::psiBuf.mono
 FPlusReal -hard-> psiBuf::psiBuf.self_taper_comp
-FPlusReal -hard-> psiReal
-FPlusReal -hard-> psiReal::psiReal.continuous
 FPlusReal -hard-> rawCoeff
 FPlusReal -hard-> rawTerm
 FPlusReal -hard-> sqFamily
@@ -1386,7 +1376,6 @@ FPlusReal -hard-> wTent::wTent.nonneg
 FPlusReal::FPlusReal.continuous -uses-> FPlus::FPlus.continuous
 FPlusReal::FPlusReal.continuous -hard-> FPlusReal
 FPlusReal::FPlusReal.continuous -uses-> psiBuf::psiBuf.continuous
-FPlusReal::FPlusReal.continuous -uses-> psiReal::psiReal.continuous
 FPlusReal::FPlusReal.continuous -uses-> wPlus::wPlus.continuous
 FPlusReal::FPlusReal.continuous -uses-> wTent::wTent.continuous
 IsFSDomain -hard-> Component1
@@ -1523,8 +1512,6 @@ IsFSDomain -hard-> psiBuf::psiBuf.bound
 IsFSDomain -hard-> psiBuf::psiBuf.continuous
 IsFSDomain -hard-> psiBuf::psiBuf.mono
 IsFSDomain -hard-> psiBuf::psiBuf.self_taper_comp
-IsFSDomain -hard-> psiReal
-IsFSDomain -hard-> psiReal::psiReal.continuous
 IsFSDomain -hard-> rawCoeff
 IsFSDomain -hard-> rawTerm
 IsFSDomain -hard-> sqFamily
@@ -1681,8 +1668,6 @@ IsFinitelySeparated -hard-> psiBuf::psiBuf.bound
 IsFinitelySeparated -hard-> psiBuf::psiBuf.continuous
 IsFinitelySeparated -hard-> psiBuf::psiBuf.mono
 IsFinitelySeparated -hard-> psiBuf::psiBuf.self_taper_comp
-IsFinitelySeparated -hard-> psiReal
-IsFinitelySeparated -hard-> psiReal::psiReal.continuous
 IsFinitelySeparated -hard-> rawCoeff
 IsFinitelySeparated -hard-> rawTerm
 IsFinitelySeparated -hard-> sqFamily
@@ -1838,8 +1823,6 @@ IsSimpleValuation -hard-> psiBuf::psiBuf.bound
 IsSimpleValuation -hard-> psiBuf::psiBuf.continuous
 IsSimpleValuation -hard-> psiBuf::psiBuf.mono
 IsSimpleValuation -hard-> psiBuf::psiBuf.self_taper_comp
-IsSimpleValuation -hard-> psiReal
-IsSimpleValuation -hard-> psiReal::psiReal.continuous
 IsSimpleValuation -hard-> rawCoeff
 IsSimpleValuation -hard-> rawTerm
 IsSimpleValuation -hard-> sqFamily
@@ -2096,8 +2079,6 @@ ProbValuation -hard-> psiBuf::psiBuf.bound
 ProbValuation -hard-> psiBuf::psiBuf.continuous
 ProbValuation -hard-> psiBuf::psiBuf.mono
 ProbValuation -hard-> psiBuf::psiBuf.self_taper_comp
-ProbValuation -hard-> psiReal
-ProbValuation -hard-> psiReal::psiReal.continuous
 ProbValuation -hard-> rawCoeff
 ProbValuation -hard-> rawTerm
 ProbValuation -hard-> sqFamily
@@ -2213,8 +2194,6 @@ ProfileData -hard-> psiBuf::psiBuf.bound
 ProfileData -hard-> psiBuf::psiBuf.continuous
 ProfileData -hard-> psiBuf::psiBuf.mono
 ProfileData -hard-> psiBuf::psiBuf.self_taper_comp
-ProfileData -hard-> psiReal
-ProfileData -hard-> psiReal::psiReal.continuous
 ProfileData -hard-> rawCoeff
 ProfileData -hard-> rawTerm
 ProfileData -hard-> sqFamily
@@ -2381,8 +2360,6 @@ ScottContinuous -hard-> psiBuf::psiBuf.bound
 ScottContinuous -hard-> psiBuf::psiBuf.continuous
 ScottContinuous -hard-> psiBuf::psiBuf.mono
 ScottContinuous -hard-> psiBuf::psiBuf.self_taper_comp
-ScottContinuous -hard-> psiReal
-ScottContinuous -hard-> psiReal::psiReal.continuous
 ScottContinuous -hard-> pushforward
 ScottContinuous -hard-> pushforward::pushforward.scott
 ScottContinuous -hard-> rawCoeff
@@ -2621,8 +2598,6 @@ ScottOpen -hard-> psiBuf::psiBuf.bound
 ScottOpen -hard-> psiBuf::psiBuf.continuous
 ScottOpen -hard-> psiBuf::psiBuf.mono
 ScottOpen -hard-> psiBuf::psiBuf.self_taper_comp
-ScottOpen -hard-> psiReal
-ScottOpen -hard-> psiReal::psiReal.continuous
 ScottOpen -hard-> pushforward
 ScottOpen -hard-> pushforward::pushforward.scott
 ScottOpen -hard-> rawCoeff
@@ -2818,8 +2793,6 @@ SubprobSet -hard-> psiBuf::psiBuf.bound
 SubprobSet -hard-> psiBuf::psiBuf.continuous
 SubprobSet -hard-> psiBuf::psiBuf.mono
 SubprobSet -hard-> psiBuf::psiBuf.self_taper_comp
-SubprobSet -hard-> psiReal
-SubprobSet -hard-> psiReal::psiReal.continuous
 SubprobSet -hard-> rawCoeff
 SubprobSet -hard-> rawTerm
 SubprobSet -hard-> sqFamily
@@ -2967,8 +2940,6 @@ SubprobValuation -hard-> psiBuf::psiBuf.bound
 SubprobValuation -hard-> psiBuf::psiBuf.continuous
 SubprobValuation -hard-> psiBuf::psiBuf.mono
 SubprobValuation -hard-> psiBuf::psiBuf.self_taper_comp
-SubprobValuation -hard-> psiReal
-SubprobValuation -hard-> psiReal::psiReal.continuous
 SubprobValuation -hard-> rawCoeff
 SubprobValuation -hard-> rawTerm
 SubprobValuation -hard-> sqFamily
@@ -3214,8 +3185,6 @@ WPlusReal -hard-> psiBuf::psiBuf.bound
 WPlusReal -hard-> psiBuf::psiBuf.continuous
 WPlusReal -hard-> psiBuf::psiBuf.mono
 WPlusReal -hard-> psiBuf::psiBuf.self_taper_comp
-WPlusReal -hard-> psiReal
-WPlusReal -hard-> psiReal::psiReal.continuous
 WPlusReal -hard-> rawCoeff
 WPlusReal -hard-> rawTerm
 WPlusReal -hard-> sqFamily
@@ -3244,7 +3213,6 @@ WPlusReal::WPlusReal.continuous -uses-> FPlus::FPlus.continuous
 WPlusReal::WPlusReal.continuous -uses-> FPlusReal::FPlusReal.continuous
 WPlusReal::WPlusReal.continuous -hard-> WPlusReal
 WPlusReal::WPlusReal.continuous -uses-> psiBuf::psiBuf.continuous
-WPlusReal::WPlusReal.continuous -uses-> psiReal::psiReal.continuous
 WPlusReal::WPlusReal.continuous -uses-> wPlus::wPlus.continuous
 WPlusReal::WPlusReal.continuous -uses-> wTent::wTent.continuous
 WPlusReal::WPlusReal.eq_of_mem_frontier_Iic -hard-> WPlusReal
@@ -3437,8 +3405,6 @@ WayBelow -hard-> psiBuf::psiBuf.bound
 WayBelow -hard-> psiBuf::psiBuf.continuous
 WayBelow -hard-> psiBuf::psiBuf.mono
 WayBelow -hard-> psiBuf::psiBuf.self_taper_comp
-WayBelow -hard-> psiReal
-WayBelow -hard-> psiReal::psiReal.continuous
 WayBelow -hard-> rawCoeff
 WayBelow -hard-> rawTerm
 WayBelow -hard-> sqFamily
@@ -3647,8 +3613,6 @@ anchor -hard-> psiBuf::psiBuf.bound
 anchor -hard-> psiBuf::psiBuf.continuous
 anchor -hard-> psiBuf::psiBuf.mono
 anchor -hard-> psiBuf::psiBuf.self_taper_comp
-anchor -hard-> psiReal
-anchor -hard-> psiReal::psiReal.continuous
 anchor -hard-> rawCoeff
 anchor -hard-> rawTerm
 anchor -hard-> sqFamily
@@ -4040,8 +4004,6 @@ cellC -hard-> psiBuf::psiBuf.bound
 cellC -hard-> psiBuf::psiBuf.continuous
 cellC -hard-> psiBuf::psiBuf.mono
 cellC -hard-> psiBuf::psiBuf.self_taper_comp
-cellC -hard-> psiReal
-cellC -hard-> psiReal::psiReal.continuous
 cellC -hard-> rawCoeff
 cellC -hard-> rawTerm
 cellC -hard-> sqFamily
@@ -4210,8 +4172,6 @@ cellVal -hard-> psiBuf::psiBuf.bound
 cellVal -hard-> psiBuf::psiBuf.continuous
 cellVal -hard-> psiBuf::psiBuf.mono
 cellVal -hard-> psiBuf::psiBuf.self_taper_comp
-cellVal -hard-> psiReal
-cellVal -hard-> psiReal::psiReal.continuous
 cellVal -hard-> rawCoeff
 cellVal -hard-> rawTerm
 cellVal -hard-> sqFamily
@@ -4315,8 +4275,6 @@ clamp -hard-> psiBuf::psiBuf.bound
 clamp -hard-> psiBuf::psiBuf.continuous
 clamp -hard-> psiBuf::psiBuf.mono
 clamp -hard-> psiBuf::psiBuf.self_taper_comp
-clamp -hard-> psiReal
-clamp -hard-> psiReal::psiReal.continuous
 clamp -hard-> rawCoeff
 clamp -hard-> rawTerm
 clamp -hard-> sqFamily
@@ -4338,7 +4296,6 @@ clamp -hard-> wTent::wTent.nonneg
 clamp::clamp.continuous -uses-> FPlus::FPlus.continuous
 clamp::clamp.continuous -hard-> clamp
 clamp::clamp.continuous -uses-> psiBuf::psiBuf.continuous
-clamp::clamp.continuous -uses-> psiReal::psiReal.continuous
 clamp::clamp.continuous -uses-> wPlus::wPlus.continuous
 clamp::clamp.continuous -uses-> wTent::wTent.continuous
 clamp::clamp.min_ofReal_ne_top -hard-> clamp
@@ -4542,8 +4499,6 @@ diffVal -hard-> psiBuf::psiBuf.bound
 diffVal -hard-> psiBuf::psiBuf.continuous
 diffVal -hard-> psiBuf::psiBuf.mono
 diffVal -hard-> psiBuf::psiBuf.self_taper_comp
-diffVal -hard-> psiReal
-diffVal -hard-> psiReal::psiReal.continuous
 diffVal -hard-> rawCoeff
 diffVal -hard-> rawTerm
 diffVal -hard-> sqFamily
@@ -4749,8 +4704,6 @@ dirac -hard-> psiBuf::psiBuf.bound
 dirac -hard-> psiBuf::psiBuf.continuous
 dirac -hard-> psiBuf::psiBuf.mono
 dirac -hard-> psiBuf::psiBuf.self_taper_comp
-dirac -hard-> psiReal
-dirac -hard-> psiReal::psiReal.continuous
 dirac -hard-> rawCoeff
 dirac -hard-> rawTerm
 dirac -hard-> sqFamily
@@ -5213,8 +5166,6 @@ openA -hard-> psiBuf::psiBuf.bound
 openA -hard-> psiBuf::psiBuf.continuous
 openA -hard-> psiBuf::psiBuf.mono
 openA -hard-> psiBuf::psiBuf.self_taper_comp
-openA -hard-> psiReal
-openA -hard-> psiReal::psiReal.continuous
 openA -hard-> rawCoeff
 openA -hard-> rawTerm
 openA -hard-> sqFamily
@@ -5347,8 +5298,6 @@ openB -hard-> psiBuf::psiBuf.bound
 openB -hard-> psiBuf::psiBuf.continuous
 openB -hard-> psiBuf::psiBuf.mono
 openB -hard-> psiBuf::psiBuf.self_taper_comp
-openB -hard-> psiReal
-openB -hard-> psiReal::psiReal.continuous
 openB -hard-> rawCoeff
 openB -hard-> rawTerm
 openB -hard-> sqFamily
@@ -5567,8 +5516,6 @@ preimageUpperScottOpen -hard-> psiBuf::psiBuf.bound
 preimageUpperScottOpen -hard-> psiBuf::psiBuf.continuous
 preimageUpperScottOpen -hard-> psiBuf::psiBuf.mono
 preimageUpperScottOpen -hard-> psiBuf::psiBuf.self_taper_comp
-preimageUpperScottOpen -hard-> psiReal
-preimageUpperScottOpen -hard-> psiReal::psiReal.continuous
 preimageUpperScottOpen -hard-> rawCoeff
 preimageUpperScottOpen -hard-> rawTerm
 preimageUpperScottOpen -hard-> sqFamily
@@ -5707,8 +5654,6 @@ profile -hard-> psiBuf::psiBuf.bound
 profile -hard-> psiBuf::psiBuf.continuous
 profile -hard-> psiBuf::psiBuf.mono
 profile -hard-> psiBuf::psiBuf.self_taper_comp
-profile -hard-> psiReal
-profile -hard-> psiReal::psiReal.continuous
 profile -hard-> rawCoeff
 profile -hard-> rawTerm
 profile -hard-> sqFamily
@@ -5871,8 +5816,6 @@ profileRange -hard-> psiBuf::psiBuf.bound
 profileRange -hard-> psiBuf::psiBuf.continuous
 profileRange -hard-> psiBuf::psiBuf.mono
 profileRange -hard-> psiBuf::psiBuf.self_taper_comp
-profileRange -hard-> psiReal
-profileRange -hard-> psiReal::psiReal.continuous
 profileRange -hard-> rawCoeff
 profileRange -hard-> rawTerm
 profileRange -hard-> sqFamily
@@ -6003,8 +5946,6 @@ profileRep -hard-> psiBuf::psiBuf.bound
 profileRep -hard-> psiBuf::psiBuf.continuous
 profileRep -hard-> psiBuf::psiBuf.mono
 profileRep -hard-> psiBuf::psiBuf.self_taper_comp
-profileRep -hard-> psiReal
-profileRep -hard-> psiReal::psiReal.continuous
 profileRep -hard-> rawCoeff
 profileRep -hard-> rawTerm
 profileRep -hard-> sqFamily
@@ -6345,8 +6286,6 @@ pushforward -hard-> psiBuf::psiBuf.bound
 pushforward -hard-> psiBuf::psiBuf.continuous
 pushforward -hard-> psiBuf::psiBuf.mono
 pushforward -hard-> psiBuf::psiBuf.self_taper_comp
-pushforward -hard-> psiReal
-pushforward -hard-> psiReal::psiReal.continuous
 pushforward -hard-> rawCoeff
 pushforward -hard-> rawTerm
 pushforward -hard-> sqFamily
@@ -6763,8 +6702,6 @@ wPlusReal -hard-> psiBuf::psiBuf.bound
 wPlusReal -hard-> psiBuf::psiBuf.continuous
 wPlusReal -hard-> psiBuf::psiBuf.mono
 wPlusReal -hard-> psiBuf::psiBuf.self_taper_comp
-wPlusReal -hard-> psiReal
-wPlusReal -hard-> psiReal::psiReal.continuous
 wPlusReal -hard-> rawCoeff
 wPlusReal -hard-> rawTerm
 wPlusReal -hard-> sqFamily
@@ -6797,7 +6734,6 @@ wPlusReal::wPlusReal.continuous -uses-> FPlus::FPlus.continuous
 wPlusReal::wPlusReal.continuous -uses-> FPlusReal::FPlusReal.continuous
 wPlusReal::wPlusReal.continuous -uses-> WPlusReal::WPlusReal.continuous
 wPlusReal::wPlusReal.continuous -uses-> psiBuf::psiBuf.continuous
-wPlusReal::wPlusReal.continuous -uses-> psiReal::psiReal.continuous
 wPlusReal::wPlusReal.continuous -uses-> wPlus::wPlus.continuous
 wPlusReal::wPlusReal.continuous -hard-> wPlusReal
 wPlusReal::wPlusReal.continuous -uses-> wTent::wTent.continuous
@@ -6987,8 +6923,6 @@ wTentReal -hard-> psiBuf::psiBuf.bound
 wTentReal -hard-> psiBuf::psiBuf.continuous
 wTentReal -hard-> psiBuf::psiBuf.mono
 wTentReal -hard-> psiBuf::psiBuf.self_taper_comp
-wTentReal -hard-> psiReal
-wTentReal -hard-> psiReal::psiReal.continuous
 wTentReal -hard-> rawCoeff
 wTentReal -hard-> rawTerm
 wTentReal -hard-> sqFamily
@@ -7013,7 +6947,6 @@ wTentReal::wTentReal.b_mul_log_K_K0 -hard-> wTentReal
 wTentReal::wTentReal.b_mul_log_K_K0 -uses-> wTentReal::wTentReal.continuous
 wTentReal::wTentReal.continuous -uses-> FPlus::FPlus.continuous
 wTentReal::wTentReal.continuous -uses-> psiBuf::psiBuf.continuous
-wTentReal::wTentReal.continuous -uses-> psiReal::psiReal.continuous
 wTentReal::wTentReal.continuous -uses-> wPlus::wPlus.continuous
 wTentReal::wTentReal.continuous -uses-> wTent::wTent.continuous
 wTentReal::wTentReal.continuous -hard-> wTentReal

@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T05:07:58Z",
+ "updated": "2026-12-05T05:08:18Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 89,
+ "sorryCount": 87,
  "counts": {
-  "open": 1,
-  "blocked": 96,
+  "open": 4,
+  "blocked": 91,
   "provisional": 2,
-  "done": 186
+  "done": 188
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 27,
+  "blocked": 26,
   "provisional": 1,
-  "done": 34
+  "done": 35
  },
  "subgoalCounts": {
-  "open": 1,
-  "blocked": 69,
+  "open": 4,
+  "blocked": 65,
   "provisional": 1,
-  "done": 152
+  "done": 153
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -104,7 +104,6 @@
   "psiBuf::psiBuf.continuous",
   "psiBuf::psiBuf.mono",
   "psiBuf::psiBuf.self_taper_comp",
-  "psiReal::psiReal.continuous",
   "sqFamily::sqFamily.directed",
   "sqFamily::sqFamily.dominated_pair",
   "sqFamily::sqFamily.fs",
@@ -238,7 +237,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -342,7 +340,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -467,7 +464,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -577,7 +573,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -953,7 +948,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -1064,7 +1058,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -1188,7 +1181,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -1315,7 +1307,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -1441,7 +1432,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -1567,7 +1557,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -1691,7 +1680,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -1815,7 +1803,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -1946,7 +1933,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -2056,7 +2042,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -2185,7 +2170,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -2318,7 +2302,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -2447,7 +2430,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -2595,7 +2577,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -2707,7 +2688,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -2838,7 +2818,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -2966,7 +2945,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -3099,7 +3077,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -3229,7 +3206,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -3357,7 +3333,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -3487,7 +3462,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -3615,7 +3589,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -3743,7 +3716,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -3881,7 +3853,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -3998,7 +3969,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -4132,7 +4102,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -4264,7 +4233,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -4394,7 +4362,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -4524,7 +4491,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -5807,7 +5773,6 @@
     "FPlus::FPlus.continuous",
     "FPlus::FPlus.cross_transport_comp",
     "FPlus::FPlus.mono",
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -5878,7 +5843,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -5973,8 +5937,6 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "psiReal",
-    "psiReal::psiReal.continuous",
     "wPlus",
     "wPlus::wPlus.continuous",
     "wTent",
@@ -6063,7 +6025,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -6152,7 +6113,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -7755,7 +7715,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -7874,7 +7833,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -8009,7 +7967,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -8144,7 +8101,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -8276,7 +8232,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -8411,7 +8366,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -8527,7 +8481,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -8629,7 +8582,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily",
@@ -10138,7 +10090,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -10589,7 +10540,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -10663,7 +10613,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -10778,7 +10727,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -10866,7 +10814,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -10971,7 +10918,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -11076,7 +11022,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -11182,7 +11127,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -11287,7 +11231,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -11393,7 +11336,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -11505,7 +11447,6 @@
     "kappa",
     "psiBuf",
     "psiBuf::psiBuf.mono",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -11610,7 +11551,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -11715,7 +11655,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -11820,7 +11759,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -11925,7 +11863,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -12030,7 +11967,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -12136,7 +12072,6 @@
     "gridVal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -12526,7 +12461,6 @@
     "gridVal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -12977,7 +12911,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -13501,7 +13434,6 @@
     "eta::eta.one_sub_sq_pos",
     "eta::eta.pos_of_nonempty",
     "psiBuf",
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -13578,7 +13510,6 @@
    "blockers": [
     "FPlus",
     "psiBuf",
-    "psiReal",
     "wPlus",
     "wPlus::wPlus.nonneg",
     "wTent",
@@ -13671,7 +13602,6 @@
    "blockers": [
     "FPlus",
     "psiBuf",
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -13762,7 +13692,6 @@
    "blockers": [
     "FPlus",
     "psiBuf",
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -13853,7 +13782,6 @@
    "blockers": [
     "FPlus",
     "psiBuf",
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -13951,7 +13879,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -14037,7 +13964,6 @@
     "gridMesh",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -14129,7 +14055,6 @@
     "gridVal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -14199,7 +14124,6 @@
     "FPlus",
     "eta",
     "psiBuf",
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -15365,7 +15289,6 @@
     "psiBuf::psiBuf.continuous",
     "psiBuf::psiBuf.mono",
     "psiBuf::psiBuf.self_taper_comp",
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -15438,7 +15361,6 @@
    ],
    "blockers": [
     "FPlus",
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -15529,7 +15451,6 @@
    "blockers": [
     "FPlus",
     "FPlus::FPlus.bound",
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -15628,8 +15549,6 @@
    "blockers": [
     "FPlus",
     "FPlus::FPlus.continuous",
-    "psiReal",
-    "psiReal::psiReal.continuous",
     "wPlus",
     "wPlus::wPlus.continuous",
     "wTent",
@@ -15724,7 +15643,6 @@
    "blockers": [
     "FPlus",
     "FPlus::FPlus.mono",
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -15813,7 +15731,6 @@
    ],
    "blockers": [
     "FPlus",
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -15842,58 +15759,22 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": null,
    "file": "GoubaultLarrecq21/psiReal.lean",
-   "sorryCount": 2,
-   "holes": [
-    "psiReal",
-    "continuous"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
     "theorem": 1
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal::psiReal.continuous",
-    "pushforward",
-    "wPlusReal",
-    "wTentReal"
-   ],
-   "blockers": [
     "psiReal::psiReal.continuous"
    ],
-   "detail": "2 sorry: psiReal, continuous"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "psiReal::psiReal.continuous",
@@ -15903,82 +15784,27 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "subgoal of psiReal",
    "parentGoal": "psiReal",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/psiReal.lean",
-   "sorryCount": 1,
-   "holes": [
-    "psiReal.continuous"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (psiReal): continuity on `ℝ` (passs1 `continuous_psiReal`).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlusReal",
-    "FPlusReal::FPlusReal.continuous",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WPlusReal::WPlusReal.continuous",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "clamp::clamp.continuous",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward",
-    "wPlusReal",
-    "wPlusReal::wPlusReal.continuous",
-    "wTentReal",
-    "wTentReal::wTentReal.continuous"
+    "TentParams"
    ],
    "blockers": [],
-   "detail": "sorry: psiReal.continuous — subgoal of psiReal (in psiReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 32.2,
-    "tier": "T2",
-    "tierName": "easy",
-    "reason": "13 tokens; 0 binders; cites 5",
-    "features": {
-     "tokens": 13,
-     "binders": 0,
-     "uses": 5,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: psiReal.continuous — subgoal of psiReal (in psiReal) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "pushforward",
@@ -16105,7 +15931,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawTerm",
     "wPlus",
     "wTent"
@@ -16176,7 +16001,6 @@
     "eta",
     "kappa",
     "psiBuf",
-    "psiReal",
     "wPlus",
     "wTent"
    ],
@@ -16277,7 +16101,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "sqFamily::sqFamily.directed",
@@ -16384,7 +16207,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -16502,7 +16324,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -16623,7 +16444,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -16744,7 +16564,6 @@
     "indReal",
     "kappa",
     "psiBuf",
-    "psiReal",
     "rawCoeff",
     "rawTerm",
     "wPlus",
@@ -16909,7 +16728,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "psiReal",
     "wPlus::wPlus.continuous",
     "wPlus::wPlus.eq_one_on_plateau",
     "wPlus::wPlus.le_one",
@@ -16943,7 +16761,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16985,10 +16803,7 @@
     "wTentReal",
     "wTentReal::wTentReal.continuous"
    ],
-   "blockers": [
-    "psiReal",
-    "psiReal::psiReal.continuous"
-   ],
+   "blockers": [],
    "detail": "sorry: wPlus.continuous — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 31.5,
@@ -17033,7 +16848,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -17069,9 +16884,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "blockers": [
-    "psiReal"
-   ],
+   "blockers": [],
    "detail": "sorry: wPlus.eq_one_on_plateau — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 41.5,
@@ -17118,7 +16931,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -17154,9 +16967,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "blockers": [
-    "psiReal"
-   ],
+   "blockers": [],
    "detail": "sorry: wPlus.le_one — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 13.2,
@@ -17201,7 +17012,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -17237,9 +17048,7 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "blockers": [
-    "psiReal"
-   ],
+   "blockers": [],
    "detail": "sorry: wPlus.nonneg — subgoal of wPlus (in wPlus) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 13.2,
@@ -17436,7 +17245,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "psiReal",
     "wPlus",
     "wTent::wTent.continuous",
     "wTent::wTent.eq_one_on_plateau",
@@ -17516,8 +17324,6 @@
     "wTentReal::wTentReal.continuous"
    ],
    "blockers": [
-    "psiReal",
-    "psiReal::psiReal.continuous",
     "wPlus",
     "wPlus::wPlus.continuous"
    ],
@@ -17604,7 +17410,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "psiReal",
     "wPlus",
     "wPlus::wPlus.eq_one_on_plateau"
    ],
@@ -17693,7 +17498,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "psiReal",
     "wPlus",
     "wPlus::wPlus.le_one"
    ],
@@ -17780,7 +17584,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "psiReal",
     "wPlus",
     "wPlus::wPlus.nonneg"
    ],
@@ -19894,16 +19697,6 @@
   },
   {
    "from": "ContValuation",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "pushforward",
    "kind": "hard"
   },
@@ -21154,16 +20947,6 @@
   },
   {
    "from": "ContinuousDcpo",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -22374,16 +22157,6 @@
   },
   {
    "from": "Dcpo",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
    "to": "pushforward",
    "kind": "hard"
   },
@@ -23275,16 +23048,6 @@
   {
    "from": "DirectedHelpers",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -24809,16 +24572,6 @@
   },
   {
    "from": "FPlusReal",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -24920,11 +24673,6 @@
   {
    "from": "FPlusReal::FPlusReal.continuous",
    "to": "psiBuf::psiBuf.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "FPlusReal::FPlusReal.continuous",
-   "to": "psiReal::psiReal.continuous",
    "kind": "uses"
   },
   {
@@ -25605,16 +25353,6 @@
   {
    "from": "IsFSDomain",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -26399,16 +26137,6 @@
   },
   {
    "from": "IsFinitelySeparated",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -27180,16 +26908,6 @@
   {
    "from": "IsSimpleValuation",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -28474,16 +28192,6 @@
   },
   {
    "from": "ProbValuation",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -29055,16 +28763,6 @@
   {
    "from": "ProfileData",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -29895,16 +29593,6 @@
   {
    "from": "ScottContinuous",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -31099,16 +30787,6 @@
   },
   {
    "from": "ScottOpen",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
    "to": "pushforward",
    "kind": "hard"
   },
@@ -32084,16 +31762,6 @@
   },
   {
    "from": "SubprobSet",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -32825,16 +32493,6 @@
   {
    "from": "SubprobValuation",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -34064,16 +33722,6 @@
   },
   {
    "from": "WPlusReal",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -34210,11 +33858,6 @@
   {
    "from": "WPlusReal::WPlusReal.continuous",
    "to": "psiBuf::psiBuf.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "WPlusReal::WPlusReal.continuous",
-   "to": "psiReal::psiReal.continuous",
    "kind": "uses"
   },
   {
@@ -35175,16 +34818,6 @@
   {
    "from": "WayBelow",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -36225,16 +35858,6 @@
   {
    "from": "anchor",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -38194,16 +37817,6 @@
   },
   {
    "from": "cellC",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -39044,16 +38657,6 @@
   },
   {
    "from": "cellVal",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -39569,16 +39172,6 @@
   },
   {
    "from": "clamp",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -39680,11 +39273,6 @@
   {
    "from": "clamp::clamp.continuous",
    "to": "psiBuf::psiBuf.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "clamp::clamp.continuous",
-   "to": "psiReal::psiReal.continuous",
    "kind": "uses"
   },
   {
@@ -40700,16 +40288,6 @@
   {
    "from": "diffVal",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -41735,16 +41313,6 @@
   {
    "from": "dirac",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -44059,16 +43627,6 @@
   },
   {
    "from": "openA",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -44725,16 +44283,6 @@
   {
    "from": "openB",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -45829,16 +45377,6 @@
   },
   {
    "from": "preimageUpperScottOpen",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -46525,16 +46063,6 @@
   {
    "from": "profile",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -47349,16 +46877,6 @@
   },
   {
    "from": "profileRange",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -48005,16 +47523,6 @@
   {
    "from": "profileRep",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -49715,16 +49223,6 @@
   {
    "from": "pushforward",
    "to": "psiBuf::psiBuf.self_taper_comp",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "psiReal::psiReal.continuous",
    "kind": "hard"
   },
   {
@@ -51809,16 +51307,6 @@
   },
   {
    "from": "wPlusReal",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -51975,11 +51463,6 @@
   {
    "from": "wPlusReal::wPlusReal.continuous",
    "to": "psiBuf::psiBuf.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "wPlusReal::wPlusReal.continuous",
-   "to": "psiReal::psiReal.continuous",
    "kind": "uses"
   },
   {
@@ -52929,16 +52412,6 @@
   },
   {
    "from": "wTentReal",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "psiReal::psiReal.continuous",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
    "to": "rawCoeff",
    "kind": "hard"
   },
@@ -53055,11 +52528,6 @@
   {
    "from": "wTentReal::wTentReal.continuous",
    "to": "psiBuf::psiBuf.continuous",
-   "kind": "uses"
-  },
-  {
-   "from": "wTentReal::wTentReal.continuous",
-   "to": "psiReal::psiReal.continuous",
    "kind": "uses"
   },
   {
@@ -53725,7 +53193,19 @@
   },
   {
    "from": "FPlusReal",
-   "to": "psiReal::psiReal.continuous"
+   "to": "wPlus::wPlus.continuous"
+  },
+  {
+   "from": "FPlusReal",
+   "to": "wPlus::wPlus.eq_one_on_plateau"
+  },
+  {
+   "from": "FPlusReal",
+   "to": "wPlus::wPlus.le_one"
+  },
+  {
+   "from": "FPlusReal",
+   "to": "wPlus::wPlus.nonneg"
   },
   {
    "from": "FPlusReal::FPlusReal.continuous",
@@ -54077,6 +53557,10 @@
   },
   {
    "from": "TentParams",
+   "to": "psiReal::psiReal.continuous"
+  },
+  {
+   "from": "TentParams",
    "to": "wPlusReal::wPlusReal.b_mul_log_a1_a"
   },
   {
@@ -54313,7 +53797,19 @@
   },
   {
    "from": "clamp",
-   "to": "psiReal::psiReal.continuous"
+   "to": "wPlus::wPlus.continuous"
+  },
+  {
+   "from": "clamp",
+   "to": "wPlus::wPlus.eq_one_on_plateau"
+  },
+  {
+   "from": "clamp",
+   "to": "wPlus::wPlus.le_one"
+  },
+  {
+   "from": "clamp",
+   "to": "wPlus::wPlus.nonneg"
   },
   {
    "from": "clamp::clamp.continuous",
@@ -54921,7 +54417,19 @@
   },
   {
    "from": "wTentReal",
-   "to": "psiReal::psiReal.continuous"
+   "to": "wPlus::wPlus.continuous"
+  },
+  {
+   "from": "wTentReal",
+   "to": "wPlus::wPlus.eq_one_on_plateau"
+  },
+  {
+   "from": "wTentReal",
+   "to": "wPlus::wPlus.le_one"
+  },
+  {
+   "from": "wTentReal",
+   "to": "wPlus::wPlus.nonneg"
   },
   {
    "from": "wTentReal::wTentReal.a1_le_K0",
@@ -54946,16 +54454,16 @@
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 0,
+   "T1": 2,
    "T2": 1,
-   "T3": 0,
+   "T3": 1,
    "T4": 0,
    "T5": 0
   },
   "blocked": {
-   "T1": 36,
-   "T2": 5,
-   "T3": 22,
+   "T1": 34,
+   "T2": 4,
+   "T3": 21,
    "T4": 6,
    "T5": 0
   }

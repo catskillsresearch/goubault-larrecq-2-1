@@ -924,7 +924,6 @@
   ],
   "psiReal::psiReal.continuous": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1029,5 +1028,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T05:07:57Z"
+ "generated": "2026-12-05T05:08:17Z"
 }
