@@ -62,6 +62,7 @@ public import GoubaultLarrecq21.Component1
 public import GoubaultLarrecq21.Component2
 public import GoubaultLarrecq21.Component3
 public import GoubaultLarrecq21.Component5
+public import GoubaultLarrecq21.cellSelfTaperLe
 
 @[expose] public section
 
@@ -78,7 +79,6 @@ theorem component6_scott_continuous {D : Type*} [ContinuousDcpo D] {f : D → D}
   sorry
 
 theorem splitting_lemma_simple {D : Type*} [Dcpo D] : True := sorry
-theorem cell_self_taper_le (p : TentParams) : True := sorry
 theorem atom_add_updates {D : Type*} [Dcpo D] : True := sorry
 theorem upward_move_updates_eq {D : Type*} [Dcpo D] : True := sorry
 theorem upward_move_updates_ssubset {D : Type*} [Dcpo D] : True := sorry

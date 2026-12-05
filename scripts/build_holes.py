@@ -128,6 +128,7 @@ VERIFIED: set[str] = {
     "indReal",
     "approxOpReal",
     "cellPushReal",
+    "cellSelfTaperLe",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

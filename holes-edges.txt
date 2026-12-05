@@ -17,7 +17,6 @@ Component1 -hard-> Component5::component5_finite_separation
 Component1 -hard-> Component5::roundGrid_spec
 Component1 -hard-> Component6
 Component1 -hard-> Component6::atom_add_updates
-Component1 -hard-> Component6::cell_self_taper_le
 Component1 -hard-> Component6::component6_elementary_transport
 Component1 -hard-> Component6::component6_scott_continuous
 Component1 -hard-> Component6::directed_subtype_atTop_neBot
@@ -53,7 +52,6 @@ Component2 -hard-> Component5::component5_finite_separation
 Component2 -hard-> Component5::roundGrid_spec
 Component2 -hard-> Component6
 Component2 -hard-> Component6::atom_add_updates
-Component2 -hard-> Component6::cell_self_taper_le
 Component2 -hard-> Component6::component6_elementary_transport
 Component2 -hard-> Component6::component6_scott_continuous
 Component2 -hard-> Component6::directed_subtype_atTop_neBot
@@ -83,7 +81,6 @@ Component3 -hard-> Component5::component5_finite_separation
 Component3 -hard-> Component5::roundGrid_spec
 Component3 -hard-> Component6
 Component3 -hard-> Component6::atom_add_updates
-Component3 -hard-> Component6::cell_self_taper_le
 Component3 -hard-> Component6::component6_elementary_transport
 Component3 -hard-> Component6::component6_scott_continuous
 Component3 -hard-> Component6::directed_subtype_atTop_neBot
@@ -111,7 +108,6 @@ Component3::finset_exists_minimal_subset -hard-> Component3
 Component3::upper_erase_minimal_props -hard-> Component3
 Component5 -hard-> Component6
 Component5 -hard-> Component6::atom_add_updates
-Component5 -hard-> Component6::cell_self_taper_le
 Component5 -hard-> Component6::component6_elementary_transport
 Component5 -hard-> Component6::component6_scott_continuous
 Component5 -hard-> Component6::directed_subtype_atTop_neBot
@@ -148,7 +144,6 @@ Component6 -hard-> Main::V_one_isFS_of_pointed
 Component6 -hard-> Main::V_one_twoPoint_not_FS
 Component6 -hard-> Main::prob_retract_of_subprob
 Component6::atom_add_updates -hard-> Component6
-Component6::cell_self_taper_le -hard-> Component6
 Component6::component6_elementary_transport -hard-> Component6
 Component6::component6_scott_continuous -hard-> Component6
 Component6::directed_subtype_atTop_neBot -hard-> Component6
@@ -188,7 +183,6 @@ ContValuation -hard-> Component5::component5_finite_separation
 ContValuation -hard-> Component5::roundGrid_spec
 ContValuation -hard-> Component6
 ContValuation -hard-> Component6::atom_add_updates
-ContValuation -hard-> Component6::cell_self_taper_le
 ContValuation -hard-> Component6::component6_elementary_transport
 ContValuation -hard-> Component6::component6_scott_continuous
 ContValuation -hard-> Component6::directed_subtype_atTop_neBot
@@ -460,7 +454,6 @@ ContinuousDcpo -hard-> Component5::component5_finite_separation
 ContinuousDcpo -hard-> Component5::roundGrid_spec
 ContinuousDcpo -hard-> Component6
 ContinuousDcpo -hard-> Component6::atom_add_updates
-ContinuousDcpo -hard-> Component6::cell_self_taper_le
 ContinuousDcpo -hard-> Component6::component6_elementary_transport
 ContinuousDcpo -hard-> Component6::component6_scott_continuous
 ContinuousDcpo -hard-> Component6::directed_subtype_atTop_neBot
@@ -691,7 +684,6 @@ Dcpo -hard-> Component5::component5_finite_separation
 Dcpo -hard-> Component5::roundGrid_spec
 Dcpo -hard-> Component6
 Dcpo -hard-> Component6::atom_add_updates
-Dcpo -hard-> Component6::cell_self_taper_le
 Dcpo -hard-> Component6::component6_elementary_transport
 Dcpo -hard-> Component6::component6_scott_continuous
 Dcpo -hard-> Component6::directed_subtype_atTop_neBot
@@ -971,7 +963,6 @@ DirectedHelpers -hard-> Component5::component5_finite_separation
 DirectedHelpers -hard-> Component5::roundGrid_spec
 DirectedHelpers -hard-> Component6
 DirectedHelpers -hard-> Component6::atom_add_updates
-DirectedHelpers -hard-> Component6::cell_self_taper_le
 DirectedHelpers -hard-> Component6::component6_elementary_transport
 DirectedHelpers -hard-> Component6::component6_scott_continuous
 DirectedHelpers -hard-> Component6::directed_subtype_atTop_neBot
@@ -1242,7 +1233,6 @@ FPlus -hard-> Component5::component5_finite_separation
 FPlus -hard-> Component5::roundGrid_spec
 FPlus -hard-> Component6
 FPlus -hard-> Component6::atom_add_updates
-FPlus -hard-> Component6::cell_self_taper_le
 FPlus -hard-> Component6::component6_elementary_transport
 FPlus -hard-> Component6::component6_scott_continuous
 FPlus -hard-> Component6::directed_subtype_atTop_neBot
@@ -1347,7 +1337,6 @@ FPlusReal -hard-> Component5::component5_finite_separation
 FPlusReal -hard-> Component5::roundGrid_spec
 FPlusReal -hard-> Component6
 FPlusReal -hard-> Component6::atom_add_updates
-FPlusReal -hard-> Component6::cell_self_taper_le
 FPlusReal -hard-> Component6::component6_elementary_transport
 FPlusReal -hard-> Component6::component6_scott_continuous
 FPlusReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -1476,7 +1465,6 @@ IsFSDomain -hard-> Component5::component5_finite_separation
 IsFSDomain -hard-> Component5::roundGrid_spec
 IsFSDomain -hard-> Component6
 IsFSDomain -hard-> Component6::atom_add_updates
-IsFSDomain -hard-> Component6::cell_self_taper_le
 IsFSDomain -hard-> Component6::component6_elementary_transport
 IsFSDomain -hard-> Component6::component6_scott_continuous
 IsFSDomain -hard-> Component6::directed_subtype_atTop_neBot
@@ -1635,7 +1623,6 @@ IsFinitelySeparated -hard-> Component5::component5_finite_separation
 IsFinitelySeparated -hard-> Component5::roundGrid_spec
 IsFinitelySeparated -hard-> Component6
 IsFinitelySeparated -hard-> Component6::atom_add_updates
-IsFinitelySeparated -hard-> Component6::cell_self_taper_le
 IsFinitelySeparated -hard-> Component6::component6_elementary_transport
 IsFinitelySeparated -hard-> Component6::component6_scott_continuous
 IsFinitelySeparated -hard-> Component6::directed_subtype_atTop_neBot
@@ -1793,7 +1780,6 @@ IsSimpleValuation -hard-> Component5::component5_finite_separation
 IsSimpleValuation -hard-> Component5::roundGrid_spec
 IsSimpleValuation -hard-> Component6
 IsSimpleValuation -hard-> Component6::atom_add_updates
-IsSimpleValuation -hard-> Component6::cell_self_taper_le
 IsSimpleValuation -hard-> Component6::component6_elementary_transport
 IsSimpleValuation -hard-> Component6::component6_scott_continuous
 IsSimpleValuation -hard-> Component6::directed_subtype_atTop_neBot
@@ -2013,7 +1999,6 @@ Misc -hard-> Component5::component5_finite_separation
 Misc -hard-> Component5::roundGrid_spec
 Misc -hard-> Component6
 Misc -hard-> Component6::atom_add_updates
-Misc -hard-> Component6::cell_self_taper_le
 Misc -hard-> Component6::component6_elementary_transport
 Misc -hard-> Component6::component6_scott_continuous
 Misc -hard-> Component6::directed_subtype_atTop_neBot
@@ -2055,7 +2040,6 @@ ProbValuation -hard-> Component5::component5_finite_separation
 ProbValuation -hard-> Component5::roundGrid_spec
 ProbValuation -hard-> Component6
 ProbValuation -hard-> Component6::atom_add_updates
-ProbValuation -hard-> Component6::cell_self_taper_le
 ProbValuation -hard-> Component6::component6_elementary_transport
 ProbValuation -hard-> Component6::component6_scott_continuous
 ProbValuation -hard-> Component6::directed_subtype_atTop_neBot
@@ -2202,7 +2186,6 @@ ProfileData -hard-> Component5::component5_finite_separation
 ProfileData -hard-> Component5::roundGrid_spec
 ProfileData -hard-> Component6
 ProfileData -hard-> Component6::atom_add_updates
-ProfileData -hard-> Component6::cell_self_taper_le
 ProfileData -hard-> Component6::component6_elementary_transport
 ProfileData -hard-> Component6::component6_scott_continuous
 ProfileData -hard-> Component6::directed_subtype_atTop_neBot
@@ -2349,7 +2332,6 @@ ScottContinuous -hard-> Component5::component5_finite_separation
 ScottContinuous -hard-> Component5::roundGrid_spec
 ScottContinuous -hard-> Component6
 ScottContinuous -hard-> Component6::atom_add_updates
-ScottContinuous -hard-> Component6::cell_self_taper_le
 ScottContinuous -hard-> Component6::component6_elementary_transport
 ScottContinuous -hard-> Component6::component6_scott_continuous
 ScottContinuous -hard-> Component6::directed_subtype_atTop_neBot
@@ -2526,7 +2508,6 @@ ScottOpen -hard-> Component5::component5_finite_separation
 ScottOpen -hard-> Component5::roundGrid_spec
 ScottOpen -hard-> Component6
 ScottOpen -hard-> Component6::atom_add_updates
-ScottOpen -hard-> Component6::cell_self_taper_le
 ScottOpen -hard-> Component6::component6_elementary_transport
 ScottOpen -hard-> Component6::component6_scott_continuous
 ScottOpen -hard-> Component6::directed_subtype_atTop_neBot
@@ -2825,7 +2806,6 @@ SubprobSet -hard-> Component5::component5_finite_separation
 SubprobSet -hard-> Component5::roundGrid_spec
 SubprobSet -hard-> Component6
 SubprobSet -hard-> Component6::atom_add_updates
-SubprobSet -hard-> Component6::cell_self_taper_le
 SubprobSet -hard-> Component6::component6_elementary_transport
 SubprobSet -hard-> Component6::component6_scott_continuous
 SubprobSet -hard-> Component6::directed_subtype_atTop_neBot
@@ -2979,7 +2959,6 @@ SubprobValuation -hard-> Component5::component5_finite_separation
 SubprobValuation -hard-> Component5::roundGrid_spec
 SubprobValuation -hard-> Component6
 SubprobValuation -hard-> Component6::atom_add_updates
-SubprobValuation -hard-> Component6::cell_self_taper_le
 SubprobValuation -hard-> Component6::component6_elementary_transport
 SubprobValuation -hard-> Component6::component6_scott_continuous
 SubprobValuation -hard-> Component6::directed_subtype_atTop_neBot
@@ -3131,7 +3110,6 @@ TentParams -hard-> Component5::component5_finite_separation
 TentParams -hard-> Component5::roundGrid_spec
 TentParams -hard-> Component6
 TentParams -hard-> Component6::atom_add_updates
-TentParams -hard-> Component6::cell_self_taper_le
 TentParams -hard-> Component6::component6_elementary_transport
 TentParams -hard-> Component6::component6_scott_continuous
 TentParams -hard-> Component6::directed_subtype_atTop_neBot
@@ -3202,6 +3180,8 @@ TentParams -hard-> approxOp::approxOp.mono_simple
 TentParams -hard-> approxOp::approxOp.mono_upward_move
 TentParams -hard-> approxOp::approxOp.tendsto_along_directed
 TentParams -hard-> approxOpReal
+TentParams -hard-> cellSelfTaperLe
+TentParams -hard-> cellSelfTaperLe::cell_self_taper_le
 TentParams -hard-> clamp
 TentParams -hard-> clamp::clamp.clamp_eq_of_ofReal_le
 TentParams -hard-> clamp::clamp.continuous
@@ -3340,7 +3320,6 @@ WPlusReal -hard-> Component5::component5_finite_separation
 WPlusReal -hard-> Component5::roundGrid_spec
 WPlusReal -hard-> Component6
 WPlusReal -hard-> Component6::atom_add_updates
-WPlusReal -hard-> Component6::cell_self_taper_le
 WPlusReal -hard-> Component6::component6_elementary_transport
 WPlusReal -hard-> Component6::component6_scott_continuous
 WPlusReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -3484,7 +3463,6 @@ WayBelow -hard-> Component5::component5_finite_separation
 WayBelow -hard-> Component5::roundGrid_spec
 WayBelow -hard-> Component6
 WayBelow -hard-> Component6::atom_add_updates
-WayBelow -hard-> Component6::cell_self_taper_le
 WayBelow -hard-> Component6::component6_elementary_transport
 WayBelow -hard-> Component6::component6_scott_continuous
 WayBelow -hard-> Component6::directed_subtype_atTop_neBot
@@ -3734,7 +3712,6 @@ activeProfiles -hard-> Component5::component5_finite_separation
 activeProfiles -hard-> Component5::roundGrid_spec
 activeProfiles -hard-> Component6
 activeProfiles -hard-> Component6::atom_add_updates
-activeProfiles -hard-> Component6::cell_self_taper_le
 activeProfiles -hard-> Component6::component6_elementary_transport
 activeProfiles -hard-> Component6::component6_scott_continuous
 activeProfiles -hard-> Component6::directed_subtype_atTop_neBot
@@ -3793,7 +3770,6 @@ anchor -hard-> Component5::component5_finite_separation
 anchor -hard-> Component5::roundGrid_spec
 anchor -hard-> Component6
 anchor -hard-> Component6::atom_add_updates
-anchor -hard-> Component6::cell_self_taper_le
 anchor -hard-> Component6::component6_elementary_transport
 anchor -hard-> Component6::component6_scott_continuous
 anchor -hard-> Component6::directed_subtype_atTop_neBot
@@ -3929,7 +3905,6 @@ anchorBound -hard-> Component5::component5_finite_separation
 anchorBound -hard-> Component5::roundGrid_spec
 anchorBound -hard-> Component6
 anchorBound -hard-> Component6::atom_add_updates
-anchorBound -hard-> Component6::cell_self_taper_le
 anchorBound -hard-> Component6::component6_elementary_transport
 anchorBound -hard-> Component6::component6_scott_continuous
 anchorBound -hard-> Component6::directed_subtype_atTop_neBot
@@ -4003,7 +3978,6 @@ anchorCoeff -hard-> Component5::component5_finite_separation
 anchorCoeff -hard-> Component5::roundGrid_spec
 anchorCoeff -hard-> Component6
 anchorCoeff -hard-> Component6::atom_add_updates
-anchorCoeff -hard-> Component6::cell_self_taper_le
 anchorCoeff -hard-> Component6::component6_elementary_transport
 anchorCoeff -hard-> Component6::component6_scott_continuous
 anchorCoeff -hard-> Component6::directed_subtype_atTop_neBot
@@ -4075,7 +4049,6 @@ approxOp -hard-> Component5::component5_finite_separation
 approxOp -hard-> Component5::roundGrid_spec
 approxOp -hard-> Component6
 approxOp -hard-> Component6::atom_add_updates
-approxOp -hard-> Component6::cell_self_taper_le
 approxOp -hard-> Component6::component6_elementary_transport
 approxOp -hard-> Component6::component6_scott_continuous
 approxOp -hard-> Component6::directed_subtype_atTop_neBot
@@ -4147,7 +4120,6 @@ approxOpReal -hard-> Component5::component5_finite_separation
 approxOpReal -hard-> Component5::roundGrid_spec
 approxOpReal -hard-> Component6
 approxOpReal -hard-> Component6::atom_add_updates
-approxOpReal -hard-> Component6::cell_self_taper_le
 approxOpReal -hard-> Component6::component6_elementary_transport
 approxOpReal -hard-> Component6::component6_scott_continuous
 approxOpReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -4211,7 +4183,6 @@ cellC -hard-> Component5::component5_finite_separation
 cellC -hard-> Component5::roundGrid_spec
 cellC -hard-> Component6
 cellC -hard-> Component6::atom_add_updates
-cellC -hard-> Component6::cell_self_taper_le
 cellC -hard-> Component6::component6_elementary_transport
 cellC -hard-> Component6::component6_scott_continuous
 cellC -hard-> Component6::directed_subtype_atTop_neBot
@@ -4344,7 +4315,6 @@ cellPushReal -hard-> Component5::component5_finite_separation
 cellPushReal -hard-> Component5::roundGrid_spec
 cellPushReal -hard-> Component6
 cellPushReal -hard-> Component6::atom_add_updates
-cellPushReal -hard-> Component6::cell_self_taper_le
 cellPushReal -hard-> Component6::component6_elementary_transport
 cellPushReal -hard-> Component6::component6_scott_continuous
 cellPushReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -4378,6 +4348,16 @@ cellPushReal::cellPushReal.nonneg -uses-> approxOp::approxOp.eq_ofReal_of_finite
 cellPushReal::cellPushReal.nonneg -hard-> cellPushReal
 cellPushReal::cellPushReal.pushforward_eq_ofReal -uses-> approxOp::approxOp.eq_ofReal_of_finite
 cellPushReal::cellPushReal.pushforward_eq_ofReal -hard-> cellPushReal
+cellSelfTaperLe -hard-> Component6
+cellSelfTaperLe -hard-> Component6::atom_add_updates
+cellSelfTaperLe -hard-> Component6::component6_elementary_transport
+cellSelfTaperLe -hard-> Component6::component6_scott_continuous
+cellSelfTaperLe -hard-> Component6::directed_subtype_atTop_neBot
+cellSelfTaperLe -hard-> Component6::eval_tendsto_of_dSup
+cellSelfTaperLe -hard-> Component6::splitting_lemma_simple
+cellSelfTaperLe -hard-> Component6::upward_move_updates_eq
+cellSelfTaperLe -hard-> Component6::upward_move_updates_ssubset
+cellSelfTaperLe::cell_self_taper_le -hard-> cellSelfTaperLe
 cellVal -hard-> Component1
 cellVal -hard-> Component1::batch_reaching_list
 cellVal -hard-> Component1::component1_square_saturation
@@ -4399,7 +4379,6 @@ cellVal -hard-> Component5::component5_finite_separation
 cellVal -hard-> Component5::roundGrid_spec
 cellVal -hard-> Component6
 cellVal -hard-> Component6::atom_add_updates
-cellVal -hard-> Component6::cell_self_taper_le
 cellVal -hard-> Component6::component6_elementary_transport
 cellVal -hard-> Component6::component6_scott_continuous
 cellVal -hard-> Component6::directed_subtype_atTop_neBot
@@ -4494,6 +4473,7 @@ cellVal -hard-> sqFamily::sqFamily.fs
 cellVal -hard-> sqFamily::sqFamily.isLUB
 cellVal -hard-> sqFamily::sqFamily.nonempty
 cellVal::anchor_dom -uses-> Component3::component3_anchor_dom
+cellVal::anchor_dom -uses-> cellPushReal::cellPushReal.le_mass_mul_ind
 cellVal::anchor_dom -hard-> cellVal
 cellVal::anchor_dom -uses-> rawTerm::rawTerm.le_anchor
 cellVal::cellVal.le_A -uses-> approxOp::approxOp.ge_on_plateau
@@ -4522,7 +4502,6 @@ clamp -hard-> Component5::component5_finite_separation
 clamp -hard-> Component5::roundGrid_spec
 clamp -hard-> Component6
 clamp -hard-> Component6::atom_add_updates
-clamp -hard-> Component6::cell_self_taper_le
 clamp -hard-> Component6::component6_elementary_transport
 clamp -hard-> Component6::component6_scott_continuous
 clamp -hard-> Component6::directed_subtype_atTop_neBot
@@ -4666,7 +4645,6 @@ coeffMax -hard-> Component5::component5_finite_separation
 coeffMax -hard-> Component5::roundGrid_spec
 coeffMax -hard-> Component6
 coeffMax -hard-> Component6::atom_add_updates
-coeffMax -hard-> Component6::cell_self_taper_le
 coeffMax -hard-> Component6::component6_elementary_transport
 coeffMax -hard-> Component6::component6_scott_continuous
 coeffMax -hard-> Component6::directed_subtype_atTop_neBot
@@ -4774,7 +4752,6 @@ diffVal -hard-> Component5::component5_finite_separation
 diffVal -hard-> Component5::roundGrid_spec
 diffVal -hard-> Component6
 diffVal -hard-> Component6::atom_add_updates
-diffVal -hard-> Component6::cell_self_taper_le
 diffVal -hard-> Component6::component6_elementary_transport
 diffVal -hard-> Component6::component6_scott_continuous
 diffVal -hard-> Component6::directed_subtype_atTop_neBot
@@ -4936,7 +4913,6 @@ dirac -hard-> Component5::component5_finite_separation
 dirac -hard-> Component5::roundGrid_spec
 dirac -hard-> Component6
 dirac -hard-> Component6::atom_add_updates
-dirac -hard-> Component6::cell_self_taper_le
 dirac -hard-> Component6::component6_elementary_transport
 dirac -hard-> Component6::component6_scott_continuous
 dirac -hard-> Component6::directed_subtype_atTop_neBot
@@ -5055,6 +5031,10 @@ dirac -hard-> cellC::openA.preimage_insert_union
 dirac -hard-> cellC::openA.preimage_inter_eq_B
 dirac -hard-> cellC::openA.sdiff_B_eq_C
 dirac -hard-> cellC::openA.subset_B_of_ssubset
+dirac -hard-> cellPushReal
+dirac -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
+dirac -hard-> cellPushReal::cellPushReal.nonneg
+dirac -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
 dirac -hard-> cellVal
 dirac -hard-> cellVal::anchor_dom
 dirac -hard-> cellVal::cellVal.le_A
@@ -5125,6 +5105,7 @@ dirac::dirac.apply -hard-> dirac
 dirac::dirac.apply -uses-> dirac::dirac.le_dSup_image
 dirac::dirac.apply -uses-> dirac::dirac.smul_wayBelow_of_wayBelow
 dirac::dirac.apply_eq -uses-> anchorBound::anchorBound.apply_eq_sum_active
+dirac::dirac.apply_eq -uses-> cellPushReal::cellPushReal.le_mass_mul_ind
 dirac::dirac.apply_eq -uses-> cellVal::anchor_dom
 dirac::dirac.apply_eq -hard-> dirac
 dirac::dirac.apply_eq -uses-> rawTerm::rawTerm.le_anchor
@@ -5165,7 +5146,6 @@ eta -hard-> Component5::component5_finite_separation
 eta -hard-> Component5::roundGrid_spec
 eta -hard-> Component6
 eta -hard-> Component6::atom_add_updates
-eta -hard-> Component6::cell_self_taper_le
 eta -hard-> Component6::component6_elementary_transport
 eta -hard-> Component6::component6_scott_continuous
 eta -hard-> Component6::directed_subtype_atTop_neBot
@@ -5269,7 +5249,6 @@ gridMesh -hard-> Component5::component5_finite_separation
 gridMesh -hard-> Component5::roundGrid_spec
 gridMesh -hard-> Component6
 gridMesh -hard-> Component6::atom_add_updates
-gridMesh -hard-> Component6::cell_self_taper_le
 gridMesh -hard-> Component6::component6_elementary_transport
 gridMesh -hard-> Component6::component6_scott_continuous
 gridMesh -hard-> Component6::directed_subtype_atTop_neBot
@@ -5319,7 +5298,6 @@ gridVal -hard-> Component5::component5_finite_separation
 gridVal -hard-> Component5::roundGrid_spec
 gridVal -hard-> Component6
 gridVal -hard-> Component6::atom_add_updates
-gridVal -hard-> Component6::cell_self_taper_le
 gridVal -hard-> Component6::component6_elementary_transport
 gridVal -hard-> Component6::component6_scott_continuous
 gridVal -hard-> Component6::directed_subtype_atTop_neBot
@@ -5368,7 +5346,6 @@ indReal -hard-> Component5::component5_finite_separation
 indReal -hard-> Component5::roundGrid_spec
 indReal -hard-> Component6
 indReal -hard-> Component6::atom_add_updates
-indReal -hard-> Component6::cell_self_taper_le
 indReal -hard-> Component6::component6_elementary_transport
 indReal -hard-> Component6::component6_scott_continuous
 indReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -5427,7 +5404,6 @@ kappa -hard-> Component5::component5_finite_separation
 kappa -hard-> Component5::roundGrid_spec
 kappa -hard-> Component6
 kappa -hard-> Component6::atom_add_updates
-kappa -hard-> Component6::cell_self_taper_le
 kappa -hard-> Component6::component6_elementary_transport
 kappa -hard-> Component6::component6_scott_continuous
 kappa -hard-> Component6::directed_subtype_atTop_neBot
@@ -5513,7 +5489,6 @@ openA -hard-> Component5::component5_finite_separation
 openA -hard-> Component5::roundGrid_spec
 openA -hard-> Component6
 openA -hard-> Component6::atom_add_updates
-openA -hard-> Component6::cell_self_taper_le
 openA -hard-> Component6::component6_elementary_transport
 openA -hard-> Component6::component6_scott_continuous
 openA -hard-> Component6::directed_subtype_atTop_neBot
@@ -5649,7 +5624,6 @@ openB -hard-> Component5::component5_finite_separation
 openB -hard-> Component5::roundGrid_spec
 openB -hard-> Component6
 openB -hard-> Component6::atom_add_updates
-openB -hard-> Component6::cell_self_taper_le
 openB -hard-> Component6::component6_elementary_transport
 openB -hard-> Component6::component6_scott_continuous
 openB -hard-> Component6::directed_subtype_atTop_neBot
@@ -5867,7 +5841,6 @@ preimageUpperScottOpen -hard-> Component5::component5_finite_separation
 preimageUpperScottOpen -hard-> Component5::roundGrid_spec
 preimageUpperScottOpen -hard-> Component6
 preimageUpperScottOpen -hard-> Component6::atom_add_updates
-preimageUpperScottOpen -hard-> Component6::cell_self_taper_le
 preimageUpperScottOpen -hard-> Component6::component6_elementary_transport
 preimageUpperScottOpen -hard-> Component6::component6_scott_continuous
 preimageUpperScottOpen -hard-> Component6::directed_subtype_atTop_neBot
@@ -6004,7 +5977,6 @@ profile -hard-> Component5::component5_finite_separation
 profile -hard-> Component5::roundGrid_spec
 profile -hard-> Component6
 profile -hard-> Component6::atom_add_updates
-profile -hard-> Component6::cell_self_taper_le
 profile -hard-> Component6::component6_elementary_transport
 profile -hard-> Component6::component6_scott_continuous
 profile -hard-> Component6::directed_subtype_atTop_neBot
@@ -6182,7 +6154,6 @@ profileRange -hard-> Component5::component5_finite_separation
 profileRange -hard-> Component5::roundGrid_spec
 profileRange -hard-> Component6
 profileRange -hard-> Component6::atom_add_updates
-profileRange -hard-> Component6::cell_self_taper_le
 profileRange -hard-> Component6::component6_elementary_transport
 profileRange -hard-> Component6::component6_scott_continuous
 profileRange -hard-> Component6::directed_subtype_atTop_neBot
@@ -6327,7 +6298,6 @@ profileRep -hard-> Component5::component5_finite_separation
 profileRep -hard-> Component5::roundGrid_spec
 profileRep -hard-> Component6
 profileRep -hard-> Component6::atom_add_updates
-profileRep -hard-> Component6::cell_self_taper_le
 profileRep -hard-> Component6::component6_elementary_transport
 profileRep -hard-> Component6::component6_scott_continuous
 profileRep -hard-> Component6::directed_subtype_atTop_neBot
@@ -6456,7 +6426,6 @@ psiBuf -hard-> Component5::component5_finite_separation
 psiBuf -hard-> Component5::roundGrid_spec
 psiBuf -hard-> Component6
 psiBuf -hard-> Component6::atom_add_updates
-psiBuf -hard-> Component6::cell_self_taper_le
 psiBuf -hard-> Component6::component6_elementary_transport
 psiBuf -hard-> Component6::component6_scott_continuous
 psiBuf -hard-> Component6::directed_subtype_atTop_neBot
@@ -6500,6 +6469,8 @@ psiBuf -hard-> approxOp::approxOp.mono_simple
 psiBuf -hard-> approxOp::approxOp.mono_upward_move
 psiBuf -hard-> approxOp::approxOp.tendsto_along_directed
 psiBuf -hard-> approxOpReal
+psiBuf -hard-> cellSelfTaperLe
+psiBuf -hard-> cellSelfTaperLe::cell_self_taper_le
 psiBuf -hard-> coeffMax
 psiBuf -hard-> eta
 psiBuf -hard-> eta::eta.nonneg
@@ -6530,7 +6501,9 @@ psiBuf::psiBuf.bound -uses-> kappa::kappa.nonneg
 psiBuf::psiBuf.bound -hard-> psiBuf
 psiBuf::psiBuf.continuous -hard-> psiBuf
 psiBuf::psiBuf.mono -uses-> approxOp::approxOp.mono
+psiBuf::psiBuf.mono -uses-> cellSelfTaperLe::cell_self_taper_le
 psiBuf::psiBuf.mono -hard-> psiBuf
+psiBuf::psiBuf.self_taper_comp -uses-> cellSelfTaperLe::cell_self_taper_le
 psiBuf::psiBuf.self_taper_comp -hard-> psiBuf
 psiReal -hard-> Component1
 psiReal -hard-> Component1::batch_reaching_list
@@ -6553,7 +6526,6 @@ psiReal -hard-> Component5::component5_finite_separation
 psiReal -hard-> Component5::roundGrid_spec
 psiReal -hard-> Component6
 psiReal -hard-> Component6::atom_add_updates
-psiReal -hard-> Component6::cell_self_taper_le
 psiReal -hard-> Component6::component6_elementary_transport
 psiReal -hard-> Component6::component6_scott_continuous
 psiReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -6675,7 +6647,6 @@ pushforward -hard-> Component5::component5_finite_separation
 pushforward -hard-> Component5::roundGrid_spec
 pushforward -hard-> Component6
 pushforward -hard-> Component6::atom_add_updates
-pushforward -hard-> Component6::cell_self_taper_le
 pushforward -hard-> Component6::component6_elementary_transport
 pushforward -hard-> Component6::component6_scott_continuous
 pushforward -hard-> Component6::directed_subtype_atTop_neBot
@@ -6832,7 +6803,6 @@ rawCoeff -hard-> Component5::component5_finite_separation
 rawCoeff -hard-> Component5::roundGrid_spec
 rawCoeff -hard-> Component6
 rawCoeff -hard-> Component6::atom_add_updates
-rawCoeff -hard-> Component6::cell_self_taper_le
 rawCoeff -hard-> Component6::component6_elementary_transport
 rawCoeff -hard-> Component6::component6_scott_continuous
 rawCoeff -hard-> Component6::directed_subtype_atTop_neBot
@@ -6910,7 +6880,6 @@ rawTerm -hard-> Component5::component5_finite_separation
 rawTerm -hard-> Component5::roundGrid_spec
 rawTerm -hard-> Component6
 rawTerm -hard-> Component6::atom_add_updates
-rawTerm -hard-> Component6::cell_self_taper_le
 rawTerm -hard-> Component6::component6_elementary_transport
 rawTerm -hard-> Component6::component6_scott_continuous
 rawTerm -hard-> Component6::directed_subtype_atTop_neBot
@@ -6984,7 +6953,6 @@ sqFamily -hard-> Component5::component5_finite_separation
 sqFamily -hard-> Component5::roundGrid_spec
 sqFamily -hard-> Component6
 sqFamily -hard-> Component6::atom_add_updates
-sqFamily -hard-> Component6::cell_self_taper_le
 sqFamily -hard-> Component6::component6_elementary_transport
 sqFamily -hard-> Component6::component6_scott_continuous
 sqFamily -hard-> Component6::directed_subtype_atTop_neBot
@@ -7052,7 +7020,6 @@ wPlus -hard-> Component5::component5_finite_separation
 wPlus -hard-> Component5::roundGrid_spec
 wPlus -hard-> Component6
 wPlus -hard-> Component6::atom_add_updates
-wPlus -hard-> Component6::cell_self_taper_le
 wPlus -hard-> Component6::component6_elementary_transport
 wPlus -hard-> Component6::component6_scott_continuous
 wPlus -hard-> Component6::directed_subtype_atTop_neBot
@@ -7154,7 +7121,6 @@ wPlusReal -hard-> Component5::component5_finite_separation
 wPlusReal -hard-> Component5::roundGrid_spec
 wPlusReal -hard-> Component6
 wPlusReal -hard-> Component6::atom_add_updates
-wPlusReal -hard-> Component6::cell_self_taper_le
 wPlusReal -hard-> Component6::component6_elementary_transport
 wPlusReal -hard-> Component6::component6_scott_continuous
 wPlusReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -7362,7 +7328,6 @@ wTent -hard-> Component5::component5_finite_separation
 wTent -hard-> Component5::roundGrid_spec
 wTent -hard-> Component6
 wTent -hard-> Component6::atom_add_updates
-wTent -hard-> Component6::cell_self_taper_le
 wTent -hard-> Component6::component6_elementary_transport
 wTent -hard-> Component6::component6_scott_continuous
 wTent -hard-> Component6::directed_subtype_atTop_neBot
@@ -7411,6 +7376,8 @@ wTent -hard-> approxOp::approxOp.mono_simple
 wTent -hard-> approxOp::approxOp.mono_upward_move
 wTent -hard-> approxOp::approxOp.tendsto_along_directed
 wTent -hard-> approxOpReal
+wTent -hard-> cellSelfTaperLe
+wTent -hard-> cellSelfTaperLe::cell_self_taper_le
 wTent -hard-> coeffMax
 wTent -hard-> eta
 wTent -hard-> eta::eta.nonneg
@@ -7479,7 +7446,6 @@ wTentReal -hard-> Component5::component5_finite_separation
 wTentReal -hard-> Component5::roundGrid_spec
 wTentReal -hard-> Component6
 wTentReal -hard-> Component6::atom_add_updates
-wTentReal -hard-> Component6::cell_self_taper_le
 wTentReal -hard-> Component6::component6_elementary_transport
 wTentReal -hard-> Component6::component6_scott_continuous
 wTentReal -hard-> Component6::directed_subtype_atTop_neBot
