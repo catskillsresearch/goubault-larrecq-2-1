@@ -65,6 +65,21 @@ public import GoubaultLarrecq21.Component5
 public import GoubaultLarrecq21.Component6
 public import GoubaultLarrecq21.Component7
 
+/-!
+# Main theorems for Goubault-Larrecq Problem 2.1
+
+Pointed `V_≤1` / `V_1` were settled informally by Xi–Shen–Zhao
+(`arXiv:2610.25051`, Oct 2026; local `sources/xi-shen-zhao-2026.pdf`).
+This development formalizes that case as the `K₀ = 1` / retraction
+specialization of a single extended construction, and adds:
+
+* the unbounded functor `V` (values in `[0, ∞]`: two-sided log tent + `ψ`);
+* unpointed FS-domains (`V` / `V_≤1` yes; `V_1` no on `{0,1}`);
+* a machine-checked Lean 4 proof.
+
+See `passs1.md` § “Relation to Xi–Shen–Zhao (2026): intersection vs. extensions”.
+-/
+
 @[expose] public section
 
 open scoped ENNReal BigOperators

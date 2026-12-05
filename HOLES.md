@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T06:37:24Z  
-**`sorry` occurrences:** 46 · 1 open · 56 blocked · 287 done + 6 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 13, 'provisional': 2, 'done': 49} · subgoals {'open': 1, 'blocked': 43, 'provisional': 4, 'done': 238} · 13 file(s) with `sorry`.
+**Updated:** 2026-12-05T06:53:32Z  
+**`sorry` occurrences:** 45 · 1 open · 54 blocked · 292 done + 13 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 12, 'provisional': 1, 'done': 55} · subgoals {'open': 1, 'blocked': 42, 'provisional': 12, 'done': 237} · 12 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -34,11 +34,11 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 |---|---|---|---|
 | blocked | `Component1::batch_reaching_list` | subgoal of Component 1: square saturation (untagged) | 1 |
 | provisional | `Component1::component1_square_saturation` | subgoal of Component 1: square saturation (untagged) | 0 |
-| done | `Component2::cell_dom_aux` | subgoal of Component 2 | 0 |
-| done | `Component2::upper_dom_aux` | subgoal of Component 2 | 0 |
-| done | `Component2::upper_union_A_subset_of_anchors_mem` | subgoal of Component 2 | 0 |
+| provisional | `Component2::cell_dom_aux` | subgoal of Component 2 | 0 |
+| provisional | `Component2::upper_dom_aux` | subgoal of Component 2 | 0 |
+| provisional | `Component2::upper_union_A_subset_of_anchors_mem` | subgoal of Component 2 | 0 |
 | blocked | `Component3::ScottOpen.upper_preimage` | subgoal of Component 3: cell valuations (untagged) | 1 |
-| done | `Component3::component3_anchor_dom` | subgoal of Component 3 | 0 |
+| provisional | `Component3::component3_anchor_dom` | subgoal of Component 3 | 0 |
 | blocked | `Component3::component3_pushforward_sum` | subgoal of Component 3: cell valuations (untagged) | 1 |
 | blocked | `Component3::ennreal_eq_add_tsub_of_add_eq` | subgoal of Component 3: cell valuations (untagged) | 1 |
 | blocked | `Component3::finset_exists_minimal_subset` | subgoal of Component 3: cell valuations (untagged) | 1 |
@@ -147,6 +147,8 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `ProfileData::ProfileData.B_sub_A` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
 | done | `ProfileData::ProfileData.k_eq_profile` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
 | done | `ProfileData::ProfileData.mem_R` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
+| done | `ProfileData::ProfileData.preimage_insert_union_A` | subgoal of ProfileData | 0 |
+| done | `ProfileData::ProfileData.preimage_inter_A_eq_B` | subgoal of ProfileData | 0 |
 | done | `ScottContinuous::ScottContinuous.comp` | subgoal of Scott continuity | 0 |
 | done | `ScottOpen::ScottOpen.compl_finset_Iic` | subgoal of Scott topology | 0 |
 | done | `ScottOpen::ScottOpen.eq_iUnion_wayBelow` | subgoal of Jones §2.1.3 | 0 |
@@ -188,15 +190,15 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `anchor::cell_dom_aux` | subgoal of anchor (untagged) | 0 |
 | done | `anchor::upper_dom_aux` | subgoal of anchor (untagged) | 0 |
 | done | `anchorBound::anchorBound.apply` | subgoal of anchorBound | 0 |
-| blocked | `anchorBound::anchorBound.apply_eq_sum_active` | subgoal of anchorBound | 1 |
+| open | `anchorBound::anchorBound.apply_eq_sum_active` | subgoal of anchorBound | 1 |
 | provisional | `anchorBound::anchorBound.le_capacity` | subgoal of anchorBound | 0 |
 | done | `anchorCoeff::anchorCoeff.nonneg` | subgoal of anchorCoeff | 0 |
-| done | `approxOp::approxOp.apply` | subgoal of approxOp | 0 |
-| done | `approxOp::approxOp.dirac_apply_nonneg` | subgoal of approxOp | 0 |
+| provisional | `approxOp::approxOp.apply` | subgoal of approxOp | 0 |
+| provisional | `approxOp::approxOp.dirac_apply_nonneg` | subgoal of approxOp | 0 |
 | blocked | `approxOp::approxOp.eq_ofReal_of_finite` | subgoal of approxOp | 1 |
 | blocked | `approxOp::approxOp.ge_on_plateau` | subgoal of approxOp | 1 |
-| done | `approxOp::approxOp.ge_sum_rawTerm` | subgoal of approxOp | 0 |
-| done | `approxOp::approxOp.le_anchorBound` | subgoal of approxOp | 0 |
+| provisional | `approxOp::approxOp.ge_sum_rawTerm` | subgoal of approxOp | 0 |
+| provisional | `approxOp::approxOp.le_anchorBound` | subgoal of approxOp | 0 |
 | provisional | `approxOp::approxOp.le_capacity` | subgoal of approxOp | 0 |
 | blocked | `approxOp::approxOp.mono` | subgoal of approximating operator Q (Component 5) (untagged) | 1 |
 | blocked | `approxOp::approxOp.mono_atom_add` | subgoal of approximating operator Q (Component 5) (untagged) | 1 |
@@ -220,7 +222,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `clamp::clamp.nonneg` | subgoal of clamp (untagged) | 0 |
 | done | `clamp::clamp.ofReal` | subgoal of clamp | 0 |
 | done | `clamp::clamp.ofReal_le` | subgoal of clamp | 0 |
-| open | `component3Telescoping::component3_telescoping` | subgoal of Component 3 | 1 |
+| done | `component3Telescoping::component3_telescoping` | subgoal of Component 3 | 0 |
 | done | `diffVal::diffVal.modular` | subgoal of Component 3 / Layer 3.2b | 0 |
 | done | `diffVal::diffVal.mono` | subgoal of Component 3 / Layer 3.2a | 0 |
 | done | `diffVal::diffVal.scott` | subgoal of Component 3 / Layer 3.2 | 0 |
@@ -233,11 +235,12 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `dirac::dirac.le_iff` | subgoal of Dirac δ_x | 0 |
 | done | `dirac::dirac.smul_wayBelow_of_wayBelow` | subgoal of Jones Lemma 4.11 ⇐ | 0 |
 | done | `dirac::dirac.wayBelow_of_smul_wayBelow` | subgoal of Jones Lemma 4.11 ⇒ | 0 |
+| done | `ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq` | subgoal of Component 3 | 0 |
 | done | `eta::eta.nonneg` | subgoal of eta | 0 |
 | done | `eta::eta.one_sub_pos` | subgoal of eta | 0 |
 | done | `eta::eta.one_sub_sq_pos` | subgoal of eta | 0 |
 | done | `eta::eta.pos_of_nonempty` | subgoal of eta | 0 |
-| provisional | `finsetExistsMinimalSubset::finset_exists_minimal_subset` | subgoal of Component 3 | 0 |
+| done | `finsetExistsMinimalSubset::finset_exists_minimal_subset` | subgoal of Component 3 | 0 |
 | done | `kappa::kappa.le_linear` | subgoal of kappa | 0 |
 | done | `kappa::kappa.nonneg` | subgoal of kappa | 0 |
 | done | `openB::openB.subset_A` | subgoal of openB | 0 |
@@ -282,7 +285,10 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | blocked | `sqFamily::sqFamily.dominated_pair` | subgoal of square family {h²} (untagged) | 1 |
 | blocked | `sqFamily::sqFamily.fs` | subgoal of square family {h²} (untagged) | 1 |
 | blocked | `sqFamily::sqFamily.isLUB` | subgoal of square family {h²} (untagged) | 1 |
-| done | `sqFamily::sqFamily.nonempty` | subgoal of square family {h²} (untagged) | 0 |
+| provisional | `sqFamily::sqFamily.nonempty` | subgoal of square family {h²} (untagged) | 0 |
+| done | `telescopingInter::telescoping_inter` | subgoal of Component 3 | 0 |
+| done | `upperEraseMinimalProps::upper_erase_minimal_props` | subgoal of Component 3 | 0 |
+| done | `upperPreimageScottOpen::upper_preimage_scottOpen` | subgoal of Component 3 | 0 |
 | done | `wPlus::wPlus.continuous` | subgoal of wPlus | 0 |
 | done | `wPlus::wPlus.eq_one_on_plateau` | subgoal of wPlus | 0 |
 | done | `wPlus::wPlus.le_one` | subgoal of wPlus (untagged) | 0 |
@@ -385,9 +391,9 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
 | done | `activeProfiles` |  | 0 |  |
-| blocked | `anchorBound` |  | 1 | `anchorBound::anchorBound.apply_eq_sum_active`, `anchorBound::anchorBound.le_capacity`, `component3Telescoping` |
+| blocked | `anchorBound` |  | 1 | `anchorBound::anchorBound.apply_eq_sum_active`, `anchorBound::anchorBound.le_capacity` |
 | done | `anchorCoeff` |  | 0 |  |
-| blocked | `approxOp` | approximating operator Q (Component 5) | 8 | `anchorBound`, `approxOp::approxOp.eq_ofReal_of_finite`, `approxOp::approxOp.ge_on_plateau`, `approxOp::approxOp.le_capacity`, `approxOp::approxOp.mono`, `approxOp::approxOp.mono_atom_add`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.mono_upward_move`, `approxOp::approxOp.tendsto_along_directed` |
+| blocked | `approxOp` | approximating operator Q (Component 5) | 8 | `anchorBound`, `approxOp::approxOp.apply`, `approxOp::approxOp.dirac_apply_nonneg`, `approxOp::approxOp.eq_ofReal_of_finite`, `approxOp::approxOp.ge_on_plateau`, `approxOp::approxOp.ge_sum_rawTerm`, `approxOp::approxOp.le_anchorBound`, `approxOp::approxOp.le_capacity`, `approxOp::approxOp.mono`, `approxOp::approxOp.mono_atom_add`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.mono_upward_move`, `approxOp::approxOp.tendsto_along_directed` |
 | done | `approxOpReal` |  | 0 |  |
 | done | `cellPushReal` |  | 0 |  |
 | done | `coeffMax` |  | 0 |  |
@@ -398,15 +404,15 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `kappa` |  | 0 |  |
 | done | `rawCoeff` |  | 0 |  |
 | done | `rawTerm` |  | 0 |  |
-| blocked | `sqFamily` | square family {h²} | 4 | `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB` |
+| blocked | `sqFamily` | square family {h²} | 4 | `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB`, `sqFamily::sqFamily.nonempty` |
 
 ### Proof components 1–7
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
 | blocked | `Component1` | Component 1: square saturation | 1 | `Component1::batch_reaching_list`, `Component1::component1_square_saturation`, `Misc`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| blocked | `Component3` | Component 3: cell valuations | 5 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Component3::component3_pushforward_sum`, `Component3::ennreal_eq_add_tsub_of_add_eq`, `Component3::finset_exists_minimal_subset`, `Component3::upper_erase_minimal_props`, `Misc`, `anchorBound`, `approxOp`, `component3Telescoping`, `gridMesh`, `gridVal`, `sqFamily` |
+| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Component2::cell_dom_aux`, `Component2::upper_dom_aux`, `Component2::upper_union_A_subset_of_anchors_mem`, `Misc`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| blocked | `Component3` | Component 3: cell valuations | 5 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Component3::component3_anchor_dom`, `Component3::component3_pushforward_sum`, `Component3::ennreal_eq_add_tsub_of_add_eq`, `Component3::finset_exists_minimal_subset`, `Component3::upper_erase_minimal_props`, `Misc`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 | blocked | `Component5` | Component 5: capacity & separation | 4 | `Component1`, `Component2`, `Component3`, `Component5::active_upperClosure_props`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Component5::roundGrid_spec`, `Misc`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 | blocked | `Component6` | Component 6: Scott continuity of Q | 9 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::atom_add_updates`, `Component6::cell_self_taper_le`, `Component6::component6_elementary_transport`, `Component6::component6_scott_continuous`, `Component6::directed_subtype_atTop_neBot`, `Component6::eval_tendsto_of_dSup`, `Component6::splitting_lemma_simple`, `Component6::upward_move_updates_eq`, `Component6::upward_move_updates_ssubset`, `Misc`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 | blocked | `Component7` | Component 7: batch reaching | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::TentParams.choose`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::finset_pos_min_and_max`, `Component7::single_fs_pushforward_reach`, `Misc`, `anchorBound`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |

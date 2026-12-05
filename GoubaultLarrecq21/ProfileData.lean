@@ -55,6 +55,8 @@ structure ProfileData {D : Type*} [Dcpo D] (f : D → D) where
 
 namespace ProfileData
 
+open Finset
+
 theorem B_sub_A {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (S : Finset D) :
     (P.B S).carrier ⊆ (P.A S).carrier := by
   intro x hx
@@ -68,6 +70,44 @@ theorem k_eq_profile {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (x :
 
 theorem mem_R {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (x : D) : P.k x ∈ P.R :=
   (P.R_def (P.k x)).mpr ⟨x, rfl⟩
+
+/-- **Subgoal** (ProfileData): upper insertion splits `k⁻¹(W₀ ∪ {S})` (Component 3). -/
+theorem preimage_insert_union_A {D : Type*} [Dcpo D] [DecidableEq D] {f : D → D} (P : ProfileData f)
+    (W₀ : Finset (Finset D)) (S : Finset D)
+    (hAbove : ∀ T ∈ P.R, S ⊂ T → T ∈ W₀) :
+    P.k ⁻¹' ((W₀ ∪ {S}) : Set (Finset D)) =
+      P.k ⁻¹' (W₀ : Set (Finset D)) ∪ (P.A S : Set D) := by
+  ext x
+  simp only [Set.mem_preimage, Set.mem_union, Finset.mem_coe, SetLike.mem_coe, P.A_def]
+  constructor
+  · intro hx
+    rcases hx with hW₀ | hEq
+    · exact Or.inl hW₀
+    · refine Or.inr ?_
+      exact (P.A_def S x).mpr ((Set.mem_singleton_iff.mp hEq).symm ▸ Finset.Subset.refl S)
+  · intro hx
+    rcases hx with hW₀ | hA
+    · exact Or.inl hW₀
+    · rcases eq_or_lt_of_le ((P.A_def S x).mp hA) with heq | hlt
+      · exact Or.inr (by simpa [Set.mem_singleton, k_eq_profile] using heq.symm)
+      · exact Or.inl (hAbove (P.k x) (mem_R P x) hlt)
+
+/-- **Subgoal** (ProfileData): overlap of `k⁻¹ W₀` with `A_S` is `B_S` (Component 3). -/
+theorem preimage_inter_A_eq_B {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (W₀ : Finset (Finset D)) (S : Finset D) (hS_not_mem : S ∉ W₀)
+    (hAbove : ∀ T ∈ P.R, S ⊂ T → T ∈ W₀) :
+    P.k ⁻¹' (W₀ : Set (Finset D)) ∩ (P.A S : Set D) =
+      (P.B S : Set D) := by
+  ext x
+  simp only [Set.mem_inter_iff, Set.mem_preimage, Finset.mem_coe, SetLike.mem_coe]
+  constructor
+  · rintro ⟨hW₀, hA⟩
+    have hne : P.k x ≠ S := fun heq => hS_not_mem (heq ▸ hW₀)
+    have hA' : S ⊆ P.k x := (P.A_def S x).mp hA
+    exact (P.B_def S x).mpr (Finset.ssubset_iff_subset_ne.mpr ⟨hA', hne.symm⟩)
+  · rintro hB
+    have hlt : S ⊂ P.k x := (P.B_def S x).mp hB
+    refine ⟨hAbove (P.k x) (mem_R P x) hlt, (P.A_def S x).mpr (le_of_lt hlt)⟩
 
 end ProfileData
 
