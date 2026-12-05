@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T06:53:32Z",
+ "updated": "2026-12-05T07:05:16Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 45,
+ "sorryCount": 44,
  "counts": {
-  "open": 1,
-  "blocked": 54,
-  "provisional": 13,
-  "done": 292
+  "open": 8,
+  "blocked": 45,
+  "provisional": 7,
+  "done": 300
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 12,
+  "blocked": 11,
   "provisional": 1,
-  "done": 55
+  "done": 56
  },
  "subgoalCounts": {
-  "open": 1,
-  "blocked": 42,
-  "provisional": 12,
-  "done": 237
+  "open": 8,
+  "blocked": 34,
+  "provisional": 6,
+  "done": 244
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -234,7 +234,6 @@
     "Component1::batch_reaching_list",
     "Component1::component1_square_saturation",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -320,7 +319,6 @@
    ],
    "blockers": [
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -424,7 +422,6 @@
    ],
    "blockers": [
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -523,7 +520,6 @@
     "Component2::upper_dom_aux",
     "Component2::upper_union_A_subset_of_anchors_mem",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -611,7 +607,6 @@
    "blockers": [
     "Component1",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -699,7 +694,6 @@
    "blockers": [
     "Component1",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -786,7 +780,6 @@
    "blockers": [
     "Component1",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -890,7 +883,6 @@
     "Component3::finset_exists_minimal_subset",
     "Component3::upper_erase_minimal_props",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -981,7 +973,6 @@
     "Component1",
     "Component2",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -1087,7 +1078,6 @@
     "Component1",
     "Component2",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -1178,7 +1168,6 @@
     "Component1",
     "Component2",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -1288,7 +1277,6 @@
     "Component1",
     "Component2",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -1396,7 +1384,6 @@
     "Component1",
     "Component2",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -1504,7 +1491,6 @@
     "Component1",
     "Component2",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -1620,7 +1606,6 @@
     "Component5::component5_finite_separation",
     "Component5::roundGrid_spec",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -1712,7 +1697,6 @@
     "Component2",
     "Component3",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -1820,7 +1804,6 @@
     "Component2",
     "Component3",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -1932,7 +1915,6 @@
     "Component2",
     "Component3",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -2043,7 +2025,6 @@
     "Component2",
     "Component3",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -2176,7 +2157,6 @@
     "Component6::upward_move_updates_eq",
     "Component6::upward_move_updates_ssubset",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -2270,7 +2250,6 @@
     "Component3",
     "Component5",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -2380,7 +2359,6 @@
     "Component3",
     "Component5",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -2490,7 +2468,6 @@
     "Component3",
     "Component5",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -2602,7 +2579,6 @@
     "Component3",
     "Component5",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -2714,7 +2690,6 @@
     "Component3",
     "Component5",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -2824,7 +2799,6 @@
     "Component3",
     "Component5",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -2936,7 +2910,6 @@
     "Component3",
     "Component5",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -3046,7 +3019,6 @@
     "Component3",
     "Component5",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -3156,7 +3128,6 @@
     "Component3",
     "Component5",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -3279,7 +3250,6 @@
     "Component7::finset_pos_min_and_max",
     "Component7::single_fs_pushforward_reach",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -3375,7 +3345,6 @@
     "Component5",
     "Component6",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -3488,7 +3457,6 @@
     "Component5",
     "Component6",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -3602,7 +3570,6 @@
     "Component5",
     "Component6",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -3714,7 +3681,6 @@
     "Component5",
     "Component6",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -3826,7 +3792,6 @@
     "Component5",
     "Component6",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -6812,7 +6777,6 @@
     "Main::V_one_twoPoint_not_FS",
     "Main::prob_retract_of_subprob",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -6910,7 +6874,6 @@
     "Component6",
     "Component7",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -7024,7 +6987,6 @@
     "Component6",
     "Component7",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -7138,7 +7100,6 @@
     "Component6",
     "Component7",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -7252,7 +7213,6 @@
     "Component6",
     "Component7",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -7366,7 +7326,6 @@
     "Component6",
     "Component7",
     "Misc",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -7467,7 +7426,6 @@
    ],
    "blockers": [
     "Misc::mul_log_div_le_sub",
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -7552,7 +7510,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -9637,10 +9594,8 @@
    "sectionTitle": "Approximating operator Q",
    "paper": null,
    "file": "GoubaultLarrecq21/anchorBound.lean",
-   "sorryCount": 1,
-   "holes": [
-    "apply_eq_sum_active"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
     "theorem": 3
@@ -9648,7 +9603,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -9697,11 +9652,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound::anchorBound.apply_eq_sum_active",
-    "anchorBound::anchorBound.le_capacity"
-   ],
-   "detail": "1 sorry: apply_eq_sum_active"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "anchorBound::anchorBound.apply",
@@ -9782,17 +9734,15 @@
    "parentGoal": "anchorBound",
    "tagged": true,
    "file": "GoubaultLarrecq21/anchorBound.lean",
-   "sorryCount": 1,
-   "holes": [
-    "anchorBound.apply_eq_sum_active"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (anchorBound): sum over active profiles (passs1 `anchorBound_apply_eq_sum_active`).",
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -9814,6 +9764,7 @@
     "WayBelow",
     "activeProfiles",
     "anchor",
+    "anchorBound::anchorBound.apply",
     "anchorCoeff",
     "cellC",
     "cellVal",
@@ -9822,6 +9773,7 @@
     "component3Telescoping",
     "diffVal",
     "dirac",
+    "dirac::dirac.apply_eq",
     "eta",
     "kappa",
     "openA",
@@ -9839,26 +9791,7 @@
     "wTentReal"
    ],
    "blockers": [],
-   "detail": "sorry: anchorBound.apply_eq_sum_active — subgoal of anchorBound (in anchorBound)",
-   "difficulty": {
-    "score": 52.2,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "64 tokens; 1 binders; cites 0; heavy: profile, anchor",
-    "features": {
-     "tokens": 64,
-     "binders": 1,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "profile",
-      "anchor"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: anchorBound.apply_eq_sum_active — subgoal of anchorBound (in anchorBound)"
   },
   {
    "id": "anchorBound::anchorBound.le_capacity",
@@ -9878,7 +9811,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (anchorBound): capacity bound (passs1 `anchorBound_le_capacity`).",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -9935,10 +9868,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound::anchorBound.apply_eq_sum_active"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: anchorBound.le_capacity — subgoal of anchorBound (in anchorBound)"
+   "blockers": [],
+   "detail": "proved: anchorBound.le_capacity — subgoal of anchorBound (in anchorBound)"
   },
   {
    "id": "anchorCoeff",
@@ -10167,14 +10098,8 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
-    "approxOp::approxOp.apply",
-    "approxOp::approxOp.dirac_apply_nonneg",
     "approxOp::approxOp.eq_ofReal_of_finite",
     "approxOp::approxOp.ge_on_plateau",
-    "approxOp::approxOp.ge_sum_rawTerm",
-    "approxOp::approxOp.le_anchorBound",
-    "approxOp::approxOp.le_capacity",
     "approxOp::approxOp.mono",
     "approxOp::approxOp.mono_atom_add",
     "approxOp::approxOp.mono_of_simple_wayBelow",
@@ -10202,7 +10127,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): evaluation formula (passs1 `approxOp_apply`).",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContValuation::ContValuation.finsetSum_apply",
@@ -10253,10 +10178,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.apply — subgoal of approxOp (in approxOp)"
+   "blockers": [],
+   "detail": "proved: approxOp.apply — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.dirac_apply_nonneg",
@@ -10276,7 +10199,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): Dirac evaluation is nonnegative.",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10324,10 +10247,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.dirac_apply_nonneg — subgoal of approxOp (in approxOp)"
+   "blockers": [],
+   "detail": "proved: approxOp.dirac_apply_nonneg — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.eq_ofReal_of_finite",
@@ -10349,7 +10270,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): finite-real formula (passs1 `approxOp_eq_ofReal_of_finite`).",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10397,9 +10318,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound"
-   ],
+   "blockers": [],
    "detail": "sorry: approxOp.eq_ofReal_of_finite — subgoal of approxOp (in approxOp)",
    "difficulty": {
     "score": 56.0,
@@ -10440,7 +10359,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): plateau lower bound (passs1 `approxOp_ge_on_plateau`).",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10488,9 +10407,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound"
-   ],
+   "blockers": [],
    "detail": "sorry: approxOp.ge_on_plateau — subgoal of approxOp (in approxOp)",
    "difficulty": {
     "score": 64.5,
@@ -10530,7 +10447,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): raw terms sum below `Q` (passs1 `approxOp_ge_sum_rawTerm`).",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10580,12 +10497,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound",
-    "approxOp::approxOp.apply",
-    "approxOp::approxOp.dirac_apply_nonneg"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.ge_sum_rawTerm — subgoal of approxOp (in approxOp)"
+   "blockers": [],
+   "detail": "proved: approxOp.ge_sum_rawTerm — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.le_anchorBound",
@@ -10605,7 +10518,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): `Q(μ) ≤ τ(μ)` (passs1 `approxOp_le_anchorBound`).",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContValuation::ContValuation.finsetSum_apply",
@@ -10657,10 +10570,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.le_anchorBound — subgoal of approxOp (in approxOp)"
+   "blockers": [],
+   "detail": "proved: approxOp.le_anchorBound — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.le_capacity",
@@ -10680,7 +10591,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): capacity bound (passs1 `approxOp_le_capacity`).",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10730,12 +10641,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound",
-    "anchorBound::anchorBound.le_capacity",
-    "approxOp::approxOp.le_anchorBound"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.le_capacity — subgoal of approxOp (in approxOp)"
+   "blockers": [],
+   "detail": "proved: approxOp.le_capacity — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.mono",
@@ -10757,7 +10664,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10812,9 +10719,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound"
-   ],
+   "blockers": [],
    "detail": "sorry: approxOp.mono — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 69.5,
@@ -10855,7 +10760,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10903,9 +10808,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound"
-   ],
+   "blockers": [],
    "detail": "sorry: approxOp.mono_atom_add — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 62.8,
@@ -10946,7 +10849,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10994,9 +10897,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound"
-   ],
+   "blockers": [],
    "detail": "sorry: approxOp.mono_of_simple_wayBelow — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 53.7,
@@ -11037,7 +10938,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11085,9 +10986,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound"
-   ],
+   "blockers": [],
    "detail": "sorry: approxOp.mono_simple — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 54.8,
@@ -11128,7 +11027,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11176,9 +11075,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound"
-   ],
+   "blockers": [],
    "detail": "sorry: approxOp.mono_upward_move — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 66.2,
@@ -11219,7 +11116,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11267,9 +11164,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "anchorBound"
-   ],
+   "blockers": [],
    "detail": "sorry: approxOp.tendsto_along_directed — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 59.0,
@@ -13307,7 +13202,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
     "approxOp"
    ],
    "detail": "1 sorry: gridMesh"
@@ -13380,7 +13274,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
     "approxOp",
     "gridMesh"
    ],
@@ -15768,7 +15661,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal",
@@ -15855,7 +15747,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal"
@@ -15955,7 +15846,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal"
@@ -16055,7 +15945,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal"
@@ -16155,7 +16044,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal"
@@ -16253,7 +16141,6 @@
     "wTentReal"
    ],
    "blockers": [
-    "anchorBound",
     "approxOp",
     "gridMesh",
     "gridVal"
@@ -37083,6 +36970,11 @@
   },
   {
    "from": "anchorBound::anchorBound.apply",
+   "to": "anchorBound::anchorBound.apply_eq_sum_active",
+   "kind": "uses"
+  },
+  {
+   "from": "anchorBound::anchorBound.apply",
    "to": "anchorBound::anchorBound.le_capacity",
    "kind": "uses"
   },
@@ -42524,6 +42416,11 @@
   {
    "from": "dirac::dirac.apply",
    "to": "dirac::dirac.smul_wayBelow_of_wayBelow",
+   "kind": "uses"
+  },
+  {
+   "from": "dirac::dirac.apply_eq",
+   "to": "anchorBound::anchorBound.apply_eq_sum_active",
    "kind": "uses"
   },
   {
@@ -56066,10 +55963,6 @@
    "to": "anchorBound::anchorBound.apply"
   },
   {
-   "from": "activeProfiles",
-   "to": "anchorBound::anchorBound.apply_eq_sum_active"
-  },
-  {
    "from": "activeProfiles::activeProfiles.mem_iff",
    "to": "activeProfiles::activeProfiles.upperClosure_props"
   },
@@ -56167,7 +56060,7 @@
   },
   {
    "from": "anchorBound::anchorBound.apply",
-   "to": "anchorBound::anchorBound.le_capacity"
+   "to": "anchorBound::anchorBound.apply_eq_sum_active"
   },
   {
    "from": "anchorBound::anchorBound.apply_eq_sum_active",
@@ -56426,16 +56319,8 @@
    "to": "anchorBound::anchorBound.apply"
   },
   {
-   "from": "coeffMax",
-   "to": "anchorBound::anchorBound.apply_eq_sum_active"
-  },
-  {
    "from": "component3Telescoping",
    "to": "anchorBound::anchorBound.apply"
-  },
-  {
-   "from": "component3Telescoping",
-   "to": "anchorBound::anchorBound.apply_eq_sum_active"
   },
   {
    "from": "component3Telescoping::component3_telescoping",
@@ -57354,15 +57239,15 @@
   "open": {
    "T1": 0,
    "T2": 0,
-   "T3": 1,
-   "T4": 0,
+   "T3": 2,
+   "T4": 6,
    "T5": 0
   },
   "blocked": {
    "T1": 22,
    "T2": 0,
-   "T3": 9,
-   "T4": 11,
+   "T3": 7,
+   "T4": 5,
    "T5": 0
   }
  }

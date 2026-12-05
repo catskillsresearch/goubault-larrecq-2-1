@@ -3906,6 +3906,7 @@ anchorBound -hard-> sqFamily::sqFamily.fs
 anchorBound -hard-> sqFamily::sqFamily.isLUB
 anchorBound -hard-> sqFamily::sqFamily.nonempty
 anchorBound::anchorBound.apply -hard-> anchorBound
+anchorBound::anchorBound.apply -uses-> anchorBound::anchorBound.apply_eq_sum_active
 anchorBound::anchorBound.apply -uses-> anchorBound::anchorBound.le_capacity
 anchorBound::anchorBound.apply -uses-> approxOp::approxOp.apply
 anchorBound::anchorBound.apply_eq_sum_active -hard-> anchorBound
@@ -4995,6 +4996,7 @@ dirac::dirac.apply -uses-> cellVal::anchor_dom
 dirac::dirac.apply -hard-> dirac
 dirac::dirac.apply -uses-> dirac::dirac.le_dSup_image
 dirac::dirac.apply -uses-> dirac::dirac.smul_wayBelow_of_wayBelow
+dirac::dirac.apply_eq -uses-> anchorBound::anchorBound.apply_eq_sum_active
 dirac::dirac.apply_eq -uses-> cellVal::anchor_dom
 dirac::dirac.apply_eq -hard-> dirac
 dirac::dirac.apply_eq -uses-> rawTerm::rawTerm.le_anchor

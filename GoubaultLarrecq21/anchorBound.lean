@@ -73,13 +73,29 @@ theorem apply {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentPa
   exact ContValuation.finsetSum_apply _ _ U
 
 /-- **Subgoal** (anchorBound): sum over active profiles (passs1 `anchorBound_apply_eq_sum_active`). -/
-theorem apply_eq_sum_active {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+theorem apply_eq_sum_active {D : Type*} [Dcpo D] [DecidableEq D] {f : D → D} (P : ProfileData f) (p : TentParams)
     (μ : ContValuation D) (U : ScottOpen D) :
     anchorBound P p μ U =
-      ∑ S ∈ activeProfiles P U, ENNReal.ofReal (anchorCoeff P p μ S) := sorry
+      ∑ S ∈ activeProfiles P U, ENNReal.ofReal (anchorCoeff P p μ S) := by
+  classical
+  haveI : DecidablePred (fun S : { x // x ∈ P.R } => P.h S.1 S.2 ∈ U.carrier) := fun S =>
+    Classical.dec _
+  set s := P.R.attach.filter (fun S => P.h S.1 S.2 ∈ U.carrier)
+  have hterm :
+      ∀ S : { x // x ∈ P.R },
+        ENNReal.ofReal (anchorCoeff P p μ S.1) * dirac (P.h S.1 S.2) U =
+          if P.h S.1 S.2 ∈ U.carrier then ENNReal.ofReal (anchorCoeff P p μ S.1) else 0 := by
+    intro S
+    by_cases h : P.h S.1 S.2 ∈ U.carrier <;> simp [dirac.apply_eq, h]
+  have hinj : Set.InjOn Subtype.val (↑s : Set { x // x ∈ P.R }) := by
+    intro a _ b _ h; exact Subtype.ext h
+  have hJ : activeProfiles P U = s.image Subtype.val := by
+    ext T; simp [activeProfiles, s, Finset.mem_image, Finset.mem_filter, Finset.mem_attach]
+  rw [apply, Finset.sum_congr rfl fun S _ => hterm S, ← Finset.sum_filter, hJ,
+    Finset.sum_image hinj]
 
 /-- **Subgoal** (anchorBound): capacity bound (passs1 `anchorBound_le_capacity`). -/
-theorem le_capacity {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+theorem le_capacity {D : Type*} [Dcpo D] [DecidableEq D] {f : D → D} (P : ProfileData f) (p : TentParams)
     (hEta : eta P p < 1 / 2) (μ : ContValuation D) (U : ScottOpen D) :
     anchorBound P p μ U ≤ ENNReal.ofReal (1 - (eta P p) ^ 2) * μ U := by
   obtain ⟨W, UW, hJW, hWR, hWup, hUW_eq, hUW_sub, hA_sub⟩ :=
