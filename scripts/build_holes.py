@@ -98,6 +98,7 @@ VERIFIED: set[str] = {
     "anchor",
     "Component2",
     "ProfileData",
+    "cellVal",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

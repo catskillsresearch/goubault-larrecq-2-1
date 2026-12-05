@@ -37,16 +37,32 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
+/-- Cell valuation `μ_S := μ_{A_S \\ B_S}` when `μ (A S) < ⊤`. -/
 noncomputable def cellVal {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
-    (μ : ContValuation D) (S : Finset D) : ContValuation D :=
-  sorry
+    (μ : ContValuation D) (S : Finset D) (hfin : μ (P.A S) < ⊤) : ContValuation D :=
+  diffVal μ (ProfileData.B_sub_A P S) hfin
 
 namespace cellVal
 
+/-- **Subgoal** (cellVal): mass on the whole domain is `μ(A_S) - μ(B_S)`. -/
 theorem univ {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
-    (μ : ContValuation D) (S : Finset D) : True := sorry
+    (μ : ContValuation D) (S : Finset D) (hfin : μ (P.A S) < ⊤) :
+    cellVal P μ S hfin (ScottOpen.univ D) = μ (P.A S) - μ (P.B S) := by
+  simp only [cellVal, diffVal]
+  congr 1
+  · exact μ.congr_carrier (by simp [ScottOpen.inter, ScottOpen.univ])
+  · exact μ.congr_carrier (by simp [ScottOpen.inter, ScottOpen.univ])
+
+/-- **Subgoal** (cellVal): each open mass is bounded by `μ(A_S)`. -/
 theorem le_A {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
-    (μ : ContValuation D) (S : Finset D) : True := sorry
+    (μ : ContValuation D) (S : Finset D) (hfin : μ (P.A S) < ⊤) (U : ScottOpen D) :
+    cellVal P μ S hfin U ≤ μ (P.A S) := by
+  dsimp [cellVal, diffVal]
+  have h := μ.mono (ScottOpen.inter (P.A S) U) (P.A S) Set.inter_subset_left
+  rw [tsub_le_iff_right]
+  calc _ ≤ μ (P.A S) := h
+    _ ≤ μ (P.A S) + μ (ScottOpen.inter (P.B S) U) :=
+      le_add_of_nonneg_right bot_le
 
 end cellVal
 

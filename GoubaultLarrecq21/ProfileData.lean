@@ -53,4 +53,14 @@ structure ProfileData {D : Type*} [Dcpo D] (f : D → D) where
   cell_dom : ∀ S (hS : S ∈ R) (x : D), k x = S → f (f x) ≤ h S hS
   upper_dom : ∀ S (hS : S ∈ R) (y : D), S ⊆ k y → h S hS ≤ y
 
+namespace ProfileData
+
+theorem B_sub_A {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (S : Finset D) :
+    (P.B S).carrier ⊆ (P.A S).carrier := by
+  intro x hx
+  have hlt : S ⊂ P.k x := (P.B_def S x).mp hx
+  exact (P.A_def S x).mpr (le_of_lt hlt)
+
+end ProfileData
+
 end GoubaultLarrecq21
