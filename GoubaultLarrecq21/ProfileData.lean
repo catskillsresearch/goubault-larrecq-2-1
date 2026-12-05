@@ -61,6 +61,14 @@ theorem B_sub_A {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (S : Fins
   have hlt : S ⊂ P.k x := (P.B_def S x).mp hx
   exact (P.A_def S x).mpr (le_of_lt hlt)
 
+theorem k_eq_profile {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (x : D) :
+    P.k x = profile P.M f x := by
+  classical
+  ext m; simp [k_def, profile.mem_iff]
+
+theorem mem_R {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (x : D) : P.k x ∈ P.R :=
+  (P.R_def (P.k x)).mpr ⟨x, rfl⟩
+
 end ProfileData
 
 end GoubaultLarrecq21
