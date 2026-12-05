@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T12:52:06Z",
+ "updated": "2026-12-05T13:24:48Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 24,
+ "sorryCount": 13,
  "counts": {
-  "open": 24,
-  "blocked": 9,
+  "open": 13,
+  "blocked": 5,
   "provisional": 5,
-  "done": 429
+  "done": 444
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 9,
-  "provisional": 3,
-  "done": 62
+  "blocked": 5,
+  "provisional": 4,
+  "done": 65
  },
  "subgoalCounts": {
-  "open": 24,
+  "open": 13,
   "blocked": 0,
-  "provisional": 2,
-  "done": 367
+  "provisional": 1,
+  "done": 379
  },
  "untagged": [
   "Component1::component1_square_saturation",
@@ -191,14 +191,14 @@
    "sorryCount": 0,
    "holes": [],
    "declKinds": {
-    "theorem": 2
+    "abbrev": 1,
+    "theorem": 1
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
    "status": "provisional",
    "deps": [
-    "Component1::batch_reaching_list",
     "Component1::component1_square_saturation",
     "ContValuation",
     "ContinuousDcpo",
@@ -249,44 +249,17 @@
     "rawCoeff",
     "rawTerm",
     "sqFamily",
+    "sqFamily::sqFamily.batch_reaching_list",
     "wPlus",
     "wPlusReal",
     "wTent",
     "wTentReal"
    ],
    "blockers": [
-    "Component1::component1_square_saturation",
     "Misc",
-    "approxOp",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
+    "approxOp"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · No sorry; not yet in VERIFIED (build + review, then add)."
-  },
-  {
-   "id": "Component1::batch_reaching_list",
-   "label": "batch_reaching_list",
-   "kind": "subgoal",
-   "section": "Component",
-   "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of Component 1.3a",
-   "parentGoal": "Component1",
-   "tagged": true,
-   "file": "GoubaultLarrecq21/Component1.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "**Subgoal** (Component 1.3a): repackage `Fin n` batch reaching for `List (X × X)`.",
-   "axioms": [],
-   "status": "done",
-   "deps": [],
-   "blockers": [],
-   "detail": "proved: batch_reaching_list — subgoal of Component 1.3a (in Component1) · axioms: none"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
   },
   {
    "id": "Component1::component1_square_saturation",
@@ -308,23 +281,18 @@
    "doc": "",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "sqFamily::sqFamily.directed",
     "sqFamily::sqFamily.fs",
     "sqFamily::sqFamily.isLUB",
     "sqFamily::sqFamily.nonempty"
    ],
-   "blockers": [
-    "sqFamily::sqFamily.directed",
-    "sqFamily::sqFamily.fs",
-    "sqFamily::sqFamily.isLUB"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: component1_square_saturation — subgoal of Component 1: square saturation (in Component1) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
+   "blockers": [],
+   "detail": "proved: component1_square_saturation — subgoal of Component 1: square saturation (in Component1) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component2",
@@ -410,10 +378,7 @@
    "blockers": [
     "Component1",
     "Misc",
-    "approxOp",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
+    "approxOp"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
   },
@@ -516,17 +481,15 @@
    "sectionTitle": "Proof components 1–7",
    "paper": "Component 3: cell valuations",
    "file": "GoubaultLarrecq21/Component3.lean",
-   "sorryCount": 1,
-   "holes": [
-    "upper_preimage"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 2
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "provisional",
    "deps": [
     "Component1",
     "Component2",
@@ -591,14 +554,10 @@
    "blockers": [
     "Component1",
     "Component2",
-    "Component3::ScottOpen.upper_preimage",
     "Misc",
-    "approxOp",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
+    "approxOp"
    ],
-   "detail": "1 sorry: upper_preimage"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
   },
   {
    "id": "Component3::ScottOpen.upper_preimage",
@@ -606,46 +565,29 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of upper_preimage",
+   "paper": "subgoal of Component 3.4c",
    "parentGoal": "Component3",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component3.lean",
-   "sorryCount": 1,
-   "holes": [
-    "ScottOpen.upper_preimage"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (upper_preimage): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 3.4c): Scott-open preimage of an upper finset `W ⊆ R` (alias of `upper_preimage_scottOpen`).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "upperPreimageScottOpen::upper_preimage_scottOpen"
+   ],
    "blockers": [],
-   "detail": "sorry: ScottOpen.upper_preimage — subgoal of upper_preimage (in Component3) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 14.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "27 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 27,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: ScottOpen.upper_preimage — subgoal of Component 3.4c (in Component3) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component3::component3_anchor_dom",
@@ -684,12 +626,10 @@
    "sectionTitle": "Proof components 1–7",
    "paper": "Component 5: capacity & separation",
    "file": "GoubaultLarrecq21/Component5.lean",
-   "sorryCount": 4,
+   "sorryCount": 2,
    "holes": [
     "component5_capacity_and_separation",
-    "component5_finite_separation",
-    "active_upperClosure_props",
-    "roundGrid_spec"
+    "component5_finite_separation"
    ],
    "declKinds": {
     "theorem": 4
@@ -764,17 +704,12 @@
     "Component1",
     "Component2",
     "Component3",
-    "Component5::active_upperClosure_props",
     "Component5::component5_capacity_and_separation",
     "Component5::component5_finite_separation",
-    "Component5::roundGrid_spec",
     "Misc",
-    "approxOp",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
+    "approxOp"
    ],
-   "detail": "4 sorry: component5_capacity_and_separation, component5_finite_separation, active_upperClosure_props, roundGrid_spec"
+   "detail": "2 sorry: component5_capacity_and_separation, component5_finite_separation"
   },
   {
    "id": "Component5::active_upperClosure_props",
@@ -782,43 +717,29 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of active_upperClosure_props",
+   "paper": "subgoal of Component 5.3",
    "parentGoal": "Component5",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component5.lean",
-   "sorryCount": 1,
-   "holes": [
-    "active_upperClosure_props"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (active_upperClosure_props): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 5.3): upward closure of active profiles (alias of `activeProfiles.upperClosure_props`).",
    "axioms": [
-    "sorryAx"
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "activeProfiles::activeProfiles.upperClosure_props"
+   ],
    "blockers": [],
-   "detail": "sorry: active_upperClosure_props — subgoal of active_upperClosure_props (in Component5) · axioms: sorryAx",
-   "difficulty": {
-    "score": 0.0,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "14 tokens; 0 binders; cites 0; looks like bookkeeping",
-    "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": true
-    }
-   }
+   "detail": "proved: active_upperClosure_props — subgoal of Component 5.3 (in Component5) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component5::component5_capacity_and_separation",
@@ -927,43 +848,27 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of roundGrid_spec",
+   "paper": "subgoal of Component 5.4a",
    "parentGoal": "Component5",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component5.lean",
-   "sorryCount": 1,
-   "holes": [
-    "roundGrid_spec"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (roundGrid_spec): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 5.4a): uniform ceiling grid on `[0, C]` of mesh `δ > 0`.",
    "axioms": [
-    "sorryAx"
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [],
    "blockers": [],
-   "detail": "sorry: roundGrid_spec — subgoal of roundGrid_spec (in Component5) · axioms: sorryAx",
-   "difficulty": {
-    "score": 10.7,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "4 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 4,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: roundGrid_spec — subgoal of Component 5.4a (in Component5) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component6",
@@ -1056,10 +961,7 @@
     "Component5",
     "Component6::component6_scott_continuous",
     "Misc",
-    "approxOp",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
+    "approxOp"
    ],
    "detail": "1 sorry: component6_scott_continuous"
   },
@@ -1147,13 +1049,11 @@
    "sectionTitle": "Proof components 1–7",
    "paper": "Component 7: batch reaching",
    "file": "GoubaultLarrecq21/Component7.lean",
-   "sorryCount": 5,
+   "sorryCount": 3,
    "holes": [
-    "component7_batch_reaching",
     "single_fs_pushforward_reach",
     "fin_batch_fs_pushforward_reach",
-    "finset_pos_min_and_max",
-    "choose"
+    "component7_batch_reaching"
    ],
    "declKinds": {
     "theorem": 5
@@ -1233,18 +1133,13 @@
     "Component3",
     "Component5",
     "Component6",
-    "Component7::TentParams.choose",
     "Component7::component7_batch_reaching",
     "Component7::fin_batch_fs_pushforward_reach",
-    "Component7::finset_pos_min_and_max",
     "Component7::single_fs_pushforward_reach",
     "Misc",
-    "approxOp",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
+    "approxOp"
    ],
-   "detail": "5 sorry: component7_batch_reaching, single_fs_pushforward_reach, fin_batch_fs_pushforward_reach, finset_pos_min_and_max, choose"
+   "detail": "3 sorry: single_fs_pushforward_reach, fin_batch_fs_pushforward_reach, component7_batch_reaching"
   },
   {
    "id": "Component7::TentParams.choose",
@@ -1252,46 +1147,29 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of choose",
+   "paper": "subgoal of Component 7.2",
    "parentGoal": "Component7",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component7.lean",
-   "sorryCount": 1,
-   "holes": [
-    "TentParams.choose"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (choose): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 7.2): choose tent parameters placing cell masses on the plateau.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "Component7::finset_pos_min_and_max"
+   ],
    "blockers": [],
-   "detail": "sorry: TentParams.choose — subgoal of choose (in Component7) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 14.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "27 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 27,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: TentParams.choose — subgoal of Component 7.2 (in Component7) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component7::component7_batch_reaching",
@@ -1299,7 +1177,7 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of component7_batch_reaching",
+   "paper": "subgoal of Component 7",
    "parentGoal": "Component7",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component7.lean",
@@ -1312,7 +1190,7 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (component7_batch_reaching): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 7): finite-batch reaching via profile approxOp.",
    "axioms": [
     "propext",
     "sorryAx",
@@ -1324,18 +1202,21 @@
     "ScottContinuous::ScottContinuous.comp"
    ],
    "blockers": [],
-   "detail": "sorry: component7_batch_reaching — subgoal of component7_batch_reaching (in Component7) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
+   "detail": "sorry: component7_batch_reaching — subgoal of Component 7 (in Component7) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 65.0,
     "tier": "T4",
     "tierName": "hard",
-    "reason": "99 tokens; 3 binders; cites 1; heavy: component",
+    "reason": "99 tokens; 3 binders; cites 1; heavy: approxOp, profile, batch reaching",
     "features": {
      "tokens": 99,
      "binders": 3,
      "uses": 1,
      "deep": 0,
      "heavy": [
+      "approxOp",
+      "profile",
+      "batch reaching",
       "component"
      ],
      "cite": false,
@@ -1350,7 +1231,7 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of fin_batch_fs_pushforward_reach",
+   "paper": "subgoal of Component 7.1b",
    "parentGoal": "Component7",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component7.lean",
@@ -1363,25 +1244,33 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (fin_batch_fs_pushforward_reach): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 7.1b): finite batch of way-below pairs reached by one scaled FS pushforward.",
    "axioms": [
-    "sorryAx"
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
    ],
    "status": "open",
-   "deps": [],
+   "deps": [
+    "ScottContinuous::ScottContinuous.comp"
+   ],
    "blockers": [],
-   "detail": "sorry: fin_batch_fs_pushforward_reach — subgoal of fin_batch_fs_pushforward_reach (in Component7) · axioms: sorryAx",
+   "detail": "sorry: fin_batch_fs_pushforward_reach — subgoal of Component 7.1b (in Component7) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
-    "score": 12.3,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "14 tokens; 0 binders; cites 0",
+    "score": 67.3,
+    "tier": "T4",
+    "tierName": "hard",
+    "reason": "113 tokens; 3 binders; cites 1; heavy: way-below, component",
     "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
+     "tokens": 113,
+     "binders": 3,
+     "uses": 1,
      "deep": 0,
-     "heavy": [],
+     "heavy": [
+      "way-below",
+      "component"
+     ],
      "cite": false,
      "assembly": false,
      "light": false
@@ -1394,43 +1283,27 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of finset_pos_min_and_max",
+   "paper": "subgoal of Component 7.2b",
    "parentGoal": "Component7",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component7.lean",
-   "sorryCount": 1,
-   "holes": [
-    "finset_pos_min_and_max"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (finset_pos_min_and_max): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 7.2b): positive floor and finite ceiling for nonzero cell masses.",
    "axioms": [
-    "sorryAx"
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [],
    "blockers": [],
-   "detail": "sorry: finset_pos_min_and_max — subgoal of finset_pos_min_and_max (in Component7) · axioms: sorryAx",
-   "difficulty": {
-    "score": 12.3,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "14 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: finset_pos_min_and_max — subgoal of Component 7.2b (in Component7) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component7::single_fs_pushforward_reach",
@@ -1438,7 +1311,7 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of single_fs_pushforward_reach",
+   "paper": "subgoal of Component 7.1a",
    "parentGoal": "Component7",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component7.lean",
@@ -1451,25 +1324,33 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (single_fs_pushforward_reach): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 7.1a): single way-below pair reached by scaled FS pushforward.",
    "axioms": [
-    "sorryAx"
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
    ],
    "status": "open",
-   "deps": [],
+   "deps": [
+    "ScottContinuous::ScottContinuous.comp"
+   ],
    "blockers": [],
-   "detail": "sorry: single_fs_pushforward_reach — subgoal of single_fs_pushforward_reach (in Component7) · axioms: sorryAx",
+   "detail": "sorry: single_fs_pushforward_reach — subgoal of Component 7.1a (in Component7) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
-    "score": 12.3,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "14 tokens; 0 binders; cites 0",
+    "score": 77.8,
+    "tier": "T5",
+    "tierName": "major theorem",
+    "reason": "158 tokens; 5 binders; cites 1; heavy: way-below, component",
     "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
+     "tokens": 158,
+     "binders": 5,
+     "uses": 1,
      "deep": 0,
-     "heavy": [],
+     "heavy": [
+      "way-below",
+      "component"
+     ],
      "cite": false,
      "assembly": false,
      "light": false
@@ -4392,10 +4273,7 @@
     "Main::V_one_twoPoint_not_FS",
     "Main::prob_retract_of_subprob",
     "Misc",
-    "approxOp",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
+    "approxOp"
    ],
    "detail": "5 sorry: V_isFS, V_le_one_isFS, prob_retract_of_subprob, V_one_isFS_of_pointed, V_one_twoPoint_not_FS"
   },
@@ -4546,7 +4424,7 @@
    "kind": "subgoal",
    "section": "Main",
    "sectionTitle": "Main theorems",
-   "paper": "subgoal of V_one_twoPoint_not_FS",
+   "paper": "subgoal of Unpointed obstruction",
    "parentGoal": "Main",
    "tagged": true,
    "file": "GoubaultLarrecq21/Main.lean",
@@ -4559,21 +4437,24 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (V_one_twoPoint_not_FS): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Unpointed obstruction): `V_1` on a two-point discrete dcpo is not FS.",
    "axioms": [
-    "sorryAx"
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
    ],
    "status": "open",
    "deps": [],
    "blockers": [],
-   "detail": "sorry: V_one_twoPoint_not_FS — subgoal of V_one_twoPoint_not_FS (in Main) · axioms: sorryAx",
+   "detail": "sorry: V_one_twoPoint_not_FS — subgoal of Unpointed obstruction (in Main) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
-    "score": 10.7,
+    "score": 12.2,
     "tier": "T1",
     "tierName": "trivial",
-    "reason": "4 tokens; 0 binders; cites 0",
+    "reason": "13 tokens; 0 binders; cites 0",
     "features": {
-     "tokens": 4,
+     "tokens": 13,
      "binders": 0,
      "uses": 0,
      "deep": 0,
@@ -4705,10 +4586,7 @@
     "wTentReal"
    ],
    "blockers": [
-    "approxOp",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
+    "approxOp"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · No sorry; not yet in VERIFIED (build + review, then add)."
   },
@@ -10087,118 +9965,55 @@
    "sectionTitle": "Approximating operator Q",
    "paper": null,
    "file": "GoubaultLarrecq21/gridMesh.lean",
-   "sorryCount": 1,
-   "holes": [
-    "gridMesh"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
-    "def": 1
-   },
-   "paperGoal": false,
-   "verified": false,
-   "kind": "goal",
-   "status": "blocked",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh::gridMesh",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "blockers": [
-    "approxOp",
-    "gridMesh::gridMesh"
-   ],
-   "detail": "1 sorry: gridMesh"
-  },
-  {
-   "id": "gridMesh::gridMesh",
-   "label": "gridMesh",
-   "kind": "subgoal",
-   "section": "Operator",
-   "sectionTitle": "Approximating operator Q",
-   "paper": "subgoal of gridMesh",
-   "parentGoal": "gridMesh",
-   "tagged": true,
-   "file": "GoubaultLarrecq21/gridMesh.lean",
-   "sorryCount": 1,
-   "holes": [
-    "gridMesh"
-   ],
-   "declKinds": {
-    "def": 1
+    "def": 1,
+    "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (gridMesh): open tip — body contains `sorry`.",
+   "kind": "goal",
+   "status": "done",
+   "deps": [
+    "Dcpo",
+    "ProfileData",
+    "TentParams",
+    "eta",
+    "gridMesh::gridMesh.pos"
+   ],
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "gridMesh::gridMesh.pos",
+   "label": "pos",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of Component 5.4",
+   "parentGoal": "gridMesh",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/gridMesh.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 5.4): mesh is positive when `R` is nonempty.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "eta::eta.pos_of_nonempty"
+   ],
    "blockers": [],
-   "detail": "sorry: gridMesh — subgoal of gridMesh (in gridMesh) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 14.7,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "28 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 28,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: gridMesh.pos — subgoal of Component 5.4 (in gridMesh) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "gridVal",
@@ -10207,120 +10022,57 @@
    "sectionTitle": "Approximating operator Q",
    "paper": null,
    "file": "GoubaultLarrecq21/gridVal.lean",
-   "sorryCount": 1,
-   "holes": [
-    "gridVal"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
-    "def": 1
-   },
-   "paperGoal": false,
-   "verified": false,
-   "kind": "goal",
-   "status": "blocked",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal::gridVal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "blockers": [
-    "approxOp",
-    "gridMesh",
-    "gridVal::gridVal"
-   ],
-   "detail": "1 sorry: gridVal"
-  },
-  {
-   "id": "gridVal::gridVal",
-   "label": "gridVal",
-   "kind": "subgoal",
-   "section": "Operator",
-   "sectionTitle": "Approximating operator Q",
-   "paper": "subgoal of gridVal",
-   "parentGoal": "gridVal",
-   "tagged": true,
-   "file": "GoubaultLarrecq21/gridVal.lean",
-   "sorryCount": 1,
-   "holes": [
-    "gridVal"
-   ],
-   "declKinds": {
-    "def": 1
+    "def": 1,
+    "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (gridVal): open tip — body contains `sorry`.",
+   "kind": "goal",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottOpen",
+    "dirac",
+    "gridMesh",
+    "gridVal::gridVal.apply_eq_sum_Jplus"
+   ],
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "gridVal::gridVal.apply_eq_sum_Jplus",
+   "label": "apply_eq_sum_Jplus",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of Component 5.4b",
+   "parentGoal": "gridVal",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/gridVal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 5.4b): evaluate `gridVal` by restricting to positive active terms.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "ContValuation::ContValuation.finsetSum_apply"
+   ],
    "blockers": [],
-   "detail": "sorry: gridVal — subgoal of gridVal (in gridVal) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 14.7,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "28 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 28,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: gridVal.apply_eq_sum_Jplus — subgoal of Component 5.4b (in gridVal) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "indReal",
@@ -12863,89 +12615,54 @@
    "sectionTitle": "Approximating operator Q",
    "paper": "square family {h²}",
    "file": "GoubaultLarrecq21/sqFamily.lean",
-   "sorryCount": 4,
-   "holes": [
-    "fs",
-    "dominated_pair",
-    "directed",
-    "isLUB"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 5
+    "theorem": 6
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
-    "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
     "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
     "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
+    "sqFamily::sqFamily.batch_reaching_list",
     "sqFamily::sqFamily.directed",
     "sqFamily::sqFamily.dominated_pair",
     "sqFamily::sqFamily.fs",
     "sqFamily::sqFamily.isLUB",
-    "sqFamily::sqFamily.nonempty",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "sqFamily::sqFamily.nonempty"
    ],
-   "blockers": [
-    "approxOp",
-    "gridMesh",
-    "gridVal",
-    "sqFamily::sqFamily.directed",
-    "sqFamily::sqFamily.dominated_pair",
-    "sqFamily::sqFamily.fs",
-    "sqFamily::sqFamily.isLUB"
-   ],
-   "detail": "4 sorry: fs, dominated_pair, directed, isLUB"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "sqFamily::sqFamily.batch_reaching_list",
+   "label": "batch_reaching_list",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of Component 1.3a",
+   "parentGoal": "sqFamily",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/sqFamily.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 1.3a): repackage `Fin n` batch reaching for `List (X × X)`.",
+   "axioms": [],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: sqFamily.batch_reaching_list — subgoal of Component 1.3a (in sqFamily) · axioms: none"
   },
   {
    "id": "sqFamily::sqFamily.directed",
@@ -12953,48 +12670,29 @@
    "kind": "subgoal",
    "section": "Operator",
    "sectionTitle": "Approximating operator Q",
-   "paper": "subgoal of directed",
+   "paper": "subgoal of Component 1",
    "parentGoal": "sqFamily",
    "tagged": true,
    "file": "GoubaultLarrecq21/sqFamily.lean",
-   "sorryCount": 1,
-   "holes": [
-    "sqFamily.directed"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (directed): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 1): the squared family is directed.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "sqFamily::sqFamily.dominated_pair"
+   ],
    "blockers": [],
-   "detail": "sorry: sqFamily.directed — subgoal of directed (in sqFamily) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 62.7,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "91 tokens; 5 binders; cites 0; heavy: sqFamily",
-    "features": {
-     "tokens": 91,
-     "binders": 5,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "sqFamily"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: sqFamily.directed — subgoal of Component 1 (in sqFamily) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "sqFamily::sqFamily.dominated_pair",
@@ -13002,45 +12700,31 @@
    "kind": "subgoal",
    "section": "Operator",
    "sectionTitle": "Approximating operator Q",
-   "paper": "subgoal of dominated_pair",
+   "paper": "subgoal of Component 1",
    "parentGoal": "sqFamily",
    "tagged": true,
    "file": "GoubaultLarrecq21/sqFamily.lean",
-   "sorryCount": 1,
-   "holes": [
-    "sqFamily.dominated_pair"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (dominated_pair): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 1): any two squares are jointly dominated by another square.",
    "axioms": [
-    "sorryAx"
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "ContinuousDcpo::WayBelow.interpolation",
+    "IsFinitelySeparated::IsFinitelySeparated.wayBelow",
+    "sqFamily::sqFamily.batch_reaching_list"
+   ],
    "blockers": [],
-   "detail": "sorry: sqFamily.dominated_pair — subgoal of dominated_pair (in sqFamily) · axioms: sorryAx",
-   "difficulty": {
-    "score": 42.3,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "14 tokens; 0 binders; cites 0; heavy: sqFamily",
-    "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "sqFamily"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: sqFamily.dominated_pair — subgoal of Component 1 (in sqFamily) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "sqFamily::sqFamily.fs",
@@ -13048,48 +12732,29 @@
    "kind": "subgoal",
    "section": "Operator",
    "sectionTitle": "Approximating operator Q",
-   "paper": "subgoal of fs",
+   "paper": "subgoal of Component 1",
    "parentGoal": "sqFamily",
    "tagged": true,
    "file": "GoubaultLarrecq21/sqFamily.lean",
-   "sorryCount": 1,
-   "holes": [
-    "sqFamily.fs"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (fs): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 1): squares of finitely separated maps stay finitely separated.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "IsFinitelySeparated::IsFinitelySeparated.comp_self"
+   ],
    "blockers": [],
-   "detail": "sorry: sqFamily.fs — subgoal of fs (in sqFamily) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 50.0,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "42 tokens; 2 binders; cites 0; heavy: sqFamily",
-    "features": {
-     "tokens": 42,
-     "binders": 2,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "sqFamily"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: sqFamily.fs — subgoal of Component 1 (in sqFamily) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "sqFamily::sqFamily.isLUB",
@@ -13097,48 +12762,32 @@
    "kind": "subgoal",
    "section": "Operator",
    "sectionTitle": "Approximating operator Q",
-   "paper": "subgoal of isLUB",
+   "paper": "subgoal of Component 1",
    "parentGoal": "sqFamily",
    "tagged": true,
    "file": "GoubaultLarrecq21/sqFamily.lean",
-   "sorryCount": 1,
-   "holes": [
-    "sqFamily.isLUB"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (isLUB): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 1): pointwise LUB of the squared family is `id`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "ContinuousDcpo::WayBelow.interpolation",
+    "IsFinitelySeparated::IsFinitelySeparated.le_id",
+    "sqFamily::sqFamily.batch_reaching_list",
+    "sqFamily::sqFamily.fs"
+   ],
    "blockers": [],
-   "detail": "sorry: sqFamily.isLUB — subgoal of isLUB (in sqFamily) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 68.2,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "106 tokens; 7 binders; cites 0; heavy: sqFamily",
-    "features": {
-     "tokens": 106,
-     "binders": 7,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "sqFamily"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: sqFamily.isLUB — subgoal of Component 1 (in sqFamily) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "sqFamily::sqFamily.nonempty",
@@ -15897,11 +15546,6 @@
    "kind": "hard"
   },
   {
-   "from": "Component1::batch_reaching_list",
-   "to": "Component1",
-   "kind": "subgoal"
-  },
-  {
    "from": "Component1::component1_square_saturation",
    "to": "Component1",
    "kind": "subgoal"
@@ -16055,6 +15699,11 @@
    "from": "Component7::finset_pos_min_and_max",
    "to": "Component7",
    "kind": "subgoal"
+  },
+  {
+   "from": "Component7::finset_pos_min_and_max",
+   "to": "Component7::TentParams.choose",
+   "kind": "uses"
   },
   {
    "from": "Component7::single_fs_pushforward_reach",
@@ -16223,11 +15872,6 @@
   },
   {
    "from": "ContValuation",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "gridVal",
    "kind": "hard"
   },
@@ -16289,11 +15933,6 @@
   {
    "from": "ContValuation",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -16434,6 +16073,11 @@
   {
    "from": "ContValuation::ContValuation.finsetSum_apply",
    "to": "approxOp::approxOp.le_anchorBound",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.finsetSum_apply",
+   "to": "gridVal::gridVal.apply_eq_sum_Jplus",
    "kind": "uses"
   },
   {
@@ -16583,16 +16227,6 @@
   },
   {
    "from": "ContinuousDcpo",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
    "to": "kappa",
    "kind": "hard"
   },
@@ -16674,6 +16308,16 @@
   {
    "from": "ContinuousDcpo::WayBelow.interpolation",
    "to": "dirac::dirac.smul_wayBelow_of_wayBelow",
+   "kind": "uses"
+  },
+  {
+   "from": "ContinuousDcpo::WayBelow.interpolation",
+   "to": "sqFamily::sqFamily.dominated_pair",
+   "kind": "uses"
+  },
+  {
+   "from": "ContinuousDcpo::WayBelow.interpolation",
+   "to": "sqFamily::sqFamily.isLUB",
    "kind": "uses"
   },
   {
@@ -17173,16 +16817,6 @@
   },
   {
    "from": "DirectedHelpers",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
    "to": "kappa",
    "kind": "hard"
   },
@@ -17229,11 +16863,6 @@
   {
    "from": "DirectedHelpers",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -17733,16 +17362,6 @@
   },
   {
    "from": "FPlus",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
    "to": "kappa",
    "kind": "hard"
   },
@@ -17759,11 +17378,6 @@
   {
    "from": "FPlus",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -17913,16 +17527,6 @@
   },
   {
    "from": "FPlusReal",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
    "to": "kappa",
    "kind": "hard"
   },
@@ -17939,11 +17543,6 @@
   {
    "from": "FPlusReal",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -18208,16 +17807,6 @@
   },
   {
    "from": "IsFSDomain",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
    "to": "kappa",
    "kind": "hard"
   },
@@ -18264,11 +17853,6 @@
   {
    "from": "IsFSDomain",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -18403,16 +17987,6 @@
   },
   {
    "from": "IsFinitelySeparated",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
    "to": "kappa",
    "kind": "hard"
   },
@@ -18472,6 +18046,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "IsFinitelySeparated::IsFinitelySeparated.comp_self",
+   "to": "sqFamily::sqFamily.fs",
+   "kind": "uses"
+  },
+  {
    "from": "IsFinitelySeparated::IsFinitelySeparated.le_id",
    "to": "IsFinitelySeparated",
    "kind": "subgoal"
@@ -18479,6 +18058,11 @@
   {
    "from": "IsFinitelySeparated::IsFinitelySeparated.le_id",
    "to": "IsFinitelySeparated::IsFinitelySeparated.comp_self",
+   "kind": "uses"
+  },
+  {
+   "from": "IsFinitelySeparated::IsFinitelySeparated.le_id",
+   "to": "sqFamily::sqFamily.isLUB",
    "kind": "uses"
   },
   {
@@ -18490,6 +18074,11 @@
    "from": "IsFinitelySeparated::IsFinitelySeparated.wayBelow",
    "to": "IsFinitelySeparated",
    "kind": "subgoal"
+  },
+  {
+   "from": "IsFinitelySeparated::IsFinitelySeparated.wayBelow",
+   "to": "sqFamily::sqFamily.dominated_pair",
+   "kind": "uses"
   },
   {
    "from": "IsSimpleValuation",
@@ -18598,16 +18187,6 @@
   },
   {
    "from": "IsSimpleValuation",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
    "to": "kappa",
    "kind": "hard"
   },
@@ -18654,11 +18233,6 @@
   {
    "from": "IsSimpleValuation",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -19158,16 +18732,6 @@
   },
   {
    "from": "ProbValuation",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
    "to": "kappa",
    "kind": "hard"
   },
@@ -19214,11 +18778,6 @@
   {
    "from": "ProbValuation",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -19359,11 +18918,6 @@
   {
    "from": "ProfileData",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -19628,16 +19182,6 @@
   },
   {
    "from": "ScottContinuous",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
    "to": "kappa",
    "kind": "hard"
   },
@@ -19693,17 +19237,22 @@
   },
   {
    "from": "ScottContinuous",
-   "to": "sqFamily",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
    "to": "upwardMoveUpdates",
    "kind": "hard"
   },
   {
    "from": "ScottContinuous::ScottContinuous.comp",
    "to": "Component7::component7_batch_reaching",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottContinuous::ScottContinuous.comp",
+   "to": "Component7::fin_batch_fs_pushforward_reach",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottContinuous::ScottContinuous.comp",
+   "to": "Component7::single_fs_pushforward_reach",
    "kind": "uses"
   },
   {
@@ -19893,11 +19442,6 @@
   },
   {
    "from": "ScottOpen",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
    "to": "gridVal",
    "kind": "hard"
   },
@@ -19969,11 +19513,6 @@
   {
    "from": "ScottOpen",
    "to": "splittingLemmaSimple",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -20313,16 +19852,6 @@
   },
   {
    "from": "SubprobSet",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
    "to": "kappa",
    "kind": "hard"
   },
@@ -20369,11 +19898,6 @@
   {
    "from": "SubprobSet",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -20483,16 +20007,6 @@
   },
   {
    "from": "SubprobValuation",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
    "to": "kappa",
    "kind": "hard"
   },
@@ -20539,11 +20053,6 @@
   {
    "from": "SubprobValuation",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -20673,11 +20182,6 @@
   },
   {
    "from": "TentParams",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
    "to": "kappa",
    "kind": "hard"
   },
@@ -20699,11 +20203,6 @@
   {
    "from": "TentParams",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -20943,16 +20442,6 @@
   },
   {
    "from": "WPlusReal",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
    "to": "kappa",
    "kind": "hard"
   },
@@ -20974,11 +20463,6 @@
   {
    "from": "WPlusReal",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -21259,16 +20743,6 @@
   {
    "from": "WayBelow",
    "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "gridVal",
    "kind": "hard"
   },
   {
@@ -21587,21 +21061,6 @@
    "kind": "hard"
   },
   {
-   "from": "activeProfiles",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
-   "to": "sqFamily",
-   "kind": "hard"
-  },
-  {
    "from": "activeProfiles::activeProfiles.mem_iff",
    "to": "activeProfiles",
    "kind": "subgoal"
@@ -21609,6 +21068,11 @@
   {
    "from": "activeProfiles::activeProfiles.mem_iff",
    "to": "activeProfiles::activeProfiles.upperClosure_props",
+   "kind": "uses"
+  },
+  {
+   "from": "activeProfiles::activeProfiles.upperClosure_props",
+   "to": "Component5::active_upperClosure_props",
    "kind": "uses"
   },
   {
@@ -21708,16 +21172,6 @@
   },
   {
    "from": "anchor",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
    "to": "kappa",
    "kind": "hard"
   },
@@ -21734,11 +21188,6 @@
   {
    "from": "anchor",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -21877,21 +21326,6 @@
    "kind": "hard"
   },
   {
-   "from": "anchorBound",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
-   "to": "sqFamily",
-   "kind": "hard"
-  },
-  {
    "from": "anchorBound::anchorBound.apply",
    "to": "anchorBound",
    "kind": "subgoal"
@@ -21987,21 +21421,6 @@
    "kind": "hard"
   },
   {
-   "from": "anchorCoeff",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "sqFamily",
-   "kind": "hard"
-  },
-  {
    "from": "anchorCoeff::anchorCoeff.nonneg",
    "to": "anchorCoeff",
    "kind": "subgoal"
@@ -22044,21 +21463,6 @@
   {
    "from": "approxOp",
    "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -22239,11 +21643,6 @@
   {
    "from": "approxOpReal",
    "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -22463,16 +21862,6 @@
   },
   {
    "from": "cellC",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
    "to": "kappa",
    "kind": "hard"
   },
@@ -22494,11 +21883,6 @@
   {
    "from": "cellC",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -22574,11 +21958,6 @@
   {
    "from": "cellPushReal",
    "to": "atomAddUpdates",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -22768,16 +22147,6 @@
   },
   {
    "from": "cellVal",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
    "to": "kappa",
    "kind": "hard"
   },
@@ -22794,11 +22163,6 @@
   {
    "from": "cellVal",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -22943,16 +22307,6 @@
   },
   {
    "from": "clamp",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
    "to": "kappa",
    "kind": "hard"
   },
@@ -22969,11 +22323,6 @@
   {
    "from": "clamp",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -23204,21 +22553,6 @@
   {
    "from": "coeffMax",
    "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -23633,16 +22967,6 @@
   },
   {
    "from": "diffVal",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
    "to": "kappa",
    "kind": "hard"
   },
@@ -23689,11 +23013,6 @@
   {
    "from": "diffVal",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -23898,11 +23217,6 @@
   },
   {
    "from": "dirac",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
    "to": "gridVal",
    "kind": "hard"
   },
@@ -23964,11 +23278,6 @@
   {
    "from": "dirac",
    "to": "splittingLemmaSimple",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -24193,11 +23502,6 @@
   },
   {
    "from": "eta",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
    "to": "kappa",
    "kind": "hard"
   },
@@ -24209,11 +23513,6 @@
   {
    "from": "eta",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -24312,6 +23611,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "eta::eta.pos_of_nonempty",
+   "to": "gridMesh::gridMesh.pos",
+   "kind": "uses"
+  },
+  {
    "from": "finsetExistsMinimalSubset",
    "to": "telescopingInter",
    "kind": "hard"
@@ -24372,12 +23676,7 @@
    "kind": "hard"
   },
   {
-   "from": "gridMesh",
-   "to": "sqFamily",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh::gridMesh",
+   "from": "gridMesh::gridMesh.pos",
    "to": "gridMesh",
    "kind": "subgoal"
   },
@@ -24422,12 +23721,7 @@
    "kind": "hard"
   },
   {
-   "from": "gridVal",
-   "to": "sqFamily",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal::gridVal",
+   "from": "gridVal::gridVal.apply_eq_sum_Jplus",
    "to": "gridVal",
    "kind": "subgoal"
   },
@@ -24479,11 +23773,6 @@
   {
    "from": "indReal",
    "to": "cellPushReal",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -24593,27 +23882,12 @@
   },
   {
    "from": "kappa",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
    "to": "rawCoeff",
    "kind": "hard"
   },
   {
    "from": "kappa",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -24748,16 +24022,6 @@
   },
   {
    "from": "openA",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
    "to": "kappa",
    "kind": "hard"
   },
@@ -24784,11 +24048,6 @@
   {
    "from": "openA",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -24888,16 +24147,6 @@
   },
   {
    "from": "openB",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
    "to": "kappa",
    "kind": "hard"
   },
@@ -24919,11 +24168,6 @@
   {
    "from": "openB",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -25203,16 +24447,6 @@
   },
   {
    "from": "preimageUpperScottOpen",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
    "to": "kappa",
    "kind": "hard"
   },
@@ -25244,11 +24478,6 @@
   {
    "from": "preimageUpperScottOpen",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -25353,16 +24582,6 @@
   },
   {
    "from": "profile",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
    "to": "kappa",
    "kind": "hard"
   },
@@ -25404,11 +24623,6 @@
   {
    "from": "profile",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -25678,16 +24892,6 @@
   },
   {
    "from": "profileRange",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
    "to": "kappa",
    "kind": "hard"
   },
@@ -25724,11 +24928,6 @@
   {
    "from": "profileRange",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -25858,16 +25057,6 @@
   },
   {
    "from": "profileRep",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
    "to": "kappa",
    "kind": "hard"
   },
@@ -25884,11 +25073,6 @@
   {
    "from": "profileRep",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -25988,16 +25172,6 @@
   },
   {
    "from": "psiBuf",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
    "to": "kappa",
    "kind": "hard"
   },
@@ -26009,11 +25183,6 @@
   {
    "from": "psiBuf",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -26138,16 +25307,6 @@
   },
   {
    "from": "psiReal",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
    "to": "kappa",
    "kind": "hard"
   },
@@ -26164,11 +25323,6 @@
   {
    "from": "psiReal",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -26428,16 +25582,6 @@
   },
   {
    "from": "pushforward",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
    "to": "kappa",
    "kind": "hard"
   },
@@ -26484,11 +25628,6 @@
   {
    "from": "pushforward",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -26603,22 +25742,7 @@
   },
   {
    "from": "rawCoeff",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -26704,21 +25828,6 @@
   {
    "from": "rawTerm",
    "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -26952,6 +26061,26 @@
    "kind": "hard"
   },
   {
+   "from": "sqFamily::sqFamily.batch_reaching_list",
+   "to": "Component1",
+   "kind": "uses"
+  },
+  {
+   "from": "sqFamily::sqFamily.batch_reaching_list",
+   "to": "sqFamily",
+   "kind": "subgoal"
+  },
+  {
+   "from": "sqFamily::sqFamily.batch_reaching_list",
+   "to": "sqFamily::sqFamily.dominated_pair",
+   "kind": "uses"
+  },
+  {
+   "from": "sqFamily::sqFamily.batch_reaching_list",
+   "to": "sqFamily::sqFamily.isLUB",
+   "kind": "uses"
+  },
+  {
    "from": "sqFamily::sqFamily.directed",
    "to": "Component1::component1_square_saturation",
    "kind": "uses"
@@ -26967,6 +26096,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "sqFamily::sqFamily.dominated_pair",
+   "to": "sqFamily::sqFamily.directed",
+   "kind": "uses"
+  },
+  {
    "from": "sqFamily::sqFamily.fs",
    "to": "Component1::component1_square_saturation",
    "kind": "uses"
@@ -26975,6 +26109,11 @@
    "from": "sqFamily::sqFamily.fs",
    "to": "sqFamily",
    "kind": "subgoal"
+  },
+  {
+   "from": "sqFamily::sqFamily.fs",
+   "to": "sqFamily::sqFamily.isLUB",
+   "kind": "uses"
   },
   {
    "from": "sqFamily::sqFamily.isLUB",
@@ -27040,6 +26179,11 @@
    "from": "upperPreimageScottOpen",
    "to": "telescopingInter",
    "kind": "hard"
+  },
+  {
+   "from": "upperPreimageScottOpen::upper_preimage_scottOpen",
+   "to": "Component3::ScottOpen.upper_preimage",
+   "kind": "uses"
   },
   {
    "from": "upperPreimageScottOpen::upper_preimage_scottOpen",
@@ -27743,16 +26887,6 @@
   },
   {
    "from": "wPlus",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
    "to": "kappa",
    "kind": "hard"
   },
@@ -27769,11 +26903,6 @@
   {
    "from": "wPlus",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -27898,16 +27027,6 @@
   },
   {
    "from": "wPlusReal",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
    "to": "kappa",
    "kind": "hard"
   },
@@ -27924,11 +27043,6 @@
   {
    "from": "wPlusReal",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -28383,16 +27497,6 @@
   },
   {
    "from": "wTent",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
    "to": "kappa",
    "kind": "hard"
   },
@@ -28409,11 +27513,6 @@
   {
    "from": "wTent",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -28603,16 +27702,6 @@
   },
   {
    "from": "wTentReal",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
    "to": "kappa",
    "kind": "hard"
   },
@@ -28634,11 +27723,6 @@
   {
    "from": "wTentReal",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -28943,10 +28027,6 @@
    "to": "Component2"
   },
   {
-   "from": "Component1::batch_reaching_list",
-   "to": "Component1"
-  },
-  {
    "from": "Component1::component1_square_saturation",
    "to": "Component1"
   },
@@ -29028,7 +28108,7 @@
   },
   {
    "from": "Component7::finset_pos_min_and_max",
-   "to": "Component7"
+   "to": "Component7::TentParams.choose"
   },
   {
    "from": "Component7::single_fs_pushforward_reach",
@@ -29127,6 +28207,10 @@
    "to": "approxOp::approxOp.le_anchorBound"
   },
   {
+   "from": "ContValuation::ContValuation.finsetSum_apply",
+   "to": "gridVal::gridVal.apply_eq_sum_Jplus"
+  },
+  {
    "from": "ContValuation::ContValuation.finsetSum_exists",
    "to": "ContValuation::ContValuation.finsetSum_apply"
   },
@@ -29139,6 +28223,10 @@
    "to": "ScottOpen"
   },
   {
+   "from": "ContinuousDcpo",
+   "to": "sqFamily"
+  },
+  {
    "from": "ContinuousDcpo::WayBelow.interpolation",
    "to": "ContinuousDcpo"
   },
@@ -29149,6 +28237,14 @@
   {
    "from": "ContinuousDcpo::WayBelow.interpolation",
    "to": "dirac::dirac.smul_wayBelow_of_wayBelow"
+  },
+  {
+   "from": "ContinuousDcpo::WayBelow.interpolation",
+   "to": "sqFamily::sqFamily.dominated_pair"
+  },
+  {
+   "from": "ContinuousDcpo::WayBelow.interpolation",
+   "to": "sqFamily::sqFamily.isLUB"
   },
   {
    "from": "Dcpo",
@@ -29543,8 +28639,16 @@
    "to": "IsFSDomain"
   },
   {
+   "from": "IsFinitelySeparated",
+   "to": "sqFamily"
+  },
+  {
    "from": "IsFinitelySeparated::IsFinitelySeparated.comp_self",
    "to": "IsFinitelySeparated"
+  },
+  {
+   "from": "IsFinitelySeparated::IsFinitelySeparated.comp_self",
+   "to": "sqFamily::sqFamily.fs"
   },
   {
    "from": "IsFinitelySeparated::IsFinitelySeparated.le_id",
@@ -29553,6 +28657,10 @@
   {
    "from": "IsFinitelySeparated::IsFinitelySeparated.wayBelow",
    "to": "IsFinitelySeparated"
+  },
+  {
+   "from": "IsFinitelySeparated::IsFinitelySeparated.wayBelow",
+   "to": "sqFamily::sqFamily.dominated_pair"
   },
   {
    "from": "IsSimpleValuation",
@@ -29849,6 +28957,14 @@
   {
    "from": "ScottContinuous::ScottContinuous.comp",
    "to": "Component7::component7_batch_reaching"
+  },
+  {
+   "from": "ScottContinuous::ScottContinuous.comp",
+   "to": "Component7::fin_batch_fs_pushforward_reach"
+  },
+  {
+   "from": "ScottContinuous::ScottContinuous.comp",
+   "to": "Component7::single_fs_pushforward_reach"
   },
   {
    "from": "ScottContinuous::ScottContinuous.comp",
@@ -30296,6 +29412,10 @@
   },
   {
    "from": "activeProfiles::activeProfiles.upperClosure_props",
+   "to": "Component5::active_upperClosure_props"
+  },
+  {
+   "from": "activeProfiles::activeProfiles.upperClosure_props",
    "to": "activeProfiles"
   },
   {
@@ -30376,7 +29496,7 @@
   },
   {
    "from": "approxOp",
-   "to": "gridMesh"
+   "to": "Misc"
   },
   {
    "from": "approxOp::approxOp.apply",
@@ -31028,6 +30148,10 @@
   },
   {
    "from": "eta",
+   "to": "gridMesh"
+  },
+  {
+   "from": "eta",
    "to": "kappa"
   },
   {
@@ -31075,6 +30199,10 @@
    "to": "eta"
   },
   {
+   "from": "eta::eta.pos_of_nonempty",
+   "to": "gridMesh::gridMesh.pos"
+  },
+  {
    "from": "finsetExistsMinimalSubset",
    "to": "telescopingInter"
   },
@@ -31091,15 +30219,15 @@
    "to": "gridVal"
   },
   {
-   "from": "gridMesh::gridMesh",
+   "from": "gridMesh::gridMesh.pos",
    "to": "gridMesh"
   },
   {
    "from": "gridVal",
-   "to": "sqFamily"
+   "to": "Misc"
   },
   {
-   "from": "gridVal::gridVal",
+   "from": "gridVal::gridVal.apply_eq_sum_Jplus",
    "to": "gridVal"
   },
   {
@@ -31675,6 +30803,14 @@
    "to": "Misc"
   },
   {
+   "from": "sqFamily::sqFamily.batch_reaching_list",
+   "to": "sqFamily::sqFamily.dominated_pair"
+  },
+  {
+   "from": "sqFamily::sqFamily.batch_reaching_list",
+   "to": "sqFamily::sqFamily.isLUB"
+  },
+  {
    "from": "sqFamily::sqFamily.directed",
    "to": "Component1::component1_square_saturation"
   },
@@ -31684,15 +30820,11 @@
   },
   {
    "from": "sqFamily::sqFamily.dominated_pair",
-   "to": "sqFamily"
+   "to": "sqFamily::sqFamily.directed"
   },
   {
    "from": "sqFamily::sqFamily.fs",
-   "to": "Component1::component1_square_saturation"
-  },
-  {
-   "from": "sqFamily::sqFamily.fs",
-   "to": "sqFamily"
+   "to": "sqFamily::sqFamily.isLUB"
   },
   {
    "from": "sqFamily::sqFamily.isLUB",
@@ -31745,6 +30877,10 @@
   {
    "from": "upperPreimageScottOpen",
    "to": "telescopingInter"
+  },
+  {
+   "from": "upperPreimageScottOpen::upper_preimage_scottOpen",
+   "to": "Component3::ScottOpen.upper_preimage"
   },
   {
    "from": "upperPreimageScottOpen::upper_preimage_scottOpen",
@@ -32509,11 +31645,11 @@
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 13,
+   "T1": 4,
    "T2": 0,
-   "T3": 4,
-   "T4": 7,
-   "T5": 0
+   "T3": 2,
+   "T4": 6,
+   "T5": 1
   },
   "blocked": {
    "T1": 0,

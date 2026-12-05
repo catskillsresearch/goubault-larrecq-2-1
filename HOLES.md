@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T12:52:06Z  
-**`sorry` occurrences:** 24 · 24 open · 9 blocked · 429 done + 5 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 9, 'provisional': 3, 'done': 62} · subgoals {'open': 24, 'blocked': 0, 'provisional': 2, 'done': 367} · 9 file(s) with `sorry`.
+**Updated:** 2026-12-05T13:24:48Z  
+**`sorry` occurrences:** 13 · 13 open · 5 blocked · 444 done + 5 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 5, 'provisional': 4, 'done': 65} · subgoals {'open': 13, 'blocked': 0, 'provisional': 1, 'done': 379} · 5 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -32,24 +32,23 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 
 | Status | Subgoal | Label | `sorry` |
 |---|---|---|---|
-| done | `Component1::batch_reaching_list` | subgoal of Component 1.3a | 0 |
-| provisional | `Component1::component1_square_saturation` | subgoal of Component 1: square saturation (untagged) | 0 |
+| done | `Component1::component1_square_saturation` | subgoal of Component 1: square saturation (untagged) | 0 |
 | done | `Component2::cell_dom_aux` | subgoal of Component 2 | 0 |
 | done | `Component2::upper_dom_aux` | subgoal of Component 2 | 0 |
 | done | `Component2::upper_union_A_subset_of_anchors_mem` | subgoal of Component 2 | 0 |
-| open | `Component3::ScottOpen.upper_preimage` | subgoal of upper_preimage | 1 |
+| done | `Component3::ScottOpen.upper_preimage` | subgoal of Component 3.4c | 0 |
 | done | `Component3::component3_anchor_dom` | subgoal of Component 3 | 0 |
-| open | `Component5::active_upperClosure_props` | subgoal of active_upperClosure_props | 1 |
+| done | `Component5::active_upperClosure_props` | subgoal of Component 5.3 | 0 |
 | open | `Component5::component5_capacity_and_separation` | subgoal of component5_capacity_and_separation | 1 |
 | open | `Component5::component5_finite_separation` | subgoal of component5_finite_separation | 1 |
-| open | `Component5::roundGrid_spec` | subgoal of roundGrid_spec | 1 |
+| done | `Component5::roundGrid_spec` | subgoal of Component 5.4a | 0 |
 | open | `Component6::component6_scott_continuous` | subgoal of component6_scott_continuous | 1 |
 | done | `Component6::eval_tendsto_of_dSup` | subgoal of Component 6: Scott continuity of Q (untagged) | 0 |
-| open | `Component7::TentParams.choose` | subgoal of choose | 1 |
-| open | `Component7::component7_batch_reaching` | subgoal of component7_batch_reaching | 1 |
-| open | `Component7::fin_batch_fs_pushforward_reach` | subgoal of fin_batch_fs_pushforward_reach | 1 |
-| open | `Component7::finset_pos_min_and_max` | subgoal of finset_pos_min_and_max | 1 |
-| open | `Component7::single_fs_pushforward_reach` | subgoal of single_fs_pushforward_reach | 1 |
+| done | `Component7::TentParams.choose` | subgoal of Component 7.2 | 0 |
+| open | `Component7::component7_batch_reaching` | subgoal of Component 7 | 1 |
+| open | `Component7::fin_batch_fs_pushforward_reach` | subgoal of Component 7.1b | 1 |
+| done | `Component7::finset_pos_min_and_max` | subgoal of Component 7.2b | 0 |
+| open | `Component7::single_fs_pushforward_reach` | subgoal of Component 7.1a | 1 |
 | done | `ContValuation::ContValuation.congr_carrier` | subgoal of continuous valuation V (untagged) | 0 |
 | done | `ContValuation::ContValuation.finsetSum_apply` | subgoal of continuous valuation V (untagged) | 0 |
 | done | `ContValuation::ContValuation.finsetSum_exists` | subgoal of continuous valuation V (untagged) | 0 |
@@ -131,7 +130,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | open | `Main::V_isFS` | subgoal of V_isFS | 1 |
 | open | `Main::V_le_one_isFS` | subgoal of V_le_one_isFS | 1 |
 | open | `Main::V_one_isFS_of_pointed` | subgoal of V_one_isFS_of_pointed | 1 |
-| open | `Main::V_one_twoPoint_not_FS` | subgoal of V_one_twoPoint_not_FS | 1 |
+| open | `Main::V_one_twoPoint_not_FS` | subgoal of Unpointed obstruction | 1 |
 | open | `Main::prob_retract_of_subprob` | subgoal of prob_retract_of_subprob | 1 |
 | done | `Misc::mul_log_div_le_sub` | subgoal of Misc (untagged) | 0 |
 | done | `ProfileData::ProfileData.B_sub_A` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
@@ -271,8 +270,8 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `eta::eta.one_sub_sq_pos` | subgoal of eta | 0 |
 | done | `eta::eta.pos_of_nonempty` | subgoal of eta | 0 |
 | done | `finsetExistsMinimalSubset::finset_exists_minimal_subset` | subgoal of Component 3 | 0 |
-| open | `gridMesh::gridMesh` | subgoal of gridMesh | 1 |
-| open | `gridVal::gridVal` | subgoal of gridVal | 1 |
+| done | `gridMesh::gridMesh.pos` | subgoal of Component 5.4 | 0 |
+| done | `gridVal::gridVal.apply_eq_sum_Jplus` | subgoal of Component 5.4b | 0 |
 | done | `indReal::indReal.dirac_apply_eq` | subgoal of indReal | 0 |
 | done | `indReal::indReal.nonneg` | subgoal of indReal (untagged) | 0 |
 | done | `kappa::kappa.le_linear` | subgoal of kappa | 0 |
@@ -333,10 +332,11 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `splittingLemmaSimple::splittingLemmaSimple.transport_of_blocks` | subgoal of Component 6.1b | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.transport_of_hall` | subgoal of Component 6.1b | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall` | subgoal of Component 6.1b | 0 |
-| open | `sqFamily::sqFamily.directed` | subgoal of directed | 1 |
-| open | `sqFamily::sqFamily.dominated_pair` | subgoal of dominated_pair | 1 |
-| open | `sqFamily::sqFamily.fs` | subgoal of fs | 1 |
-| open | `sqFamily::sqFamily.isLUB` | subgoal of isLUB | 1 |
+| done | `sqFamily::sqFamily.batch_reaching_list` | subgoal of Component 1.3a | 0 |
+| done | `sqFamily::sqFamily.directed` | subgoal of Component 1 | 0 |
+| done | `sqFamily::sqFamily.dominated_pair` | subgoal of Component 1 | 0 |
+| done | `sqFamily::sqFamily.fs` | subgoal of Component 1 | 0 |
+| done | `sqFamily::sqFamily.isLUB` | subgoal of Component 1 | 0 |
 | done | `sqFamily::sqFamily.nonempty` | subgoal of square family {h²} (untagged) | 0 |
 | done | `telescopingInter::telescoping_inter` | subgoal of Component 3 | 0 |
 | done | `upperEraseMinimalProps::upper_erase_minimal_props` | subgoal of Component 3 | 0 |
@@ -499,34 +499,34 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `cellPushReal` |  | 0 |  |
 | done | `coeffMax` |  | 0 |  |
 | done | `eta` |  | 0 |  |
-| blocked | `gridMesh` |  | 1 | `approxOp`, `gridMesh::gridMesh` |
-| blocked | `gridVal` |  | 1 | `approxOp`, `gridMesh`, `gridVal::gridVal` |
+| done | `gridMesh` |  | 0 |  |
+| done | `gridVal` |  | 0 |  |
 | done | `indReal` |  | 0 |  |
 | done | `kappa` |  | 0 |  |
 | done | `rawCoeff` |  | 0 |  |
 | done | `rawTerm` |  | 0 |  |
-| blocked | `sqFamily` | square family {h²} | 4 | `approxOp`, `gridMesh`, `gridVal`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB` |
+| done | `sqFamily` | square family {h²} | 0 |  |
 
 ### Proof components 1–7
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| provisional | `Component1` | Component 1: square saturation | 0 | `Component1::component1_square_saturation`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| blocked | `Component3` | Component 3: cell valuations | 1 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| blocked | `Component5` | Component 5: capacity & separation | 4 | `Component1`, `Component2`, `Component3`, `Component5::active_upperClosure_props`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Component5::roundGrid_spec`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| blocked | `Component6` | Component 6: Scott continuity of Q | 1 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::component6_scott_continuous`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| blocked | `Component7` | Component 7: batch reaching | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::TentParams.choose`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::finset_pos_min_and_max`, `Component7::single_fs_pushforward_reach`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| provisional | `Component1` | Component 1: square saturation | 0 | `Misc`, `approxOp` |
+| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc`, `approxOp` |
+| provisional | `Component3` | Component 3: cell valuations | 0 | `Component1`, `Component2`, `Misc`, `approxOp` |
+| blocked | `Component5` | Component 5: capacity & separation | 2 | `Component1`, `Component2`, `Component3`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Misc`, `approxOp` |
+| blocked | `Component6` | Component 6: Scott continuity of Q | 1 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::component6_scott_continuous`, `Misc`, `approxOp` |
+| blocked | `Component7` | Component 7: batch reaching | 3 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::single_fs_pushforward_reach`, `Misc`, `approxOp` |
 
 ### Main theorems
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7`, `Main::V_isFS`, `Main::V_le_one_isFS`, `Main::V_one_isFS_of_pointed`, `Main::V_one_twoPoint_not_FS`, `Main::prob_retract_of_subprob`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7`, `Main::V_isFS`, `Main::V_le_one_isFS`, `Main::V_one_isFS_of_pointed`, `Main::V_one_twoPoint_not_FS`, `Main::prob_retract_of_subprob`, `Misc`, `approxOp` |
 
 ### Auxiliary
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| provisional | `Misc` |  | 0 | `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| provisional | `Misc` |  | 0 | `approxOp` |
 

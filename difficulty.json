@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T12:52:06Z",
+ "updated": "2026-12-05T13:24:48Z",
  "formula": "Quick heuristic difficulty ranking of unfinished subgoals (no proving, no Lean runs).\n\nEach open or blocked subgoal gets a 0–100 score from cheap static features of its Lean statement\nand docstring, and a tier T1 (trivial) … T5 (major theorem):\n\n  score = 10 (base)\n        + length   min(30, tokens / 6)          statement size\n        + binders  min(15, 1.5 · #∀∃∑∫⨆⨅⋃fun)   quantifier / binder load\n        + uses     min(20, 4 · #cited subgoals)  how many other subgoals it assembles\n        + depth    min(15, 1.5 · #unfinished subgoals reachable only transitively through cited\n                   subgoals)  how much unfinished theory sits underneath it\n        + heavy    30 if it names a big theorem or theory (BDG, Fukushima, Riesz, Hausdorff,\n                   stopping times / first exit times, joint measurability, …),\n                   +10 more if the docstring cites a reference ([AM71], [Fuk93], …) or says\n                   \"standard\"; +10 for an assembly step (\"assembly\", \"proof\")\n        − light    15 if it looks like bookkeeping (coord, mono, congr, measurable, a.e.\n                   transfer, linearity, monotonicity, subsequence, trivial cases) and names no\n                   heavy theory\n  clamped to [0, 100].  Tiers: T1 < 20 ≤ T2 < 35 ≤ T3 < 55 ≤ T4 < 75 ≤ T5.",
  "counts": {
   "open": {
-   "T1": 13,
+   "T1": 4,
    "T2": 0,
-   "T3": 4,
-   "T4": 7,
-   "T5": 0
+   "T3": 2,
+   "T4": 6,
+   "T5": 1
   },
   "blocked": {
    "T1": 0,
@@ -19,49 +19,13 @@
  },
  "open": [
   {
-   "id": "Component5::active_upperClosure_props",
-   "score": 0.0,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "14 tokens; 0 binders; cites 0; looks like bookkeeping",
-   "features": {
-    "tokens": 14,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": true
-   },
-   "paper": "subgoal of active_upperClosure_props"
-  },
-  {
-   "id": "Component5::roundGrid_spec",
-   "score": 10.7,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "4 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 4,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of roundGrid_spec"
-  },
-  {
    "id": "Main::V_one_twoPoint_not_FS",
-   "score": 10.7,
+   "score": 12.2,
    "tier": "T1",
    "tierName": "trivial",
-   "reason": "4 tokens; 0 binders; cites 0",
+   "reason": "13 tokens; 0 binders; cites 0",
    "features": {
-    "tokens": 4,
+    "tokens": 13,
     "binders": 0,
     "uses": 0,
     "deep": 0,
@@ -70,61 +34,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of V_one_twoPoint_not_FS"
-  },
-  {
-   "id": "Component7::fin_batch_fs_pushforward_reach",
-   "score": 12.3,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "14 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 14,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of fin_batch_fs_pushforward_reach"
-  },
-  {
-   "id": "Component7::finset_pos_min_and_max",
-   "score": 12.3,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "14 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 14,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of finset_pos_min_and_max"
-  },
-  {
-   "id": "Component7::single_fs_pushforward_reach",
-   "score": 12.3,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "14 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 14,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of single_fs_pushforward_reach"
+   "paper": "subgoal of Unpointed obstruction"
   },
   {
    "id": "Main::V_isFS",
@@ -163,42 +73,6 @@
    "paper": "subgoal of V_le_one_isFS"
   },
   {
-   "id": "Component3::ScottOpen.upper_preimage",
-   "score": 14.5,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "27 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 27,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of upper_preimage"
-  },
-  {
-   "id": "Component7::TentParams.choose",
-   "score": 14.5,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "27 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 27,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of choose"
-  },
-  {
    "id": "Main::V_one_isFS_of_pointed",
    "score": 14.7,
    "tier": "T1",
@@ -215,62 +89,6 @@
     "light": false
    },
    "paper": "subgoal of V_one_isFS_of_pointed"
-  },
-  {
-   "id": "gridMesh::gridMesh",
-   "score": 14.7,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "28 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 28,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of gridMesh"
-  },
-  {
-   "id": "gridVal::gridVal",
-   "score": 14.7,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "28 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 28,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of gridVal"
-  },
-  {
-   "id": "sqFamily::sqFamily.dominated_pair",
-   "score": 42.3,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "14 tokens; 0 binders; cites 0; heavy: sqFamily",
-   "features": {
-    "tokens": 14,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "sqFamily"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of dominated_pair"
   },
   {
    "id": "Component6::component6_scott_continuous",
@@ -291,26 +109,6 @@
     "light": false
    },
    "paper": "subgoal of component6_scott_continuous"
-  },
-  {
-   "id": "sqFamily::sqFamily.fs",
-   "score": 50.0,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "42 tokens; 2 binders; cites 0; heavy: sqFamily",
-   "features": {
-    "tokens": 42,
-    "binders": 2,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "sqFamily"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of fs"
   },
   {
    "id": "Main::prob_retract_of_subprob",
@@ -396,64 +194,48 @@
    "paper": "subgoal of tendsto_along_directed"
   },
   {
-   "id": "sqFamily::sqFamily.directed",
-   "score": 62.7,
-   "tier": "T4",
-   "tierName": "hard",
-   "reason": "91 tokens; 5 binders; cites 0; heavy: sqFamily",
-   "features": {
-    "tokens": 91,
-    "binders": 5,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "sqFamily"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of directed"
-  },
-  {
    "id": "Component7::component7_batch_reaching",
    "score": 65.0,
    "tier": "T4",
    "tierName": "hard",
-   "reason": "99 tokens; 3 binders; cites 1; heavy: component",
+   "reason": "99 tokens; 3 binders; cites 1; heavy: approxOp, profile, batch reaching",
    "features": {
     "tokens": 99,
     "binders": 3,
     "uses": 1,
     "deep": 0,
     "heavy": [
+     "approxOp",
+     "profile",
+     "batch reaching",
      "component"
     ],
     "cite": false,
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of component7_batch_reaching"
+   "paper": "subgoal of Component 7"
   },
   {
-   "id": "sqFamily::sqFamily.isLUB",
-   "score": 68.2,
+   "id": "Component7::fin_batch_fs_pushforward_reach",
+   "score": 67.3,
    "tier": "T4",
    "tierName": "hard",
-   "reason": "106 tokens; 7 binders; cites 0; heavy: sqFamily",
+   "reason": "113 tokens; 3 binders; cites 1; heavy: way-below, component",
    "features": {
-    "tokens": 106,
-    "binders": 7,
-    "uses": 0,
+    "tokens": 113,
+    "binders": 3,
+    "uses": 1,
     "deep": 0,
     "heavy": [
-     "sqFamily"
+     "way-below",
+     "component"
     ],
     "cite": false,
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of isLUB"
+   "paper": "subgoal of Component 7.1b"
   },
   {
    "id": "approxOp::approxOp.mono",
@@ -474,6 +256,27 @@
     "light": false
    },
    "paper": "subgoal of mono"
+  },
+  {
+   "id": "Component7::single_fs_pushforward_reach",
+   "score": 77.8,
+   "tier": "T5",
+   "tierName": "major theorem",
+   "reason": "158 tokens; 5 binders; cites 1; heavy: way-below, component",
+   "features": {
+    "tokens": 158,
+    "binders": 5,
+    "uses": 1,
+    "deep": 0,
+    "heavy": [
+     "way-below",
+     "component"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 7.1a"
   }
  ],
  "blocked": []

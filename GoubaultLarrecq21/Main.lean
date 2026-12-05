@@ -106,10 +106,9 @@ lemma prob_retract_of_subprob {D : Type*} [Dcpo D] [OrderBot D] :
 theorem V_one_isFS_of_pointed {D : Type*} [Dcpo D] [OrderBot D] (hFS : IsFSDomain D) :
     IsFSDomain (ProbValuation D) :=
   sorry
-/-- **Subgoal** (V_one_twoPoint_not_FS): open tip — body contains `sorry`. -/
-
-theorem V_one_twoPoint_not_FS :
-    True :=
+/-- **Subgoal** (Unpointed obstruction): `V_1` on a two-point discrete dcpo is not FS. -/
+theorem V_one_twoPoint_not_FS [Dcpo Bool] :
+    ¬ IsFSDomain (ProbValuation Bool) :=
   sorry
 
 end GoubaultLarrecq21

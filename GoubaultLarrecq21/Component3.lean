@@ -79,9 +79,13 @@ theorem component3_anchor_dom {D : Type*} [Dcpo D] {f : D → D} (P : ProfileDat
   anchor_dom P μ S hS hfin hg U
 
 namespace ScottOpen
-/-- **Subgoal** (upper_preimage): open tip — body contains `sorry`. -/
-theorem upper_preimage {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) :
-    True := sorry
+/-- **Subgoal** (Component 3.4c): Scott-open preimage of an upper finset `W ⊆ R`
+(alias of `upper_preimage_scottOpen`). -/
+theorem upper_preimage {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (W : Finset (Finset D)) (hW_sub : W ⊆ P.R)
+    (hW_up : ∀ S ∈ W, ∀ T ∈ P.R, S ⊆ T → T ∈ W) :
+    ∃ UW : ScottOpen D, (UW : Set D) = P.k ⁻¹' (W : Set (Finset D)) :=
+  upper_preimage_scottOpen P W hW_sub hW_up
 end ScottOpen
 
 end GoubaultLarrecq21

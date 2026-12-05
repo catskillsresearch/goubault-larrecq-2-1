@@ -1,9 +1,7 @@
 {
  "axioms": {
-  "Component1::batch_reaching_list": [],
   "Component1::component1_square_saturation": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -24,7 +22,6 @@
   ],
   "Component3::ScottOpen.upper_preimage": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -34,7 +31,9 @@
    "Quot.sound"
   ],
   "Component5::active_upperClosure_props": [
-   "sorryAx"
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
   ],
   "Component5::component5_capacity_and_separation": [
    "propext",
@@ -49,7 +48,9 @@
    "Quot.sound"
   ],
   "Component5::roundGrid_spec": [
-   "sorryAx"
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
   ],
   "Component6::component6_scott_continuous": [
    "propext",
@@ -64,7 +65,6 @@
   ],
   "Component7::TentParams.choose": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -75,13 +75,21 @@
    "Quot.sound"
   ],
   "Component7::fin_batch_fs_pushforward_reach": [
-   "sorryAx"
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
   ],
   "Component7::finset_pos_min_and_max": [
-   "sorryAx"
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
   ],
   "Component7::single_fs_pushforward_reach": [
-   "sorryAx"
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
   ],
   "ContValuation::ContValuation.congr_carrier": [
    "propext",
@@ -459,7 +467,10 @@
    "Quot.sound"
   ],
   "Main::V_one_twoPoint_not_FS": [
-   "sorryAx"
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
   ],
   "Main::prob_retract_of_subprob": [
    "propext",
@@ -1047,15 +1058,13 @@
    "Classical.choice",
    "Quot.sound"
   ],
-  "gridMesh::gridMesh": [
+  "gridMesh::gridMesh.pos": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
-  "gridVal::gridVal": [
+  "gridVal::gridVal.apply_eq_sum_Jplus": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1359,24 +1368,24 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "sqFamily::sqFamily.batch_reaching_list": [],
   "sqFamily::sqFamily.directed": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "sqFamily::sqFamily.dominated_pair": [
-   "sorryAx"
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
   ],
   "sqFamily::sqFamily.fs": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "sqFamily::sqFamily.isLUB": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1567,5 +1576,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T12:52:05Z"
+ "generated": "2026-12-05T13:24:47Z"
 }

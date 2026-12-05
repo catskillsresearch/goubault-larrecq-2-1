@@ -65,23 +65,8 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
-/-- **Subgoal** (Component 1.3a): repackage `Fin n` batch reaching for `List (X × X)`. -/
-theorem batch_reaching_list {X : Type*} [ContinuousDcpo X]
-    (H : Set (X → X))
-    (hH_batch : ∀ (n : ℕ) (u x : Fin n → X),
-      (∀ i, u i ≪ x i) → ∃ h ∈ H, ∀ i, u i ≤ h (x i))
-    (L : List (X × X)) (hL : ∀ pair ∈ L, pair.1 ≪ pair.2) :
-    ∃ h ∈ H, ∀ pair ∈ L, pair.1 ≤ h pair.2 := by
-  classical
-  let n := L.length
-  let u : Fin n → X := fun i => (L.get i).1
-  let x : Fin n → X := fun i => (L.get i).2
-  have hwb : ∀ i, u i ≪ x i := fun i => hL (L.get i) (List.get_mem L i)
-  obtain ⟨h, hhH, hh⟩ := hH_batch n u x hwb
-  refine ⟨h, hhH, ?_⟩
-  intro pair hp
-  obtain ⟨i, rfl⟩ := List.mem_iff_get.mp hp
-  exact hh i
+/-- Alias of `sqFamily.batch_reaching_list` (Component 1.3a). -/
+abbrev batch_reaching_list := @sqFamily.batch_reaching_list
 
 theorem component1_square_saturation {X : Type*} [ContinuousDcpo X]
     (H : Set (X → X))

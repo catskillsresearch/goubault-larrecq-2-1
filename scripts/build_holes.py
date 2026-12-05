@@ -133,6 +133,11 @@ VERIFIED: set[str] = {
     "upwardMoveUpdates",
     "splittingLemmaSimple",
     "component6ElementaryTransport",
+    "gridMesh",
+    "gridVal",
+    "sqFamily",
+    "Component1",
+    "Component3",
 }
 
 # Paper labels for modules that carry a numbered result or definition.
