@@ -193,14 +193,9 @@ theorem wayBelow_mem {D : Type*} [ContinuousDcpo D] (b x : D) :
     x ∈ (wayBelow b).carrier ↔ b ≪ x :=
   Iff.rfl
 
-/-- Principal upper set `↑x = {z | x ≤ z}`; Scott-open on a continuous dcpo. -/
-def Ici {D : Type*} [ContinuousDcpo D] (x₀ : D) : ScottOpen D where
-  carrier := {z | x₀ ≤ z}
-  isUpper := fun a b hab ha => Set.mem_ofPred.mpr ((Set.mem_ofPred.mp ha).trans hab)
-  scott := by
-    intro s hne hdir hxsup
-    have hxle : x₀ ≤ Dcpo.dSup s hne hdir := hxsup
-    simpa using ContinuousDcpo.exists_ge_of_le_dSup (x := x₀) (s := s) hne hdir hxle
+/-- **Demoted** (Scott topology): principal `↑x₀` is Scott-open iff `x₀` is compact (`x₀ ≪ x₀`),
+not for every point of a continuous dcpo. Use `ScottOpen.wayBelow` (`↑↑x₀`) instead. -/
+theorem Ici_demoted : True := trivial
 
 theorem eq_iUnion_wayBelow {D : Type*} [ContinuousDcpo D] (O : ScottOpen D) :
     O.carrier = ⋃ x ∈ O.carrier, (wayBelow x).carrier := by

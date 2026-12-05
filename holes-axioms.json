@@ -100,9 +100,9 @@
    "Classical.choice",
    "Quot.sound"
   ],
-  "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup": [
+  "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup_demoted": [],
+  "ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -111,6 +111,7 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le": [],
   "ContinuousDcpo::WayBelow.interpolation": [],
   "Dcpo::Dcpo.dSup_le": [],
   "Dcpo::Dcpo.le_dSup": [],
@@ -512,6 +513,7 @@
    "propext",
    "Quot.sound"
   ],
+  "ScottOpen::ScottOpen.Ici_demoted": [],
   "ScottOpen::ScottOpen.compl_finset_Iic": [
    "propext",
    "Classical.choice",
@@ -1429,5 +1431,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T12:06:31Z"
+ "generated": "2026-12-05T12:15:03Z"
 }

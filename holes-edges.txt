@@ -156,15 +156,10 @@ ContinuousDcpo -hard-> rawCoeff
 ContinuousDcpo -hard-> rawTerm
 ContinuousDcpo -hard-> splittingLemmaSimple
 ContinuousDcpo -hard-> sqFamily
-ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow -hard-> ContinuousDcpo
-ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow -uses-> ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup
-ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup -hard-> ContinuousDcpo
-ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup -uses-> ScottOpen
+ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup_demoted -hard-> ContinuousDcpo
 ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist -hard-> ContinuousDcpo
-ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist -uses-> ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow
 ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le -hard-> ContinuousDcpo
 ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le -hard-> ContinuousDcpo
-ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le -uses-> ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup
 ContinuousDcpo::WayBelow.interpolation -hard-> ContinuousDcpo
 ContinuousDcpo::WayBelow.interpolation -uses-> IsSimpleValuation::IsSimpleValuation.basis_interpolation
 ContinuousDcpo::WayBelow.interpolation -uses-> IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow
@@ -835,6 +830,7 @@ ScottOpen -hard-> sqFamily
 ScottOpen -hard-> telescopingInter
 ScottOpen -hard-> upperPreimageScottOpen
 ScottOpen -hard-> upwardMoveUpdates
+ScottOpen::ScottOpen.Ici_demoted -hard-> ScottOpen
 ScottOpen::ScottOpen.compl_finset_Iic -hard-> ScottOpen
 ScottOpen::ScottOpen.compl_finset_Iic -uses-> dirac::dirac.le_iff
 ScottOpen::ScottOpen.compl_finset_Iic -uses-> splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization
@@ -1603,7 +1599,6 @@ dirac::dirac.apply_eq -uses-> rawTerm::rawTerm.le_anchor
 dirac::dirac.apply_eq -uses-> splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset
 dirac::dirac.apply_eq -uses-> splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq
 dirac::dirac.apply_eq -uses-> splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub
-dirac::dirac.apply_eq -uses-> splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_union_Ici
 dirac::dirac.apply_eq -uses-> splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq
 dirac::dirac.apply_eq -uses-> splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub
 dirac::dirac.apply_eq -uses-> splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le
@@ -2153,13 +2148,10 @@ rawTerm::rawTerm.le_anchor -hard-> rawTerm
 splittingLemmaSimple -hard-> Component6
 splittingLemmaSimple -hard-> component6ElementaryTransport
 splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset -hard-> splittingLemmaSimple
-splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset -uses-> splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_union_Ici
 splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub -hard-> splittingLemmaSimple
-splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_union_Ici -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub -hard-> splittingLemmaSimple
-splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_union_Ici -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization -hard-> splittingLemmaSimple
@@ -2171,7 +2163,6 @@ splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset -hard-> split
 splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset -uses-> splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt
 splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset -uses-> splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt
-splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt -hard-> splittingLemmaSimple

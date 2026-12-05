@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T12:06:31Z",
+ "updated": "2026-12-05T12:15:03Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 29,
+ "sorryCount": 28,
  "counts": {
-  "open": 29,
-  "blocked": 14,
-  "provisional": 58,
-  "done": 357
+  "open": 28,
+  "blocked": 13,
+  "provisional": 5,
+  "done": 409
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 14,
-  "provisional": 53,
-  "done": 7
+  "blocked": 13,
+  "provisional": 1,
+  "done": 60
  },
  "subgoalCounts": {
-  "open": 29,
+  "open": 28,
   "blocked": 0,
-  "provisional": 5,
-  "done": 350
+  "provisional": 4,
+  "done": 349
  },
  "untagged": [
   "Component1::component1_square_saturation",
@@ -26,8 +26,7 @@
   "ContValuation::ContValuation.congr_carrier",
   "ContValuation::ContValuation.finsetSum_apply",
   "ContValuation::ContValuation.finsetSum_exists",
-  "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le",
-  "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le",
+  "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup_demoted",
   "FPlusReal::FPlusReal.diagonal_le_b_mul_R",
   "FPlusReal::FPlusReal.diagonal_le_cap",
   "FPlusReal::FPlusReal.le_diag",
@@ -39,6 +38,7 @@
   "ProfileData::ProfileData.B_sub_A",
   "ProfileData::ProfileData.k_eq_profile",
   "ProfileData::ProfileData.mem_R",
+  "ScottOpen::ScottOpen.Ici_demoted",
   "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
   "ScottOpen::ScottOpen.finsetInter_carrier",
   "ScottOpen::ScottOpen.finsetUnion_carrier",
@@ -99,7 +99,6 @@
   "splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single",
   "splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset",
   "splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset",
-  "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted",
   "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
   "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
   "sqFamily::sqFamily.nonempty",
@@ -274,54 +273,11 @@
    "blockers": [
     "Component1::batch_reaching_list",
     "Component1::component1_square_saturation",
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
     "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
     "gridMesh",
     "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "sqFamily"
    ],
    "detail": "1 sorry: batch_reaching_list"
   },
@@ -490,54 +446,11 @@
    ],
    "blockers": [
     "Component1",
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
     "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
     "gridMesh",
     "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "sqFamily"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
   },
@@ -716,56 +629,11 @@
     "Component1",
     "Component2",
     "Component3::ScottOpen.upper_preimage",
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
     "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "component3PushforwardSum",
-    "component3Telescoping",
-    "diffVal",
-    "dirac",
-    "eta",
     "gridMesh",
     "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "sqFamily"
    ],
    "detail": "1 sorry: upper_preimage"
   },
@@ -937,54 +805,11 @@
     "Component5::component5_capacity_and_separation",
     "Component5::component5_finite_separation",
     "Component5::roundGrid_spec",
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
     "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
     "gridMesh",
     "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "sqFamily"
    ],
    "detail": "4 sorry: component5_capacity_and_separation, component5_finite_separation, active_upperClosure_props, roundGrid_spec"
   },
@@ -1267,59 +1092,13 @@
     "Component3",
     "Component5",
     "Component6::component6_scott_continuous",
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
     "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "approxOpReal",
-    "atomAddUpdates",
-    "cellC",
-    "cellPushReal",
-    "cellSelfTaperLe",
-    "cellVal",
-    "clamp",
-    "coeffMax",
     "component6ElementaryTransport",
-    "diffVal",
-    "dirac",
-    "eta",
     "gridMesh",
     "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
     "splittingLemmaSimple",
-    "sqFamily",
-    "upwardMoveUpdates",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "sqFamily"
    ],
    "detail": "1 sorry: component6_scott_continuous"
   },
@@ -1498,54 +1277,11 @@
     "Component7::fin_batch_fs_pushforward_reach",
     "Component7::finset_pos_min_and_max",
     "Component7::single_fs_pushforward_reach",
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
     "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
     "gridMesh",
     "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "sqFamily"
    ],
    "detail": "5 sorry: component7_batch_reaching, single_fs_pushforward_reach, fin_batch_fs_pushforward_reach, finset_pos_min_and_max, choose"
   },
@@ -1797,7 +1533,7 @@
    "paperGoal": true,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation::ContValuation.congr_carrier",
     "ContValuation::ContValuation.finsetSum_apply",
@@ -1807,10 +1543,8 @@
     "WayBelow::WayBelow.le",
     "WayBelow::WayBelow.le_trans"
    ],
-   "blockers": [
-    "ScottOpen"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "ContValuation::ContValuation.congr_carrier",
@@ -1905,21 +1639,18 @@
    "sectionTitle": "Domain theory core",
    "paper": "continuous dcpo",
    "file": "GoubaultLarrecq21/ContinuousDcpo.lean",
-   "sorryCount": 1,
-   "holes": [
-    "exists_bound_forall_wayBelow"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "class": 1,
-    "theorem": 6
+    "theorem": 5
    },
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
-    "ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow",
-    "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup",
+    "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup_demoted",
     "ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist",
     "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le",
     "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le",
@@ -1927,68 +1658,18 @@
     "Dcpo",
     "WayBelow"
    ],
-   "blockers": [
-    "ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow",
-    "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup"
-   ],
-   "detail": "1 sorry: exists_bound_forall_wayBelow"
-  },
-  {
-   "id": "ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow",
-   "label": "exists_bound_forall_wayBelow",
-   "kind": "subgoal",
-   "section": "Core",
-   "sectionTitle": "Domain theory core",
-   "paper": "subgoal of continuous dcpo",
-   "parentGoal": "ContinuousDcpo",
-   "tagged": true,
-   "file": "GoubaultLarrecq21/ContinuousDcpo.lean",
-   "sorryCount": 1,
-   "holes": [
-    "ContinuousDcpo.exists_bound_forall_wayBelow"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "**Subgoal** (continuous dcpo): common upper bound in `s` for all `u ≪ x`.",
-   "status": "open",
-   "deps": [
-    "ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist"
-   ],
    "blockers": [],
-   "detail": "sorry: ContinuousDcpo.exists_bound_forall_wayBelow — subgoal of continuous dcpo (in ContinuousDcpo)",
-   "difficulty": {
-    "score": 44.0,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "0 tokens; 0 binders; cites 1; heavy: ≪, continuous Dcpo, ContinuousDcpo",
-    "features": {
-     "tokens": 0,
-     "binders": 0,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [
-      "≪",
-      "continuous Dcpo",
-      "ContinuousDcpo"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "Verified (builds, no sorry)."
   },
   {
-   "id": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup",
-   "label": "exists_ge_of_le_dSup",
+   "id": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup_demoted",
+   "label": "exists_ge_of_le_dSup_demoted",
    "kind": "subgoal",
    "section": "Core",
    "sectionTitle": "Domain theory core",
    "paper": "subgoal of continuous dcpo",
    "parentGoal": "ContinuousDcpo",
-   "tagged": true,
+   "tagged": false,
    "file": "GoubaultLarrecq21/ContinuousDcpo.lean",
    "sorryCount": 0,
    "holes": [],
@@ -1997,22 +1678,12 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (continuous dcpo): if `x ≤ dSup s`, some element of `s` lies above `x`.",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Classical.choice",
-    "Quot.sound"
-   ],
-   "status": "provisional",
-   "deps": [
-    "ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow",
-    "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le"
-   ],
-   "blockers": [
-    "ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: ContinuousDcpo.exists_ge_of_le_dSup — subgoal of continuous dcpo (in ContinuousDcpo) · axioms: propext, sorryAx, Classical.choice, Quot.sound"
+   "doc": "**Demoted** (continuous dcpo): `∃ y ∈ s, ∀ u ≪ x, u ≤ y` (and `∃ y ∈ s, x ≤ y`) fail when `{u | u ≪ x}` is infinite — e.g. `[0,1]`, `x = 1`, `s = {1 - 1/n}`. That false claim was only used to pretend principal `↑x` is Scott-open; use `≪` / `ScottOpen.wayBelow` instead.",
+   "axioms": [],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: ContinuousDcpo.exists_ge_of_le_dSup_demoted — subgoal of continuous dcpo (in ContinuousDcpo) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: none"
   },
   {
    "id": "ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist",
@@ -2031,11 +1702,16 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (continuous dcpo): if `x ≤ dSup s`, some element of `s` lies above `x`.",
+   "doc": "**Subgoal** (continuous dcpo): a finite set of points way-below `x` has a common bound in `s` whenever `x ≤ dSup s` (induction + directedness + definition of `≪`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "status": "done",
    "deps": [],
    "blockers": [],
-   "detail": "proved: ContinuousDcpo.finite_wayBelow_bounds_exist — subgoal of continuous dcpo (in ContinuousDcpo)"
+   "detail": "proved: ContinuousDcpo.finite_wayBelow_bounds_exist — subgoal of continuous dcpo (in ContinuousDcpo) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le",
@@ -2045,7 +1721,7 @@
    "sectionTitle": "Domain theory core",
    "paper": "subgoal of continuous dcpo",
    "parentGoal": "ContinuousDcpo",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/ContinuousDcpo.lean",
    "sorryCount": 0,
    "holes": [],
@@ -2054,7 +1730,7 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (continuous dcpo): `¬ x ≤ a` iff some `u ≪ x` escapes `↓a`.",
    "axioms": [
     "propext",
     "Classical.choice",
@@ -2066,7 +1742,7 @@
     "WayBelow::WayBelow.le"
    ],
    "blockers": [],
-   "detail": "proved: ContinuousDcpo.not_le_iff_exists_wayBelow_not_le — subgoal of continuous dcpo (in ContinuousDcpo) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+   "detail": "proved: ContinuousDcpo.not_le_iff_exists_wayBelow_not_le — subgoal of continuous dcpo (in ContinuousDcpo) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le",
@@ -2076,7 +1752,7 @@
    "sectionTitle": "Domain theory core",
    "paper": "subgoal of continuous dcpo",
    "parentGoal": "ContinuousDcpo",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/ContinuousDcpo.lean",
    "sorryCount": 0,
    "holes": [],
@@ -2085,14 +1761,15 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (continuous dcpo): `x ≤ a` iff every `u ≪ x` satisfies `u ≤ a`.",
+   "axioms": [],
    "status": "done",
    "deps": [
     "Dcpo::Dcpo.dSup_le",
     "WayBelow::WayBelow.le"
    ],
    "blockers": [],
-   "detail": "proved: ContinuousDcpo.wayBelow_forall_le_iff_le — subgoal of continuous dcpo (in ContinuousDcpo) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "detail": "proved: ContinuousDcpo.wayBelow_forall_le_iff_le — subgoal of continuous dcpo (in ContinuousDcpo) · axioms: none"
   },
   {
    "id": "ContinuousDcpo::WayBelow.interpolation",
@@ -2324,7 +2001,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -2355,14 +2032,8 @@
     "dirac",
     "openDiff"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "ScottOpen",
-    "dirac",
-    "openDiff"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "Dissection::Dissection.crescent_subset_of_mem",
@@ -3068,7 +2739,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "FPlus::FPlus.bound",
     "FPlus::FPlus.continuous",
@@ -3080,14 +2751,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "FPlusReal",
-    "TentParams",
-    "clamp",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "FPlus::FPlus.bound",
@@ -3243,7 +2908,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "FPlusReal::FPlusReal.continuous",
     "FPlusReal::FPlusReal.cross_transport",
@@ -3261,13 +2926,8 @@
     "wPlusReal",
     "wTentReal"
    ],
-   "blockers": [
-    "TentParams",
-    "WPlusReal",
-    "wPlusReal",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "FPlusReal::FPlusReal.continuous",
@@ -3634,7 +3294,7 @@
    "paperGoal": true,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContinuousDcpo",
     "Dcpo",
@@ -3649,10 +3309,8 @@
     "WayBelow",
     "WayBelow::WayBelow.le"
    ],
-   "blockers": [
-    "ContinuousDcpo"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "IsFSDomain::IsFSDomain.closed_under_retract",
@@ -3878,7 +3536,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -3915,15 +3573,8 @@
     "dirac",
     "openDiff"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dissection",
-    "ScottOpen",
-    "dirac",
-    "openDiff"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
@@ -4888,59 +4539,16 @@
     "Component5",
     "Component6",
     "Component7",
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
     "Main::V_isFS",
     "Main::V_le_one_isFS",
     "Main::V_one_isFS_of_pointed",
     "Main::V_one_twoPoint_not_FS",
     "Main::prob_retract_of_subprob",
     "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
     "gridMesh",
     "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "sqFamily"
    ],
    "detail": "5 sorry: V_isFS, V_le_one_isFS, prob_retract_of_subprob, V_one_isFS_of_pointed, V_one_twoPoint_not_FS"
   },
@@ -5252,54 +4860,11 @@
     "wTentReal"
    ],
    "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
     "Misc::mul_log_div_le_sub",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
     "gridMesh",
     "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "sqFamily"
    ],
    "detail": "1 sorry: mul_log_div_le_sub"
   },
@@ -5365,7 +4930,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "Dcpo",
@@ -5373,11 +4938,8 @@
     "Dcpo::Dcpo.le_dSup",
     "ScottOpen"
    ],
-   "blockers": [
-    "ContValuation",
-    "ScottOpen"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "ProfileData",
@@ -5395,7 +4957,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -5429,28 +4991,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "anchor",
-    "cellC",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "ProfileData::ProfileData.B_sub_A",
@@ -5656,21 +5198,21 @@
    "holes": [],
    "declKinds": {
     "structure": 1,
-    "def": 9,
-    "theorem": 8
+    "def": 8,
+    "theorem": 9
    },
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContinuousDcpo",
-    "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup",
     "ContinuousDcpo::WayBelow.interpolation",
     "Dcpo",
     "DirectedHelpers",
     "DirectedHelpers::directedOn_finset_ub",
     "ScottContinuous",
+    "ScottOpen::ScottOpen.Ici_demoted",
     "ScottOpen::ScottOpen.compl_finset_Iic",
     "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
     "ScottOpen::ScottOpen.finsetInter_carrier",
@@ -5682,11 +5224,32 @@
     "WayBelow",
     "WayBelow::WayBelow.trans_le"
    ],
-   "blockers": [
-    "ContinuousDcpo",
-    "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "ScottOpen::ScottOpen.Ici_demoted",
+   "label": "Ici_demoted",
+   "kind": "subgoal",
+   "section": "Core",
+   "sectionTitle": "Domain theory core",
+   "paper": "subgoal of Scott topology",
+   "parentGoal": "ScottOpen",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/ScottOpen.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Demoted** (Scott topology): principal `↑x₀` is Scott-open iff `x₀` is compact (`x₀ ≪ x₀`), not for every point of a continuous dcpo. Use `ScottOpen.wayBelow` (`↑↑x₀`) instead.",
+   "axioms": [],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: ScottOpen.Ici_demoted — subgoal of Scott topology (in ScottOpen) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: none"
   },
   {
    "id": "ScottOpen::ScottOpen.compl_finset_Iic",
@@ -5916,7 +5479,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -5929,13 +5492,8 @@
     "SubprobSet::SubprobSet.isLowerSet",
     "WayBelow"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "ScottOpen"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "SubprobSet::SubprobSet.isLowerSet",
@@ -5982,7 +5540,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -6001,15 +5559,8 @@
     "WayBelow",
     "WayBelow::WayBelow.le"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ScottOpen",
-    "SubprobSet"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "SubprobValuation::SubprobSet.closed_dSup",
@@ -6147,7 +5698,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -6182,30 +5733,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "TentParams::TentParams.K0_lt_K",
@@ -6394,7 +5923,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "TentParams",
     "WPlusReal::WPlusReal.WPlusReal_at_a1",
@@ -6408,11 +5937,8 @@
     "WPlusReal::WPlusReal.mul_log_div_le_sub",
     "wPlusReal"
    ],
-   "blockers": [
-    "TentParams",
-    "wPlusReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "WPlusReal::WPlusReal.WPlusReal_at_a1",
@@ -6782,7 +6308,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "Dcpo",
     "ProfileData",
@@ -6791,12 +6317,8 @@
     "activeProfiles::activeProfiles.upperClosure_props",
     "profile"
    ],
-   "blockers": [
-    "ProfileData",
-    "ScottOpen",
-    "profile"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "activeProfiles::activeProfiles.mem_iff",
@@ -6879,7 +6401,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -6911,27 +6433,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "cellC",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "anchor::anchor.cell_dom",
@@ -7131,7 +6634,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -7180,47 +6683,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorCoeff",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "component3Telescoping",
-    "diffVal",
-    "dirac",
-    "eta",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "anchorBound::anchorBound.apply",
@@ -7340,7 +6804,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -7385,45 +6849,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "eta",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "anchorCoeff::anchorCoeff.nonneg",
@@ -7552,55 +6979,11 @@
     "wTentReal"
    ],
    "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
     "approxOp::approxOp.mono",
     "approxOp::approxOp.mono_of_simple_wayBelow",
     "approxOp::approxOp.mono_simple",
     "approxOp::approxOp.tendsto_along_directed",
-    "approxOpReal",
-    "atomAddUpdates",
-    "cellC",
-    "cellSelfTaperLe",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "component3PushforwardSum",
-    "component6ElementaryTransport",
-    "diffVal",
-    "dirac",
-    "eta",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "upwardMoveUpdates",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "component6ElementaryTransport"
    ],
    "detail": "2 sorry: mono, tendsto_along_directed"
   },
@@ -8124,7 +7507,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "Dcpo",
@@ -8154,20 +7537,8 @@
     "wTent",
     "wTent::wTent.nonneg"
    ],
-   "blockers": [
-    "ContValuation",
-    "FPlus",
-    "ProfileData",
-    "ScottOpen",
-    "TentParams",
-    "cellPushReal",
-    "cellSelfTaperLe",
-    "indReal",
-    "psiBuf",
-    "upwardMoveUpdates",
-    "wTent"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "approxOpReal::approxOpReal.indReal_ffx_le_hS",
@@ -8392,7 +7763,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "Dcpo",
@@ -8410,17 +7781,8 @@
     "dirac",
     "pushforward"
    ],
-   "blockers": [
-    "ContValuation",
-    "ProfileData",
-    "ScottOpen",
-    "cellPushReal",
-    "cellVal",
-    "diffVal",
-    "dirac",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "atomAddUpdates::A_lt_top_of_univ_lt",
@@ -8569,7 +7931,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -8598,25 +7960,8 @@
     "profileRange",
     "pushforward"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "cellC::openA.antitone",
@@ -8778,7 +8123,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "Dcpo",
@@ -8794,16 +8139,8 @@
     "indReal",
     "pushforward"
    ],
-   "blockers": [
-    "ContValuation",
-    "ProfileData",
-    "ScottOpen",
-    "cellVal",
-    "dirac",
-    "indReal",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "cellPushReal::cellPushReal.bounds",
@@ -8942,19 +8279,15 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "TentParams",
     "cellSelfTaperLe::cell_self_taper_le",
     "psiBuf",
     "wTent"
    ],
-   "blockers": [
-    "TentParams",
-    "psiBuf",
-    "wTent"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "cellSelfTaperLe::cell_self_taper_le",
@@ -9003,7 +8336,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -9035,29 +8368,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "anchor",
-    "cellC",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "cellVal::anchor_dom",
@@ -9164,7 +8476,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -9202,31 +8514,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "clamp::clamp.clamp_eq_of_ofReal_le",
@@ -9470,7 +8759,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -9515,46 +8804,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "anchor",
-    "anchorCoeff",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "eta",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "component3PushforwardSum",
@@ -9571,7 +8822,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "Dcpo",
@@ -9582,15 +8833,8 @@
     "pushforward",
     "telescopingInter"
    ],
-   "blockers": [
-    "ContValuation",
-    "ProfileData",
-    "ScottOpen",
-    "cellVal",
-    "pushforward",
-    "telescopingInter"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "component3PushforwardSum::component3_pushforward_sum",
@@ -9638,7 +8882,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "Dcpo",
@@ -9647,13 +8891,8 @@
     "component3Telescoping::component3_telescoping",
     "telescopingInter"
    ],
-   "blockers": [
-    "ContValuation",
-    "ProfileData",
-    "ScottOpen",
-    "telescopingInter"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "component3Telescoping::component3_telescoping",
@@ -9713,11 +8952,7 @@
     "splittingLemmaSimple"
    ],
    "blockers": [
-    "ContValuation",
-    "IsSimpleValuation",
-    "ScottOpen",
     "component6ElementaryTransport::component6_elementary_transport",
-    "dirac",
     "splittingLemmaSimple"
    ],
    "detail": "1 sorry: component6_elementary_transport"
@@ -9788,7 +9023,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "Dcpo",
@@ -9798,11 +9033,8 @@
     "diffVal::diffVal.scott",
     "diffVal::diffVal.strict"
    ],
-   "blockers": [
-    "ContValuation",
-    "ScottOpen"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "diffVal::diffVal.modular",
@@ -9936,7 +9168,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -9952,12 +9184,8 @@
     "dirac::dirac.smul_wayBelow_of_wayBelow",
     "dirac::dirac.wayBelow_of_smul_wayBelow"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "ScottOpen"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "dirac::dirac.apply",
@@ -10266,7 +9494,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10310,41 +9538,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "eta::eta.nonneg",
@@ -10586,48 +9781,8 @@
     "wTentReal"
    ],
    "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh::gridMesh",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "gridMesh::gridMesh"
    ],
    "detail": "1 sorry: gridMesh"
   },
@@ -10747,49 +9902,9 @@
     "wTentReal"
    ],
    "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
     "gridMesh",
-    "gridVal::gridVal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "gridVal::gridVal"
    ],
    "detail": "1 sorry: gridVal"
   },
@@ -10856,7 +9971,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "Dcpo",
     "ScottOpen",
@@ -10864,11 +9979,8 @@
     "indReal::indReal.dirac_apply_eq",
     "indReal::indReal.nonneg"
    ],
-   "blockers": [
-    "ScottOpen",
-    "dirac"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "indReal::indReal.dirac_apply_eq",
@@ -10942,7 +10054,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10985,42 +10097,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "eta",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "kappa::kappa.le_linear",
@@ -11109,7 +10187,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11131,23 +10209,8 @@
     "profileRange",
     "pushforward"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "diffVal",
-    "dirac",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "openB",
@@ -11165,7 +10228,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11189,24 +10252,8 @@
     "profileRange",
     "pushforward"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "diffVal",
-    "dirac",
-    "openA",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "openB::openB.subset_A",
@@ -11252,7 +10299,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "Dcpo",
@@ -11269,11 +10316,8 @@
     "openDiff::openDiff.telescope_chain",
     "openDiff::openDiff.telescope_pair"
    ],
-   "blockers": [
-    "ContValuation",
-    "ScottOpen"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "openDiff::openDiff.add_split",
@@ -11618,7 +10662,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11643,22 +10687,8 @@
     "pushforward",
     "pushforward::pushforward.scott"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "diffVal",
-    "dirac",
-    "profile",
-    "profileRange",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "profile",
@@ -11676,7 +10706,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11701,20 +10731,8 @@
     "profile::profile.subset_sep",
     "pushforward"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "diffVal",
-    "dirac",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "profile::profile.attains_dSup",
@@ -11915,7 +10933,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11936,21 +10954,8 @@
     "profileRange::profileRange.mem_iff",
     "pushforward"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "diffVal",
-    "dirac",
-    "profile",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "profileRange::profileRange.mem_iff",
@@ -11999,7 +11004,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -12026,26 +11031,8 @@
     "profileRep::profileRep.spec",
     "pushforward"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "cellC",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "profileRep::profileRep.spec",
@@ -12093,7 +11080,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -12137,40 +11124,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "psiBuf::TentParams.zero_le_a_vanishes",
@@ -12364,7 +11319,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "TentParams",
     "WPlusReal",
@@ -12379,12 +11334,8 @@
     "psiReal::psiReal.self_taper",
     "wTentReal"
    ],
-   "blockers": [
-    "TentParams",
-    "WPlusReal",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "psiReal::psiReal.continuous",
@@ -12691,7 +11642,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "Dcpo",
@@ -12702,11 +11653,8 @@
     "pushforward::pushforward.le_apply_of_forall_le",
     "pushforward::pushforward.scott"
    ],
-   "blockers": [
-    "ContValuation",
-    "ScottOpen"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "pushforward::pushforward.add",
@@ -12836,7 +11784,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -12880,43 +11828,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "eta",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "rawCoeff::rawCoeff.le_beta",
@@ -13006,7 +11919,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13051,44 +11964,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "eta",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "rawTerm::rawTerm.apply_of_lt_K",
@@ -13165,7 +12042,7 @@
    ],
    "declKinds": {
     "def": 8,
-    "theorem": 19
+    "theorem": 16
    },
    "paperGoal": false,
    "verified": false,
@@ -13182,10 +12059,8 @@
     "splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset",
     "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
     "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub",
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_union_Ici",
     "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
     "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_union_Ici",
     "splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le",
     "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor",
     "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
@@ -13193,18 +12068,12 @@
     "splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single",
     "splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset",
     "splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset",
-    "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted",
     "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
     "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
     "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
     "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
    ],
    "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "IsSimpleValuation",
-    "ScottOpen",
-    "dirac",
     "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
     "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
    ],
@@ -13288,31 +12157,6 @@
    "detail": "proved: splittingLemmaSimple.diracSum_residualα_sub — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_union_Ici",
-   "label": "diracSum_residualα_union_Ici",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of Component 6.1b",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": true,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "**Subgoal** (Component 6.1b): residual α-mass jumps by at least the depleted atom on `U ∪ ↑xᵢ`. Equality can fail when some `x i'` (`i' ≠ i`) also lands in `↑xᵢ \\ U`; the lower bound is what the residual-majorization hard case needs.",
-   "status": "done",
-   "deps": [
-    "dirac::dirac.apply_eq"
-   ],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.diracSum_residualα_union_Ici — subgoal of Component 6.1b (in splittingLemmaSimple)"
-  },
-  {
    "id": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
    "label": "diracSum_residualβ_eq",
    "kind": "subgoal",
@@ -13363,31 +12207,6 @@
    ],
    "blockers": [],
    "detail": "proved: splittingLemmaSimple.diracSum_residualβ_sub — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_union_Ici",
-   "label": "diracSum_residualβ_union_Ici",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of Component 6.1b",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": true,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "**Subgoal** (Component 6.1b): residual β-mass is monotone under `U ⊆ U ∪ ↑xᵢ`.",
-   "status": "done",
-   "deps": [
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset"
-   ],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.diracSum_residualβ_union_Ici — subgoal of Component 6.1b (in splittingLemmaSimple)"
   },
   {
    "id": "splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le",
@@ -13562,29 +12381,6 @@
    "deps": [],
    "blockers": [],
    "detail": "proved: splittingLemmaSimple.posRows_residual_subset — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted",
-   "label": "residual_majorization_xi_notin_yi_in_demoted",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "**Demoted** (Component 6.1b): residual majorization when `xᵢ ∉ U` and `yⱼ ∈ U` is **false**. Counterexample (V-shaped dcpo: `a < b`, `a < c`, `b` incomparable to `c`): `α = 2δ_a + δ_b`, `β = δ_b + 2δ_c`, `U = ↑b`, match `a → b` with `δ = 1`. Majorization holds on all Scott opens, but residual α-mass on `U` is `1` while residual β-mass on `U` is `0`. Do not restore without a corrected hypothesis; build the transport matrix from `hall_of_majorization` instead of residual recursion.",
-   "status": "done",
-   "deps": [],
-   "blockers": [],
-   "detail": "proved: splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
@@ -13796,56 +12592,13 @@
     "wTentReal"
    ],
    "blockers": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
     "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
     "gridMesh",
     "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily::sqFamily.directed",
     "sqFamily::sqFamily.dominated_pair",
     "sqFamily::sqFamily.fs",
-    "sqFamily::sqFamily.isLUB",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "sqFamily::sqFamily.isLUB"
    ],
    "detail": "4 sorry: fs, dominated_pair, directed, isLUB"
   },
@@ -14081,7 +12834,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "Dcpo",
@@ -14093,14 +12846,8 @@
     "upperEraseMinimalProps",
     "upperPreimageScottOpen"
    ],
-   "blockers": [
-    "ContValuation",
-    "ProfileData",
-    "ScottOpen",
-    "upperEraseMinimalProps",
-    "upperPreimageScottOpen"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "telescopingInter::telescoping_inter",
@@ -14153,16 +12900,14 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "Dcpo",
     "ProfileData",
     "upperEraseMinimalProps::upper_erase_minimal_props"
    ],
-   "blockers": [
-    "ProfileData"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "upperEraseMinimalProps::upper_erase_minimal_props",
@@ -14207,7 +12952,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "Dcpo",
     "ProfileData",
@@ -14215,12 +12960,8 @@
     "profile",
     "upperPreimageScottOpen::upper_preimage_scottOpen"
    ],
-   "blockers": [
-    "ProfileData",
-    "ScottOpen",
-    "profile"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "upperPreimageScottOpen::upper_preimage_scottOpen",
@@ -14271,7 +13012,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "Dcpo",
@@ -14336,20 +13077,8 @@
     "upwardMoveUpdates::y_mem_preimage_iff",
     "upwardMoveUpdates::μ'_profile_lt_of_μ_lt"
    ],
-   "blockers": [
-    "ContValuation",
-    "ProfileData",
-    "ScottOpen",
-    "anchor",
-    "cellPushReal",
-    "cellVal",
-    "diffVal",
-    "dirac",
-    "indReal",
-    "profileRep",
-    "pushforward"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "upwardMoveUpdates::A_lt_top_of_univ_lt",
@@ -15590,7 +14319,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "TentParams",
     "clamp",
@@ -15600,12 +14329,8 @@
     "wPlus::wPlus.nonneg",
     "wPlusReal"
    ],
-   "blockers": [
-    "TentParams",
-    "clamp",
-    "wPlusReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "wPlus::wPlus.continuous",
@@ -15746,7 +14471,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "TentParams",
     "wPlusReal::wPlusReal.b_mul_log_a1_a",
@@ -15761,10 +14486,8 @@
     "wPlusReal::wPlusReal.mono",
     "wPlusReal::wPlusReal.nonneg"
    ],
-   "blockers": [
-    "TentParams"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "wPlusReal::wPlusReal.b_mul_log_a1_a",
@@ -16107,7 +14830,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "TentParams",
     "clamp",
@@ -16119,12 +14842,8 @@
     "wTent::wTent.nonneg",
     "wTentReal"
    ],
-   "blockers": [
-    "TentParams",
-    "clamp",
-    "wTentReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
@@ -16323,7 +15042,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "TentParams",
     "wPlusReal",
@@ -16343,11 +15062,8 @@
     "wTentReal::wTentReal.nonneg",
     "wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1"
    ],
-   "blockers": [
-    "TentParams",
-    "wPlusReal"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "wTentReal::wTentReal.a1_le_K0",
@@ -17591,34 +16307,14 @@
    "kind": "hard"
   },
   {
-   "from": "ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow",
-   "to": "ContinuousDcpo",
-   "kind": "subgoal"
-  },
-  {
-   "from": "ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow",
-   "to": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup",
-   "kind": "uses"
-  },
-  {
-   "from": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup",
-   "to": "ContinuousDcpo",
-   "kind": "subgoal"
-  },
-  {
-   "from": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup",
-   "to": "ScottOpen",
-   "kind": "uses"
-  },
-  {
-   "from": "ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist",
+   "from": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup_demoted",
    "to": "ContinuousDcpo",
    "kind": "subgoal"
   },
   {
    "from": "ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist",
-   "to": "ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow",
-   "kind": "uses"
+   "to": "ContinuousDcpo",
+   "kind": "subgoal"
   },
   {
    "from": "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le",
@@ -17629,11 +16325,6 @@
    "from": "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le",
    "to": "ContinuousDcpo",
    "kind": "subgoal"
-  },
-  {
-   "from": "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le",
-   "to": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup",
-   "kind": "uses"
   },
   {
    "from": "ContinuousDcpo::WayBelow.interpolation",
@@ -20984,6 +19675,11 @@
    "from": "ScottOpen",
    "to": "upwardMoveUpdates",
    "kind": "hard"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.Ici_demoted",
+   "to": "ScottOpen",
+   "kind": "subgoal"
   },
   {
    "from": "ScottOpen::ScottOpen.compl_finset_Iic",
@@ -24827,11 +23523,6 @@
   },
   {
    "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_union_Ici",
-   "kind": "uses"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
    "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
    "kind": "uses"
   },
@@ -27576,11 +26267,6 @@
    "kind": "subgoal"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_union_Ici",
-   "kind": "uses"
-  },
-  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
@@ -27591,22 +26277,12 @@
    "kind": "subgoal"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_union_Ici",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_union_Ici",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
   },
@@ -27664,11 +26340,6 @@
    "from": "splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset",
    "to": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
    "kind": "uses"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
@@ -29923,16 +28594,12 @@
    "to": "ScottOpen"
   },
   {
-   "from": "ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow",
-   "to": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup"
-  },
-  {
-   "from": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup",
+   "from": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup_demoted",
    "to": "ContinuousDcpo"
   },
   {
    "from": "ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist",
-   "to": "ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow"
+   "to": "ContinuousDcpo"
   },
   {
    "from": "ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le",
@@ -29940,7 +28607,7 @@
   },
   {
    "from": "ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le",
-   "to": "ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup"
+   "to": "ContinuousDcpo"
   },
   {
    "from": "ContinuousDcpo::WayBelow.interpolation",
@@ -30669,6 +29336,10 @@
   {
    "from": "ScottOpen",
    "to": "ContValuation"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.Ici_demoted",
+   "to": "ScottOpen"
   },
   {
    "from": "ScottOpen::ScottOpen.compl_finset_Iic",
@@ -31700,10 +30371,6 @@
   },
   {
    "from": "dirac::dirac.apply_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_union_Ici"
-  },
-  {
-   "from": "dirac::dirac.apply_eq",
    "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq"
   },
   {
@@ -32344,7 +31011,7 @@
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_union_Ici"
+   "to": "splittingLemmaSimple"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
@@ -32355,19 +31022,11 @@
    "to": "splittingLemmaSimple"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_union_Ici",
-   "to": "splittingLemmaSimple"
-  },
-  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
    "to": "splittingLemmaSimple"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-   "to": "splittingLemmaSimple"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_union_Ici",
    "to": "splittingLemmaSimple"
   },
   {
@@ -32401,10 +31060,6 @@
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset",
    "to": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted",
-   "to": "splittingLemmaSimple"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
@@ -33263,7 +31918,7 @@
   "open": {
    "T1": 15,
    "T2": 0,
-   "T3": 6,
+   "T3": 5,
    "T4": 7,
    "T5": 1
   },
