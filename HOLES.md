@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T09:46:34Z  
-**`sorry` occurrences:** 36 · 5 open · 40 blocked · 374 done + 8 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 11, 'provisional': 1, 'done': 60} · subgoals {'open': 5, 'blocked': 29, 'provisional': 7, 'done': 314} · 11 file(s) with `sorry`.
+**Updated:** 2026-12-05T09:48:12Z  
+**`sorry` occurrences:** 32 · 5 open · 36 blocked · 380 done + 2 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 11, 'provisional': 1, 'done': 60} · subgoals {'open': 5, 'blocked': 25, 'provisional': 1, 'done': 320} · 11 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -34,22 +34,18 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 |---|---|---|---|
 | blocked | `Component1::batch_reaching_list` | subgoal of Component 1: square saturation (untagged) | 1 |
 | provisional | `Component1::component1_square_saturation` | subgoal of Component 1: square saturation (untagged) | 0 |
-| provisional | `Component2::cell_dom_aux` | subgoal of Component 2 | 0 |
-| provisional | `Component2::upper_dom_aux` | subgoal of Component 2 | 0 |
-| provisional | `Component2::upper_union_A_subset_of_anchors_mem` | subgoal of Component 2 | 0 |
+| done | `Component2::cell_dom_aux` | subgoal of Component 2 | 0 |
+| done | `Component2::upper_dom_aux` | subgoal of Component 2 | 0 |
+| done | `Component2::upper_union_A_subset_of_anchors_mem` | subgoal of Component 2 | 0 |
 | blocked | `Component3::ScottOpen.upper_preimage` | subgoal of Component 3: cell valuations (untagged) | 1 |
-| provisional | `Component3::component3_anchor_dom` | subgoal of Component 3 | 0 |
-| provisional | `Component3::component3_pushforward_sum` | subgoal of Component 3: cell valuations (untagged) | 0 |
-| blocked | `Component3::ennreal_eq_add_tsub_of_add_eq` | subgoal of Component 3: cell valuations (untagged) | 1 |
-| blocked | `Component3::finset_exists_minimal_subset` | subgoal of Component 3: cell valuations (untagged) | 1 |
-| blocked | `Component3::upper_erase_minimal_props` | subgoal of Component 3: cell valuations (untagged) | 1 |
+| done | `Component3::component3_anchor_dom` | subgoal of Component 3 | 0 |
 | blocked | `Component5::active_upperClosure_props` | subgoal of Component 5: capacity & separation (untagged) | 1 |
 | blocked | `Component5::component5_capacity_and_separation` | subgoal of Component 5: capacity & separation (untagged) | 1 |
 | blocked | `Component5::component5_finite_separation` | subgoal of Component 5: capacity & separation (untagged) | 1 |
 | blocked | `Component5::roundGrid_spec` | subgoal of Component 5: capacity & separation (untagged) | 1 |
 | blocked | `Component6::component6_elementary_transport` | subgoal of Component 6: Scott continuity of Q (untagged) | 1 |
 | blocked | `Component6::component6_scott_continuous` | subgoal of Component 6: Scott continuity of Q (untagged) | 1 |
-| blocked | `Component6::directed_subtype_atTop_neBot` | subgoal of Component 6: Scott continuity of Q (untagged) | 1 |
+| done | `Component6::directed_subtype_atTop_neBot` | subgoal of Component 6 | 0 |
 | blocked | `Component6::eval_tendsto_of_dSup` | subgoal of Component 6: Scott continuity of Q (untagged) | 1 |
 | blocked | `Component6::splitting_lemma_simple` | subgoal of Component 6: Scott continuity of Q (untagged) | 1 |
 | blocked | `Component7::TentParams.choose` | subgoal of Component 7: batch reaching (untagged) | 1 |
@@ -299,7 +295,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | blocked | `sqFamily::sqFamily.dominated_pair` | subgoal of square family {h²} (untagged) | 1 |
 | blocked | `sqFamily::sqFamily.fs` | subgoal of square family {h²} (untagged) | 1 |
 | blocked | `sqFamily::sqFamily.isLUB` | subgoal of square family {h²} (untagged) | 1 |
-| provisional | `sqFamily::sqFamily.nonempty` | subgoal of square family {h²} (untagged) | 0 |
+| done | `sqFamily::sqFamily.nonempty` | subgoal of square family {h²} (untagged) | 0 |
 | done | `telescopingInter::telescoping_inter` | subgoal of Component 3 | 0 |
 | done | `upperEraseMinimalProps::upper_erase_minimal_props` | subgoal of Component 3 | 0 |
 | done | `upperPreimageScottOpen::upper_preimage_scottOpen` | subgoal of Component 3 | 0 |
@@ -467,17 +463,17 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `kappa` |  | 0 |  |
 | done | `rawCoeff` |  | 0 |  |
 | done | `rawTerm` |  | 0 |  |
-| blocked | `sqFamily` | square family {h²} | 4 | `approxOp`, `gridMesh`, `gridVal`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB`, `sqFamily::sqFamily.nonempty` |
+| blocked | `sqFamily` | square family {h²} | 4 | `approxOp`, `gridMesh`, `gridVal`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB` |
 
 ### Proof components 1–7
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
 | blocked | `Component1` | Component 1: square saturation | 1 | `Component1::batch_reaching_list`, `Component1::component1_square_saturation`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Component2::cell_dom_aux`, `Component2::upper_dom_aux`, `Component2::upper_union_A_subset_of_anchors_mem`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| blocked | `Component3` | Component 3: cell valuations | 4 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Component3::component3_anchor_dom`, `Component3::component3_pushforward_sum`, `Component3::ennreal_eq_add_tsub_of_add_eq`, `Component3::finset_exists_minimal_subset`, `Component3::upper_erase_minimal_props`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| blocked | `Component3` | Component 3: cell valuations | 1 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 | blocked | `Component5` | Component 5: capacity & separation | 4 | `Component1`, `Component2`, `Component3`, `Component5::active_upperClosure_props`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Component5::roundGrid_spec`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| blocked | `Component6` | Component 6: Scott continuity of Q | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::component6_elementary_transport`, `Component6::component6_scott_continuous`, `Component6::directed_subtype_atTop_neBot`, `Component6::eval_tendsto_of_dSup`, `Component6::splitting_lemma_simple`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| blocked | `Component6` | Component 6: Scott continuity of Q | 4 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::component6_elementary_transport`, `Component6::component6_scott_continuous`, `Component6::eval_tendsto_of_dSup`, `Component6::splitting_lemma_simple`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 | blocked | `Component7` | Component 7: batch reaching | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::TentParams.choose`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::finset_pos_min_and_max`, `Component7::single_fs_pushforward_reach`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 
 ### Main theorems

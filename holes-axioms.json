@@ -1,4 +1,1391 @@
 {
- "axioms": {},
- "generated": "2026-12-05T09:46:32Z"
+ "axioms": {
+  "Component1::batch_reaching_list": [
+   "sorryAx"
+  ],
+  "Component1::component1_square_saturation": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component2::cell_dom_aux": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component2::upper_dom_aux": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component2::upper_union_A_subset_of_anchors_mem": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component3::ScottOpen.upper_preimage": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component3::component3_anchor_dom": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component5::active_upperClosure_props": [
+   "sorryAx"
+  ],
+  "Component5::component5_capacity_and_separation": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component5::component5_finite_separation": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component5::roundGrid_spec": [
+   "sorryAx"
+  ],
+  "Component6::component6_elementary_transport": [
+   "sorryAx"
+  ],
+  "Component6::component6_scott_continuous": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component6::directed_subtype_atTop_neBot": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component6::eval_tendsto_of_dSup": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component6::splitting_lemma_simple": [
+   "sorryAx"
+  ],
+  "Component7::TentParams.choose": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component7::component7_batch_reaching": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Component7::fin_batch_fs_pushforward_reach": [
+   "sorryAx"
+  ],
+  "Component7::finset_pos_min_and_max": [
+   "sorryAx"
+  ],
+  "Component7::single_fs_pushforward_reach": [
+   "sorryAx"
+  ],
+  "ContValuation::ContValuation.congr_carrier": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ContValuation::ContValuation.finsetSum_apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ContValuation::ContValuation.finsetSum_exists": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ContinuousDcpo::WayBelow.interpolation": [],
+  "Dcpo::Dcpo.dSup_le": [],
+  "Dcpo::Dcpo.le_dSup": [],
+  "DirectedHelpers::directedOn_finset_ub": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "DirectedHelpers::directed_finset_cover_cofinal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.crescent_subset_of_mem": [],
+  "Dissection::Dissection.exists_finsetApprox_gt_on_open": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.exists_telescoping_openDiff_gt": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.mkTelescoping_mass": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.openDiff_empty": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.openDiff_eq_iSup_finsetApprox": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.openDiff_eq_sub_of_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.openDiff_union_le_left": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.telescopingW_last_eq_finsetApprox": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.telescopingW_mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.telescopingW_succ": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.telescopingW_zero": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.telescoping_step_mass": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.telescoping_sum_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.telescoping_sum_mass": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.toValuation_apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.toValuation_le_empty": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.toValuation_le_of_mem": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.toValuation_le_openDiff_telescoping": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.toValuation_le_telescoping": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.union_eq_crescent_wayBelow": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Dissection::Dissection.wayBelow_subset_of_mem": [],
+  "FPlus::FPlus.bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlus::FPlus.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlus::FPlus.cross_transport_comp": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlus::FPlus.mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.cross_transport": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.eq_zero_of_le_a": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.le_b_mul_R": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.le_cap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.le_diag": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.mono_left": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.mono_right": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsFSDomain::IsFSDomain.closed_under_retract": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsFSDomain::IsFSDomain.dcpo_of_isLowerSet": [
+   "propext"
+  ],
+  "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsFinitelySeparated::IsFinitelySeparated.comp_self": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsFinitelySeparated::IsFinitelySeparated.le_id": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsFinitelySeparated::IsFinitelySeparated.wayBelow": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.basis_interpolation": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open": [
+   "propext",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.isSimple_add": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.total_lt_top": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.wayBelow_basis": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::V_isFS": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::V_le_one_isFS": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::V_one_isFS_of_pointed": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::V_one_twoPoint_not_FS": [
+   "sorryAx"
+  ],
+  "Main::prob_retract_of_subprob": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Misc::mul_log_div_le_sub": [
+   "sorryAx"
+  ],
+  "ProfileData::ProfileData.B_sub_A": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ProfileData::ProfileData.k_eq_profile": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ProfileData::ProfileData.mem_R": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ProfileData::ProfileData.preimage_insert_union_A": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ProfileData::ProfileData.preimage_inter_A_eq_B": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ScottContinuous::ScottContinuous.comp": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ScottOpen::ScottOpen.compl_finset_Iic": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ScottOpen::ScottOpen.eq_iUnion_wayBelow": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ScottOpen::ScottOpen.finsetInter_carrier": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ScottOpen::ScottOpen.finsetUnion_carrier": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ScottOpen::ScottOpen.inter_scott": [],
+  "ScottOpen::ScottOpen.preimage_scott": [],
+  "ScottOpen::ScottOpen.union_scott": [],
+  "ScottOpen::ScottOpen.wayBelow_mem": [],
+  "SubprobSet::SubprobSet.isLowerSet": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SubprobValuation::SubprobSet.closed_dSup": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SubprobValuation::SubprobValuation.eq_subtype": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SubprobValuation::SubprobValuation.wayBelow_basis": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SubprobValuation::SubprobValuation.wayBelow_of_ambient": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "TentParams::TentParams.K0_lt_K": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "TentParams::TentParams.K0_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "TentParams::TentParams.K_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "TentParams::TentParams.a1_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "TentParams::TentParams.a_lt_K0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "TentParams::TentParams.a_lt_a1": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "WPlusReal::WPlusReal.WPlusReal_at_a1": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "WPlusReal::WPlusReal.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "WPlusReal::WPlusReal.convex_upper": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "WPlusReal::WPlusReal.eq_zero_of_le_a": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "WPlusReal::WPlusReal.mul_log_div_le_sub": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "WayBelow::WayBelow.le": [],
+  "WayBelow::WayBelow.le_trans": [],
+  "WayBelow::WayBelow.trans_le": [],
+  "activeProfiles::activeProfiles.mem_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "activeProfiles::activeProfiles.upperClosure_props": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchor::anchor.cell_dom": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchor::anchor.mem_scottOpen_imp_A_sub": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchor::anchor.not_mem_scottOpen_imp_C_disjoint": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchor::anchor.upper_dom": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchor::cell_dom_aux": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchor::upper_dom_aux": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchorBound::anchorBound.apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchorBound::anchorBound.apply_eq_sum_active": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchorBound::anchorBound.le_capacity": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchorCoeff::anchorCoeff.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.dirac_apply_nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.eq_ofReal_of_finite": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.ge_on_plateau": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.ge_sum_rawTerm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.le_anchorBound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.le_capacity": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.mono": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.mono_atom_add": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.mono_of_simple_wayBelow": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.mono_simple": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.mono_upward_move": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.tendsto_along_directed": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "atomAddUpdates::atom_add_updates": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellC::openA.antitone": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellC::openA.preimage_insert_union": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellC::openA.preimage_inter_eq_B": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellC::openA.sdiff_B_eq_C": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellC::openA.subset_B_of_ssubset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellPushReal::cellPushReal.bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellPushReal::cellPushReal.le_mass_mul_ind": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellPushReal::cellPushReal.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellPushReal::cellPushReal.pushforward_eq_ofReal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellSelfTaperLe::cell_self_taper_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellVal::anchor_dom": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellVal::cellVal.le_A": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellVal::cellVal.univ": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "clamp::clamp.clamp_eq_of_ofReal_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "clamp::clamp.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "clamp::clamp.le_of_le_ofReal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "clamp::clamp.mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "clamp::clamp.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "clamp::clamp.ofReal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "clamp::clamp.ofReal_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component3PushforwardSum::component3_pushforward_sum": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "component3Telescoping::component3_telescoping": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "diffVal::diffVal.modular": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "diffVal::diffVal.mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "diffVal::diffVal.scott": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "diffVal::diffVal.strict": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "dirac::dirac.apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "dirac::dirac.apply_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "dirac::dirac.directed_image": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "dirac::dirac.is_valuation": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "dirac::dirac.le_dSup_image": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "dirac::dirac.le_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "dirac::dirac.smul_wayBelow_of_wayBelow": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "dirac::dirac.wayBelow_of_smul_wayBelow": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "eta::eta.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "eta::eta.one_sub_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "eta::eta.one_sub_sq_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "eta::eta.pos_of_nonempty": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "finsetExistsMinimalSubset::finset_exists_minimal_subset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "indReal::indReal.dirac_apply_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "indReal::indReal.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "kappa::kappa.le_linear": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "kappa::kappa.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openB::openB.subset_A": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openDiff::openDiff.add_split": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openDiff::openDiff.boolean_atoms_sum": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openDiff::openDiff.boolean_atoms_sum_finset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openDiff::openDiff.chain_mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openDiff::openDiff.eq_union_sub": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openDiff::openDiff.eq_zero_of_subset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openDiff::openDiff.le_left": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openDiff::openDiff.mono_left": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openDiff::openDiff.split": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openDiff::openDiff.telescope_chain": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openDiff::openDiff.telescope_pair": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profile::profile.attains_dSup": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profile::profile.exists_mem_of_dSup": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profile::profile.mem_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profile::profile.mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profile::profile.not_mem_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profile::profile.subset_sep": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profileRange::profileRange.mem_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "profileRep::profileRep.spec": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiBuf::TentParams.zero_le_a_vanishes": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiBuf::psiBuf.bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiBuf::psiBuf.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiBuf::psiBuf.mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiBuf::psiBuf.self_taper_comp": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.eq_cap_of_K_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.eq_of_Icc": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.eq_zero_of_le_K0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.le_b_mul": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.le_cap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "psiReal::psiReal.self_taper": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "pushforward::pushforward.add": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "pushforward::pushforward.apply_eq_of_forall_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "pushforward::pushforward.le_apply_of_forall_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "pushforward::pushforward.scott": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "rawCoeff::rawCoeff.le_beta": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "rawCoeff::rawCoeff.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "rawTerm::rawTerm.apply_of_lt_K": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "rawTerm::rawTerm.le_anchor": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "sqFamily::sqFamily.directed": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "sqFamily::sqFamily.dominated_pair": [
+   "sorryAx"
+  ],
+  "sqFamily::sqFamily.fs": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "sqFamily::sqFamily.isLUB": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "sqFamily::sqFamily.nonempty": [],
+  "telescopingInter::telescoping_inter": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "upperEraseMinimalProps::upper_erase_minimal_props": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "upperPreimageScottOpen::upper_preimage_scottOpen": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "upwardMoveUpdates::upward_move_updates_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "upwardMoveUpdates::upward_move_updates_ssubset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlus::wPlus.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlus::wPlus.eq_one_on_plateau": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlus::wPlus.le_one": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlus::wPlus.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.b_mul_log_a1_a": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.eq_log_of_mem_Ioo": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.eq_one_of_ge_a1": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.eq_one_of_gt_a1": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.eq_zero_of_le_a": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.le_one": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.min_a1": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTent::wTent.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTent::wTent.eq_one_on_plateau": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTent::wTent.eq_zero_of_ofReal_K_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTent::wTent.le_one": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTent::wTent.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.a1_le_K0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.antitone_on_Ici_K0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.b_mul_log_K_K0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.eq_log_on_Icc": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.eq_one_of_mem_plateau": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.eq_wPlus_of_le_K0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.eq_zero_of_K_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.eq_zero_of_le_a": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.le_one": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.le_wPlus": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.mono_on_Iic_K0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ]
+ },
+ "generated": "2026-12-05T09:48:10Z"
 }

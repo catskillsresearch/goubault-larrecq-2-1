@@ -77,13 +77,6 @@ theorem component3_anchor_dom {D : Type*} [Dcpo D] {f : D → D} (P : ProfileDat
     pushforward (f ∘ f) hg (cellVal P μ S hfin) U ≤
       (μ (P.A S) - μ (P.B S)) * dirac (P.h S hS) U :=
   anchor_dom P μ S hS hfin hg U
-theorem component3_pushforward_sum {D : Type*} [Dcpo D] [DecidableEq D] {f : D → D} (P : ProfileData f)
-    (μ : ContValuation D) (hfinD : μ (ScottOpen.univ D) < ⊤)
-    (hg : ScottContinuous (f ∘ f)) (U : ScottOpen D) :=
-  GoubaultLarrecq21.component3_pushforward_sum P μ hfinD hg U
-theorem finset_exists_minimal_subset {D : Type*} : True := sorry
-theorem upper_erase_minimal_props {D : Type*} [Dcpo D] : True := sorry
-theorem ennreal_eq_add_tsub_of_add_eq : True := sorry
 
 namespace ScottOpen
 theorem upper_preimage {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) :

@@ -81,7 +81,20 @@ theorem component6_scott_continuous {D : Type*} [ContinuousDcpo D] {f : D → D}
   sorry
 
 theorem splitting_lemma_simple {D : Type*} [Dcpo D] : True := sorry
-theorem directed_subtype_atTop_neBot : True := sorry
-theorem eval_tendsto_of_dSup {D : Type*} [Dcpo D] : True := sorry
+
+/-- **Subgoal** (Component 6): `Filter.atTop` on a directed subtype is nontrivial (passs1 Layer 6.3). -/
+theorem directed_subtype_atTop_neBot {X : Type*} [PartialOrder X] {s : Set X}
+    (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s) :
+    @Filter.NeBot s Filter.atTop := by
+  haveI : Nonempty s := hne.to_subtype
+  haveI : IsDirected s (· ≤ ·) := ⟨fun a b => by
+    obtain ⟨c, hc, hac, hbc⟩ := hdir a.1 a.2 b.1 b.2
+    exact ⟨⟨c, hc⟩, hac, hbc⟩⟩
+  exact Filter.atTop_neBot
+
+theorem eval_tendsto_of_dSup {D : Type*} [Dcpo D]
+    {s : Set (ContValuation D)} (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s)
+    (U : ScottOpen D) :
+    Filter.Tendsto (fun ν : s => ν.1 U) Filter.atTop (nhds (Dcpo.dSup s hne hdir U)) := sorry
 
 end GoubaultLarrecq21
