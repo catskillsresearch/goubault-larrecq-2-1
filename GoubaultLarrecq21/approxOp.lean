@@ -48,6 +48,8 @@ public import GoubaultLarrecq21.rawTerm
 public import GoubaultLarrecq21.rawCoeff
 public import GoubaultLarrecq21.anchorCoeff
 public import GoubaultLarrecq21.coeffMax
+public import GoubaultLarrecq21.anchorBound
+public import GoubaultLarrecq21.approxOpReal
 
 @[expose] public section
 
@@ -55,38 +57,108 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
+/-- Approximating operator `Q(μ)` (passs1 Layer 5.2). -/
 noncomputable def approxOp {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
     (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D) : ContValuation D :=
-  sorry
+  ContValuation.finsetSum P.R.attach fun S =>
+    (rawTerm P p hg μ S.1).add
+      (ContValuation.smul (ENNReal.ofReal (kappa P p μ S.1)) (dirac (P.h S.1 S.2)))
 
 namespace approxOp
 
+/-- **Subgoal** (approxOp): Dirac evaluation is nonnegative. -/
+lemma dirac_apply_nonneg {D : Type*} [Dcpo D] (x : D) (U : ScottOpen D) :
+    0 ≤ dirac x U := by
+  dsimp [dirac]
+  split_ifs <;> norm_num
+
+/-- **Subgoal** (approxOp): evaluation formula (passs1 `approxOp_apply`). -/
+theorem apply {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D) (U : ScottOpen D) :
+    approxOp P p hg μ U =
+      ∑ S ∈ P.R.attach,
+        (rawTerm P p hg μ S.1 U + ENNReal.ofReal (kappa P p μ S.1) * dirac (P.h S.1 S.2) U) := by
+  unfold approxOp
+  exact ContValuation.finsetSum_apply _ _ U
+
+/-- **Subgoal** (approxOp): raw terms sum below `Q` (passs1 `approxOp_ge_sum_rawTerm`). -/
+theorem ge_sum_rawTerm {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (p : TentParams) (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D) (U : ScottOpen D) :
+    ∑ S ∈ P.R, rawTerm P p hg μ S U ≤ approxOp P p hg μ U := by
+  calc ∑ S ∈ P.R, rawTerm P p hg μ S U
+      = ∑ S ∈ P.R.attach, rawTerm P p hg μ S.1 U :=
+        (Finset.sum_attach P.R fun S => rawTerm P p hg μ S U).symm
+    _ ≤ ∑ S ∈ P.R.attach,
+          (rawTerm P p hg μ S.1 U + ENNReal.ofReal (kappa P p μ S.1) * dirac (P.h S.1 S.2) U) := by
+        refine Finset.sum_le_sum fun S _ => le_add_of_nonneg_right ?_
+        exact mul_nonneg zero_le (dirac_apply_nonneg (P.h S.1 S.2) U)
+    _ = approxOp P p hg μ U := (apply P p hg μ U).symm
+
+/-- **Subgoal** (approxOp): `Q(μ) ≤ τ(μ)` (passs1 `approxOp_le_anchorBound`). -/
+theorem le_anchorBound {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D) :
+    approxOp P p hg μ ≤ anchorBound P p μ := sorry
+
+/-- **Subgoal** (approxOp): capacity bound (passs1 `approxOp_le_capacity`). -/
+theorem le_capacity {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D)
+    (U : ScottOpen D) :
+    approxOp P p hg μ U ≤ ENNReal.ofReal (1 - (eta P p) ^ 2) * μ U := sorry
+
+/-- **Subgoal** (approxOp): finite-real formula (passs1 `approxOp_eq_ofReal_of_finite`). -/
+theorem eq_ofReal_of_finite {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (p : TentParams) (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f))
+    {μ : ContValuation D} (hfin : μ (ScottOpen.univ D) < ⊤) (U : ScottOpen D) :
+    approxOp P p hg μ U = ENNReal.ofReal ((1 - eta P p) * approxOpReal P p hg μ U) := sorry
+
+/-- **Subgoal** (approxOp): plateau lower bound (passs1 `approxOp_ge_on_plateau`). -/
+theorem ge_on_plateau {D : Type*} [Dcpo D] {f : D → D}
+    (P : ProfileData f) (p : TentParams) (hg : ScottContinuous (f ∘ f))
+    (ν : ContValuation D) (hfinD : ν (ScottOpen.univ D) < ⊤)
+    (hupper : ∀ S ∈ P.R, ν (P.A S) < ENNReal.ofReal p.K0)
+    (hlower : ∀ S ∈ P.R, ν (P.A S) = 0 ∨ ENNReal.ofReal p.a1 ≤ ν (P.A S))
+    (U : ScottOpen D) :
+    ENNReal.ofReal (1 - eta P p) * pushforward (f ∘ f) hg ν U ≤
+      approxOp P p hg ν U := sorry
+
 theorem mono {D : Type*} [ContinuousDcpo D] {f : D → D}
-    (P : ProfileData f) (p : TentParams) (hg : ScottContinuous (f ∘ f)) :
+    (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
+    (hg : ScottContinuous (f ∘ f)) :
     Monotone (approxOp P p hg) := sorry
 
-theorem apply {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
-    (hg : ScottContinuous (f ∘ f)) : True := sorry
-theorem le_anchorBound {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams) :
-    True := sorry
-theorem le_capacity {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams) :
-    True := sorry
-theorem ge_sum_rawTerm {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams) :
-    True := sorry
-theorem ge_on_plateau {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams) :
-    True := sorry
-theorem mono_simple {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams) :
-    True := sorry
-theorem mono_atom_add {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams) :
-    True := sorry
-theorem mono_upward_move {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams) :
-    True := sorry
+theorem mono_simple {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (p : TentParams) (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f))
+    {μ ν : ContValuation D} (hμ : IsSimpleValuation μ) (hν : IsSimpleValuation ν)
+    (hle : μ ≤ ν) :
+    approxOp P p hg μ ≤ approxOp P p hg ν := sorry
+
+theorem mono_atom_add {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (p : TentParams) (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f))
+    {μ μ' : ContValuation D}
+    (hfin : μ (ScottOpen.univ D) < ⊤) (hfin' : μ' (ScottOpen.univ D) < ⊤)
+    {q : NNReal} {y : D} (hadd : ∀ U, μ' U = μ U + (q : ℝ≥0∞) * dirac y U) :
+    approxOp P p hg μ ≤ approxOp P p hg μ' := sorry
+
+theorem mono_upward_move {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (p : TentParams) (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f))
+    {μ μ' : ContValuation D}
+    (hfin : μ (ScottOpen.univ D) < ⊤) (hfin' : μ' (ScottOpen.univ D) < ⊤)
+    {q : NNReal} {x y : D} (hxy : x ≤ y)
+    (hmove : ∀ U, μ' U + (q : ℝ≥0∞) * dirac x U = μ U + (q : ℝ≥0∞) * dirac y U) :
+    approxOp P p hg μ ≤ approxOp P p hg μ' := sorry
+
 theorem mono_of_simple_wayBelow {D : Type*} [ContinuousDcpo D] {f : D → D}
-    (P : ProfileData f) (p : TentParams) : True := sorry
-theorem tendsto_along_directed {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams) :
-    True := sorry
-theorem eq_ofReal_of_finite {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams) :
-    True := sorry
+    (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
+    (hg : ScottContinuous (f ∘ f)) {σ μ : ContValuation D}
+    (hσ : IsSimpleValuation σ) (hwb : σ ≪ μ) :
+    approxOp P p hg σ ≤ approxOp P p hg μ := sorry
+
+theorem tendsto_along_directed {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (p : TentParams) (hg : ScottContinuous (f ∘ f))
+    {s : Set (ContValuation D)} (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s)
+    (U : ScottOpen D) :
+    Filter.Tendsto (fun ν : s => approxOp P p hg ν.1 U) Filter.atTop
+      (nhds (approxOp P p hg (Dcpo.dSup s hne hdir) U)) := sorry
 
 end approxOp
 
