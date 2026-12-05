@@ -1,23 +1,145 @@
 {
- "updated": "2026-12-05T07:45:16Z",
+ "updated": "2026-12-05T08:23:27Z",
  "formula": "Quick heuristic difficulty ranking of unfinished subgoals (no proving, no Lean runs).\n\nEach open or blocked subgoal gets a 0–100 score from cheap static features of its Lean statement\nand docstring, and a tier T1 (trivial) … T5 (major theorem):\n\n  score = 10 (base)\n        + length   min(30, tokens / 6)          statement size\n        + binders  min(15, 1.5 · #∀∃∑∫⨆⨅⋃fun)   quantifier / binder load\n        + uses     min(20, 4 · #cited subgoals)  how many other subgoals it assembles\n        + depth    min(15, 1.5 · #unfinished subgoals reachable only transitively through cited\n                   subgoals)  how much unfinished theory sits underneath it\n        + heavy    30 if it names a big theorem or theory (BDG, Fukushima, Riesz, Hausdorff,\n                   stopping times / first exit times, joint measurability, …),\n                   +10 more if the docstring cites a reference ([AM71], [Fuk93], …) or says\n                   \"standard\"; +10 for an assembly step (\"assembly\", \"proof\")\n        − light    15 if it looks like bookkeeping (coord, mono, congr, measurable, a.e.\n                   transfer, linearity, monotonicity, subsequence, trivial cases) and names no\n                   heavy theory\n  clamped to [0, 100].  Tiers: T1 < 20 ≤ T2 < 35 ≤ T3 < 55 ≤ T4 < 75 ≤ T5.",
  "counts": {
   "open": {
    "T1": 0,
    "T2": 0,
-   "T3": 0,
-   "T4": 0,
-   "T5": 0
+   "T3": 2,
+   "T4": 3,
+   "T5": 1
   },
   "blocked": {
-   "T1": 20,
+   "T1": 18,
    "T2": 0,
-   "T3": 8,
-   "T4": 8,
+   "T3": 6,
+   "T4": 5,
    "T5": 0
   }
  },
- "open": [],
+ "open": [
+  {
+   "id": "approxOp::approxOp.mono_of_simple_wayBelow",
+   "score": 53.7,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "82 tokens; 0 binders; cites 0; heavy: approxOp",
+   "features": {
+    "tokens": 82,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "approxOp::approxOp.mono_simple",
+   "score": 54.8,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "89 tokens; 0 binders; cites 0; heavy: approxOp",
+   "features": {
+    "tokens": 89,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "approxOp::approxOp.tendsto_along_directed",
+   "score": 59.0,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "105 tokens; 1 binders; cites 0; heavy: approxOp",
+   "features": {
+    "tokens": 105,
+    "binders": 1,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "score": 64.7,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "139 tokens; 1 binders; cites 0; heavy: profile, component",
+   "features": {
+    "tokens": 139,
+    "binders": 1,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [
+     "profile",
+     "component"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 6"
+  },
+  {
+   "id": "approxOp::approxOp.mono",
+   "score": 69.5,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "57 tokens; 0 binders; cites 7; heavy: approxOp",
+   "features": {
+    "tokens": 57,
+    "binders": 0,
+    "uses": 7,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  },
+  {
+   "id": "approxOp::approxOp.mono_upward_move",
+   "score": 86.2,
+   "tier": "T5",
+   "tierName": "major theorem",
+   "reason": "148 tokens; 1 binders; cites 6; heavy: approxOp",
+   "features": {
+    "tokens": 148,
+    "binders": 1,
+    "uses": 6,
+    "deep": 0,
+    "heavy": [
+     "approxOp"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of approximating operator Q (Component 5)"
+  }
+ ],
  "blocked": [
   {
    "id": "Component5::active_upperClosure_props",
@@ -129,42 +251,6 @@
   },
   {
    "id": "Component6::splitting_lemma_simple",
-   "score": 12.3,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "14 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 14,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of Component 6: Scott continuity of Q"
-  },
-  {
-   "id": "Component6::upward_move_updates_eq",
-   "score": 12.3,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "14 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 14,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of Component 6: Scott continuity of Q"
-  },
-  {
-   "id": "Component6::upward_move_updates_ssubset",
    "score": 12.3,
    "tier": "T1",
    "tierName": "trivial",
@@ -500,46 +586,6 @@
    "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
   },
   {
-   "id": "approxOp::approxOp.mono_of_simple_wayBelow",
-   "score": 53.7,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "82 tokens; 0 binders; cites 0; heavy: approxOp",
-   "features": {
-    "tokens": 82,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "approxOp"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of approximating operator Q (Component 5)"
-  },
-  {
-   "id": "approxOp::approxOp.mono_simple",
-   "score": 54.8,
-   "tier": "T3",
-   "tierName": "medium",
-   "reason": "89 tokens; 0 binders; cites 0; heavy: approxOp",
-   "features": {
-    "tokens": 89,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "approxOp"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of approximating operator Q (Component 5)"
-  },
-  {
    "id": "Component5::component5_capacity_and_separation",
    "score": 57.5,
    "tier": "T4",
@@ -583,26 +629,6 @@
    "paper": "subgoal of Component 5: capacity & separation"
   },
   {
-   "id": "approxOp::approxOp.tendsto_along_directed",
-   "score": 59.0,
-   "tier": "T4",
-   "tierName": "hard",
-   "reason": "105 tokens; 1 binders; cites 0; heavy: approxOp",
-   "features": {
-    "tokens": 105,
-    "binders": 1,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "approxOp"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of approximating operator Q (Component 5)"
-  },
-  {
    "id": "sqFamily::sqFamily.directed",
    "score": 62.7,
    "tier": "T4",
@@ -643,26 +669,6 @@
    "paper": "subgoal of Component 7: batch reaching"
   },
   {
-   "id": "approxOp::approxOp.mono_upward_move",
-   "score": 66.2,
-   "tier": "T4",
-   "tierName": "hard",
-   "reason": "148 tokens; 1 binders; cites 0; heavy: approxOp",
-   "features": {
-    "tokens": 148,
-    "binders": 1,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "approxOp"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of approximating operator Q (Component 5)"
-  },
-  {
    "id": "sqFamily::sqFamily.isLUB",
    "score": 68.2,
    "tier": "T4",
@@ -681,26 +687,6 @@
     "light": false
    },
    "paper": "subgoal of square family {h²}"
-  },
-  {
-   "id": "approxOp::approxOp.mono",
-   "score": 69.5,
-   "tier": "T4",
-   "tierName": "hard",
-   "reason": "57 tokens; 0 binders; cites 7; heavy: approxOp",
-   "features": {
-    "tokens": 57,
-    "binders": 0,
-    "uses": 7,
-    "deep": 0,
-    "heavy": [
-     "approxOp"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of approximating operator Q (Component 5)"
   }
  ]
 }

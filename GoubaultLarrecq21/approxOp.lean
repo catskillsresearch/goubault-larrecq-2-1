@@ -52,6 +52,7 @@ public import GoubaultLarrecq21.anchorBound
 public import GoubaultLarrecq21.approxOpReal
 public import GoubaultLarrecq21.component3PushforwardSum
 public import GoubaultLarrecq21.atomAddUpdates
+public import GoubaultLarrecq21.upwardMoveUpdates
 public import GoubaultLarrecq21.cellSelfTaperLe
 
 @[expose] public section
@@ -334,7 +335,28 @@ theorem mono_upward_move {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     (hfin : μ (ScottOpen.univ D) < ⊤) (hfin' : μ' (ScottOpen.univ D) < ⊤)
     {q : NNReal} {x y : D} (hxy : x ≤ y)
     (hmove : ∀ U, μ' U + (q : ℝ≥0∞) * dirac x U = μ U + (q : ℝ≥0∞) * dirac y U) :
-    approxOp P p hg μ ≤ approxOp P p hg μ' := sorry
+    approxOp P p hg μ ≤ approxOp P p hg μ' := by
+  classical
+  intro U
+  rw [eq_ofReal_of_finite P p hEta hg hfin U, eq_ofReal_of_finite P p hEta hg hfin' U]
+  refine ENNReal.ofReal_le_ofReal ?_
+  refine mul_le_mul_of_nonneg_left ?_ (le_of_lt (eta.one_sub_pos P p hEta))
+  have hsub : P.k x ⊆ P.k y := P.k_mono hxy
+  rcases eq_or_lt_of_le hsub with heq | hlt
+  · obtain ⟨hr_eq, hcell_le⟩ := upward_move_updates_eq P hg hfin hfin' hxy heq hmove U
+    dsimp [approxOpReal]
+    refine Finset.sum_le_sum fun V _ => ?_
+    rw [hr_eq V.1]
+    have h1 : wTent p (μ (P.A V.1)) * cellPushReal P hg μ V.1 U ≤
+        wTent p (μ (P.A V.1)) * cellPushReal P hg μ' V.1 U :=
+      mul_le_mul_of_nonneg_left (hcell_le V.1) (wTent.nonneg p _)
+    have h2 : ∑ W ∈ P.R.filter (fun W => V.1 ⊂ W), FPlus p (μ (P.A V.1)) (μ (P.A W)) =
+        ∑ W ∈ P.R.filter (fun W => V.1 ⊂ W), FPlus p (μ (P.A V.1)) (μ' (P.A W)) :=
+      Finset.sum_congr rfl fun W _ => by rw [hr_eq W]
+    have hψ : psiBuf p (μ (P.A V.1)) = psiBuf p (μ' (P.A V.1)) := by rw [hr_eq V.1]
+    rw [hψ, h2]
+    linarith
+  · sorry
 
 theorem mono_of_simple_wayBelow {D : Type*} [ContinuousDcpo D] {f : D → D}
     (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)

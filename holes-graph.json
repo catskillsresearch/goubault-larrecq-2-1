@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T07:45:16Z",
+ "updated": "2026-12-05T08:23:27Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 38,
+ "sorryCount": 37,
  "counts": {
-  "open": 1,
-  "blocked": 47,
-  "provisional": 17,
-  "done": 313
+  "open": 6,
+  "blocked": 41,
+  "provisional": 8,
+  "done": 332
  },
  "goalCounts": {
-  "open": 1,
-  "blocked": 11,
+  "open": 0,
+  "blocked": 12,
   "provisional": 1,
-  "done": 58
+  "done": 59
  },
  "subgoalCounts": {
-  "open": 0,
-  "blocked": 36,
-  "provisional": 16,
-  "done": 255
+  "open": 6,
+  "blocked": 29,
+  "provisional": 7,
+  "done": 273
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -37,8 +37,6 @@
   "Component6::directed_subtype_atTop_neBot",
   "Component6::eval_tendsto_of_dSup",
   "Component6::splitting_lemma_simple",
-  "Component6::upward_move_updates_eq",
-  "Component6::upward_move_updates_ssubset",
   "Component7::TentParams.choose",
   "Component7::component7_batch_reaching",
   "Component7::fin_batch_fs_pushforward_reach",
@@ -113,6 +111,14 @@
   "sqFamily::sqFamily.fs",
   "sqFamily::sqFamily.isLUB",
   "sqFamily::sqFamily.nonempty",
+  "upwardMoveUpdates::A_lt_top_of_univ_lt",
+  "upwardMoveUpdates::cellVal_le_upward_k_eq",
+  "upwardMoveUpdates::diffVal_le_upward_k_eq",
+  "upwardMoveUpdates::dirac_eq_on_profile_A",
+  "upwardMoveUpdates::mem_AI_of_mem_AI",
+  "upwardMoveUpdates::mem_profile_A_iff",
+  "upwardMoveUpdates::mem_profile_B_iff",
+  "upwardMoveUpdates::profile_mass_eq_of_k_eq",
   "wPlus::wPlus.le_one",
   "wPlus::wPlus.nonneg",
   "wPlusReal::wPlusReal.b_mul_log_a1_a",
@@ -2047,18 +2053,16 @@
    "sectionTitle": "Proof components 1–7",
    "paper": "Component 6: Scott continuity of Q",
    "file": "GoubaultLarrecq21/Component6.lean",
-   "sorryCount": 7,
+   "sorryCount": 5,
    "holes": [
     "component6_elementary_transport",
     "component6_scott_continuous",
     "splitting_lemma_simple",
-    "upward_move_updates_eq",
-    "upward_move_updates_ssubset",
     "directed_subtype_atTop_neBot",
     "eval_tendsto_of_dSup"
    ],
    "declKinds": {
-    "theorem": 7
+    "theorem": 5
    },
    "paperGoal": false,
    "verified": false,
@@ -2074,8 +2078,6 @@
     "Component6::directed_subtype_atTop_neBot",
     "Component6::eval_tendsto_of_dSup",
     "Component6::splitting_lemma_simple",
-    "Component6::upward_move_updates_eq",
-    "Component6::upward_move_updates_ssubset",
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
@@ -2127,6 +2129,7 @@
     "rawCoeff",
     "rawTerm",
     "sqFamily",
+    "upwardMoveUpdates",
     "wPlus",
     "wPlusReal",
     "wTent",
@@ -2142,16 +2145,14 @@
     "Component6::directed_subtype_atTop_neBot",
     "Component6::eval_tendsto_of_dSup",
     "Component6::splitting_lemma_simple",
-    "Component6::upward_move_updates_eq",
-    "Component6::upward_move_updates_ssubset",
     "Misc",
     "approxOp",
-    "atomAddUpdates",
     "gridMesh",
     "gridVal",
-    "sqFamily"
+    "sqFamily",
+    "upwardMoveUpdates"
    ],
-   "detail": "7 sorry: component6_elementary_transport, component6_scott_continuous, splitting_lemma_simple, upward_move_updates_eq, upward_move_updates_ssubset, directed_subtype_atTop_neBot, eval_tendsto_of_dSup"
+   "detail": "5 sorry: component6_elementary_transport, component6_scott_continuous, splitting_lemma_simple, directed_subtype_atTop_neBot, eval_tendsto_of_dSup"
   },
   {
    "id": "Component6::component6_elementary_transport",
@@ -2230,6 +2231,7 @@
     "rawCoeff",
     "rawTerm",
     "sqFamily",
+    "upwardMoveUpdates",
     "wPlus",
     "wPlusReal",
     "wTent",
@@ -2242,10 +2244,10 @@
     "Component5",
     "Misc",
     "approxOp",
-    "atomAddUpdates",
     "gridMesh",
     "gridVal",
-    "sqFamily"
+    "sqFamily",
+    "upwardMoveUpdates"
    ],
    "detail": "sorry: component6_elementary_transport — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
@@ -2344,6 +2346,7 @@
     "rawCoeff",
     "rawTerm",
     "sqFamily",
+    "upwardMoveUpdates",
     "wPlus",
     "wPlusReal",
     "wTent",
@@ -2356,10 +2359,10 @@
     "Component5",
     "Misc",
     "approxOp",
-    "atomAddUpdates",
     "gridMesh",
     "gridVal",
-    "sqFamily"
+    "sqFamily",
+    "upwardMoveUpdates"
    ],
    "detail": "sorry: component6_scott_continuous — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
@@ -2458,6 +2461,7 @@
     "rawCoeff",
     "rawTerm",
     "sqFamily",
+    "upwardMoveUpdates",
     "wPlus",
     "wPlusReal",
     "wTent",
@@ -2470,10 +2474,10 @@
     "Component5",
     "Misc",
     "approxOp",
-    "atomAddUpdates",
     "gridMesh",
     "gridVal",
-    "sqFamily"
+    "sqFamily",
+    "upwardMoveUpdates"
    ],
    "detail": "sorry: directed_subtype_atTop_neBot — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
@@ -2570,6 +2574,7 @@
     "rawCoeff",
     "rawTerm",
     "sqFamily",
+    "upwardMoveUpdates",
     "wPlus",
     "wPlusReal",
     "wTent",
@@ -2582,10 +2587,10 @@
     "Component5",
     "Misc",
     "approxOp",
-    "atomAddUpdates",
     "gridMesh",
     "gridVal",
-    "sqFamily"
+    "sqFamily",
+    "upwardMoveUpdates"
    ],
    "detail": "sorry: eval_tendsto_of_dSup — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
@@ -2684,6 +2689,7 @@
     "rawCoeff",
     "rawTerm",
     "sqFamily",
+    "upwardMoveUpdates",
     "wPlus",
     "wPlusReal",
     "wTent",
@@ -2696,236 +2702,12 @@
     "Component5",
     "Misc",
     "approxOp",
-    "atomAddUpdates",
     "gridMesh",
     "gridVal",
-    "sqFamily"
+    "sqFamily",
+    "upwardMoveUpdates"
    ],
    "detail": "sorry: splitting_lemma_simple — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
-   "difficulty": {
-    "score": 12.3,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "14 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
-  },
-  {
-   "id": "Component6::upward_move_updates_eq",
-   "label": "upward_move_updates_eq",
-   "kind": "subgoal",
-   "section": "Component",
-   "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of Component 6: Scott continuity of Q",
-   "parentGoal": "Component6",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/Component6.lean",
-   "sorryCount": 1,
-   "holes": [
-    "upward_move_updates_eq"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "blocked",
-   "deps": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "atomAddUpdates",
-    "cellC",
-    "cellPushReal",
-    "cellSelfTaperLe",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "blockers": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "Misc",
-    "approxOp",
-    "atomAddUpdates",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
-   ],
-   "detail": "sorry: upward_move_updates_eq — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
-   "difficulty": {
-    "score": 12.3,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "14 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
-  },
-  {
-   "id": "Component6::upward_move_updates_ssubset",
-   "label": "upward_move_updates_ssubset",
-   "kind": "subgoal",
-   "section": "Component",
-   "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of Component 6: Scott continuity of Q",
-   "parentGoal": "Component6",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/Component6.lean",
-   "sorryCount": 1,
-   "holes": [
-    "upward_move_updates_ssubset"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "blocked",
-   "deps": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "atomAddUpdates",
-    "cellC",
-    "cellPushReal",
-    "cellSelfTaperLe",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "blockers": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "Misc",
-    "approxOp",
-    "atomAddUpdates",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
-   ],
-   "detail": "sorry: upward_move_updates_ssubset — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 12.3,
     "tier": "T1",
@@ -9891,21 +9673,11 @@
     "wTentReal"
    ],
    "blockers": [
-    "approxOp::approxOp.apply",
-    "approxOp::approxOp.dirac_apply_nonneg",
-    "approxOp::approxOp.eq_ofReal_of_finite",
-    "approxOp::approxOp.finset_sum_ofReal",
-    "approxOp::approxOp.ge_on_plateau",
-    "approxOp::approxOp.ge_sum_rawTerm",
-    "approxOp::approxOp.le_anchorBound",
-    "approxOp::approxOp.le_capacity",
     "approxOp::approxOp.mono",
-    "approxOp::approxOp.mono_atom_add",
     "approxOp::approxOp.mono_of_simple_wayBelow",
     "approxOp::approxOp.mono_simple",
     "approxOp::approxOp.mono_upward_move",
-    "approxOp::approxOp.tendsto_along_directed",
-    "atomAddUpdates"
+    "approxOp::approxOp.tendsto_along_directed"
    ],
    "detail": "5 sorry: mono, mono_simple, mono_upward_move, mono_of_simple_wayBelow, tendsto_along_directed"
   },
@@ -9927,7 +9699,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): evaluation formula (passs1 `approxOp_apply`).",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContValuation::ContValuation.finsetSum_apply",
@@ -9981,10 +9753,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "atomAddUpdates"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.apply — subgoal of approxOp (in approxOp)"
+   "blockers": [],
+   "detail": "proved: approxOp.apply — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.dirac_apply_nonneg",
@@ -10004,7 +9774,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): Dirac evaluation is nonnegative.",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10055,10 +9825,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "atomAddUpdates"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.dirac_apply_nonneg — subgoal of approxOp (in approxOp)"
+   "blockers": [],
+   "detail": "proved: approxOp.dirac_apply_nonneg — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.eq_ofReal_of_finite",
@@ -10078,7 +9846,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): finite-real formula (passs1 `approxOp_eq_ofReal_of_finite`).",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10141,12 +9909,8 @@
     "wTent::wTent.nonneg",
     "wTentReal"
    ],
-   "blockers": [
-    "approxOp::approxOp.apply",
-    "approxOp::approxOp.finset_sum_ofReal",
-    "atomAddUpdates"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.eq_ofReal_of_finite — subgoal of approxOp (in approxOp)"
+   "blockers": [],
+   "detail": "proved: approxOp.eq_ofReal_of_finite — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.finset_sum_ofReal",
@@ -10166,7 +9930,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10217,10 +9981,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "atomAddUpdates"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.finset_sum_ofReal — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "blockers": [],
+   "detail": "proved: approxOp.finset_sum_ofReal — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "approxOp::approxOp.ge_on_plateau",
@@ -10240,7 +10002,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): plateau lower bound (passs1 `approxOp_ge_on_plateau`).",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10297,12 +10059,8 @@
     "wTent::wTent.eq_one_on_plateau",
     "wTentReal"
    ],
-   "blockers": [
-    "approxOp::approxOp.apply",
-    "approxOp::approxOp.ge_sum_rawTerm",
-    "atomAddUpdates"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.ge_on_plateau — subgoal of approxOp (in approxOp)"
+   "blockers": [],
+   "detail": "proved: approxOp.ge_on_plateau — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.ge_sum_rawTerm",
@@ -10322,7 +10080,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): raw terms sum below `Q` (passs1 `approxOp_ge_sum_rawTerm`).",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10375,12 +10133,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "approxOp::approxOp.apply",
-    "approxOp::approxOp.dirac_apply_nonneg",
-    "atomAddUpdates"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.ge_sum_rawTerm — subgoal of approxOp (in approxOp)"
+   "blockers": [],
+   "detail": "proved: approxOp.ge_sum_rawTerm — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.le_anchorBound",
@@ -10400,7 +10154,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): `Q(μ) ≤ τ(μ)` (passs1 `approxOp_le_anchorBound`).",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContValuation::ContValuation.finsetSum_apply",
@@ -10455,10 +10209,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "atomAddUpdates"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.le_anchorBound — subgoal of approxOp (in approxOp)"
+   "blockers": [],
+   "detail": "proved: approxOp.le_anchorBound — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.le_capacity",
@@ -10478,7 +10230,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): capacity bound (passs1 `approxOp_le_capacity`).",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10531,11 +10283,8 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "approxOp::approxOp.le_anchorBound",
-    "atomAddUpdates"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.le_capacity — subgoal of approxOp (in approxOp)"
+   "blockers": [],
+   "detail": "proved: approxOp.le_capacity — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.mono",
@@ -10557,7 +10306,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10615,9 +10364,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "atomAddUpdates"
-   ],
+   "blockers": [],
    "detail": "sorry: approxOp.mono — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 69.5,
@@ -10656,7 +10403,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): monotonicity of `Q` under atom addition `μ' = μ + q δ_y`.",
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10715,11 +10462,8 @@
     "wTent::wTent.nonneg",
     "wTentReal"
    ],
-   "blockers": [
-    "approxOp::approxOp.eq_ofReal_of_finite",
-    "atomAddUpdates"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.mono_atom_add — subgoal of approxOp (in approxOp)"
+   "blockers": [],
+   "detail": "proved: approxOp.mono_atom_add — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.mono_of_simple_wayBelow",
@@ -10741,7 +10485,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10792,9 +10536,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "atomAddUpdates"
-   ],
+   "blockers": [],
    "detail": "sorry: approxOp.mono_of_simple_wayBelow — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 53.7,
@@ -10835,7 +10577,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10886,9 +10628,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "atomAddUpdates"
-   ],
+   "blockers": [],
    "detail": "sorry: approxOp.mono_simple — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 54.8,
@@ -10929,7 +10669,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10952,10 +10692,13 @@
     "anchor",
     "anchorBound",
     "anchorCoeff",
+    "approxOp::approxOp.eq_ofReal_of_finite",
     "approxOpReal",
     "atomAddUpdates",
     "cellC",
+    "cellPushReal::cellPushReal.bounds",
     "cellSelfTaperLe",
+    "cellSelfTaperLe::cell_self_taper_le",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -10963,6 +10706,8 @@
     "diffVal",
     "dirac",
     "eta",
+    "eta::eta.one_sub_pos",
+    "indReal::indReal.nonneg",
     "kappa",
     "openA",
     "openB",
@@ -10978,21 +10723,20 @@
     "wPlus",
     "wPlusReal",
     "wTent",
+    "wTent::wTent.nonneg",
     "wTentReal"
    ],
-   "blockers": [
-    "atomAddUpdates"
-   ],
+   "blockers": [],
    "detail": "sorry: approxOp.mono_upward_move — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
-    "score": 66.2,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "148 tokens; 1 binders; cites 0; heavy: approxOp",
+    "score": 86.2,
+    "tier": "T5",
+    "tierName": "major theorem",
+    "reason": "148 tokens; 1 binders; cites 6; heavy: approxOp",
     "features": {
      "tokens": 148,
      "binders": 1,
-     "uses": 0,
+     "uses": 6,
      "deep": 0,
      "heavy": [
       "approxOp"
@@ -11023,7 +10767,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11074,9 +10818,7 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "atomAddUpdates"
-   ],
+   "blockers": [],
    "detail": "sorry: approxOp.tendsto_along_directed — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 59.0,
@@ -11142,9 +10884,9 @@
     "theorem": 5
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "Dcpo",
@@ -11163,7 +10905,7 @@
     "pushforward"
    ],
    "blockers": [],
-   "detail": "No sorry; not yet in VERIFIED (build + review, then add)."
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "atomAddUpdates::A_lt_top_of_univ_lt",
@@ -16865,6 +16607,424 @@
    "detail": "proved: upper_preimage_scottOpen — subgoal of Component 3 (in upperPreimageScottOpen)"
   },
   {
+   "id": "upwardMoveUpdates",
+   "label": "upwardMoveUpdates",
+   "section": "upwardMoveUpdates",
+   "sectionTitle": "upwardMoveUpdates",
+   "paper": null,
+   "file": "GoubaultLarrecq21/upwardMoveUpdates.lean",
+   "sorryCount": 1,
+   "holes": [
+    "upward_move_updates_ssubset"
+   ],
+   "declKinds": {
+    "theorem": 10
+   },
+   "paperGoal": false,
+   "verified": false,
+   "kind": "goal",
+   "status": "blocked",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward",
+    "upwardMoveUpdates::A_lt_top_of_univ_lt",
+    "upwardMoveUpdates::cellVal_le_upward_k_eq",
+    "upwardMoveUpdates::diffVal_le_upward_k_eq",
+    "upwardMoveUpdates::dirac_eq_on_profile_A",
+    "upwardMoveUpdates::mem_AI_of_mem_AI",
+    "upwardMoveUpdates::mem_profile_A_iff",
+    "upwardMoveUpdates::mem_profile_B_iff",
+    "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+    "upwardMoveUpdates::upward_move_updates_eq",
+    "upwardMoveUpdates::upward_move_updates_ssubset"
+   ],
+   "blockers": [
+    "upwardMoveUpdates::upward_move_updates_ssubset"
+   ],
+   "detail": "1 sorry: upward_move_updates_ssubset"
+  },
+  {
+   "id": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "label": "A_lt_top_of_univ_lt",
+   "kind": "subgoal",
+   "section": "upwardMoveUpdates",
+   "sectionTitle": "upwardMoveUpdates",
+   "paper": "subgoal of upwardMoveUpdates",
+   "parentGoal": "upwardMoveUpdates",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/upwardMoveUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: A_lt_top_of_univ_lt — subgoal of upwardMoveUpdates (in upwardMoveUpdates) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "label": "cellVal_le_upward_k_eq",
+   "kind": "subgoal",
+   "section": "upwardMoveUpdates",
+   "sectionTitle": "upwardMoveUpdates",
+   "paper": "subgoal of upwardMoveUpdates",
+   "parentGoal": "upwardMoveUpdates",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/upwardMoveUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward",
+    "upwardMoveUpdates::diffVal_le_upward_k_eq"
+   ],
+   "blockers": [],
+   "detail": "proved: cellVal_le_upward_k_eq — subgoal of upwardMoveUpdates (in upwardMoveUpdates) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "label": "diffVal_le_upward_k_eq",
+   "kind": "subgoal",
+   "section": "upwardMoveUpdates",
+   "sectionTitle": "upwardMoveUpdates",
+   "paper": "subgoal of upwardMoveUpdates",
+   "parentGoal": "upwardMoveUpdates",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/upwardMoveUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ProfileData::ProfileData.B_sub_A",
+    "ScottContinuous",
+    "ScottOpen",
+    "WayBelow::WayBelow.le_trans",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward",
+    "upwardMoveUpdates::mem_AI_of_mem_AI",
+    "upwardMoveUpdates::mem_profile_B_iff"
+   ],
+   "blockers": [],
+   "detail": "proved: diffVal_le_upward_k_eq — subgoal of upwardMoveUpdates (in upwardMoveUpdates) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "label": "dirac_eq_on_profile_A",
+   "kind": "subgoal",
+   "section": "upwardMoveUpdates",
+   "sectionTitle": "upwardMoveUpdates",
+   "paper": "subgoal of upwardMoveUpdates",
+   "parentGoal": "upwardMoveUpdates",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/upwardMoveUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: dirac_eq_on_profile_A — subgoal of upwardMoveUpdates (in upwardMoveUpdates) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "label": "mem_AI_of_mem_AI",
+   "kind": "subgoal",
+   "section": "upwardMoveUpdates",
+   "sectionTitle": "upwardMoveUpdates",
+   "paper": "subgoal of upwardMoveUpdates",
+   "parentGoal": "upwardMoveUpdates",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/upwardMoveUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward",
+    "upwardMoveUpdates::mem_profile_A_iff"
+   ],
+   "blockers": [],
+   "detail": "proved: mem_AI_of_mem_AI — subgoal of upwardMoveUpdates (in upwardMoveUpdates) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "upwardMoveUpdates::mem_profile_A_iff",
+   "label": "mem_profile_A_iff",
+   "kind": "subgoal",
+   "section": "upwardMoveUpdates",
+   "sectionTitle": "upwardMoveUpdates",
+   "paper": "subgoal of upwardMoveUpdates",
+   "parentGoal": "upwardMoveUpdates",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/upwardMoveUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: mem_profile_A_iff — subgoal of upwardMoveUpdates (in upwardMoveUpdates) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "upwardMoveUpdates::mem_profile_B_iff",
+   "label": "mem_profile_B_iff",
+   "kind": "subgoal",
+   "section": "upwardMoveUpdates",
+   "sectionTitle": "upwardMoveUpdates",
+   "paper": "subgoal of upwardMoveUpdates",
+   "parentGoal": "upwardMoveUpdates",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/upwardMoveUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: mem_profile_B_iff — subgoal of upwardMoveUpdates (in upwardMoveUpdates) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "label": "profile_mass_eq_of_k_eq",
+   "kind": "subgoal",
+   "section": "upwardMoveUpdates",
+   "sectionTitle": "upwardMoveUpdates",
+   "paper": "subgoal of upwardMoveUpdates",
+   "parentGoal": "upwardMoveUpdates",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/upwardMoveUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward",
+    "upwardMoveUpdates::dirac_eq_on_profile_A"
+   ],
+   "blockers": [],
+   "detail": "proved: profile_mass_eq_of_k_eq — subgoal of upwardMoveUpdates (in upwardMoveUpdates) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "upwardMoveUpdates::upward_move_updates_eq",
+   "label": "upward_move_updates_eq",
+   "kind": "subgoal",
+   "section": "upwardMoveUpdates",
+   "sectionTitle": "upwardMoveUpdates",
+   "paper": "subgoal of Component 6",
+   "parentGoal": "upwardMoveUpdates",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/upwardMoveUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6): profile-mass and cell updates when `k x = k y` and `μ' + q δ_x = μ + q δ_y`.",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal",
+    "cellVal",
+    "cellVal::cellVal.le_A",
+    "diffVal",
+    "dirac",
+    "pushforward",
+    "pushforward::pushforward.le_apply_of_forall_le",
+    "upwardMoveUpdates::A_lt_top_of_univ_lt",
+    "upwardMoveUpdates::cellVal_le_upward_k_eq",
+    "upwardMoveUpdates::profile_mass_eq_of_k_eq"
+   ],
+   "blockers": [],
+   "detail": "proved: upward_move_updates_eq — subgoal of Component 6 (in upwardMoveUpdates)"
+  },
+  {
+   "id": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "label": "upward_move_updates_ssubset",
+   "kind": "subgoal",
+   "section": "upwardMoveUpdates",
+   "sectionTitle": "upwardMoveUpdates",
+   "paper": "subgoal of Component 6",
+   "parentGoal": "upwardMoveUpdates",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/upwardMoveUpdates.lean",
+   "sorryCount": 1,
+   "holes": [
+    "upward_move_updates_ssubset"
+   ],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6): profile-mass and cell updates when `k x ⊂ k y` and `μ' + q δ_x = μ + q δ_y`.",
+   "status": "open",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "sorry: upward_move_updates_ssubset — subgoal of Component 6 (in upwardMoveUpdates)",
+   "difficulty": {
+    "score": 64.7,
+    "tier": "T4",
+    "tierName": "hard",
+    "reason": "139 tokens; 1 binders; cites 0; heavy: profile, component",
+    "features": {
+     "tokens": 139,
+     "binders": 1,
+     "uses": 0,
+     "deep": 0,
+     "heavy": [
+      "profile",
+      "component"
+     ],
+     "cite": false,
+     "assembly": false,
+     "light": false
+    }
+   }
+  },
+  {
    "id": "wPlus",
    "label": "wPlus",
    "section": "Tent",
@@ -18113,16 +18273,6 @@
   },
   {
    "from": "Component1",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "Component1",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "Component1",
    "to": "Component7",
    "kind": "hard"
   },
@@ -18283,16 +18433,6 @@
   },
   {
    "from": "Component2",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "Component2",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "Component2",
    "to": "Component7",
    "kind": "hard"
   },
@@ -18423,16 +18563,6 @@
   },
   {
    "from": "Component3",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "Component3",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "Component3",
    "to": "Component7",
    "kind": "hard"
   },
@@ -18549,16 +18679,6 @@
   {
    "from": "Component5",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "Component5",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "Component5",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -18723,16 +18843,6 @@
   },
   {
    "from": "Component6::splitting_lemma_simple",
-   "to": "Component6",
-   "kind": "subgoal"
-  },
-  {
-   "from": "Component6::upward_move_updates_eq",
-   "to": "Component6",
-   "kind": "subgoal"
-  },
-  {
-   "from": "Component6::upward_move_updates_ssubset",
    "to": "Component6",
    "kind": "subgoal"
   },
@@ -18914,16 +19024,6 @@
   {
    "from": "ContValuation",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -20042,6 +20142,61 @@
    "kind": "hard"
   },
   {
+   "from": "ContValuation",
+   "to": "upwardMoveUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "upwardMoveUpdates::mem_profile_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "upwardMoveUpdates::mem_profile_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "kind": "hard"
+  },
+  {
    "from": "ContValuation::ContValuation.congr_carrier",
    "to": "ContValuation",
    "kind": "subgoal"
@@ -20304,16 +20459,6 @@
   {
    "from": "ContinuousDcpo",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -21449,16 +21594,6 @@
   {
    "from": "Dcpo",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -22672,6 +22807,61 @@
    "kind": "hard"
   },
   {
+   "from": "Dcpo",
+   "to": "upwardMoveUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "upwardMoveUpdates::mem_profile_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "upwardMoveUpdates::mem_profile_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "kind": "hard"
+  },
+  {
    "from": "Dcpo::Dcpo.dSup_le",
    "to": "ContinuousDcpo::WayBelow.interpolation",
    "kind": "uses"
@@ -22879,16 +23069,6 @@
   {
    "from": "DirectedHelpers",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -24228,16 +24408,6 @@
   },
   {
    "from": "FPlus",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
    "to": "Component7",
    "kind": "hard"
   },
@@ -24744,16 +24914,6 @@
   {
    "from": "FPlusReal",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -25379,16 +25539,6 @@
   {
    "from": "IsFSDomain",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -26168,16 +26318,6 @@
   },
   {
    "from": "IsFinitelySeparated",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
    "to": "Component7",
    "kind": "hard"
   },
@@ -26944,16 +27084,6 @@
   {
    "from": "IsSimpleValuation",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -28038,16 +28168,6 @@
   },
   {
    "from": "Misc",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "Misc",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "Misc",
    "to": "Component7",
    "kind": "hard"
   },
@@ -28234,16 +28354,6 @@
   {
    "from": "ProbValuation",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -28963,16 +29073,6 @@
   },
   {
    "from": "ProfileData",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
    "to": "Component7",
    "kind": "hard"
   },
@@ -29517,6 +29617,61 @@
    "kind": "hard"
   },
   {
+   "from": "ProfileData",
+   "to": "upwardMoveUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "upwardMoveUpdates::mem_profile_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "upwardMoveUpdates::mem_profile_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "kind": "hard"
+  },
+  {
    "from": "ProfileData::ProfileData.B_sub_A",
    "to": "ProfileData",
    "kind": "subgoal"
@@ -29549,6 +29704,11 @@
   {
    "from": "ProfileData::ProfileData.B_sub_A",
    "to": "telescopingInter::telescoping_inter",
+   "kind": "uses"
+  },
+  {
+   "from": "ProfileData::ProfileData.B_sub_A",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
    "kind": "uses"
   },
   {
@@ -29724,16 +29884,6 @@
   {
    "from": "ScottContinuous",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -30497,6 +30647,61 @@
    "kind": "hard"
   },
   {
+   "from": "ScottContinuous",
+   "to": "upwardMoveUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "upwardMoveUpdates::mem_profile_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "upwardMoveUpdates::mem_profile_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "kind": "hard"
+  },
+  {
    "from": "ScottContinuous::ScottContinuous.comp",
    "to": "Component7::component7_batch_reaching",
    "kind": "uses"
@@ -30639,16 +30844,6 @@
   {
    "from": "ScottOpen",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -31827,6 +32022,61 @@
    "kind": "hard"
   },
   {
+   "from": "ScottOpen",
+   "to": "upwardMoveUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "upwardMoveUpdates::mem_profile_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "upwardMoveUpdates::mem_profile_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "kind": "hard"
+  },
+  {
    "from": "ScottOpen::ScottOpen.compl_finset_Iic",
    "to": "ScottOpen",
    "kind": "subgoal"
@@ -32164,16 +32414,6 @@
   {
    "from": "SubprobSet",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -32928,16 +33168,6 @@
   },
   {
    "from": "SubprobValuation",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
    "to": "Component7",
    "kind": "hard"
   },
@@ -33674,16 +33904,6 @@
   {
    "from": "TentParams",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -34723,16 +34943,6 @@
   },
   {
    "from": "WPlusReal",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
    "to": "Component7",
    "kind": "hard"
   },
@@ -35429,16 +35639,6 @@
   {
    "from": "WayBelow",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -36517,6 +36717,11 @@
    "kind": "uses"
   },
   {
+   "from": "WayBelow::WayBelow.le_trans",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "kind": "uses"
+  },
+  {
    "from": "WayBelow::WayBelow.trans_le",
    "to": "ContinuousDcpo::WayBelow.interpolation",
    "kind": "uses"
@@ -36674,16 +36879,6 @@
   {
    "from": "activeProfiles",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -36959,16 +37154,6 @@
   {
    "from": "anchor",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -37633,16 +37818,6 @@
   },
   {
    "from": "anchorBound",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
    "to": "Component7",
    "kind": "hard"
   },
@@ -37989,16 +38164,6 @@
   {
    "from": "anchorCoeff",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -38343,16 +38508,6 @@
   },
   {
    "from": "approxOp",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
    "to": "Component7",
    "kind": "hard"
   },
@@ -38499,6 +38654,11 @@
   {
    "from": "approxOp::approxOp.eq_ofReal_of_finite",
    "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.eq_ofReal_of_finite",
+   "to": "approxOp::approxOp.mono_upward_move",
    "kind": "uses"
   },
   {
@@ -38694,16 +38854,6 @@
   {
    "from": "approxOpReal",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -38909,16 +39059,6 @@
   {
    "from": "atomAddUpdates",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "atomAddUpdates",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "atomAddUpdates",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -39169,16 +39309,6 @@
   {
    "from": "cellC",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -39828,16 +39958,6 @@
   },
   {
    "from": "cellPushReal",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
    "to": "Component7",
    "kind": "hard"
   },
@@ -39972,8 +40092,68 @@
    "kind": "hard"
   },
   {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::mem_profile_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::mem_profile_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "kind": "hard"
+  },
+  {
    "from": "cellPushReal::cellPushReal.bounds",
    "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "cellPushReal::cellPushReal.bounds",
+   "to": "approxOp::approxOp.mono_upward_move",
    "kind": "uses"
   },
   {
@@ -40044,16 +40224,6 @@
   {
    "from": "cellSelfTaperLe",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "cellSelfTaperLe",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "cellSelfTaperLe",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -40134,6 +40304,11 @@
   {
    "from": "cellSelfTaperLe::cell_self_taper_le",
    "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "cellSelfTaperLe::cell_self_taper_le",
+   "to": "approxOp::approxOp.mono_upward_move",
    "kind": "uses"
   },
   {
@@ -40264,16 +40439,6 @@
   {
    "from": "cellVal",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -40742,6 +40907,61 @@
    "kind": "hard"
   },
   {
+   "from": "cellVal",
+   "to": "upwardMoveUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "upwardMoveUpdates::mem_profile_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "upwardMoveUpdates::mem_profile_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "kind": "hard"
+  },
+  {
    "from": "cellVal::anchor_dom",
    "to": "Component3::component3_anchor_dom",
    "kind": "uses"
@@ -40780,6 +41000,11 @@
    "from": "cellVal::cellVal.le_A",
    "to": "cellVal",
    "kind": "subgoal"
+  },
+  {
+   "from": "cellVal::cellVal.le_A",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "uses"
   },
   {
    "from": "cellVal::cellVal.univ",
@@ -40914,16 +41139,6 @@
   {
    "from": "clamp",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -41628,16 +41843,6 @@
   },
   {
    "from": "coeffMax",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
    "to": "Component7",
    "kind": "hard"
   },
@@ -42154,16 +42359,6 @@
   {
    "from": "diffVal",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -42787,6 +42982,61 @@
    "kind": "hard"
   },
   {
+   "from": "diffVal",
+   "to": "upwardMoveUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "upwardMoveUpdates::mem_profile_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "upwardMoveUpdates::mem_profile_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "kind": "hard"
+  },
+  {
    "from": "diffVal::diffVal.modular",
    "to": "diffVal",
    "kind": "subgoal"
@@ -42984,16 +43234,6 @@
   {
    "from": "dirac",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -43907,6 +44147,61 @@
    "kind": "hard"
   },
   {
+   "from": "dirac",
+   "to": "upwardMoveUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "upwardMoveUpdates::mem_profile_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "upwardMoveUpdates::mem_profile_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "kind": "hard"
+  },
+  {
    "from": "dirac::dirac.apply",
    "to": "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
    "kind": "uses"
@@ -44179,16 +44474,6 @@
   {
    "from": "eta",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -44503,6 +44788,11 @@
   },
   {
    "from": "eta::eta.one_sub_pos",
+   "to": "approxOp::approxOp.mono_upward_move",
+   "kind": "uses"
+  },
+  {
+   "from": "eta::eta.one_sub_pos",
    "to": "eta",
    "kind": "subgoal"
   },
@@ -44694,16 +44984,6 @@
   {
    "from": "gridMesh",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -44938,16 +45218,6 @@
   },
   {
    "from": "gridVal",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal",
    "to": "Component7",
    "kind": "hard"
   },
@@ -45169,16 +45439,6 @@
   {
    "from": "indReal",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -45333,6 +45593,11 @@
   },
   {
    "from": "indReal::indReal.nonneg",
+   "to": "approxOp::approxOp.mono_upward_move",
+   "kind": "uses"
+  },
+  {
+   "from": "indReal::indReal.nonneg",
    "to": "cellPushReal::cellPushReal.nonneg",
    "kind": "uses"
   },
@@ -45464,16 +45729,6 @@
   {
    "from": "kappa",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -45884,16 +46139,6 @@
   {
    "from": "openA",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -46554,16 +46799,6 @@
   {
    "from": "openB",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -47638,16 +47873,6 @@
   },
   {
    "from": "preimageUpperScottOpen",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
    "to": "Component7",
    "kind": "hard"
   },
@@ -48309,16 +48534,6 @@
   {
    "from": "profile",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -49193,16 +49408,6 @@
   },
   {
    "from": "profileRange",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
    "to": "Component7",
    "kind": "hard"
   },
@@ -49908,16 +50113,6 @@
   },
   {
    "from": "profileRep",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
    "to": "Component7",
    "kind": "hard"
   },
@@ -50543,16 +50738,6 @@
   },
   {
    "from": "psiBuf",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
    "to": "Component7",
    "kind": "hard"
   },
@@ -51038,16 +51223,6 @@
   },
   {
    "from": "psiReal",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
    "to": "Component7",
    "kind": "hard"
   },
@@ -51634,16 +51809,6 @@
   {
    "from": "pushforward",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -52302,6 +52467,61 @@
    "kind": "hard"
   },
   {
+   "from": "pushforward",
+   "to": "upwardMoveUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "upwardMoveUpdates::mem_profile_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "upwardMoveUpdates::mem_profile_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "kind": "hard"
+  },
+  {
    "from": "pushforward::pushforward.le_apply_of_forall_le",
    "to": "atomAddUpdates::atom_add_updates",
    "kind": "uses"
@@ -52310,6 +52530,11 @@
    "from": "pushforward::pushforward.le_apply_of_forall_le",
    "to": "pushforward",
    "kind": "subgoal"
+  },
+  {
+   "from": "pushforward::pushforward.le_apply_of_forall_le",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "uses"
   },
   {
    "from": "pushforward::pushforward.scott",
@@ -52454,16 +52679,6 @@
   {
    "from": "rawCoeff",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -52838,16 +53053,6 @@
   },
   {
    "from": "rawTerm",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
    "to": "Component7",
    "kind": "hard"
   },
@@ -53198,16 +53403,6 @@
   },
   {
    "from": "sqFamily",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "sqFamily",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "sqFamily",
    "to": "Component7",
    "kind": "hard"
   },
@@ -53402,6 +53597,126 @@
    "kind": "subgoal"
   },
   {
+   "from": "upwardMoveUpdates",
+   "to": "Component6",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "Component6::component6_elementary_transport",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "Component6::component6_scott_continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "Component6::directed_subtype_atTop_neBot",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "Component6::eval_tendsto_of_dSup",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "Component6::splitting_lemma_simple",
+   "kind": "hard"
+  },
+  {
+   "from": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "to": "upwardMoveUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "uses"
+  },
+  {
+   "from": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "to": "upwardMoveUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "uses"
+  },
+  {
+   "from": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "to": "upwardMoveUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "to": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "kind": "uses"
+  },
+  {
+   "from": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "to": "upwardMoveUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "to": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "kind": "uses"
+  },
+  {
+   "from": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "to": "upwardMoveUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "kind": "uses"
+  },
+  {
+   "from": "upwardMoveUpdates::mem_profile_A_iff",
+   "to": "upwardMoveUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "upwardMoveUpdates::mem_profile_A_iff",
+   "to": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "kind": "uses"
+  },
+  {
+   "from": "upwardMoveUpdates::mem_profile_B_iff",
+   "to": "upwardMoveUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "upwardMoveUpdates::mem_profile_B_iff",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "kind": "uses"
+  },
+  {
+   "from": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "to": "upwardMoveUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "uses"
+  },
+  {
+   "from": "upwardMoveUpdates::upward_move_updates_eq",
+   "to": "upwardMoveUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "to": "upwardMoveUpdates",
+   "kind": "subgoal"
+  },
+  {
    "from": "wPlus",
    "to": "Component1",
    "kind": "hard"
@@ -53524,16 +53839,6 @@
   {
    "from": "wPlus",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -54024,16 +54329,6 @@
   {
    "from": "wPlusReal",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -55058,16 +55353,6 @@
   },
   {
    "from": "wTent",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "Component6::upward_move_updates_ssubset",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
    "to": "Component7",
    "kind": "hard"
   },
@@ -55498,6 +55783,11 @@
   },
   {
    "from": "wTent::wTent.nonneg",
+   "to": "approxOp::approxOp.mono_upward_move",
+   "kind": "uses"
+  },
+  {
+   "from": "wTent::wTent.nonneg",
    "to": "eta::eta.nonneg",
    "kind": "uses"
   },
@@ -55644,16 +55934,6 @@
   {
    "from": "wTentReal",
    "to": "Component6::splitting_lemma_simple",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "Component6::upward_move_updates_eq",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
   },
   {
@@ -56555,14 +56835,6 @@
    "to": "Component6::splitting_lemma_simple"
   },
   {
-   "from": "Component5",
-   "to": "Component6::upward_move_updates_eq"
-  },
-  {
-   "from": "Component5",
-   "to": "Component6::upward_move_updates_ssubset"
-  },
-  {
    "from": "Component5::active_upperClosure_props",
    "to": "Component5"
   },
@@ -56616,14 +56888,6 @@
   },
   {
    "from": "Component6::splitting_lemma_simple",
-   "to": "Component6"
-  },
-  {
-   "from": "Component6::upward_move_updates_eq",
-   "to": "Component6"
-  },
-  {
-   "from": "Component6::upward_move_updates_ssubset",
    "to": "Component6"
   },
   {
@@ -57756,10 +58020,6 @@
   },
   {
    "from": "anchorBound",
-   "to": "approxOp::approxOp.mono_upward_move"
-  },
-  {
-   "from": "anchorBound",
    "to": "approxOp::approxOp.tendsto_along_directed"
   },
   {
@@ -57801,6 +58061,10 @@
   {
    "from": "approxOp::approxOp.eq_ofReal_of_finite",
    "to": "approxOp::approxOp.mono_atom_add"
+  },
+  {
+   "from": "approxOp::approxOp.eq_ofReal_of_finite",
+   "to": "approxOp::approxOp.mono_upward_move"
   },
   {
    "from": "approxOp::approxOp.finset_sum_ofReal",
@@ -57876,10 +58140,6 @@
   },
   {
    "from": "approxOpReal",
-   "to": "approxOp::approxOp.mono_upward_move"
-  },
-  {
-   "from": "approxOpReal",
    "to": "approxOp::approxOp.tendsto_along_directed"
   },
   {
@@ -57909,10 +58169,6 @@
   {
    "from": "atomAddUpdates",
    "to": "approxOp::approxOp.mono_simple"
-  },
-  {
-   "from": "atomAddUpdates",
-   "to": "approxOp::approxOp.mono_upward_move"
   },
   {
    "from": "atomAddUpdates",
@@ -57979,6 +58235,26 @@
    "to": "atomAddUpdates::profile_mass_le_atom_add"
   },
   {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::A_lt_top_of_univ_lt"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::dirac_eq_on_profile_A"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::mem_profile_A_iff"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::mem_profile_B_iff"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "upwardMoveUpdates::upward_move_updates_ssubset"
+  },
+  {
    "from": "cellPushReal::cellPushReal.bounds",
    "to": "cellPushReal"
   },
@@ -58021,10 +58297,6 @@
   {
    "from": "cellSelfTaperLe",
    "to": "approxOp::approxOp.mono_simple"
-  },
-  {
-   "from": "cellSelfTaperLe",
-   "to": "approxOp::approxOp.mono_upward_move"
   },
   {
    "from": "cellSelfTaperLe",
@@ -58189,10 +58461,6 @@
   {
    "from": "component3PushforwardSum",
    "to": "approxOp::approxOp.mono_simple"
-  },
-  {
-   "from": "component3PushforwardSum",
-   "to": "approxOp::approxOp.mono_upward_move"
   },
   {
    "from": "component3PushforwardSum",
@@ -58811,6 +59079,66 @@
    "to": "upperPreimageScottOpen"
   },
   {
+   "from": "upwardMoveUpdates",
+   "to": "Component6::component6_elementary_transport"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "Component6::component6_scott_continuous"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "Component6::directed_subtype_atTop_neBot"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "Component6::eval_tendsto_of_dSup"
+  },
+  {
+   "from": "upwardMoveUpdates",
+   "to": "Component6::splitting_lemma_simple"
+  },
+  {
+   "from": "upwardMoveUpdates::A_lt_top_of_univ_lt",
+   "to": "upwardMoveUpdates::upward_move_updates_eq"
+  },
+  {
+   "from": "upwardMoveUpdates::cellVal_le_upward_k_eq",
+   "to": "upwardMoveUpdates::upward_move_updates_eq"
+  },
+  {
+   "from": "upwardMoveUpdates::diffVal_le_upward_k_eq",
+   "to": "upwardMoveUpdates::cellVal_le_upward_k_eq"
+  },
+  {
+   "from": "upwardMoveUpdates::dirac_eq_on_profile_A",
+   "to": "upwardMoveUpdates::profile_mass_eq_of_k_eq"
+  },
+  {
+   "from": "upwardMoveUpdates::mem_AI_of_mem_AI",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq"
+  },
+  {
+   "from": "upwardMoveUpdates::mem_profile_A_iff",
+   "to": "upwardMoveUpdates::mem_AI_of_mem_AI"
+  },
+  {
+   "from": "upwardMoveUpdates::mem_profile_B_iff",
+   "to": "upwardMoveUpdates::diffVal_le_upward_k_eq"
+  },
+  {
+   "from": "upwardMoveUpdates::profile_mass_eq_of_k_eq",
+   "to": "upwardMoveUpdates::upward_move_updates_eq"
+  },
+  {
+   "from": "upwardMoveUpdates::upward_move_updates_eq",
+   "to": "upwardMoveUpdates"
+  },
+  {
+   "from": "upwardMoveUpdates::upward_move_updates_ssubset",
+   "to": "upwardMoveUpdates"
+  },
+  {
    "from": "wPlus",
    "to": "psiBuf::TentParams.zero_le_a_vanishes"
   },
@@ -59175,15 +59503,15 @@
   "open": {
    "T1": 0,
    "T2": 0,
-   "T3": 0,
-   "T4": 0,
-   "T5": 0
+   "T3": 2,
+   "T4": 3,
+   "T5": 1
   },
   "blocked": {
-   "T1": 20,
+   "T1": 18,
    "T2": 0,
-   "T3": 8,
-   "T4": 8,
+   "T3": 6,
+   "T4": 5,
    "T5": 0
   }
  }
