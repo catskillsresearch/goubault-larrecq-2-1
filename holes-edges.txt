@@ -321,6 +321,7 @@ ContValuation -hard-> clamp::clamp.continuous
 ContValuation -hard-> clamp::clamp.min_ofReal_ne_top
 ContValuation -hard-> clamp::clamp.mono
 ContValuation -hard-> clamp::clamp.nonneg
+ContValuation -hard-> clamp::clamp.ofReal
 ContValuation -hard-> clamp::clamp.ofReal_le
 ContValuation -hard-> coeffMax
 ContValuation -hard-> diffVal
@@ -576,6 +577,7 @@ ContinuousDcpo -hard-> clamp::clamp.continuous
 ContinuousDcpo -hard-> clamp::clamp.min_ofReal_ne_top
 ContinuousDcpo -hard-> clamp::clamp.mono
 ContinuousDcpo -hard-> clamp::clamp.nonneg
+ContinuousDcpo -hard-> clamp::clamp.ofReal
 ContinuousDcpo -hard-> clamp::clamp.ofReal_le
 ContinuousDcpo -hard-> coeffMax
 ContinuousDcpo -hard-> dirac
@@ -789,6 +791,7 @@ Dcpo -hard-> clamp::clamp.continuous
 Dcpo -hard-> clamp::clamp.min_ofReal_ne_top
 Dcpo -hard-> clamp::clamp.mono
 Dcpo -hard-> clamp::clamp.nonneg
+Dcpo -hard-> clamp::clamp.ofReal
 Dcpo -hard-> clamp::clamp.ofReal_le
 Dcpo -hard-> coeffMax
 Dcpo -hard-> diffVal
@@ -981,6 +984,7 @@ DirectedHelpers -hard-> clamp::clamp.continuous
 DirectedHelpers -hard-> clamp::clamp.min_ofReal_ne_top
 DirectedHelpers -hard-> clamp::clamp.mono
 DirectedHelpers -hard-> clamp::clamp.nonneg
+DirectedHelpers -hard-> clamp::clamp.ofReal
 DirectedHelpers -hard-> clamp::clamp.ofReal_le
 DirectedHelpers -hard-> coeffMax
 DirectedHelpers -hard-> eta
@@ -1318,6 +1322,8 @@ FPlusReal -hard-> sqFamily::sqFamily.nonempty
 FPlusReal::FPlusReal.continuous -uses-> FPlus::FPlus.continuous
 FPlusReal::FPlusReal.continuous -hard-> FPlusReal
 FPlusReal::FPlusReal.continuous -uses-> psiBuf::psiBuf.continuous
+FPlusReal::FPlusReal.cross_transport -uses-> FPlus::FPlus.cross_transport_comp
+FPlusReal::FPlusReal.cross_transport -hard-> FPlusReal
 FPlusReal::FPlusReal.diagonal_le_b_mul_R -hard-> FPlusReal
 FPlusReal::FPlusReal.diagonal_le_b_mul_R -uses-> FPlusReal::FPlusReal.le_b_mul_R
 FPlusReal::FPlusReal.diagonal_le_cap -hard-> FPlusReal
@@ -1333,6 +1339,7 @@ FPlusReal::FPlusReal.mono_left -uses-> FPlus::FPlus.mono
 FPlusReal::FPlusReal.mono_left -hard-> FPlusReal
 FPlusReal::FPlusReal.mono_right -uses-> FPlus::FPlus.mono
 FPlusReal::FPlusReal.mono_right -hard-> FPlusReal
+FPlusReal::FPlusReal.mono_right -uses-> FPlusReal::FPlusReal.cross_transport
 FPlusReal::FPlusReal.mono_right -uses-> FPlusReal::FPlusReal.le_diag
 FPlusReal::FPlusReal.mono_right -uses-> FPlusReal::FPlusReal.nonneg
 FPlusReal::FPlusReal.nonneg -uses-> FPlus::FPlus.bound
@@ -1438,6 +1445,7 @@ IsFSDomain -hard-> clamp::clamp.continuous
 IsFSDomain -hard-> clamp::clamp.min_ofReal_ne_top
 IsFSDomain -hard-> clamp::clamp.mono
 IsFSDomain -hard-> clamp::clamp.nonneg
+IsFSDomain -hard-> clamp::clamp.ofReal
 IsFSDomain -hard-> clamp::clamp.ofReal_le
 IsFSDomain -hard-> coeffMax
 IsFSDomain -hard-> eta
@@ -1582,6 +1590,7 @@ IsFinitelySeparated -hard-> clamp::clamp.continuous
 IsFinitelySeparated -hard-> clamp::clamp.min_ofReal_ne_top
 IsFinitelySeparated -hard-> clamp::clamp.mono
 IsFinitelySeparated -hard-> clamp::clamp.nonneg
+IsFinitelySeparated -hard-> clamp::clamp.ofReal
 IsFinitelySeparated -hard-> clamp::clamp.ofReal_le
 IsFinitelySeparated -hard-> coeffMax
 IsFinitelySeparated -hard-> eta
@@ -1725,6 +1734,7 @@ IsSimpleValuation -hard-> clamp::clamp.continuous
 IsSimpleValuation -hard-> clamp::clamp.min_ofReal_ne_top
 IsSimpleValuation -hard-> clamp::clamp.mono
 IsSimpleValuation -hard-> clamp::clamp.nonneg
+IsSimpleValuation -hard-> clamp::clamp.ofReal
 IsSimpleValuation -hard-> clamp::clamp.ofReal_le
 IsSimpleValuation -hard-> coeffMax
 IsSimpleValuation -hard-> eta
@@ -1969,6 +1979,7 @@ ProbValuation -hard-> clamp::clamp.continuous
 ProbValuation -hard-> clamp::clamp.min_ofReal_ne_top
 ProbValuation -hard-> clamp::clamp.mono
 ProbValuation -hard-> clamp::clamp.nonneg
+ProbValuation -hard-> clamp::clamp.ofReal
 ProbValuation -hard-> clamp::clamp.ofReal_le
 ProbValuation -hard-> coeffMax
 ProbValuation -hard-> eta
@@ -2087,6 +2098,7 @@ ProfileData -hard-> clamp::clamp.continuous
 ProfileData -hard-> clamp::clamp.min_ofReal_ne_top
 ProfileData -hard-> clamp::clamp.mono
 ProfileData -hard-> clamp::clamp.nonneg
+ProfileData -hard-> clamp::clamp.ofReal
 ProfileData -hard-> clamp::clamp.ofReal_le
 ProfileData -hard-> coeffMax
 ProfileData -hard-> eta
@@ -2226,6 +2238,7 @@ ScottContinuous -hard-> clamp::clamp.continuous
 ScottContinuous -hard-> clamp::clamp.min_ofReal_ne_top
 ScottContinuous -hard-> clamp::clamp.mono
 ScottContinuous -hard-> clamp::clamp.nonneg
+ScottContinuous -hard-> clamp::clamp.ofReal
 ScottContinuous -hard-> clamp::clamp.ofReal_le
 ScottContinuous -hard-> coeffMax
 ScottContinuous -hard-> eta
@@ -2427,6 +2440,7 @@ ScottOpen -hard-> clamp::clamp.continuous
 ScottOpen -hard-> clamp::clamp.min_ofReal_ne_top
 ScottOpen -hard-> clamp::clamp.mono
 ScottOpen -hard-> clamp::clamp.nonneg
+ScottOpen -hard-> clamp::clamp.ofReal
 ScottOpen -hard-> clamp::clamp.ofReal_le
 ScottOpen -hard-> coeffMax
 ScottOpen -hard-> diffVal
@@ -2635,6 +2649,7 @@ SubprobSet -hard-> clamp::clamp.continuous
 SubprobSet -hard-> clamp::clamp.min_ofReal_ne_top
 SubprobSet -hard-> clamp::clamp.mono
 SubprobSet -hard-> clamp::clamp.nonneg
+SubprobSet -hard-> clamp::clamp.ofReal
 SubprobSet -hard-> clamp::clamp.ofReal_le
 SubprobSet -hard-> coeffMax
 SubprobSet -hard-> eta
@@ -2770,6 +2785,7 @@ SubprobValuation -hard-> clamp::clamp.continuous
 SubprobValuation -hard-> clamp::clamp.min_ofReal_ne_top
 SubprobValuation -hard-> clamp::clamp.mono
 SubprobValuation -hard-> clamp::clamp.nonneg
+SubprobValuation -hard-> clamp::clamp.ofReal
 SubprobValuation -hard-> clamp::clamp.ofReal_le
 SubprobValuation -hard-> coeffMax
 SubprobValuation -hard-> eta
@@ -2858,6 +2874,7 @@ TentParams -hard-> FPlus::FPlus.cross_transport_comp
 TentParams -hard-> FPlus::FPlus.mono
 TentParams -hard-> FPlusReal
 TentParams -hard-> FPlusReal::FPlusReal.continuous
+TentParams -hard-> FPlusReal::FPlusReal.cross_transport
 TentParams -hard-> FPlusReal::FPlusReal.diagonal_le_b_mul_R
 TentParams -hard-> FPlusReal::FPlusReal.diagonal_le_cap
 TentParams -hard-> FPlusReal::FPlusReal.le_b_mul_R
@@ -2908,6 +2925,7 @@ TentParams -hard-> clamp::clamp.continuous
 TentParams -hard-> clamp::clamp.min_ofReal_ne_top
 TentParams -hard-> clamp::clamp.mono
 TentParams -hard-> clamp::clamp.nonneg
+TentParams -hard-> clamp::clamp.ofReal
 TentParams -hard-> clamp::clamp.ofReal_le
 TentParams -hard-> coeffMax
 TentParams -hard-> eta
@@ -2949,6 +2967,7 @@ TentParams -hard-> wPlusReal::wPlusReal.eq_one_of_ge_a1
 TentParams -hard-> wPlusReal::wPlusReal.eq_one_of_gt_a1
 TentParams -hard-> wPlusReal::wPlusReal.eq_zero_of_le_a
 TentParams -hard-> wPlusReal::wPlusReal.le_one
+TentParams -hard-> wPlusReal::wPlusReal.min_a1
 TentParams -hard-> wPlusReal::wPlusReal.mono
 TentParams -hard-> wPlusReal::wPlusReal.nonneg
 TentParams -hard-> wTent
@@ -2959,16 +2978,21 @@ TentParams -hard-> wTent::wTent.le_one
 TentParams -hard-> wTent::wTent.nonneg
 TentParams -hard-> wTentReal
 TentParams -hard-> wTentReal::wTentReal.a1_le_K0
+TentParams -hard-> wTentReal::wTentReal.antitone_on_Ici_K0
 TentParams -hard-> wTentReal::wTentReal.b_mul_log_K_K0
 TentParams -hard-> wTentReal::wTentReal.continuous
 TentParams -hard-> wTentReal::wTentReal.eq_of_mem_frontier_Iic
 TentParams -hard-> wTentReal::wTentReal.eq_one_of_mem_plateau
+TentParams -hard-> wTentReal::wTentReal.eq_wPlus_of_le_K0
+TentParams -hard-> wTentReal::wTentReal.eq_zero_of_K_le
 TentParams -hard-> wTentReal::wTentReal.le_one
+TentParams -hard-> wTentReal::wTentReal.le_wPlus
 TentParams -hard-> wTentReal::wTentReal.nonneg
 TentParams -hard-> wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1
 TentParams::TentParams.K0_lt_K -hard-> TentParams
 TentParams::TentParams.K0_lt_K -uses-> wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0
 TentParams::TentParams.K0_lt_K -uses-> wTentReal::wTentReal.continuous
+TentParams::TentParams.K0_lt_K -uses-> wTentReal::wTentReal.eq_zero_of_K_le
 TentParams::TentParams.K0_pos -hard-> TentParams
 TentParams::TentParams.K0_pos -uses-> TentParams::TentParams.K0_lt_K
 TentParams::TentParams.K0_pos -uses-> wTentReal::wTentReal.le_one
@@ -3023,6 +3047,7 @@ WPlusReal -hard-> Component7::finset_pos_min_and_max
 WPlusReal -hard-> Component7::single_fs_pushforward_reach
 WPlusReal -hard-> FPlusReal
 WPlusReal -hard-> FPlusReal::FPlusReal.continuous
+WPlusReal -hard-> FPlusReal::FPlusReal.cross_transport
 WPlusReal -hard-> FPlusReal::FPlusReal.diagonal_le_b_mul_R
 WPlusReal -hard-> FPlusReal::FPlusReal.diagonal_le_cap
 WPlusReal -hard-> FPlusReal::FPlusReal.le_b_mul_R
@@ -3094,6 +3119,7 @@ WPlusReal::WPlusReal.continuous -uses-> FPlus::FPlus.continuous
 WPlusReal::WPlusReal.continuous -uses-> FPlusReal::FPlusReal.continuous
 WPlusReal::WPlusReal.continuous -hard-> WPlusReal
 WPlusReal::WPlusReal.continuous -uses-> psiBuf::psiBuf.continuous
+WPlusReal::WPlusReal.convex_upper -uses-> FPlusReal::FPlusReal.cross_transport
 WPlusReal::WPlusReal.convex_upper -uses-> FPlusReal::FPlusReal.mono_left
 WPlusReal::WPlusReal.convex_upper -uses-> FPlusReal::FPlusReal.mono_right
 WPlusReal::WPlusReal.convex_upper -hard-> WPlusReal
@@ -3252,6 +3278,7 @@ WayBelow -hard-> clamp::clamp.continuous
 WayBelow -hard-> clamp::clamp.min_ofReal_ne_top
 WayBelow -hard-> clamp::clamp.mono
 WayBelow -hard-> clamp::clamp.nonneg
+WayBelow -hard-> clamp::clamp.ofReal
 WayBelow -hard-> clamp::clamp.ofReal_le
 WayBelow -hard-> coeffMax
 WayBelow -hard-> dirac
@@ -3326,6 +3353,7 @@ WayBelow::WayBelow.le -hard-> WayBelow
 WayBelow::WayBelow.le -uses-> dirac::dirac.smul_wayBelow_of_wayBelow
 WayBelow::WayBelow.le_trans -uses-> ContValuation
 WayBelow::WayBelow.le_trans -uses-> ContinuousDcpo::WayBelow.interpolation
+WayBelow::WayBelow.le_trans -uses-> FPlusReal::FPlusReal.cross_transport
 WayBelow::WayBelow.le_trans -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests
 WayBelow::WayBelow.le_trans -uses-> IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow
 WayBelow::WayBelow.le_trans -hard-> WayBelow
@@ -3471,6 +3499,7 @@ anchor -hard-> clamp::clamp.continuous
 anchor -hard-> clamp::clamp.min_ofReal_ne_top
 anchor -hard-> clamp::clamp.mono
 anchor -hard-> clamp::clamp.nonneg
+anchor -hard-> clamp::clamp.ofReal
 anchor -hard-> clamp::clamp.ofReal_le
 anchor -hard-> coeffMax
 anchor -hard-> eta
@@ -3848,6 +3877,7 @@ cellC -hard-> clamp::clamp.continuous
 cellC -hard-> clamp::clamp.min_ofReal_ne_top
 cellC -hard-> clamp::clamp.mono
 cellC -hard-> clamp::clamp.nonneg
+cellC -hard-> clamp::clamp.ofReal
 cellC -hard-> clamp::clamp.ofReal_le
 cellC -hard-> coeffMax
 cellC -hard-> eta
@@ -4006,6 +4036,7 @@ cellVal -hard-> clamp::clamp.continuous
 cellVal -hard-> clamp::clamp.min_ofReal_ne_top
 cellVal -hard-> clamp::clamp.mono
 cellVal -hard-> clamp::clamp.nonneg
+cellVal -hard-> clamp::clamp.ofReal
 cellVal -hard-> clamp::clamp.ofReal_le
 cellVal -hard-> coeffMax
 cellVal -hard-> eta
@@ -4156,6 +4187,8 @@ clamp::clamp.nonneg -hard-> clamp
 clamp::clamp.nonneg -uses-> eta::eta.nonneg
 clamp::clamp.nonneg -uses-> wPlus::wPlus.nonneg
 clamp::clamp.nonneg -uses-> wTent::wTent.nonneg
+clamp::clamp.ofReal -uses-> FPlus::FPlus.cross_transport_comp
+clamp::clamp.ofReal -hard-> clamp
 clamp::clamp.ofReal_le -uses-> FPlus::FPlus.bound
 clamp::clamp.ofReal_le -hard-> clamp
 coeffMax -hard-> Component1
@@ -4321,6 +4354,7 @@ diffVal -hard-> clamp::clamp.continuous
 diffVal -hard-> clamp::clamp.min_ofReal_ne_top
 diffVal -hard-> clamp::clamp.mono
 diffVal -hard-> clamp::clamp.nonneg
+diffVal -hard-> clamp::clamp.ofReal
 diffVal -hard-> clamp::clamp.ofReal_le
 diffVal -hard-> coeffMax
 diffVal -hard-> eta
@@ -4516,6 +4550,7 @@ dirac -hard-> clamp::clamp.continuous
 dirac -hard-> clamp::clamp.min_ofReal_ne_top
 dirac -hard-> clamp::clamp.mono
 dirac -hard-> clamp::clamp.nonneg
+dirac -hard-> clamp::clamp.ofReal
 dirac -hard-> clamp::clamp.ofReal_le
 dirac -hard-> coeffMax
 dirac -hard-> eta
@@ -4977,6 +5012,7 @@ openA -hard-> clamp::clamp.continuous
 openA -hard-> clamp::clamp.min_ofReal_ne_top
 openA -hard-> clamp::clamp.mono
 openA -hard-> clamp::clamp.nonneg
+openA -hard-> clamp::clamp.ofReal
 openA -hard-> clamp::clamp.ofReal_le
 openA -hard-> coeffMax
 openA -hard-> eta
@@ -5099,6 +5135,7 @@ openB -hard-> clamp::clamp.continuous
 openB -hard-> clamp::clamp.min_ofReal_ne_top
 openB -hard-> clamp::clamp.mono
 openB -hard-> clamp::clamp.nonneg
+openB -hard-> clamp::clamp.ofReal
 openB -hard-> clamp::clamp.ofReal_le
 openB -hard-> coeffMax
 openB -hard-> eta
@@ -5303,6 +5340,7 @@ preimageUpperScottOpen -hard-> clamp::clamp.continuous
 preimageUpperScottOpen -hard-> clamp::clamp.min_ofReal_ne_top
 preimageUpperScottOpen -hard-> clamp::clamp.mono
 preimageUpperScottOpen -hard-> clamp::clamp.nonneg
+preimageUpperScottOpen -hard-> clamp::clamp.ofReal
 preimageUpperScottOpen -hard-> clamp::clamp.ofReal_le
 preimageUpperScottOpen -hard-> coeffMax
 preimageUpperScottOpen -hard-> eta
@@ -5426,6 +5464,7 @@ profile -hard-> clamp::clamp.continuous
 profile -hard-> clamp::clamp.min_ofReal_ne_top
 profile -hard-> clamp::clamp.mono
 profile -hard-> clamp::clamp.nonneg
+profile -hard-> clamp::clamp.ofReal
 profile -hard-> clamp::clamp.ofReal_le
 profile -hard-> coeffMax
 profile -hard-> eta
@@ -5580,6 +5619,7 @@ profileRange -hard-> clamp::clamp.continuous
 profileRange -hard-> clamp::clamp.min_ofReal_ne_top
 profileRange -hard-> clamp::clamp.mono
 profileRange -hard-> clamp::clamp.nonneg
+profileRange -hard-> clamp::clamp.ofReal
 profileRange -hard-> clamp::clamp.ofReal_le
 profileRange -hard-> coeffMax
 profileRange -hard-> eta
@@ -5704,6 +5744,7 @@ profileRep -hard-> clamp::clamp.continuous
 profileRep -hard-> clamp::clamp.min_ofReal_ne_top
 profileRep -hard-> clamp::clamp.mono
 profileRep -hard-> clamp::clamp.nonneg
+profileRep -hard-> clamp::clamp.ofReal
 profileRep -hard-> clamp::clamp.ofReal_le
 profileRep -hard-> coeffMax
 profileRep -hard-> eta
@@ -5999,6 +6040,7 @@ pushforward -hard-> clamp::clamp.continuous
 pushforward -hard-> clamp::clamp.min_ofReal_ne_top
 pushforward -hard-> clamp::clamp.mono
 pushforward -hard-> clamp::clamp.nonneg
+pushforward -hard-> clamp::clamp.ofReal
 pushforward -hard-> clamp::clamp.ofReal_le
 pushforward -hard-> coeffMax
 pushforward -hard-> eta
@@ -6369,6 +6411,7 @@ wPlusReal -hard-> Component7::finset_pos_min_and_max
 wPlusReal -hard-> Component7::single_fs_pushforward_reach
 wPlusReal -hard-> FPlusReal
 wPlusReal -hard-> FPlusReal::FPlusReal.continuous
+wPlusReal -hard-> FPlusReal::FPlusReal.cross_transport
 wPlusReal -hard-> FPlusReal::FPlusReal.diagonal_le_b_mul_R
 wPlusReal -hard-> FPlusReal::FPlusReal.diagonal_le_cap
 wPlusReal -hard-> FPlusReal::FPlusReal.le_b_mul_R
@@ -6444,11 +6487,15 @@ wPlusReal -hard-> wPlus::wPlus.le_one
 wPlusReal -hard-> wPlus::wPlus.nonneg
 wPlusReal -hard-> wTentReal
 wPlusReal -hard-> wTentReal::wTentReal.a1_le_K0
+wPlusReal -hard-> wTentReal::wTentReal.antitone_on_Ici_K0
 wPlusReal -hard-> wTentReal::wTentReal.b_mul_log_K_K0
 wPlusReal -hard-> wTentReal::wTentReal.continuous
 wPlusReal -hard-> wTentReal::wTentReal.eq_of_mem_frontier_Iic
 wPlusReal -hard-> wTentReal::wTentReal.eq_one_of_mem_plateau
+wPlusReal -hard-> wTentReal::wTentReal.eq_wPlus_of_le_K0
+wPlusReal -hard-> wTentReal::wTentReal.eq_zero_of_K_le
 wPlusReal -hard-> wTentReal::wTentReal.le_one
+wPlusReal -hard-> wTentReal::wTentReal.le_wPlus
 wPlusReal -hard-> wTentReal::wTentReal.nonneg
 wPlusReal -hard-> wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1
 wPlusReal::wPlusReal.b_mul_log_a1_a -uses-> WPlusReal::WPlusReal.antideriv_at_a1
@@ -6474,9 +6521,12 @@ wPlusReal::wPlusReal.eq_of_mem_frontier_Iic -uses-> WPlusReal::WPlusReal.eq_of_m
 wPlusReal::wPlusReal.eq_of_mem_frontier_Iic -hard-> wPlusReal
 wPlusReal::wPlusReal.eq_of_mem_frontier_Iic -uses-> wPlusReal::wPlusReal.continuous
 wPlusReal::wPlusReal.eq_of_mem_frontier_Iic -uses-> wTentReal::wTentReal.eq_of_mem_frontier_Iic
+wPlusReal::wPlusReal.eq_one_of_ge_a1 -uses-> FPlusReal::FPlusReal.cross_transport
 wPlusReal::wPlusReal.eq_one_of_ge_a1 -uses-> wPlus::wPlus.eq_one_on_plateau
 wPlusReal::wPlusReal.eq_one_of_ge_a1 -hard-> wPlusReal
+wPlusReal::wPlusReal.eq_one_of_ge_a1 -uses-> wPlusReal::wPlusReal.min_a1
 wPlusReal::wPlusReal.eq_one_of_ge_a1 -uses-> wTentReal::wTentReal.eq_one_of_mem_plateau
+wPlusReal::wPlusReal.eq_one_of_ge_a1 -uses-> wTentReal::wTentReal.le_wPlus
 wPlusReal::wPlusReal.eq_one_of_gt_a1 -uses-> FPlusReal::FPlusReal.diagonal_le_b_mul_R
 wPlusReal::wPlusReal.eq_one_of_gt_a1 -uses-> FPlusReal::FPlusReal.diagonal_le_cap
 wPlusReal::wPlusReal.eq_one_of_gt_a1 -hard-> wPlusReal
@@ -6487,11 +6537,14 @@ wPlusReal::wPlusReal.eq_zero_of_le_a -uses-> WPlusReal::WPlusReal.convex_upper
 wPlusReal::wPlusReal.eq_zero_of_le_a -uses-> WPlusReal::WPlusReal.eq_zero_of_le_a
 wPlusReal::wPlusReal.eq_zero_of_le_a -hard-> wPlusReal
 wPlusReal::wPlusReal.eq_zero_of_le_a -uses-> wPlusReal::wPlusReal.mono
+wPlusReal::wPlusReal.le_one -uses-> FPlusReal::FPlusReal.cross_transport
 wPlusReal::wPlusReal.le_one -uses-> wPlus::wPlus.le_one
 wPlusReal::wPlusReal.le_one -hard-> wPlusReal
 wPlusReal::wPlusReal.le_one -uses-> wPlusReal::wPlusReal.mono
 wPlusReal::wPlusReal.le_one -uses-> wTent::wTent.le_one
 wPlusReal::wPlusReal.le_one -uses-> wTentReal::wTentReal.le_one
+wPlusReal::wPlusReal.min_a1 -uses-> FPlus::FPlus.cross_transport_comp
+wPlusReal::wPlusReal.min_a1 -hard-> wPlusReal
 wPlusReal::wPlusReal.mono -uses-> FPlus::FPlus.mono
 wPlusReal::wPlusReal.mono -uses-> FPlusReal::FPlusReal.mono_left
 wPlusReal::wPlusReal.mono -uses-> FPlusReal::FPlusReal.mono_right
@@ -6504,6 +6557,7 @@ wPlusReal::wPlusReal.nonneg -uses-> wPlus::wPlus.nonneg
 wPlusReal::wPlusReal.nonneg -hard-> wPlusReal
 wPlusReal::wPlusReal.nonneg -uses-> wPlusReal::wPlusReal.mono
 wPlusReal::wPlusReal.nonneg -uses-> wTent::wTent.nonneg
+wPlusReal::wPlusReal.nonneg -uses-> wTentReal::wTentReal.le_wPlus
 wPlusReal::wPlusReal.nonneg -uses-> wTentReal::wTentReal.nonneg
 wTent -hard-> Component1
 wTent -hard-> Component1::batch_reaching_list
@@ -6641,6 +6695,22 @@ wTentReal -hard-> Component7::component7_batch_reaching
 wTentReal -hard-> Component7::fin_batch_fs_pushforward_reach
 wTentReal -hard-> Component7::finset_pos_min_and_max
 wTentReal -hard-> Component7::single_fs_pushforward_reach
+wTentReal -hard-> FPlus
+wTentReal -hard-> FPlus::FPlus.bound
+wTentReal -hard-> FPlus::FPlus.continuous
+wTentReal -hard-> FPlus::FPlus.cross_transport_comp
+wTentReal -hard-> FPlus::FPlus.mono
+wTentReal -hard-> FPlusReal
+wTentReal -hard-> FPlusReal::FPlusReal.continuous
+wTentReal -hard-> FPlusReal::FPlusReal.cross_transport
+wTentReal -hard-> FPlusReal::FPlusReal.diagonal_le_b_mul_R
+wTentReal -hard-> FPlusReal::FPlusReal.diagonal_le_cap
+wTentReal -hard-> FPlusReal::FPlusReal.le_b_mul_R
+wTentReal -hard-> FPlusReal::FPlusReal.le_cap
+wTentReal -hard-> FPlusReal::FPlusReal.le_diag
+wTentReal -hard-> FPlusReal::FPlusReal.mono_left
+wTentReal -hard-> FPlusReal::FPlusReal.mono_right
+wTentReal -hard-> FPlusReal::FPlusReal.nonneg
 wTentReal -hard-> Main
 wTentReal -hard-> Main::V_isFS
 wTentReal -hard-> Main::V_le_one_isFS
@@ -6698,11 +6768,17 @@ wTentReal -hard-> wTent::wTent.eq_one_on_plateau
 wTentReal -hard-> wTent::wTent.le_one
 wTentReal -hard-> wTent::wTent.nonneg
 wTentReal::wTentReal.a1_le_K0 -hard-> wTentReal
+wTentReal::wTentReal.a1_le_K0 -uses-> wTentReal::wTentReal.antitone_on_Ici_K0
 wTentReal::wTentReal.a1_le_K0 -uses-> wTentReal::wTentReal.continuous
+wTentReal::wTentReal.a1_le_K0 -uses-> wTentReal::wTentReal.le_wPlus
+wTentReal::wTentReal.antitone_on_Ici_K0 -uses-> FPlusReal::FPlusReal.cross_transport
+wTentReal::wTentReal.antitone_on_Ici_K0 -hard-> wTentReal
 wTentReal::wTentReal.b_mul_log_K_K0 -hard-> wTentReal
 wTentReal::wTentReal.b_mul_log_K_K0 -uses-> wTentReal::wTentReal.continuous
 wTentReal::wTentReal.b_mul_log_K_K0 -uses-> wTentReal::wTentReal.le_one
+wTentReal::wTentReal.b_mul_log_K_K0 -uses-> wTentReal::wTentReal.le_wPlus
 wTentReal::wTentReal.continuous -uses-> FPlus::FPlus.continuous
+wTentReal::wTentReal.continuous -uses-> FPlusReal::FPlusReal.continuous
 wTentReal::wTentReal.continuous -uses-> psiBuf::psiBuf.continuous
 wTentReal::wTentReal.continuous -uses-> wTent::wTent.continuous
 wTentReal::wTentReal.continuous -hard-> wTentReal
@@ -6710,10 +6786,21 @@ wTentReal::wTentReal.eq_of_mem_frontier_Iic -hard-> wTentReal
 wTentReal::wTentReal.eq_of_mem_frontier_Iic -uses-> wTentReal::wTentReal.continuous
 wTentReal::wTentReal.eq_one_of_mem_plateau -uses-> wTent::wTent.eq_one_on_plateau
 wTentReal::wTentReal.eq_one_of_mem_plateau -hard-> wTentReal
+wTentReal::wTentReal.eq_one_of_mem_plateau -uses-> wTentReal::wTentReal.antitone_on_Ici_K0
+wTentReal::wTentReal.eq_wPlus_of_le_K0 -uses-> FPlusReal::FPlusReal.cross_transport
+wTentReal::wTentReal.eq_wPlus_of_le_K0 -hard-> wTentReal
+wTentReal::wTentReal.eq_zero_of_K_le -uses-> FPlus::FPlus.cross_transport_comp
+wTentReal::wTentReal.eq_zero_of_K_le -hard-> wTentReal
+wTentReal::wTentReal.eq_zero_of_K_le -uses-> wTentReal::wTentReal.antitone_on_Ici_K0
 wTentReal::wTentReal.le_one -uses-> wTent::wTent.le_one
 wTentReal::wTentReal.le_one -hard-> wTentReal
+wTentReal::wTentReal.le_one -uses-> wTentReal::wTentReal.antitone_on_Ici_K0
+wTentReal::wTentReal.le_wPlus -uses-> FPlusReal::FPlusReal.cross_transport
+wTentReal::wTentReal.le_wPlus -hard-> wTentReal
+wTentReal::wTentReal.nonneg -uses-> FPlusReal::FPlusReal.nonneg
 wTentReal::wTentReal.nonneg -uses-> eta::eta.nonneg
 wTentReal::wTentReal.nonneg -uses-> wTent::wTent.nonneg
 wTentReal::wTentReal.nonneg -hard-> wTentReal
+wTentReal::wTentReal.nonneg -uses-> wTentReal::wTentReal.antitone_on_Ici_K0
 wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1 -hard-> wTentReal
 wTentReal::wTentReal.wPlusReal_eq_one_of_ge_a1 -uses-> wTentReal::wTentReal.continuous

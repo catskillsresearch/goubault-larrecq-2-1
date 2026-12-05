@@ -262,7 +262,6 @@
   ],
   "FPlus::FPlus.cross_transport_comp": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -272,6 +271,11 @@
    "Quot.sound"
   ],
   "FPlusReal::FPlusReal.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.cross_transport": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -765,6 +769,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "clamp::clamp.ofReal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "clamp::clamp.ofReal_le": [
    "propext",
    "Classical.choice",
@@ -1066,6 +1075,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "wPlusReal::wPlusReal.min_a1": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "wPlusReal::wPlusReal.mono": [
    "propext",
    "Classical.choice",
@@ -1101,6 +1115,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "wTentReal::wTentReal.antitone_on_Ici_K0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "wTentReal::wTentReal.b_mul_log_K_K0": [
    "propext",
    "Classical.choice",
@@ -1116,7 +1135,22 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "wTentReal::wTentReal.eq_wPlus_of_le_K0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.eq_zero_of_K_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "wTentReal::wTentReal.le_one": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.le_wPlus": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -1127,5 +1161,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T05:40:40Z"
+ "generated": "2026-12-05T05:45:34Z"
 }

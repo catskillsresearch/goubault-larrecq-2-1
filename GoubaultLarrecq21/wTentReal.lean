@@ -118,6 +118,75 @@ theorem eq_one_of_mem_plateau (p : TentParams) {x : ℝ} (ha1 : p.a1 ≤ x) (hK0
   simp only [hK0, ↓reduceIte]
   exact wPlusReal.eq_one_of_ge_a1 p ha1
 
+theorem eq_wPlus_of_le_K0 (p : TentParams) {x : ℝ} (hx : x ≤ p.K0) : wTentReal p x = wPlusReal p x := by
+  unfold wTentReal
+  simp [hx]
+
+/-- **Subgoal** (wTentReal): vanishing above `K` (passs1 `wTentReal_eq_zero_of_K_le`). -/
+theorem eq_zero_of_K_le (p : TentParams) {x : ℝ} (hx : p.K ≤ x) : wTentReal p x = 0 := by
+  unfold wTentReal
+  rcases lt_or_eq_of_le hx with hxK | hxK
+  · have hxK0 : ¬ x ≤ p.K0 := fun h => by linarith [hxK, h, TentParams.K0_lt_K p]
+    simpa [wTentReal, hxK0, not_le.mpr hxK]
+  · subst hxK
+    simp [wTentReal, not_le.mpr (TentParams.K0_lt_K p), le_rfl]
+
+theorem le_wPlus (p : TentParams) (x : ℝ) : wTentReal p x ≤ wPlusReal p x := by
+  unfold wTentReal
+  split_ifs with hK0 hK
+  · rfl
+  · have hx : p.K0 < x := lt_of_not_ge hK0
+    have ha1x : p.a1 ≤ x := (a1_le_K0 p).trans hx.le
+    rw [show wPlusReal p x = 1 from wPlusReal.eq_one_of_ge_a1 p ha1x]
+    have hxpos : 0 < x := lt_trans p.K0_pos hx
+    have hdiv : p.K / x ≤ p.K / p.K0 := by
+      rw [div_le_div_iff₀ hxpos p.K0_pos]
+      exact mul_le_mul_of_nonneg_left hx.le p.K_pos.le
+    have log_le : Real.log (p.K / x) ≤ Real.log (p.K / p.K0) := by
+      rw [Real.log_le_log_iff (div_pos p.K_pos hxpos) (div_pos p.K_pos p.K0_pos)]
+      exact hdiv
+    calc p.b * Real.log (p.K / x) ≤ p.b * Real.log (p.K / p.K0) :=
+        mul_le_mul_of_nonneg_left log_le p.hb.le
+      _ = 1 := b_mul_log_K_K0 p
+  · simpa using wPlusReal.nonneg p x
+
+/-- **Subgoal** (wTentReal): antitone on `{x | K₀ ≤ x}` (passs1 `wTentReal_antitone_on_Ici_K0`). -/
+theorem antitone_on_Ici_K0 (p : TentParams) {x y : ℝ} (hxK0 : p.K0 ≤ x) (hxy : x ≤ y) :
+    wTentReal p y ≤ wTentReal p x := by
+  by_cases hyK : p.K < y
+  · simpa [eq_zero_of_K_le p (le_of_lt hyK)] using nonneg p x
+  · have hyKle : y ≤ p.K := le_of_not_gt hyK
+    have hxKle : x ≤ p.K := hxy.trans hyKle
+    rcases eq_or_lt_of_le hxy with rfl | hxylt
+    · simp
+    rcases lt_or_eq_of_le hxK0 with hxK0lt | hxK0rfl
+    · have hxyK0 : p.K0 < y := lt_of_lt_of_le hxK0lt hxy
+      have hw_y : wTentReal p y = p.b * Real.log (p.K / y) := by
+        unfold wTentReal
+        simp [not_le.mpr hxyK0, hyKle]
+      have hw_x : wTentReal p x = p.b * Real.log (p.K / x) := by
+        unfold wTentReal
+        simp [not_le.mpr hxK0lt, hxKle]
+      rw [hw_y, hw_x]
+      have hxpos : 0 < x := lt_trans p.K0_pos hxK0lt
+      have hypos : 0 < y := lt_trans hxpos hxylt
+      have hdiv : p.K / y ≤ p.K / x :=
+        (div_le_div_iff₀ hypos hxpos).mpr (mul_le_mul_of_nonneg_left hxylt.le p.K_pos.le)
+      have hlog := (Real.log_le_log_iff (div_pos p.K_pos hypos) (div_pos p.K_pos hxpos)).mpr hdiv
+      exact mul_le_mul_of_nonneg_left hlog p.hb.le
+    · subst hxK0rfl
+      rcases le_or_gt y p.K0 with hyK0le | hyK0lt
+      · have hyK0 : y = p.K0 := le_antisymm hyK0le hxy
+        subst hyK0
+        simp [wTentReal]
+      · have hw0 : wTentReal p p.K0 = 1 :=
+          eq_one_of_mem_plateau p (a1_le_K0 p) le_rfl
+        have hle1 := le_one p y
+        rw [hw0]
+        unfold wTentReal at hle1 ⊢
+        simp only [not_le.mpr hyK0lt, hyKle, le_rfl] at hle1 ⊢
+        exact hle1
+
 end wTentReal
 
 end GoubaultLarrecq21

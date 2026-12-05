@@ -79,6 +79,19 @@ theorem clamp_eq_of_ofReal_le {C : ℝ} (hC : 0 ≤ C) {r : ℝ≥0∞} (hr : EN
   · rw [min_eq_right hr]
     exact ENNReal.toReal_ofReal hC
 
+/-- **Subgoal** (clamp): `clamp C (ofReal x) = min x C` for `x, C ≥ 0`. -/
+theorem ofReal {C x : ℝ} (hC : 0 ≤ C) (hx : 0 ≤ x) :
+    clamp C (ENNReal.ofReal x) = min x C := by
+  rcases le_total x C with hxC | hCx
+  · dsimp [clamp]
+    rw [show min (ENNReal.ofReal x) (ENNReal.ofReal C) = ENNReal.ofReal x from
+      min_eq_left (ENNReal.ofReal_le_ofReal hxC), ENNReal.toReal_ofReal hx]
+    simp [min_eq_left hxC]
+  · dsimp [clamp]
+    rw [show min (ENNReal.ofReal x) (ENNReal.ofReal C) = ENNReal.ofReal C from
+      min_eq_right (ENNReal.ofReal_le_ofReal hCx), ENNReal.toReal_ofReal hC]
+    simp [min_eq_right hCx]
+
 /-- **Subgoal** (clamp): `ofReal (clamp C r) ≤ r`. -/
 theorem ofReal_le (C : ℝ) (r : ℝ≥0∞) : ENNReal.ofReal (clamp C r) ≤ r := by
   dsimp [clamp]

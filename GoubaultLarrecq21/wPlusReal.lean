@@ -109,6 +109,12 @@ theorem eq_one_of_ge_a1 (p : TentParams) {x : ℝ} (hx : p.a1 ≤ x) : wPlusReal
   · simp [not_le.mpr (TentParams.a_lt_a1 p), b_mul_log_a1_a]
   · simp [not_le.mpr (lt_trans (TentParams.a_lt_a1 p) hxgt), not_le.mpr hxgt]
 
+/-- Plateau identity `w_+(min x a₁) = w_+(x)` (passs1 `wPlusReal_min_a1`). -/
+theorem min_a1 (p : TentParams) (x : ℝ) : wPlusReal p (min x p.a1) = wPlusReal p x := by
+  rcases le_total x p.a1 with hx | hx
+  · simp [wPlusReal, hx]
+  · rw [min_eq_right hx, eq_one_of_ge_a1 p hx, eq_one_of_ge_a1 p le_rfl]
+
 /-- **Subgoal** (wPlusReal): monotonicity on `ℝ`. -/
 theorem mono (p : TentParams) : Monotone (wPlusReal p) := by
   intro x y hxy

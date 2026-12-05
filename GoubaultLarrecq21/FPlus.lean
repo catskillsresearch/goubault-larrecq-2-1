@@ -9,6 +9,7 @@ public import GoubaultLarrecq21.TentParams
 public import GoubaultLarrecq21.clamp
 public import GoubaultLarrecq21.FPlusReal
 public import GoubaultLarrecq21.wTent
+public import GoubaultLarrecq21.wTentReal
 
 @[expose] public section
 
@@ -57,7 +58,26 @@ theorem cross_transport_comp (p : TentParams) {t q R : ℝ}
     (ht : 0 ≤ t) (hq : 0 ≤ q) (hle : t + q ≤ R) :
     FPlus p (ENNReal.ofReal R) (ENNReal.ofReal (t + q)) -
       FPlus p (ENNReal.ofReal R) (ENNReal.ofReal t) ≥
-      q * max (wTent p (ENNReal.ofReal R) - wTent p (ENNReal.ofReal (t + q))) 0 := sorry
+      q * max (wTent p (ENNReal.ofReal R) - wTent p (ENNReal.ofReal (t + q))) 0 := by
+  have htq : 0 ≤ t + q := add_nonneg ht hq
+  have hR : 0 ≤ R := htq.trans hle
+  have ha1 : 0 ≤ p.a1 := le_of_lt p.a1_pos
+  have hK : 0 ≤ p.K := le_of_lt p.K_pos
+  simp only [FPlus, wTent, clamp.ofReal ha1 hR, clamp.ofReal ha1 ht, clamp.ofReal ha1 htq,
+    clamp.ofReal hK hR, clamp.ofReal hK htq]
+  have hF : ∀ s : ℝ, FPlusReal p (min R p.a1) (min s p.a1) = FPlusReal p R s := by
+    intro s
+    simp only [FPlusReal, wPlusReal.min_a1]
+    have hmin : min (min (min s p.a1) (min R p.a1)) p.a1 = min (min s R) p.a1 := by
+      ac_rfl
+    rw [hmin]
+  have hW : ∀ x : ℝ, wTentReal p (min x p.K) = wTentReal p x := by
+    intro x
+    rcases le_total x p.K with h | h
+    · rw [min_eq_left h]
+    · rw [min_eq_right h, wTentReal.eq_zero_of_K_le p le_rfl, wTentReal.eq_zero_of_K_le p h]
+  rw [hF (t + q), hF t, hW R, hW (t + q)]
+  exact FPlusReal.cross_transport p ht hq hle
 
 /-- **Subgoal** (FPlus): continuity on `ℝ≥0∞ × ℝ≥0∞`. -/
 theorem continuous (p : TentParams) :
