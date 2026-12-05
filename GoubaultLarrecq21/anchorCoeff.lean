@@ -60,6 +60,12 @@ noncomputable def anchorCoeff {D : Type*} [Dcpo D] {f : D → D} (P : ProfileDat
 
 namespace anchorCoeff
 
+/-- **Subgoal** (anchorCoeff): nonnegativity (passs1 `anchorCoeff_nonneg`). -/
+theorem nonneg {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (hEta : eta P p < 1 / 2) (μ : ContValuation D) (S : Finset D) : 0 ≤ anchorCoeff P p μ S := by
+  unfold anchorCoeff
+  exact add_nonneg (rawCoeff.nonneg P p hEta μ S) (kappa.nonneg P p hEta μ S)
+
 end anchorCoeff
 
 end GoubaultLarrecq21
