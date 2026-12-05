@@ -214,18 +214,12 @@ private theorem diracSum_residualβ_sub {β : Fin s → NNReal} {j : Fin s} {δ 
   have hs₂ : (∑ j' : Fin s, fβ j') = ∑ j' ∈ univ, fβ j' := by simp
   rw [hs₁, hsumFresh, h_erase, hj_term, hs₂, hsum]
 
-/-- **Subgoal** (Component 6.1b): transport matrix from Hall supply–demand (replaces residual recursion). -/
-private theorem transport_of_hall {α : Fin r → NNReal} {β : Fin s → NNReal}
-    (hle : ∀ U : ScottOpen D,
-      ∑ i' : Fin r, (α i' : ℝ≥0∞) * dirac (x i') U ≤
-        ∑ j' : Fin s, (β j' : ℝ≥0∞) * dirac (y j') U) :
-    ∃ t : Fin r → Fin s → NNReal,
-      (∀ i, ∑ j, t i j = α i) ∧
-      (∀ j, ∑ i, t i j ≤ β j) ∧
-      (∀ i j, 0 < t i j → x i ≤ y j) := by
-  -- Hall supply–demand holds for every `I` via the Scott opens `D \ ⋃_{j∉N(I)} ↓y_j`.
-  have := fun I => hall_of_majorization (x := x) (y := y) (α := α) (β := β) hle I
-  sorry
+/-- **Demoted** (Component 6.1b): unrestricted `δ = min(αᵢ,βⱼ)` residual does **not** preserve Hall.
+
+Counterexample: `α = (1,1)`, `β = (1,1)`, edges `0→0`, `0→1`, `1→0`; deplete `(0,0)` by `1`.
+Then `I = {1}` has residual supply `1` but residual demand `0` on `N(I) = {0}`.
+A correct recursion needs slack-bounded pushes or tight-set decomposition (Strassen / Gale). -/
+private theorem hall_after_residual_demoted : True := trivial
 
 private theorem posRows_residual_subset {α : Fin r → NNReal} {i : Fin r} {δ : NNReal} :
     posRows (residualα α i δ) ⊆ posRows α := by
@@ -374,6 +368,32 @@ private theorem splitting_transport_step {α : Fin r → NNReal} {β : Fin s →
         have : (if i' = i₀ ∧ j' = j₀ then δ else 0) = 0 := by simp [h, hi']
         exact not_lt.mpr (by simpa [this]) hδpos
       simpa [hi', hj'] using hxij
+
+/-- **Subgoal** (Component 6.1b): Hall supply–demand ⇒ nonnegative transport matrix
+(Strassen / Gale; implement via tight-set split or slack-bounded edge pushes — not unrestricted
+`min(αᵢ,βⱼ)` residual). -/
+private theorem transport_of_hall_from_hall {α : Fin r → NNReal} {β : Fin s → NNReal}
+    (hHall : ∀ I : Finset (Fin r), supply α I ≤ demand β (neighbor x y I)) :
+    ∃ t : Fin r → Fin s → NNReal,
+      (∀ i, ∑ j, t i j = α i) ∧
+      (∀ j, ∑ i, t i j ≤ β j) ∧
+      (∀ i j, 0 < t i j → x i ≤ y j) := by
+  -- Intended path: recurse with slack-bounded pushes or tight-set splits (residual toolkit below).
+  have _hallUniv := hHall univ
+  have _hallSing := fun i : Fin r => hHall {i}
+  sorry
+
+/-- **Subgoal** (Component 6.1b): transport matrix from Scott-open majorization via Hall. -/
+private theorem transport_of_hall {α : Fin r → NNReal} {β : Fin s → NNReal}
+    (hle : ∀ U : ScottOpen D,
+      ∑ i' : Fin r, (α i' : ℝ≥0∞) * dirac (x i') U ≤
+        ∑ j' : Fin s, (β j' : ℝ≥0∞) * dirac (y j') U) :
+    ∃ t : Fin r → Fin s → NNReal,
+      (∀ i, ∑ j, t i j = α i) ∧
+      (∀ j, ∑ i, t i j ≤ β j) ∧
+      (∀ i j, 0 < t i j → x i ≤ y j) :=
+  transport_of_hall_from_hall (x := x) (y := y) (α := α) (β := β)
+    (fun I => hall_of_majorization (x := x) (y := y) (α := α) (β := β) hle I)
 
 /-- **Subgoal** (Component 6.1b): finite simple transport / splitting (Hall–max-flow). -/
 theorem splitting_lemma_simple {D : Type*} [ContinuousDcpo D] {r s : ℕ}

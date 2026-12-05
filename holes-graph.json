@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T12:15:03Z",
+ "updated": "2026-12-05T12:18:06Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 28,
+ "sorryCount": 27,
  "counts": {
-  "open": 28,
-  "blocked": 13,
-  "provisional": 5,
-  "done": 409
+  "open": 27,
+  "blocked": 12,
+  "provisional": 7,
+  "done": 411
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 13,
-  "provisional": 1,
+  "blocked": 12,
+  "provisional": 2,
   "done": 60
  },
  "subgoalCounts": {
-  "open": 28,
+  "open": 27,
   "blocked": 0,
-  "provisional": 4,
-  "done": 349
+  "provisional": 5,
+  "done": 351
  },
  "untagged": [
   "Component1::component1_square_saturation",
@@ -35,6 +35,7 @@
   "FPlusReal::FPlusReal.nonneg",
   "IsFSDomain::IsFSDomain.closed_under_retract",
   "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet",
+  "Misc::mul_log_div_le_sub",
   "ProfileData::ProfileData.B_sub_A",
   "ProfileData::ProfileData.k_eq_profile",
   "ProfileData::ProfileData.mem_R",
@@ -95,6 +96,7 @@
   "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
   "splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le",
   "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor",
+  "splittingLemmaSimple::splittingLemmaSimple.hall_after_residual_demoted",
   "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_singleton_le",
   "splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single",
   "splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset",
@@ -4793,17 +4795,15 @@
    "sectionTitle": "Auxiliary",
    "paper": null,
    "file": "GoubaultLarrecq21/Misc.lean",
-   "sorryCount": 1,
-   "holes": [
-    "mul_log_div_le_sub"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": false,
    "kind": "goal",
-   "status": "blocked",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -4860,13 +4860,12 @@
     "wTentReal"
    ],
    "blockers": [
-    "Misc::mul_log_div_le_sub",
     "approxOp",
     "gridMesh",
     "gridVal",
     "sqFamily"
    ],
-   "detail": "1 sorry: mul_log_div_le_sub"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · No sorry; not yet in VERIFIED (build + review, then add)."
   },
   {
    "id": "Misc::mul_log_div_le_sub",
@@ -4874,45 +4873,29 @@
    "kind": "subgoal",
    "section": "Misc",
    "sectionTitle": "Auxiliary",
-   "paper": "subgoal of mul_log_div_le_sub",
+   "paper": "subgoal of Misc",
    "parentGoal": "Misc",
-   "tagged": true,
+   "tagged": false,
    "file": "GoubaultLarrecq21/Misc.lean",
-   "sorryCount": 1,
-   "holes": [
-    "mul_log_div_le_sub"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (mul_log_div_le_sub): open tip — body contains `sorry`.",
+   "doc": "Re-export of the elementary log inequality (proved in `WPlusReal`).",
    "axioms": [
-    "sorryAx"
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "WPlusReal::WPlusReal.mul_log_div_le_sub"
    ],
    "blockers": [],
-   "detail": "sorry: mul_log_div_le_sub — subgoal of mul_log_div_le_sub (in Misc) · axioms: sorryAx",
-   "difficulty": {
-    "score": 14.7,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "4 tokens; 0 binders; cites 1",
-    "features": {
-     "tokens": 4,
-     "binders": 0,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: mul_log_div_le_sub — subgoal of Misc (in Misc) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "ProbValuation",
@@ -12038,11 +12021,11 @@
    "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
    "sorryCount": 1,
    "holes": [
-    "transport_of_hall"
+    "transport_of_hall_from_hall"
    ],
    "declKinds": {
     "def": 8,
-    "theorem": 16
+    "theorem": 18
    },
    "paperGoal": false,
    "verified": false,
@@ -12063,6 +12046,7 @@
     "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
     "splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le",
     "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor",
+    "splittingLemmaSimple::splittingLemmaSimple.hall_after_residual_demoted",
     "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
     "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_singleton_le",
     "splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single",
@@ -12071,13 +12055,15 @@
     "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
     "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
     "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
-    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
+    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
+    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
    ],
    "blockers": [
     "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
-    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
+    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
+    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
    ],
-   "detail": "1 sorry: transport_of_hall"
+   "detail": "1 sorry: transport_of_hall_from_hall"
   },
   {
    "id": "splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset",
@@ -12257,6 +12243,29 @@
    ],
    "blockers": [],
    "detail": "proved: splittingLemmaSimple.exists_positive_neighbor — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.hall_after_residual_demoted",
+   "label": "hall_after_residual_demoted",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of splittingLemmaSimple",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Demoted** (Component 6.1b): unrestricted `δ = min(αᵢ,βⱼ)` residual does **not** preserve Hall. Counterexample: `α = (1,1)`, `β = (1,1)`, edges `0→0`, `0→1`, `1→0`; deplete `(0,0)` by `1`. Then `I = {1}` has residual supply `1` but residual demand `0` on `N(I) = {0}`. A correct recursion needs slack-bounded pushes or tight-set decomposition (Strassen / Gale).",
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: splittingLemmaSimple.hall_after_residual_demoted — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
@@ -12476,31 +12485,57 @@
    "parentGoal": "splittingLemmaSimple",
    "tagged": true,
    "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1b): transport matrix from Scott-open majorization via Hall.",
+   "status": "provisional",
+   "deps": [
+    "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
+    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
+   ],
+   "blockers": [
+    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: splittingLemmaSimple.transport_of_hall — subgoal of Component 6.1b (in splittingLemmaSimple)"
+  },
+  {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall",
+   "label": "transport_of_hall_from_hall",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of Component 6.1b",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
    "sorryCount": 1,
    "holes": [
-    "splittingLemmaSimple.transport_of_hall"
+    "splittingLemmaSimple.transport_of_hall_from_hall"
    ],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (Component 6.1b): transport matrix from Hall supply–demand (replaces residual recursion).",
+   "doc": "**Subgoal** (Component 6.1b): Hall supply–demand ⇒ nonnegative transport matrix (Strassen / Gale; implement via tight-set split or slack-bounded edge pushes — not unrestricted `min(αᵢ,βⱼ)` residual).",
    "status": "open",
-   "deps": [
-    "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization"
-   ],
+   "deps": [],
    "blockers": [],
-   "detail": "sorry: splittingLemmaSimple.transport_of_hall — subgoal of Component 6.1b (in splittingLemmaSimple)",
+   "detail": "sorry: splittingLemmaSimple.transport_of_hall_from_hall — subgoal of Component 6.1b (in splittingLemmaSimple)",
    "difficulty": {
-    "score": 44.0,
+    "score": 40.0,
     "tier": "T3",
     "tierName": "medium",
-    "reason": "0 tokens; 0 binders; cites 1; heavy: component",
+    "reason": "0 tokens; 0 binders; cites 0; heavy: component",
     "features": {
      "tokens": 0,
      "binders": 0,
-     "uses": 1,
+     "uses": 0,
      "deep": 0,
      "heavy": [
       "component"
@@ -26297,6 +26332,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_after_residual_demoted",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
@@ -26364,6 +26404,16 @@
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
    "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
+   "kind": "uses"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
    "kind": "uses"
   },
   {
@@ -31038,6 +31088,10 @@
    "to": "splittingLemmaSimple"
   },
   {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_after_residual_demoted",
+   "to": "splittingLemmaSimple"
+  },
+  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
    "to": "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor"
   },
@@ -31076,6 +31130,10 @@
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
    "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
   },
   {
    "from": "sqFamily",
@@ -31916,7 +31974,7 @@
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 15,
+   "T1": 14,
    "T2": 0,
    "T3": 5,
    "T4": 7,

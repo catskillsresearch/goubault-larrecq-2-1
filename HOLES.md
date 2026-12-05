@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T12:15:03Z  
-**`sorry` occurrences:** 28 · 28 open · 13 blocked · 409 done + 5 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 13, 'provisional': 1, 'done': 60} · subgoals {'open': 28, 'blocked': 0, 'provisional': 4, 'done': 349} · 13 file(s) with `sorry`.
+**Updated:** 2026-12-05T12:18:06Z  
+**`sorry` occurrences:** 27 · 27 open · 12 blocked · 411 done + 7 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 12, 'provisional': 2, 'done': 60} · subgoals {'open': 27, 'blocked': 0, 'provisional': 5, 'done': 351} · 12 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -137,7 +137,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | open | `Main::V_one_isFS_of_pointed` | subgoal of V_one_isFS_of_pointed | 1 |
 | open | `Main::V_one_twoPoint_not_FS` | subgoal of V_one_twoPoint_not_FS | 1 |
 | open | `Main::prob_retract_of_subprob` | subgoal of prob_retract_of_subprob | 1 |
-| open | `Misc::mul_log_div_le_sub` | subgoal of mul_log_div_le_sub | 1 |
+| done | `Misc::mul_log_div_le_sub` | subgoal of Misc (untagged) | 0 |
 | done | `ProfileData::ProfileData.B_sub_A` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
 | done | `ProfileData::ProfileData.k_eq_profile` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
 | done | `ProfileData::ProfileData.mem_R` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
@@ -312,6 +312,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub` | subgoal of splittingLemmaSimple (untagged) | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le` | subgoal of splittingLemmaSimple (untagged) | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.hall_after_residual_demoted` | subgoal of splittingLemmaSimple (untagged) | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization` | subgoal of Component 6.1b | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_singleton_le` | subgoal of splittingLemmaSimple (untagged) | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single` | subgoal of splittingLemmaSimple (untagged) | 0 |
@@ -320,7 +321,8 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | provisional | `splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple` | subgoal of Component 6.1b | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step` | subgoal of splittingLemmaSimple (untagged) | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt` | subgoal of splittingLemmaSimple (untagged) | 0 |
-| open | `splittingLemmaSimple::splittingLemmaSimple.transport_of_hall` | subgoal of Component 6.1b | 1 |
+| provisional | `splittingLemmaSimple::splittingLemmaSimple.transport_of_hall` | subgoal of Component 6.1b | 0 |
+| open | `splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall` | subgoal of Component 6.1b | 1 |
 | open | `sqFamily::sqFamily.directed` | subgoal of directed | 1 |
 | open | `sqFamily::sqFamily.dominated_pair` | subgoal of dominated_pair | 1 |
 | open | `sqFamily::sqFamily.fs` | subgoal of fs | 1 |
@@ -516,5 +518,5 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Misc` |  | 1 | `Misc::mul_log_div_le_sub`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| provisional | `Misc` |  | 0 | `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
 

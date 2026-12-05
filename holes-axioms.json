@@ -482,7 +482,9 @@
    "Quot.sound"
   ],
   "Misc::mul_log_div_le_sub": [
-   "sorryAx"
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
   ],
   "ProfileData::ProfileData.B_sub_A": [
    "propext",
@@ -1431,5 +1433,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T12:15:03Z"
+ "generated": "2026-12-05T12:18:05Z"
 }

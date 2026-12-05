@@ -2154,6 +2154,7 @@ splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq -hard-> splitt
 splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor -hard-> splittingLemmaSimple
+splittingLemmaSimple::splittingLemmaSimple.hall_after_residual_demoted -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization -uses-> splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor
 splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization -uses-> splittingLemmaSimple::splittingLemmaSimple.transport_of_hall
@@ -2168,6 +2169,8 @@ splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step -hard-> spli
 splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.transport_of_hall -hard-> splittingLemmaSimple
 splittingLemmaSimple::splittingLemmaSimple.transport_of_hall -uses-> splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple
+splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall -hard-> splittingLemmaSimple
+splittingLemmaSimple::splittingLemmaSimple.transport_of_hall_from_hall -uses-> splittingLemmaSimple::splittingLemmaSimple.transport_of_hall
 sqFamily -hard-> Component1
 sqFamily -hard-> Component2
 sqFamily -hard-> Component3
