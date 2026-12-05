@@ -60,6 +60,7 @@ public import GoubaultLarrecq21.sqFamily
 public import GoubaultLarrecq21.Misc
 public import GoubaultLarrecq21.Component1
 public import GoubaultLarrecq21.Component2
+public import GoubaultLarrecq21.cellVal
 
 @[expose] public section
 
@@ -67,7 +68,13 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
-theorem component3_anchor_dom {D : Type*} [Dcpo D] : True := sorry
+/-- **Subgoal** (Component 3): anchor domination (passs1 Theorem 3.3). -/
+theorem component3_anchor_dom {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
+    (μ : ContValuation D) (S : Finset D) (hS : S ∈ P.R) (hfin : μ (P.A S) < ⊤)
+    (hg : ScottContinuous (f ∘ f)) (U : ScottOpen D) :
+    pushforward (f ∘ f) hg (cellVal P μ S hfin) U ≤
+      (μ (P.A S) - μ (P.B S)) * dirac (P.h S hS) U :=
+  anchor_dom P μ S hS hfin hg U
 theorem component3_telescoping {D : Type*} [Dcpo D] : True := sorry
 theorem component3_pushforward_sum {D : Type*} [Dcpo D] : True := sorry
 theorem finset_exists_minimal_subset {D : Type*} : True := sorry

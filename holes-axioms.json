@@ -31,7 +31,9 @@
    "Quot.sound"
   ],
   "Component3::component3_anchor_dom": [
-   "sorryAx"
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
   ],
   "Component3::component3_pushforward_sum": [
    "sorryAx"
@@ -757,6 +759,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "cellVal::anchor_dom": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "cellVal::cellVal.le_A": [
    "propext",
    "Classical.choice",
@@ -823,6 +830,11 @@
    "Quot.sound"
   ],
   "dirac::dirac.apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "dirac::dirac.apply_eq": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -1246,5 +1258,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T05:57:37Z"
+ "generated": "2026-12-05T06:09:52Z"
 }

@@ -316,6 +316,7 @@ ContValuation -hard-> cellC::openA.sdiff_B_eq_C
 ContValuation -hard-> cellC::openA.subset_B_of_ssubset
 ContValuation -hard-> cellPushReal
 ContValuation -hard-> cellVal
+ContValuation -hard-> cellVal::anchor_dom
 ContValuation -hard-> cellVal::cellVal.le_A
 ContValuation -hard-> cellVal::cellVal.univ
 ContValuation -hard-> clamp
@@ -335,6 +336,7 @@ ContValuation -hard-> diffVal::diffVal.scott
 ContValuation -hard-> diffVal::diffVal.strict
 ContValuation -hard-> dirac
 ContValuation -hard-> dirac::dirac.apply
+ContValuation -hard-> dirac::dirac.apply_eq
 ContValuation -hard-> dirac::dirac.directed_image
 ContValuation -hard-> dirac::dirac.is_valuation
 ContValuation -hard-> dirac::dirac.le_dSup_image
@@ -388,6 +390,7 @@ ContValuation -hard-> pushforward::pushforward.scott
 ContValuation -hard-> rawCoeff
 ContValuation -hard-> rawCoeff::rawCoeff.nonneg
 ContValuation -hard-> rawTerm
+ContValuation -hard-> rawTerm::rawTerm.le_anchor
 ContValuation -hard-> sqFamily
 ContValuation -hard-> sqFamily::sqFamily.directed
 ContValuation -hard-> sqFamily::sqFamily.dominated_pair
@@ -419,6 +422,7 @@ ContValuation::ContValuation.finsetSum_apply -uses-> IsSimpleValuation::IsSimple
 ContValuation::ContValuation.finsetSum_apply -uses-> IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum
 ContValuation::ContValuation.finsetSum_apply -uses-> anchorBound::anchorBound.apply
 ContValuation::ContValuation.finsetSum_apply -uses-> approxOp::approxOp.apply
+ContValuation::ContValuation.finsetSum_apply -uses-> approxOp::approxOp.le_anchorBound
 ContValuation::ContValuation.finsetSum_exists -hard-> ContValuation
 ContValuation::ContValuation.finsetSum_exists -uses-> ContValuation::ContValuation.finsetSum_apply
 ContinuousDcpo -hard-> Component1
@@ -577,6 +581,7 @@ ContinuousDcpo -hard-> cellC::openA.preimage_inter_eq_B
 ContinuousDcpo -hard-> cellC::openA.sdiff_B_eq_C
 ContinuousDcpo -hard-> cellC::openA.subset_B_of_ssubset
 ContinuousDcpo -hard-> cellVal
+ContinuousDcpo -hard-> cellVal::anchor_dom
 ContinuousDcpo -hard-> cellVal::cellVal.le_A
 ContinuousDcpo -hard-> cellVal::cellVal.univ
 ContinuousDcpo -hard-> clamp
@@ -591,6 +596,7 @@ ContinuousDcpo -hard-> clamp::clamp.ofReal_le
 ContinuousDcpo -hard-> coeffMax
 ContinuousDcpo -hard-> dirac
 ContinuousDcpo -hard-> dirac::dirac.apply
+ContinuousDcpo -hard-> dirac::dirac.apply_eq
 ContinuousDcpo -hard-> dirac::dirac.directed_image
 ContinuousDcpo -hard-> dirac::dirac.is_valuation
 ContinuousDcpo -hard-> dirac::dirac.le_dSup_image
@@ -630,6 +636,7 @@ ContinuousDcpo -hard-> psiBuf::psiBuf.self_taper_comp
 ContinuousDcpo -hard-> rawCoeff
 ContinuousDcpo -hard-> rawCoeff::rawCoeff.nonneg
 ContinuousDcpo -hard-> rawTerm
+ContinuousDcpo -hard-> rawTerm::rawTerm.le_anchor
 ContinuousDcpo -hard-> sqFamily
 ContinuousDcpo -hard-> sqFamily::sqFamily.directed
 ContinuousDcpo -hard-> sqFamily::sqFamily.dominated_pair
@@ -796,6 +803,7 @@ Dcpo -hard-> cellC::openA.sdiff_B_eq_C
 Dcpo -hard-> cellC::openA.subset_B_of_ssubset
 Dcpo -hard-> cellPushReal
 Dcpo -hard-> cellVal
+Dcpo -hard-> cellVal::anchor_dom
 Dcpo -hard-> cellVal::cellVal.le_A
 Dcpo -hard-> cellVal::cellVal.univ
 Dcpo -hard-> clamp
@@ -815,6 +823,7 @@ Dcpo -hard-> diffVal::diffVal.scott
 Dcpo -hard-> diffVal::diffVal.strict
 Dcpo -hard-> dirac
 Dcpo -hard-> dirac::dirac.apply
+Dcpo -hard-> dirac::dirac.apply_eq
 Dcpo -hard-> dirac::dirac.directed_image
 Dcpo -hard-> dirac::dirac.is_valuation
 Dcpo -hard-> dirac::dirac.le_dSup_image
@@ -869,6 +878,7 @@ Dcpo -hard-> pushforward::pushforward.scott
 Dcpo -hard-> rawCoeff
 Dcpo -hard-> rawCoeff::rawCoeff.nonneg
 Dcpo -hard-> rawTerm
+Dcpo -hard-> rawTerm::rawTerm.le_anchor
 Dcpo -hard-> sqFamily
 Dcpo -hard-> sqFamily::sqFamily.directed
 Dcpo -hard-> sqFamily::sqFamily.dominated_pair
@@ -993,6 +1003,7 @@ DirectedHelpers -hard-> cellC::openA.preimage_inter_eq_B
 DirectedHelpers -hard-> cellC::openA.sdiff_B_eq_C
 DirectedHelpers -hard-> cellC::openA.subset_B_of_ssubset
 DirectedHelpers -hard-> cellVal
+DirectedHelpers -hard-> cellVal::anchor_dom
 DirectedHelpers -hard-> cellVal::cellVal.le_A
 DirectedHelpers -hard-> cellVal::cellVal.univ
 DirectedHelpers -hard-> clamp
@@ -1038,6 +1049,7 @@ DirectedHelpers -hard-> psiBuf::psiBuf.self_taper_comp
 DirectedHelpers -hard-> rawCoeff
 DirectedHelpers -hard-> rawCoeff::rawCoeff.nonneg
 DirectedHelpers -hard-> rawTerm
+DirectedHelpers -hard-> rawTerm::rawTerm.le_anchor
 DirectedHelpers -hard-> sqFamily
 DirectedHelpers -hard-> sqFamily::sqFamily.directed
 DirectedHelpers -hard-> sqFamily::sqFamily.dominated_pair
@@ -1236,6 +1248,7 @@ FPlus -hard-> psiBuf::psiBuf.self_taper_comp
 FPlus -hard-> rawCoeff
 FPlus -hard-> rawCoeff::rawCoeff.nonneg
 FPlus -hard-> rawTerm
+FPlus -hard-> rawTerm::rawTerm.le_anchor
 FPlus -hard-> sqFamily
 FPlus -hard-> sqFamily::sqFamily.directed
 FPlus -hard-> sqFamily::sqFamily.dominated_pair
@@ -1338,6 +1351,7 @@ FPlusReal -hard-> psiBuf::psiBuf.self_taper_comp
 FPlusReal -hard-> rawCoeff
 FPlusReal -hard-> rawCoeff::rawCoeff.nonneg
 FPlusReal -hard-> rawTerm
+FPlusReal -hard-> rawTerm::rawTerm.le_anchor
 FPlusReal -hard-> sqFamily
 FPlusReal -hard-> sqFamily::sqFamily.directed
 FPlusReal -hard-> sqFamily::sqFamily.dominated_pair
@@ -1468,6 +1482,7 @@ IsFSDomain -hard-> cellC::openA.preimage_inter_eq_B
 IsFSDomain -hard-> cellC::openA.sdiff_B_eq_C
 IsFSDomain -hard-> cellC::openA.subset_B_of_ssubset
 IsFSDomain -hard-> cellVal
+IsFSDomain -hard-> cellVal::anchor_dom
 IsFSDomain -hard-> cellVal::cellVal.le_A
 IsFSDomain -hard-> cellVal::cellVal.univ
 IsFSDomain -hard-> clamp
@@ -1513,6 +1528,7 @@ IsFSDomain -hard-> psiBuf::psiBuf.self_taper_comp
 IsFSDomain -hard-> rawCoeff
 IsFSDomain -hard-> rawCoeff::rawCoeff.nonneg
 IsFSDomain -hard-> rawTerm
+IsFSDomain -hard-> rawTerm::rawTerm.le_anchor
 IsFSDomain -hard-> sqFamily
 IsFSDomain -hard-> sqFamily::sqFamily.directed
 IsFSDomain -hard-> sqFamily::sqFamily.dominated_pair
@@ -1616,6 +1632,7 @@ IsFinitelySeparated -hard-> cellC::openA.preimage_inter_eq_B
 IsFinitelySeparated -hard-> cellC::openA.sdiff_B_eq_C
 IsFinitelySeparated -hard-> cellC::openA.subset_B_of_ssubset
 IsFinitelySeparated -hard-> cellVal
+IsFinitelySeparated -hard-> cellVal::anchor_dom
 IsFinitelySeparated -hard-> cellVal::cellVal.le_A
 IsFinitelySeparated -hard-> cellVal::cellVal.univ
 IsFinitelySeparated -hard-> clamp
@@ -1661,6 +1678,7 @@ IsFinitelySeparated -hard-> psiBuf::psiBuf.self_taper_comp
 IsFinitelySeparated -hard-> rawCoeff
 IsFinitelySeparated -hard-> rawCoeff::rawCoeff.nonneg
 IsFinitelySeparated -hard-> rawTerm
+IsFinitelySeparated -hard-> rawTerm::rawTerm.le_anchor
 IsFinitelySeparated -hard-> sqFamily
 IsFinitelySeparated -hard-> sqFamily::sqFamily.directed
 IsFinitelySeparated -hard-> sqFamily::sqFamily.dominated_pair
@@ -1763,6 +1781,7 @@ IsSimpleValuation -hard-> cellC::openA.preimage_inter_eq_B
 IsSimpleValuation -hard-> cellC::openA.sdiff_B_eq_C
 IsSimpleValuation -hard-> cellC::openA.subset_B_of_ssubset
 IsSimpleValuation -hard-> cellVal
+IsSimpleValuation -hard-> cellVal::anchor_dom
 IsSimpleValuation -hard-> cellVal::cellVal.le_A
 IsSimpleValuation -hard-> cellVal::cellVal.univ
 IsSimpleValuation -hard-> clamp
@@ -1808,6 +1827,7 @@ IsSimpleValuation -hard-> psiBuf::psiBuf.self_taper_comp
 IsSimpleValuation -hard-> rawCoeff
 IsSimpleValuation -hard-> rawCoeff::rawCoeff.nonneg
 IsSimpleValuation -hard-> rawTerm
+IsSimpleValuation -hard-> rawTerm::rawTerm.le_anchor
 IsSimpleValuation -hard-> sqFamily
 IsSimpleValuation -hard-> sqFamily::sqFamily.directed
 IsSimpleValuation -hard-> sqFamily::sqFamily.dominated_pair
@@ -2011,6 +2031,7 @@ ProbValuation -hard-> cellC::openA.preimage_inter_eq_B
 ProbValuation -hard-> cellC::openA.sdiff_B_eq_C
 ProbValuation -hard-> cellC::openA.subset_B_of_ssubset
 ProbValuation -hard-> cellVal
+ProbValuation -hard-> cellVal::anchor_dom
 ProbValuation -hard-> cellVal::cellVal.le_A
 ProbValuation -hard-> cellVal::cellVal.univ
 ProbValuation -hard-> clamp
@@ -2056,6 +2077,7 @@ ProbValuation -hard-> psiBuf::psiBuf.self_taper_comp
 ProbValuation -hard-> rawCoeff
 ProbValuation -hard-> rawCoeff::rawCoeff.nonneg
 ProbValuation -hard-> rawTerm
+ProbValuation -hard-> rawTerm::rawTerm.le_anchor
 ProbValuation -hard-> sqFamily
 ProbValuation -hard-> sqFamily::sqFamily.directed
 ProbValuation -hard-> sqFamily::sqFamily.dominated_pair
@@ -2135,6 +2157,7 @@ ProfileData -hard-> approxOp::approxOp.tendsto_along_directed
 ProfileData -hard-> approxOpReal
 ProfileData -hard-> cellPushReal
 ProfileData -hard-> cellVal
+ProfileData -hard-> cellVal::anchor_dom
 ProfileData -hard-> cellVal::cellVal.le_A
 ProfileData -hard-> cellVal::cellVal.univ
 ProfileData -hard-> clamp
@@ -2165,6 +2188,7 @@ ProfileData -hard-> psiBuf::psiBuf.self_taper_comp
 ProfileData -hard-> rawCoeff
 ProfileData -hard-> rawCoeff::rawCoeff.nonneg
 ProfileData -hard-> rawTerm
+ProfileData -hard-> rawTerm::rawTerm.le_anchor
 ProfileData -hard-> sqFamily
 ProfileData -hard-> sqFamily::sqFamily.directed
 ProfileData -hard-> sqFamily::sqFamily.dominated_pair
@@ -2173,6 +2197,7 @@ ProfileData -hard-> sqFamily::sqFamily.isLUB
 ProfileData -hard-> sqFamily::sqFamily.nonempty
 ProfileData::ProfileData.B_sub_A -hard-> ProfileData
 ProfileData::ProfileData.B_sub_A -uses-> cellVal
+ProfileData::ProfileData.B_sub_A -uses-> cellVal::anchor_dom
 ProfileData::ProfileData.B_sub_A -uses-> rawCoeff::rawCoeff.nonneg
 ScottContinuous -hard-> Component1
 ScottContinuous -hard-> Component1::batch_reaching_list
@@ -2281,6 +2306,7 @@ ScottContinuous -hard-> cellC::openA.sdiff_B_eq_C
 ScottContinuous -hard-> cellC::openA.subset_B_of_ssubset
 ScottContinuous -hard-> cellPushReal
 ScottContinuous -hard-> cellVal
+ScottContinuous -hard-> cellVal::anchor_dom
 ScottContinuous -hard-> cellVal::cellVal.le_A
 ScottContinuous -hard-> cellVal::cellVal.univ
 ScottContinuous -hard-> clamp
@@ -2328,6 +2354,7 @@ ScottContinuous -hard-> pushforward::pushforward.scott
 ScottContinuous -hard-> rawCoeff
 ScottContinuous -hard-> rawCoeff::rawCoeff.nonneg
 ScottContinuous -hard-> rawTerm
+ScottContinuous -hard-> rawTerm::rawTerm.le_anchor
 ScottContinuous -hard-> sqFamily
 ScottContinuous -hard-> sqFamily::sqFamily.directed
 ScottContinuous -hard-> sqFamily::sqFamily.dominated_pair
@@ -2488,6 +2515,7 @@ ScottOpen -hard-> cellC::openA.sdiff_B_eq_C
 ScottOpen -hard-> cellC::openA.subset_B_of_ssubset
 ScottOpen -hard-> cellPushReal
 ScottOpen -hard-> cellVal
+ScottOpen -hard-> cellVal::anchor_dom
 ScottOpen -hard-> cellVal::cellVal.le_A
 ScottOpen -hard-> cellVal::cellVal.univ
 ScottOpen -hard-> clamp
@@ -2507,6 +2535,7 @@ ScottOpen -hard-> diffVal::diffVal.scott
 ScottOpen -hard-> diffVal::diffVal.strict
 ScottOpen -hard-> dirac
 ScottOpen -hard-> dirac::dirac.apply
+ScottOpen -hard-> dirac::dirac.apply_eq
 ScottOpen -hard-> dirac::dirac.directed_image
 ScottOpen -hard-> dirac::dirac.is_valuation
 ScottOpen -hard-> dirac::dirac.le_dSup_image
@@ -2561,6 +2590,7 @@ ScottOpen -hard-> pushforward::pushforward.scott
 ScottOpen -hard-> rawCoeff
 ScottOpen -hard-> rawCoeff::rawCoeff.nonneg
 ScottOpen -hard-> rawTerm
+ScottOpen -hard-> rawTerm::rawTerm.le_anchor
 ScottOpen -hard-> sqFamily
 ScottOpen -hard-> sqFamily::sqFamily.directed
 ScottOpen -hard-> sqFamily::sqFamily.dominated_pair
@@ -2701,6 +2731,7 @@ SubprobSet -hard-> cellC::openA.preimage_inter_eq_B
 SubprobSet -hard-> cellC::openA.sdiff_B_eq_C
 SubprobSet -hard-> cellC::openA.subset_B_of_ssubset
 SubprobSet -hard-> cellVal
+SubprobSet -hard-> cellVal::anchor_dom
 SubprobSet -hard-> cellVal::cellVal.le_A
 SubprobSet -hard-> cellVal::cellVal.univ
 SubprobSet -hard-> clamp
@@ -2746,6 +2777,7 @@ SubprobSet -hard-> psiBuf::psiBuf.self_taper_comp
 SubprobSet -hard-> rawCoeff
 SubprobSet -hard-> rawCoeff::rawCoeff.nonneg
 SubprobSet -hard-> rawTerm
+SubprobSet -hard-> rawTerm::rawTerm.le_anchor
 SubprobSet -hard-> sqFamily
 SubprobSet -hard-> sqFamily::sqFamily.directed
 SubprobSet -hard-> sqFamily::sqFamily.dominated_pair
@@ -2840,6 +2872,7 @@ SubprobValuation -hard-> cellC::openA.preimage_inter_eq_B
 SubprobValuation -hard-> cellC::openA.sdiff_B_eq_C
 SubprobValuation -hard-> cellC::openA.subset_B_of_ssubset
 SubprobValuation -hard-> cellVal
+SubprobValuation -hard-> cellVal::anchor_dom
 SubprobValuation -hard-> cellVal::cellVal.le_A
 SubprobValuation -hard-> cellVal::cellVal.univ
 SubprobValuation -hard-> clamp
@@ -2885,6 +2918,7 @@ SubprobValuation -hard-> psiBuf::psiBuf.self_taper_comp
 SubprobValuation -hard-> rawCoeff
 SubprobValuation -hard-> rawCoeff::rawCoeff.nonneg
 SubprobValuation -hard-> rawTerm
+SubprobValuation -hard-> rawTerm::rawTerm.le_anchor
 SubprobValuation -hard-> sqFamily
 SubprobValuation -hard-> sqFamily::sqFamily.directed
 SubprobValuation -hard-> sqFamily::sqFamily.dominated_pair
@@ -3025,6 +3059,7 @@ TentParams -hard-> psiReal::psiReal.self_taper
 TentParams -hard-> rawCoeff
 TentParams -hard-> rawCoeff::rawCoeff.nonneg
 TentParams -hard-> rawTerm
+TentParams -hard-> rawTerm::rawTerm.le_anchor
 TentParams -hard-> sqFamily
 TentParams -hard-> sqFamily::sqFamily.directed
 TentParams -hard-> sqFamily::sqFamily.dominated_pair
@@ -3203,6 +3238,7 @@ WPlusReal -hard-> psiReal::psiReal.self_taper
 WPlusReal -hard-> rawCoeff
 WPlusReal -hard-> rawCoeff::rawCoeff.nonneg
 WPlusReal -hard-> rawTerm
+WPlusReal -hard-> rawTerm::rawTerm.le_anchor
 WPlusReal -hard-> sqFamily
 WPlusReal -hard-> sqFamily::sqFamily.directed
 WPlusReal -hard-> sqFamily::sqFamily.dominated_pair
@@ -3377,6 +3413,7 @@ WayBelow -hard-> cellC::openA.preimage_inter_eq_B
 WayBelow -hard-> cellC::openA.sdiff_B_eq_C
 WayBelow -hard-> cellC::openA.subset_B_of_ssubset
 WayBelow -hard-> cellVal
+WayBelow -hard-> cellVal::anchor_dom
 WayBelow -hard-> cellVal::cellVal.le_A
 WayBelow -hard-> cellVal::cellVal.univ
 WayBelow -hard-> clamp
@@ -3391,6 +3428,7 @@ WayBelow -hard-> clamp::clamp.ofReal_le
 WayBelow -hard-> coeffMax
 WayBelow -hard-> dirac
 WayBelow -hard-> dirac::dirac.apply
+WayBelow -hard-> dirac::dirac.apply_eq
 WayBelow -hard-> dirac::dirac.directed_image
 WayBelow -hard-> dirac::dirac.is_valuation
 WayBelow -hard-> dirac::dirac.le_dSup_image
@@ -3430,6 +3468,7 @@ WayBelow -hard-> psiBuf::psiBuf.self_taper_comp
 WayBelow -hard-> rawCoeff
 WayBelow -hard-> rawCoeff::rawCoeff.nonneg
 WayBelow -hard-> rawTerm
+WayBelow -hard-> rawTerm::rawTerm.le_anchor
 WayBelow -hard-> sqFamily
 WayBelow -hard-> sqFamily::sqFamily.directed
 WayBelow -hard-> sqFamily::sqFamily.dominated_pair
@@ -3599,6 +3638,7 @@ anchor -hard-> approxOp::approxOp.mono_simple
 anchor -hard-> approxOp::approxOp.mono_upward_move
 anchor -hard-> approxOp::approxOp.tendsto_along_directed
 anchor -hard-> cellVal
+anchor -hard-> cellVal::anchor_dom
 anchor -hard-> cellVal::cellVal.le_A
 anchor -hard-> cellVal::cellVal.univ
 anchor -hard-> clamp
@@ -3629,6 +3669,7 @@ anchor -hard-> psiBuf::psiBuf.self_taper_comp
 anchor -hard-> rawCoeff
 anchor -hard-> rawCoeff::rawCoeff.nonneg
 anchor -hard-> rawTerm
+anchor -hard-> rawTerm::rawTerm.le_anchor
 anchor -hard-> sqFamily
 anchor -hard-> sqFamily::sqFamily.directed
 anchor -hard-> sqFamily::sqFamily.dominated_pair
@@ -4004,6 +4045,7 @@ cellC -hard-> approxOp::approxOp.mono_simple
 cellC -hard-> approxOp::approxOp.mono_upward_move
 cellC -hard-> approxOp::approxOp.tendsto_along_directed
 cellC -hard-> cellVal
+cellC -hard-> cellVal::anchor_dom
 cellC -hard-> cellVal::cellVal.le_A
 cellC -hard-> cellVal::cellVal.univ
 cellC -hard-> clamp
@@ -4036,6 +4078,7 @@ cellC -hard-> psiBuf::psiBuf.self_taper_comp
 cellC -hard-> rawCoeff
 cellC -hard-> rawCoeff::rawCoeff.nonneg
 cellC -hard-> rawTerm
+cellC -hard-> rawTerm::rawTerm.le_anchor
 cellC -hard-> sqFamily
 cellC -hard-> sqFamily::sqFamily.directed
 cellC -hard-> sqFamily::sqFamily.dominated_pair
@@ -4197,14 +4240,18 @@ cellVal -hard-> psiBuf::psiBuf.self_taper_comp
 cellVal -hard-> rawCoeff
 cellVal -hard-> rawCoeff::rawCoeff.nonneg
 cellVal -hard-> rawTerm
+cellVal -hard-> rawTerm::rawTerm.le_anchor
 cellVal -hard-> sqFamily
 cellVal -hard-> sqFamily::sqFamily.directed
 cellVal -hard-> sqFamily::sqFamily.dominated_pair
 cellVal -hard-> sqFamily::sqFamily.fs
 cellVal -hard-> sqFamily::sqFamily.isLUB
 cellVal -hard-> sqFamily::sqFamily.nonempty
+cellVal::anchor_dom -uses-> Component3::component3_anchor_dom
+cellVal::anchor_dom -hard-> cellVal
 cellVal::cellVal.le_A -hard-> cellVal
 cellVal::cellVal.univ -hard-> cellVal
+cellVal::cellVal.univ -uses-> cellVal::anchor_dom
 clamp -hard-> Component1
 clamp -hard-> Component1::batch_reaching_list
 clamp -hard-> Component1::component1_square_saturation
@@ -4292,6 +4339,7 @@ clamp -hard-> psiBuf::psiBuf.self_taper_comp
 clamp -hard-> rawCoeff
 clamp -hard-> rawCoeff::rawCoeff.nonneg
 clamp -hard-> rawTerm
+clamp -hard-> rawTerm::rawTerm.le_anchor
 clamp -hard-> sqFamily
 clamp -hard-> sqFamily::sqFamily.directed
 clamp -hard-> sqFamily::sqFamily.dominated_pair
@@ -4498,6 +4546,7 @@ diffVal -hard-> cellC::openA.preimage_inter_eq_B
 diffVal -hard-> cellC::openA.sdiff_B_eq_C
 diffVal -hard-> cellC::openA.subset_B_of_ssubset
 diffVal -hard-> cellVal
+diffVal -hard-> cellVal::anchor_dom
 diffVal -hard-> cellVal::cellVal.le_A
 diffVal -hard-> cellVal::cellVal.univ
 diffVal -hard-> clamp
@@ -4543,6 +4592,7 @@ diffVal -hard-> psiBuf::psiBuf.self_taper_comp
 diffVal -hard-> rawCoeff
 diffVal -hard-> rawCoeff::rawCoeff.nonneg
 diffVal -hard-> rawTerm
+diffVal -hard-> rawTerm::rawTerm.le_anchor
 diffVal -hard-> sqFamily
 diffVal -hard-> sqFamily::sqFamily.directed
 diffVal -hard-> sqFamily::sqFamily.dominated_pair
@@ -4698,6 +4748,7 @@ dirac -hard-> cellC::openA.preimage_inter_eq_B
 dirac -hard-> cellC::openA.sdiff_B_eq_C
 dirac -hard-> cellC::openA.subset_B_of_ssubset
 dirac -hard-> cellVal
+dirac -hard-> cellVal::anchor_dom
 dirac -hard-> cellVal::cellVal.le_A
 dirac -hard-> cellVal::cellVal.univ
 dirac -hard-> clamp
@@ -4743,6 +4794,7 @@ dirac -hard-> psiBuf::psiBuf.self_taper_comp
 dirac -hard-> rawCoeff
 dirac -hard-> rawCoeff::rawCoeff.nonneg
 dirac -hard-> rawTerm
+dirac -hard-> rawTerm::rawTerm.le_anchor
 dirac -hard-> sqFamily
 dirac -hard-> sqFamily::sqFamily.directed
 dirac -hard-> sqFamily::sqFamily.dominated_pair
@@ -4754,9 +4806,12 @@ dirac::dirac.apply -uses-> IsSimpleValuation::IsSimpleValuation.total_lt_top
 dirac::dirac.apply -uses-> IsSimpleValuation::IsSimpleValuation.wayBelow_basis
 dirac::dirac.apply -uses-> anchorBound::anchorBound.apply
 dirac::dirac.apply -uses-> approxOp::approxOp.apply
+dirac::dirac.apply -uses-> cellVal::anchor_dom
 dirac::dirac.apply -hard-> dirac
 dirac::dirac.apply -uses-> dirac::dirac.le_dSup_image
 dirac::dirac.apply -uses-> dirac::dirac.smul_wayBelow_of_wayBelow
+dirac::dirac.apply_eq -uses-> cellVal::anchor_dom
+dirac::dirac.apply_eq -hard-> dirac
 dirac::dirac.directed_image -hard-> dirac
 dirac::dirac.directed_image -uses-> dirac::dirac.le_dSup_image
 dirac::dirac.directed_image -uses-> dirac::dirac.wayBelow_of_smul_wayBelow
@@ -4839,6 +4894,7 @@ eta -hard-> kappa::kappa.nonneg
 eta -hard-> rawCoeff
 eta -hard-> rawCoeff::rawCoeff.nonneg
 eta -hard-> rawTerm
+eta -hard-> rawTerm::rawTerm.le_anchor
 eta -hard-> sqFamily
 eta -hard-> sqFamily::sqFamily.directed
 eta -hard-> sqFamily::sqFamily.dominated_pair
@@ -5076,6 +5132,7 @@ kappa -hard-> gridVal
 kappa -hard-> rawCoeff
 kappa -hard-> rawCoeff::rawCoeff.nonneg
 kappa -hard-> rawTerm
+kappa -hard-> rawTerm::rawTerm.le_anchor
 kappa -hard-> sqFamily
 kappa -hard-> sqFamily::sqFamily.directed
 kappa -hard-> sqFamily::sqFamily.dominated_pair
@@ -5083,6 +5140,7 @@ kappa -hard-> sqFamily::sqFamily.fs
 kappa -hard-> sqFamily::sqFamily.isLUB
 kappa -hard-> sqFamily::sqFamily.nonempty
 kappa::kappa.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
+kappa::kappa.nonneg -uses-> approxOp::approxOp.le_anchorBound
 kappa::kappa.nonneg -hard-> kappa
 kappa::kappa.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 openA -hard-> Component1
@@ -5171,6 +5229,7 @@ openA -hard-> cellC::openA.preimage_inter_eq_B
 openA -hard-> cellC::openA.sdiff_B_eq_C
 openA -hard-> cellC::openA.subset_B_of_ssubset
 openA -hard-> cellVal
+openA -hard-> cellVal::anchor_dom
 openA -hard-> cellVal::cellVal.le_A
 openA -hard-> cellVal::cellVal.univ
 openA -hard-> clamp
@@ -5205,6 +5264,7 @@ openA -hard-> psiBuf::psiBuf.self_taper_comp
 openA -hard-> rawCoeff
 openA -hard-> rawCoeff::rawCoeff.nonneg
 openA -hard-> rawTerm
+openA -hard-> rawTerm::rawTerm.le_anchor
 openA -hard-> sqFamily
 openA -hard-> sqFamily::sqFamily.directed
 openA -hard-> sqFamily::sqFamily.dominated_pair
@@ -5297,6 +5357,7 @@ openB -hard-> cellC::openA.preimage_inter_eq_B
 openB -hard-> cellC::openA.sdiff_B_eq_C
 openB -hard-> cellC::openA.subset_B_of_ssubset
 openB -hard-> cellVal
+openB -hard-> cellVal::anchor_dom
 openB -hard-> cellVal::cellVal.le_A
 openB -hard-> cellVal::cellVal.univ
 openB -hard-> clamp
@@ -5329,6 +5390,7 @@ openB -hard-> psiBuf::psiBuf.self_taper_comp
 openB -hard-> rawCoeff
 openB -hard-> rawCoeff::rawCoeff.nonneg
 openB -hard-> rawTerm
+openB -hard-> rawTerm::rawTerm.le_anchor
 openB -hard-> sqFamily
 openB -hard-> sqFamily::sqFamily.directed
 openB -hard-> sqFamily::sqFamily.dominated_pair
@@ -5505,6 +5567,7 @@ preimageUpperScottOpen -hard-> cellC::openA.preimage_inter_eq_B
 preimageUpperScottOpen -hard-> cellC::openA.sdiff_B_eq_C
 preimageUpperScottOpen -hard-> cellC::openA.subset_B_of_ssubset
 preimageUpperScottOpen -hard-> cellVal
+preimageUpperScottOpen -hard-> cellVal::anchor_dom
 preimageUpperScottOpen -hard-> cellVal::cellVal.le_A
 preimageUpperScottOpen -hard-> cellVal::cellVal.univ
 preimageUpperScottOpen -hard-> clamp
@@ -5540,6 +5603,7 @@ preimageUpperScottOpen -hard-> psiBuf::psiBuf.self_taper_comp
 preimageUpperScottOpen -hard-> rawCoeff
 preimageUpperScottOpen -hard-> rawCoeff::rawCoeff.nonneg
 preimageUpperScottOpen -hard-> rawTerm
+preimageUpperScottOpen -hard-> rawTerm::rawTerm.le_anchor
 preimageUpperScottOpen -hard-> sqFamily
 preimageUpperScottOpen -hard-> sqFamily::sqFamily.directed
 preimageUpperScottOpen -hard-> sqFamily::sqFamily.dominated_pair
@@ -5632,6 +5696,7 @@ profile -hard-> cellC::openA.preimage_inter_eq_B
 profile -hard-> cellC::openA.sdiff_B_eq_C
 profile -hard-> cellC::openA.subset_B_of_ssubset
 profile -hard-> cellVal
+profile -hard-> cellVal::anchor_dom
 profile -hard-> cellVal::cellVal.le_A
 profile -hard-> cellVal::cellVal.univ
 profile -hard-> clamp
@@ -5670,6 +5735,7 @@ profile -hard-> psiBuf::psiBuf.self_taper_comp
 profile -hard-> rawCoeff
 profile -hard-> rawCoeff::rawCoeff.nonneg
 profile -hard-> rawTerm
+profile -hard-> rawTerm::rawTerm.le_anchor
 profile -hard-> sqFamily
 profile -hard-> sqFamily::sqFamily.directed
 profile -hard-> sqFamily::sqFamily.dominated_pair
@@ -5791,6 +5857,7 @@ profileRange -hard-> cellC::openA.preimage_inter_eq_B
 profileRange -hard-> cellC::openA.sdiff_B_eq_C
 profileRange -hard-> cellC::openA.subset_B_of_ssubset
 profileRange -hard-> cellVal
+profileRange -hard-> cellVal::anchor_dom
 profileRange -hard-> cellVal::cellVal.le_A
 profileRange -hard-> cellVal::cellVal.univ
 profileRange -hard-> clamp
@@ -5827,6 +5894,7 @@ profileRange -hard-> psiBuf::psiBuf.self_taper_comp
 profileRange -hard-> rawCoeff
 profileRange -hard-> rawCoeff::rawCoeff.nonneg
 profileRange -hard-> rawTerm
+profileRange -hard-> rawTerm::rawTerm.le_anchor
 profileRange -hard-> sqFamily
 profileRange -hard-> sqFamily::sqFamily.directed
 profileRange -hard-> sqFamily::sqFamily.dominated_pair
@@ -5919,6 +5987,7 @@ profileRep -hard-> approxOp::approxOp.mono_simple
 profileRep -hard-> approxOp::approxOp.mono_upward_move
 profileRep -hard-> approxOp::approxOp.tendsto_along_directed
 profileRep -hard-> cellVal
+profileRep -hard-> cellVal::anchor_dom
 profileRep -hard-> cellVal::cellVal.le_A
 profileRep -hard-> cellVal::cellVal.univ
 profileRep -hard-> clamp
@@ -5949,6 +6018,7 @@ profileRep -hard-> psiBuf::psiBuf.self_taper_comp
 profileRep -hard-> rawCoeff
 profileRep -hard-> rawCoeff::rawCoeff.nonneg
 profileRep -hard-> rawTerm
+profileRep -hard-> rawTerm::rawTerm.le_anchor
 profileRep -hard-> sqFamily
 profileRep -hard-> sqFamily::sqFamily.directed
 profileRep -hard-> sqFamily::sqFamily.dominated_pair
@@ -6035,6 +6105,7 @@ psiBuf -hard-> kappa::kappa.nonneg
 psiBuf -hard-> rawCoeff
 psiBuf -hard-> rawCoeff::rawCoeff.nonneg
 psiBuf -hard-> rawTerm
+psiBuf -hard-> rawTerm::rawTerm.le_anchor
 psiBuf -hard-> sqFamily
 psiBuf -hard-> sqFamily::sqFamily.directed
 psiBuf -hard-> sqFamily::sqFamily.dominated_pair
@@ -6130,6 +6201,7 @@ psiReal -hard-> psiBuf::psiBuf.self_taper_comp
 psiReal -hard-> rawCoeff
 psiReal -hard-> rawCoeff::rawCoeff.nonneg
 psiReal -hard-> rawTerm
+psiReal -hard-> rawTerm::rawTerm.le_anchor
 psiReal -hard-> sqFamily
 psiReal -hard-> sqFamily::sqFamily.directed
 psiReal -hard-> sqFamily::sqFamily.dominated_pair
@@ -6252,6 +6324,7 @@ pushforward -hard-> cellC::openA.sdiff_B_eq_C
 pushforward -hard-> cellC::openA.subset_B_of_ssubset
 pushforward -hard-> cellPushReal
 pushforward -hard-> cellVal
+pushforward -hard-> cellVal::anchor_dom
 pushforward -hard-> cellVal::cellVal.le_A
 pushforward -hard-> cellVal::cellVal.univ
 pushforward -hard-> clamp
@@ -6297,6 +6370,7 @@ pushforward -hard-> psiBuf::psiBuf.self_taper_comp
 pushforward -hard-> rawCoeff
 pushforward -hard-> rawCoeff::rawCoeff.nonneg
 pushforward -hard-> rawTerm
+pushforward -hard-> rawTerm::rawTerm.le_anchor
 pushforward -hard-> sqFamily
 pushforward -hard-> sqFamily::sqFamily.directed
 pushforward -hard-> sqFamily::sqFamily.dominated_pair
@@ -6369,6 +6443,8 @@ rawCoeff -hard-> approxOp::approxOp.tendsto_along_directed
 rawCoeff -hard-> coeffMax
 rawCoeff -hard-> gridMesh
 rawCoeff -hard-> gridVal
+rawCoeff -hard-> rawTerm
+rawCoeff -hard-> rawTerm::rawTerm.le_anchor
 rawCoeff -hard-> sqFamily
 rawCoeff -hard-> sqFamily::sqFamily.directed
 rawCoeff -hard-> sqFamily::sqFamily.dominated_pair
@@ -6376,6 +6452,7 @@ rawCoeff -hard-> sqFamily::sqFamily.fs
 rawCoeff -hard-> sqFamily::sqFamily.isLUB
 rawCoeff -hard-> sqFamily::sqFamily.nonempty
 rawCoeff::rawCoeff.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
+rawCoeff::rawCoeff.nonneg -uses-> approxOp::approxOp.le_anchorBound
 rawCoeff::rawCoeff.nonneg -hard-> rawCoeff
 rawTerm -hard-> Component1
 rawTerm -hard-> Component1::batch_reaching_list
@@ -6441,14 +6518,14 @@ rawTerm -hard-> approxOp::approxOp.tendsto_along_directed
 rawTerm -hard-> coeffMax
 rawTerm -hard-> gridMesh
 rawTerm -hard-> gridVal
-rawTerm -hard-> rawCoeff
-rawTerm -hard-> rawCoeff::rawCoeff.nonneg
 rawTerm -hard-> sqFamily
 rawTerm -hard-> sqFamily::sqFamily.directed
 rawTerm -hard-> sqFamily::sqFamily.dominated_pair
 rawTerm -hard-> sqFamily::sqFamily.fs
 rawTerm -hard-> sqFamily::sqFamily.isLUB
 rawTerm -hard-> sqFamily::sqFamily.nonempty
+rawTerm::rawTerm.le_anchor -uses-> approxOp::approxOp.le_anchorBound
+rawTerm::rawTerm.le_anchor -hard-> rawTerm
 sqFamily -hard-> Component1
 sqFamily -hard-> Component1::batch_reaching_list
 sqFamily -hard-> Component1::component1_square_saturation
@@ -6584,6 +6661,7 @@ wPlus -hard-> psiBuf::psiBuf.self_taper_comp
 wPlus -hard-> rawCoeff
 wPlus -hard-> rawCoeff::rawCoeff.nonneg
 wPlus -hard-> rawTerm
+wPlus -hard-> rawTerm::rawTerm.le_anchor
 wPlus -hard-> sqFamily
 wPlus -hard-> sqFamily::sqFamily.directed
 wPlus -hard-> sqFamily::sqFamily.dominated_pair
@@ -6703,6 +6781,7 @@ wPlusReal -hard-> psiBuf::psiBuf.self_taper_comp
 wPlusReal -hard-> rawCoeff
 wPlusReal -hard-> rawCoeff::rawCoeff.nonneg
 wPlusReal -hard-> rawTerm
+wPlusReal -hard-> rawTerm::rawTerm.le_anchor
 wPlusReal -hard-> sqFamily
 wPlusReal -hard-> sqFamily::sqFamily.directed
 wPlusReal -hard-> sqFamily::sqFamily.dominated_pair
@@ -6890,6 +6969,7 @@ wTent -hard-> psiBuf::psiBuf.self_taper_comp
 wTent -hard-> rawCoeff
 wTent -hard-> rawCoeff::rawCoeff.nonneg
 wTent -hard-> rawTerm
+wTent -hard-> rawTerm::rawTerm.le_anchor
 wTent -hard-> sqFamily
 wTent -hard-> sqFamily::sqFamily.directed
 wTent -hard-> sqFamily::sqFamily.dominated_pair
@@ -7017,6 +7097,7 @@ wTentReal -hard-> psiReal::psiReal.self_taper
 wTentReal -hard-> rawCoeff
 wTentReal -hard-> rawCoeff::rawCoeff.nonneg
 wTentReal -hard-> rawTerm
+wTentReal -hard-> rawTerm::rawTerm.le_anchor
 wTentReal -hard-> sqFamily
 wTentReal -hard-> sqFamily::sqFamily.directed
 wTentReal -hard-> sqFamily::sqFamily.dominated_pair
