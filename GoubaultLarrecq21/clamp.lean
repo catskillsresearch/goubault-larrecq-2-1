@@ -48,6 +48,15 @@ namespace clamp
 private theorem min_ofReal_ne_top (C : ℝ) (r : ℝ≥0∞) : min r (ENNReal.ofReal C) ≠ ∞ :=
   ne_top_of_lt (lt_of_le_of_lt (min_le_right r (ENNReal.ofReal C)) ENNReal.ofReal_lt_top)
 
+theorem nonneg (C : ℝ) (r : ℝ≥0∞) : 0 ≤ clamp C r :=
+  ENNReal.toReal_nonneg
+
+/-- **Subgoal** (clamp): monotonicity on `ℝ≥0∞`. -/
+theorem mono (C : ℝ) : Monotone (clamp C) := by
+  intro r₁ r₂ h
+  dsimp [clamp]
+  exact ENNReal.toReal_mono (min_ofReal_ne_top C r₂) (min_le_min h le_rfl)
+
 /-- **Subgoal** (clamp): continuity on `ℝ≥0∞`. -/
 theorem continuous (C : ℝ) : Continuous (clamp C) := by
   unfold clamp

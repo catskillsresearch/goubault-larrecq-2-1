@@ -93,11 +93,45 @@ theorem le_one (p : TentParams) (x : ℝ) : wPlusReal p x ≤ 1 := by
       _ = 1 := b_mul_log_a1_a p
   · norm_num
 
+theorem eq_zero_of_le_a (p : TentParams) {x : ℝ} (hx : x ≤ p.a) : wPlusReal p x = 0 := by
+  simp [wPlusReal, hx]
+
+theorem eq_log_of_mem_Ioo (p : TentParams) {x : ℝ} (hxa : p.a < x) (hxa1 : x ≤ p.a1) :
+    wPlusReal p x = p.b * Real.log (x / p.a) := by
+  simp [wPlusReal, not_le.mpr hxa, hxa1]
+
+theorem eq_one_of_gt_a1 (p : TentParams) {x : ℝ} (hx : p.a1 < x) : wPlusReal p x = 1 := by
+  simp [wPlusReal, not_le.mpr (lt_trans (TentParams.a_lt_a1 p) hx), not_le.mpr hx]
+
 theorem eq_one_of_ge_a1 (p : TentParams) {x : ℝ} (hx : p.a1 ≤ x) : wPlusReal p x = 1 := by
   unfold wPlusReal
   rcases eq_or_lt_of_le hx with rfl | hxgt
   · simp [not_le.mpr (TentParams.a_lt_a1 p), b_mul_log_a1_a]
   · simp [not_le.mpr (lt_trans (TentParams.a_lt_a1 p) hxgt), not_le.mpr hxgt]
+
+/-- **Subgoal** (wPlusReal): monotonicity on `ℝ`. -/
+theorem mono (p : TentParams) : Monotone (wPlusReal p) := by
+  intro x y hxy
+  rcases le_or_gt y p.a with hya | hya
+  · rcases le_or_gt x p.a with hxa | hxa_gt
+    · rw [eq_zero_of_le_a (p := p) (x := x) hxa, eq_zero_of_le_a (p := p) (x := y) hya]
+    · linarith [hxy, hya, hxa_gt]
+  · rcases le_or_gt x p.a with hxa | hxa
+    · rw [eq_zero_of_le_a (p := p) (x := x) hxa]
+      exact nonneg p y
+    · rcases le_or_gt y p.a1 with hya1 | hya1
+      · rcases le_or_gt x p.a1 with hxa1 | hxa1
+        · rw [eq_log_of_mem_Ioo (p := p) (x := x) hxa hxa1, eq_log_of_mem_Ioo (p := p) (x := y) hya hya1]
+          have hxpos : 0 < x := lt_trans p.ha hxa
+          have hypos : 0 < y := lt_of_lt_of_le hxpos hxy
+          exact mul_le_mul_of_nonneg_left
+            ((Real.log_le_log_iff (div_pos hxpos p.ha) (div_pos hypos p.ha)).2
+              (div_le_div_of_nonneg_right hxy p.ha.le)) p.hb.le
+        · exact absurd (hxy.trans hya1) (not_le.mpr hxa1)
+      · rcases le_or_gt x p.a1 with hxa1 | hxa1
+        · have := le_one p x
+          simpa [eq_log_of_mem_Ioo (p := p) (x := x) hxa hxa1, eq_one_of_gt_a1 (p := p) (x := y) hya1] using this
+        · rw [eq_one_of_gt_a1 (p := p) (x := x) hxa1, eq_one_of_gt_a1 (p := p) (x := y) hya1]
 
 end wPlusReal
 

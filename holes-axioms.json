@@ -269,11 +269,42 @@
   ],
   "FPlus::FPlus.mono": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "FPlusReal::FPlusReal.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.le_b_mul_R": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.le_cap": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.le_diag": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.mono_left": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.mono_right": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "FPlusReal::FPlusReal.nonneg": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -562,6 +593,21 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "WPlusReal::WPlusReal.convex_upper": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "WPlusReal::WPlusReal.eq_zero_of_le_a": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "WPlusReal::WPlusReal.mul_log_div_le_sub": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "WayBelow::WayBelow.le": [],
   "WayBelow::WayBelow.le_trans": [],
   "WayBelow::WayBelow.trans_le": [],
@@ -708,6 +754,16 @@
    "Quot.sound"
   ],
   "clamp::clamp.continuous": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "clamp::clamp.mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "clamp::clamp.nonneg": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -988,12 +1044,32 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "wPlusReal::wPlusReal.eq_log_of_mem_Ioo": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "wPlusReal::wPlusReal.eq_one_of_ge_a1": [
    "propext",
    "Classical.choice",
    "Quot.sound"
   ],
+  "wPlusReal::wPlusReal.eq_one_of_gt_a1": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.eq_zero_of_le_a": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "wPlusReal::wPlusReal.le_one": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wPlusReal::wPlusReal.mono": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -1054,5 +1130,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T05:17:28Z"
+ "generated": "2026-12-05T05:37:56Z"
 }

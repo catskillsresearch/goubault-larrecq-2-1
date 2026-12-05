@@ -23,6 +23,15 @@ noncomputable def WPlusReal (p : TentParams) (x : ℝ) : ℝ :=
 
 namespace WPlusReal
 
+/-- Elementary log inequality used for `W_+` convexity (passs1 Layer 4.3). -/
+theorem mul_log_div_le_sub {x y : ℝ} (hx : 0 < x) (hy : 0 < y) :
+    x * Real.log (y / x) ≤ y - x := by
+  have hxy : 0 < y / x := div_pos hy hx
+  calc
+    x * Real.log (y / x) ≤ x * (y / x - 1) :=
+      mul_le_mul_of_nonneg_left (Real.log_le_sub_one_of_pos hxy) hx.le
+    _ = y - x := by field_simp
+
 private theorem eq_of_mem_frontier_Iic {a x : ℝ} (hx : x ∈ frontier (Iic a)) : x = a :=
   mem_singleton_iff.1 (frontier_Iic_subset a hx)
 
@@ -94,6 +103,65 @@ theorem continuous (p : TentParams) : Continuous (WPlusReal p) := by
   show g0 p.a1 = p.a1 - p.b * (p.a1 - p.a)
   simp only [g0, not_le.mpr (TentParams.a_lt_a1 p), le_rfl]
   exact antideriv_at_a1 p
+
+theorem eq_zero_of_le_a (p : TentParams) {x : ℝ} (hx : x ≤ p.a) : WPlusReal p x = 0 := by
+  dsimp [WPlusReal]
+  simp [hx]
+
+private lemma W_minus_w_mul (p : TentParams) {t : ℝ} (hta : p.a < t) (ht1 : t ≤ p.a1) :
+    WPlusReal p t - wPlusReal p t * t = p.b * (p.a - t) := by
+  dsimp [WPlusReal, wPlusReal]
+  simp [not_le.mpr hta, ht1]
+  ring
+
+/-- **Subgoal** (WPlusReal): upper convexity bracket on `[0, a₁]` (passs1 Layer 4.3). -/
+theorem convex_upper (p : TentParams) {x y : ℝ} (hx : 0 ≤ x) (hxy : x ≤ y) (hy : y ≤ p.a1) :
+    WPlusReal p y - WPlusReal p x ≤ wPlusReal p y * (y - x) := by
+  rcases le_or_gt x p.a with hxa | hxa
+  · rcases le_or_gt y p.a with hya | hya
+    · simp [eq_zero_of_le_a (p := p) (x := x) hxa, eq_zero_of_le_a (p := p) (x := y) hya,
+        wPlusReal.eq_zero_of_le_a (p := p) (x := y) hya]
+    · have hypos : p.a < y := hya
+      rw [eq_zero_of_le_a (p := p) (x := x) hxa, sub_zero]
+      rw [wPlusReal.eq_log_of_mem_Ioo (p := p) (x := y) hypos hy]
+      dsimp [WPlusReal]
+      simp [hxa, hya, hy, not_le.mpr hypos]
+      have hkey : y * Real.log (y / p.a) - y + p.a ≤ Real.log (y / p.a) * (y - p.a) := by
+        have h := mul_log_div_le_sub p.ha (lt_trans p.ha hypos)
+        ring_nf at h ⊢
+        linarith
+      have hlen : y - p.a ≤ y - x := by linarith [hxa, hxy]
+      have hlog_nonneg : 0 ≤ Real.log (y / p.a) :=
+        Real.log_nonneg ((one_le_div p.ha).2 (le_of_lt hypos))
+      have h1 : p.b * (y * Real.log (y / p.a) - y + p.a) ≤
+          p.b * (Real.log (y / p.a) * (y - p.a)) :=
+        mul_le_mul_of_nonneg_left hkey p.hb.le
+      have h2 : p.b * (Real.log (y / p.a) * (y - p.a)) ≤
+          p.b * Real.log (y / p.a) * (y - x) := by
+        rw [← mul_assoc]
+        exact mul_le_mul_of_nonneg_left hlen (mul_nonneg p.hb.le hlog_nonneg)
+      exact h1.trans h2
+  · have hxpos : p.a < x := hxa
+    have hypos : p.a < y := by linarith [hxpos, hxy]
+    have hx1 : x ≤ p.a1 := hxy.trans hy
+    dsimp [WPlusReal, wPlusReal]
+    simp [not_le.mpr hxa, hx1, hy, not_le.mpr hypos, le_rfl]
+    have hxpos' : 0 < x := lt_trans p.ha hxpos
+    have hypos' : 0 < y := by linarith [hxpos', hxy]
+    have hmono : x * (Real.log (y / p.a) - Real.log (x / p.a)) ≤ y - x := by
+      convert mul_log_div_le_sub hxpos' hypos' using 1
+      rw [Real.log_div hypos'.ne' p.ha.ne', Real.log_div hxpos'.ne' p.ha.ne', Real.log_div hypos'.ne' hxpos'.ne']
+      ring
+    have hkey :
+        y * Real.log (y / p.a) - x * Real.log (x / p.a) - (y - x) ≤
+          Real.log (y / p.a) * (y - x) := by
+      rcases eq_or_lt_of_le hxy with hxyrfl | _
+      · subst hxyrfl; simp [sub_self, mul_zero]
+      · linarith [hmono]
+    have hbound :=
+      mul_le_mul_of_nonneg_left hkey p.hb.le
+    ring_nf at hbound ⊢
+    linarith
 
 end WPlusReal
 
