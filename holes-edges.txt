@@ -26,7 +26,9 @@ Component5 -hard-> Main
 Component5::active_upperClosure_props -hard-> Component5
 Component5::component5_capacity_and_separation -hard-> Component5
 Component5::component5_finite_separation -hard-> Component5
+Component5::component5_finite_separation -uses-> Component5::component5_capacity_and_separation
 Component5::roundGrid_spec -hard-> Component5
+Component5::roundGrid_spec -uses-> Component5::component5_finite_separation
 Component6 -hard-> Component7
 Component6 -hard-> Main
 Component6::component6_scott_continuous -hard-> Component6
@@ -102,6 +104,8 @@ ContValuation::ContValuation.congr_carrier -uses-> openDiff::openDiff.add_split
 ContValuation::ContValuation.congr_carrier -uses-> openDiff::openDiff.boolean_atoms_sum_finset
 ContValuation::ContValuation.congr_carrier -uses-> openDiff::openDiff.eq_zero_of_subset
 ContValuation::ContValuation.congr_carrier -uses-> openDiff::openDiff.telescope_pair
+ContValuation::ContValuation.finsetSum_apply -uses-> Component5
+ContValuation::ContValuation.finsetSum_apply -uses-> Component5::component5_finite_separation
 ContValuation::ContValuation.finsetSum_apply -hard-> ContValuation
 ContValuation::ContValuation.finsetSum_apply -uses-> Dissection::Dissection.toValuation_apply
 ContValuation::ContValuation.finsetSum_apply -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens
@@ -149,7 +153,6 @@ ContinuousDcpo -hard-> profile
 ContinuousDcpo -hard-> profileRange
 ContinuousDcpo -hard-> profileRep
 ContinuousDcpo -hard-> psiBuf
-ContinuousDcpo -hard-> rawCoeff
 ContinuousDcpo -hard-> rawTerm
 ContinuousDcpo -hard-> splittingLemmaSimple
 ContinuousDcpo -hard-> sqFamily
@@ -267,7 +270,6 @@ DirectedHelpers -hard-> profile
 DirectedHelpers -hard-> profileRange
 DirectedHelpers -hard-> profileRep
 DirectedHelpers -hard-> psiBuf
-DirectedHelpers -hard-> rawCoeff
 DirectedHelpers -hard-> rawTerm
 DirectedHelpers::directedOn_finset_ub -hard-> DirectedHelpers
 DirectedHelpers::directedOn_finset_ub -uses-> DirectedHelpers::directed_finset_cover_cofinal
@@ -374,6 +376,7 @@ FPlus -hard-> rawCoeff
 FPlus -hard-> rawTerm
 FPlus::FPlus.bound -hard-> FPlus
 FPlus::FPlus.bound -uses-> approxOp::approxOp.eq_ofReal_of_finite
+FPlus::FPlus.bound -uses-> kappa::kappa.le_cap
 FPlus::FPlus.bound -uses-> kappa::kappa.le_linear
 FPlus::FPlus.bound -uses-> kappa::kappa.nonneg
 FPlus::FPlus.bound -uses-> psiBuf::psiBuf.bound
@@ -403,7 +406,6 @@ FPlusReal -hard-> coeffMax
 FPlusReal -hard-> eta
 FPlusReal -hard-> kappa
 FPlusReal -hard-> psiBuf
-FPlusReal -hard-> rawCoeff
 FPlusReal -hard-> rawTerm
 FPlusReal::FPlusReal.continuous -uses-> FPlus::FPlus.continuous
 FPlusReal::FPlusReal.continuous -hard-> FPlusReal
@@ -415,11 +417,16 @@ FPlusReal::FPlusReal.diagonal_le_b_mul_R -uses-> FPlusReal::FPlusReal.le_b_mul_R
 FPlusReal::FPlusReal.diagonal_le_cap -hard-> FPlusReal
 FPlusReal::FPlusReal.diagonal_le_cap -uses-> FPlusReal::FPlusReal.le_cap
 FPlusReal::FPlusReal.eq_zero_of_le_a -hard-> FPlusReal
+FPlusReal::FPlusReal.eq_zero_of_le_a -uses-> anchorCoeff::anchorCoeff.eq_zero_of_le_a
+FPlusReal::FPlusReal.eq_zero_of_le_a -uses-> kappa::kappa.eq_zero_of_le_a
 FPlusReal::FPlusReal.eq_zero_of_le_a -uses-> psiBuf::TentParams.zero_le_a_vanishes
+FPlusReal::FPlusReal.eq_zero_of_le_a -uses-> rawCoeff::rawCoeff.eq_zero_of_le_a
 FPlusReal::FPlusReal.le_b_mul_R -uses-> FPlus::FPlus.bound
 FPlusReal::FPlusReal.le_b_mul_R -hard-> FPlusReal
 FPlusReal::FPlusReal.le_cap -uses-> FPlus::FPlus.bound
 FPlusReal::FPlusReal.le_cap -hard-> FPlusReal
+FPlusReal::FPlusReal.le_cap -uses-> kappa::kappa.le_cap
+FPlusReal::FPlusReal.le_cap -uses-> rawCoeff::rawCoeff.le_cap
 FPlusReal::FPlusReal.le_diag -hard-> FPlusReal
 FPlusReal::FPlusReal.le_diag -uses-> FPlusReal::FPlusReal.le_b_mul_R
 FPlusReal::FPlusReal.le_diag -uses-> FPlusReal::FPlusReal.le_cap
@@ -465,7 +472,6 @@ IsFSDomain -hard-> profile
 IsFSDomain -hard-> profileRange
 IsFSDomain -hard-> profileRep
 IsFSDomain -hard-> psiBuf
-IsFSDomain -hard-> rawCoeff
 IsFSDomain -hard-> rawTerm
 IsFSDomain::IsFSDomain.closed_under_retract -hard-> IsFSDomain
 IsFSDomain::IsFSDomain.dcpo_of_isLowerSet -hard-> IsFSDomain
@@ -501,7 +507,6 @@ IsFinitelySeparated -hard-> profile
 IsFinitelySeparated -hard-> profileRange
 IsFinitelySeparated -hard-> profileRep
 IsFinitelySeparated -hard-> psiBuf
-IsFinitelySeparated -hard-> rawCoeff
 IsFinitelySeparated -hard-> rawTerm
 IsFinitelySeparated -hard-> sqFamily
 IsFinitelySeparated::IsFinitelySeparated.comp_self -hard-> IsFinitelySeparated
@@ -541,7 +546,6 @@ IsSimpleValuation -hard-> profile
 IsSimpleValuation -hard-> profileRange
 IsSimpleValuation -hard-> profileRep
 IsSimpleValuation -hard-> psiBuf
-IsSimpleValuation -hard-> rawCoeff
 IsSimpleValuation -hard-> rawTerm
 IsSimpleValuation::IsSimpleValuation.basis_interpolation -hard-> IsSimpleValuation
 IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis -hard-> IsSimpleValuation
@@ -650,7 +654,6 @@ ProbValuation -hard-> profile
 ProbValuation -hard-> profileRange
 ProbValuation -hard-> profileRep
 ProbValuation -hard-> psiBuf
-ProbValuation -hard-> rawCoeff
 ProbValuation -hard-> rawTerm
 ProfileData -hard-> Component1
 ProfileData -hard-> Component2
@@ -741,7 +744,6 @@ ScottContinuous -hard-> profileRange
 ScottContinuous -hard-> profileRep
 ScottContinuous -hard-> psiBuf
 ScottContinuous -hard-> pushforward
-ScottContinuous -hard-> rawCoeff
 ScottContinuous -hard-> rawTerm
 ScottContinuous -hard-> upwardMoveUpdates
 ScottContinuous::ScottContinuous.comp -uses-> Component7::component7_batch_reaching
@@ -874,7 +876,6 @@ SubprobSet -hard-> profile
 SubprobSet -hard-> profileRange
 SubprobSet -hard-> profileRep
 SubprobSet -hard-> psiBuf
-SubprobSet -hard-> rawCoeff
 SubprobSet -hard-> rawTerm
 SubprobSet::SubprobSet.isLowerSet -hard-> SubprobSet
 SubprobSet::SubprobSet.isLowerSet -uses-> SubprobValuation::SubprobValuation.wayBelow_basis
@@ -905,7 +906,6 @@ SubprobValuation -hard-> profile
 SubprobValuation -hard-> profileRange
 SubprobValuation -hard-> profileRep
 SubprobValuation -hard-> psiBuf
-SubprobValuation -hard-> rawCoeff
 SubprobValuation -hard-> rawTerm
 SubprobValuation::SubprobSet.closed_dSup -hard-> SubprobValuation
 SubprobValuation::SubprobValuation.eq_subtype -hard-> SubprobValuation
@@ -987,7 +987,6 @@ WPlusReal -hard-> eta
 WPlusReal -hard-> kappa
 WPlusReal -hard-> psiBuf
 WPlusReal -hard-> psiReal
-WPlusReal -hard-> rawCoeff
 WPlusReal -hard-> rawTerm
 WPlusReal::WPlusReal.WPlusReal_at_a1 -uses-> FPlusReal::FPlusReal.diagonal_le_b_mul_R
 WPlusReal::WPlusReal.WPlusReal_at_a1 -uses-> FPlusReal::FPlusReal.diagonal_le_cap
@@ -1014,6 +1013,9 @@ WPlusReal::WPlusReal.eq_zero_of_le_a -uses-> FPlusReal::FPlusReal.diagonal_le_ca
 WPlusReal::WPlusReal.eq_zero_of_le_a -uses-> FPlusReal::FPlusReal.eq_zero_of_le_a
 WPlusReal::WPlusReal.eq_zero_of_le_a -hard-> WPlusReal
 WPlusReal::WPlusReal.eq_zero_of_le_a -uses-> WPlusReal::WPlusReal.convex_upper
+WPlusReal::WPlusReal.eq_zero_of_le_a -uses-> anchorCoeff::anchorCoeff.eq_zero_of_le_a
+WPlusReal::WPlusReal.eq_zero_of_le_a -uses-> kappa::kappa.eq_zero_of_le_a
+WPlusReal::WPlusReal.eq_zero_of_le_a -uses-> rawCoeff::rawCoeff.eq_zero_of_le_a
 WPlusReal::WPlusReal.mul_log_div_le_sub -uses-> Misc::mul_log_div_le_sub
 WPlusReal::WPlusReal.mul_log_div_le_sub -hard-> WPlusReal
 WPlusReal::WPlusReal.mul_log_div_le_sub -uses-> WPlusReal::WPlusReal.convex_upper
@@ -1053,7 +1055,6 @@ WayBelow -hard-> profile
 WayBelow -hard-> profileRange
 WayBelow -hard-> profileRep
 WayBelow -hard-> psiBuf
-WayBelow -hard-> rawCoeff
 WayBelow -hard-> rawTerm
 WayBelow -hard-> sqFamily
 WayBelow::WayBelow.le -uses-> ContValuation
@@ -1132,7 +1133,6 @@ anchor -hard-> coeffMax
 anchor -hard-> eta
 anchor -hard-> kappa
 anchor -hard-> psiBuf
-anchor -hard-> rawCoeff
 anchor -hard-> rawTerm
 anchor -hard-> upwardMoveUpdates
 anchor::anchor.cell_dom -uses-> Component2
@@ -1161,12 +1161,14 @@ anchorBound -hard-> Component7
 anchorBound -hard-> Main
 anchorBound -hard-> Misc
 anchorBound -hard-> approxOp
+anchorBound::anchorBound.apply -uses-> Component5
 anchorBound::anchorBound.apply -hard-> anchorBound
 anchorBound::anchorBound.apply -uses-> anchorBound::anchorBound.apply_eq_sum_active
 anchorBound::anchorBound.apply -uses-> anchorBound::anchorBound.le_capacity
 anchorBound::anchorBound.apply -uses-> approxOp::approxOp.apply
 anchorBound::anchorBound.apply_eq_sum_active -hard-> anchorBound
 anchorBound::anchorBound.apply_eq_sum_active -uses-> anchorBound::anchorBound.le_capacity
+anchorBound::anchorBound.le_capacity -uses-> Component5
 anchorBound::anchorBound.le_capacity -hard-> anchorBound
 anchorBound::anchorBound.le_capacity -uses-> approxOp::approxOp.le_capacity
 anchorCoeff -hard-> Component1
@@ -1180,6 +1182,10 @@ anchorCoeff -hard-> Misc
 anchorCoeff -hard-> anchorBound
 anchorCoeff -hard-> approxOp
 anchorCoeff -hard-> coeffMax
+anchorCoeff::anchorCoeff.eq_zero_of_le_a -uses-> Component5::component5_finite_separation
+anchorCoeff::anchorCoeff.eq_zero_of_le_a -hard-> anchorCoeff
+anchorCoeff::anchorCoeff.nonneg -uses-> Component5
+anchorCoeff::anchorCoeff.nonneg -uses-> Component5::component5_finite_separation
 anchorCoeff::anchorCoeff.nonneg -hard-> anchorCoeff
 approxOp -hard-> Component1
 approxOp -hard-> Component2
@@ -1189,6 +1195,7 @@ approxOp -hard-> Component6
 approxOp -hard-> Component7
 approxOp -hard-> Main
 approxOp -hard-> Misc
+approxOp::approxOp.apply -uses-> Component5
 approxOp::approxOp.apply -hard-> approxOp
 approxOp::approxOp.apply -uses-> approxOp::approxOp.eq_ofReal_of_finite
 approxOp::approxOp.apply -uses-> approxOp::approxOp.ge_on_plateau
@@ -1203,8 +1210,10 @@ approxOp::approxOp.finset_sum_ofReal -uses-> approxOp::approxOp.eq_ofReal_of_fin
 approxOp::approxOp.ge_on_plateau -hard-> approxOp
 approxOp::approxOp.ge_sum_rawTerm -hard-> approxOp
 approxOp::approxOp.ge_sum_rawTerm -uses-> approxOp::approxOp.ge_on_plateau
+approxOp::approxOp.le_anchorBound -uses-> Component5::component5_finite_separation
 approxOp::approxOp.le_anchorBound -hard-> approxOp
 approxOp::approxOp.le_anchorBound -uses-> approxOp::approxOp.le_capacity
+approxOp::approxOp.le_capacity -uses-> Component5::component5_capacity_and_separation
 approxOp::approxOp.le_capacity -hard-> approxOp
 approxOp::approxOp.mono -hard-> approxOp
 approxOp::approxOp.mono_atom_add -hard-> approxOp
@@ -1271,7 +1280,6 @@ cellC -hard-> eta
 cellC -hard-> kappa
 cellC -hard-> profileRep
 cellC -hard-> psiBuf
-cellC -hard-> rawCoeff
 cellC -hard-> rawTerm
 cellC::openA.antitone -hard-> cellC
 cellC::openA.preimage_insert_union -hard-> cellC
@@ -1327,7 +1335,6 @@ cellVal -hard-> component3PushforwardSum
 cellVal -hard-> eta
 cellVal -hard-> kappa
 cellVal -hard-> psiBuf
-cellVal -hard-> rawCoeff
 cellVal -hard-> rawTerm
 cellVal -hard-> upwardMoveUpdates
 cellVal::anchor_dom -uses-> Component3::component3_anchor_dom
@@ -1359,7 +1366,6 @@ clamp -hard-> coeffMax
 clamp -hard-> eta
 clamp -hard-> kappa
 clamp -hard-> psiBuf
-clamp -hard-> rawCoeff
 clamp -hard-> rawTerm
 clamp -hard-> wPlus
 clamp -hard-> wTent
@@ -1407,6 +1413,9 @@ coeffMax -hard-> Main
 coeffMax -hard-> Misc
 coeffMax -hard-> anchorBound
 coeffMax -hard-> approxOp
+coeffMax::coeffMax.anchorCoeff_le -uses-> Component5
+coeffMax::coeffMax.anchorCoeff_le -uses-> Component5::component5_finite_separation
+coeffMax::coeffMax.anchorCoeff_le -hard-> coeffMax
 component3PushforwardSum -hard-> Component3
 component3PushforwardSum -hard-> approxOp
 component3PushforwardSum::component3_pushforward_sum -uses-> approxOp::approxOp.ge_on_plateau
@@ -1497,7 +1506,6 @@ diffVal -hard-> profile
 diffVal -hard-> profileRange
 diffVal -hard-> profileRep
 diffVal -hard-> psiBuf
-diffVal -hard-> rawCoeff
 diffVal -hard-> rawTerm
 diffVal -hard-> upwardMoveUpdates
 diffVal::diffVal.modular -hard-> diffVal
@@ -1549,10 +1557,10 @@ dirac -hard-> profile
 dirac -hard-> profileRange
 dirac -hard-> profileRep
 dirac -hard-> psiBuf
-dirac -hard-> rawCoeff
 dirac -hard-> rawTerm
 dirac -hard-> splittingLemmaSimple
 dirac -hard-> upwardMoveUpdates
+dirac::dirac.apply -uses-> Component5
 dirac::dirac.apply -uses-> IsSimpleValuation::IsSimpleValuation.toValuation_isSimple
 dirac::dirac.apply -uses-> IsSimpleValuation::IsSimpleValuation.total_lt_top
 dirac::dirac.apply -uses-> IsSimpleValuation::IsSimpleValuation.wayBelow_basis
@@ -1562,6 +1570,7 @@ dirac::dirac.apply -uses-> cellVal::anchor_dom
 dirac::dirac.apply -hard-> dirac
 dirac::dirac.apply -uses-> dirac::dirac.le_dSup_image
 dirac::dirac.apply -uses-> dirac::dirac.smul_wayBelow_of_wayBelow
+dirac::dirac.apply_eq -uses-> Component5
 dirac::dirac.apply_eq -uses-> anchorBound::anchorBound.apply_eq_sum_active
 dirac::dirac.apply_eq -uses-> cellPushReal::cellPushReal.le_mass_mul_ind
 dirac::dirac.apply_eq -uses-> cellVal::anchor_dom
@@ -1605,16 +1614,20 @@ eta::eta.nonneg -hard-> eta
 eta::eta.nonneg -uses-> eta::eta.one_sub_sq_pos
 eta::eta.nonneg -uses-> kappa::kappa.nonneg
 eta::eta.nonneg -uses-> rawCoeff::rawCoeff.nonneg
+eta::eta.one_sub_pos -uses-> Component5::component5_finite_separation
 eta::eta.one_sub_pos -uses-> anchorBound::anchorBound.le_capacity
 eta::eta.one_sub_pos -uses-> approxOp::approxOp.eq_ofReal_of_finite
 eta::eta.one_sub_pos -uses-> approxOp::approxOp.mono_atom_add
 eta::eta.one_sub_pos -uses-> approxOp::approxOp.mono_upward_move
 eta::eta.one_sub_pos -hard-> eta
+eta::eta.one_sub_pos -uses-> kappa::kappa.le_cap
 eta::eta.one_sub_pos -uses-> kappa::kappa.le_linear
 eta::eta.one_sub_pos -uses-> kappa::kappa.nonneg
 eta::eta.one_sub_pos -uses-> rawCoeff::rawCoeff.le_beta
+eta::eta.one_sub_pos -uses-> rawCoeff::rawCoeff.le_cap
 eta::eta.one_sub_pos -uses-> rawCoeff::rawCoeff.nonneg
 eta::eta.one_sub_pos -uses-> rawTerm::rawTerm.le_anchor
+eta::eta.one_sub_sq_pos -uses-> Component5
 eta::eta.one_sub_sq_pos -uses-> anchorBound::anchorBound.le_capacity
 eta::eta.one_sub_sq_pos -hard-> eta
 eta::eta.pos_of_nonempty -hard-> eta
@@ -1631,6 +1644,7 @@ gridMesh -hard-> Component7
 gridMesh -hard-> Main
 gridMesh -hard-> Misc
 gridMesh -hard-> gridVal
+gridMesh::gridMesh.pos -uses-> Component5::component5_finite_separation
 gridMesh::gridMesh.pos -hard-> gridMesh
 gridVal -hard-> Component1
 gridVal -hard-> Component2
@@ -1640,6 +1654,7 @@ gridVal -hard-> Component6
 gridVal -hard-> Component7
 gridVal -hard-> Main
 gridVal -hard-> Misc
+gridVal::gridVal.apply_eq_sum_Jplus -uses-> Component5::component5_finite_separation
 gridVal::gridVal.apply_eq_sum_Jplus -hard-> gridVal
 indReal -hard-> Component1
 indReal -hard-> Component2
@@ -1672,15 +1687,17 @@ kappa -hard-> anchorBound
 kappa -hard-> anchorCoeff
 kappa -hard-> approxOp
 kappa -hard-> coeffMax
-kappa -hard-> rawCoeff
 kappa -hard-> rawTerm
+kappa::kappa.eq_zero_of_le_a -uses-> anchorCoeff::anchorCoeff.eq_zero_of_le_a
+kappa::kappa.eq_zero_of_le_a -hard-> kappa
+kappa::kappa.le_cap -uses-> coeffMax::coeffMax.anchorCoeff_le
+kappa::kappa.le_cap -hard-> kappa
 kappa::kappa.le_linear -uses-> anchorBound::anchorBound.le_capacity
 kappa::kappa.le_linear -hard-> kappa
 kappa::kappa.nonneg -uses-> anchorBound::anchorBound.le_capacity
 kappa::kappa.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 kappa::kappa.nonneg -uses-> approxOp::approxOp.le_anchorBound
 kappa::kappa.nonneg -hard-> kappa
-kappa::kappa.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 openA -hard-> Component1
 openA -hard-> Component2
 openA -hard-> Component3
@@ -1704,7 +1721,6 @@ openA -hard-> kappa
 openA -hard-> openB
 openA -hard-> profileRep
 openA -hard-> psiBuf
-openA -hard-> rawCoeff
 openA -hard-> rawTerm
 openB -hard-> Component1
 openB -hard-> Component2
@@ -1728,7 +1744,6 @@ openB -hard-> eta
 openB -hard-> kappa
 openB -hard-> profileRep
 openB -hard-> psiBuf
-openB -hard-> rawCoeff
 openB -hard-> rawTerm
 openB::openB.subset_A -hard-> openB
 openDiff -hard-> Dissection
@@ -1790,7 +1805,6 @@ preimageUpperScottOpen -hard-> openA
 preimageUpperScottOpen -hard-> openB
 preimageUpperScottOpen -hard-> profileRep
 preimageUpperScottOpen -hard-> psiBuf
-preimageUpperScottOpen -hard-> rawCoeff
 preimageUpperScottOpen -hard-> rawTerm
 profile -hard-> Component1
 profile -hard-> Component2
@@ -1819,7 +1833,6 @@ profile -hard-> preimageUpperScottOpen
 profile -hard-> profileRange
 profile -hard-> profileRep
 profile -hard-> psiBuf
-profile -hard-> rawCoeff
 profile -hard-> rawTerm
 profile -hard-> upperPreimageScottOpen
 profile::profile.attains_dSup -uses-> activeProfiles::activeProfiles.upperClosure_props
@@ -1880,7 +1893,6 @@ profileRange -hard-> openB
 profileRange -hard-> preimageUpperScottOpen
 profileRange -hard-> profileRep
 profileRange -hard-> psiBuf
-profileRange -hard-> rawCoeff
 profileRange -hard-> rawTerm
 profileRange::profileRange.mem_iff -uses-> Component2
 profileRange::profileRange.mem_iff -uses-> activeProfiles::activeProfiles.mem_iff
@@ -1909,7 +1921,6 @@ profileRep -hard-> coeffMax
 profileRep -hard-> eta
 profileRep -hard-> kappa
 profileRep -hard-> psiBuf
-profileRep -hard-> rawCoeff
 profileRep -hard-> rawTerm
 profileRep -hard-> upwardMoveUpdates
 profileRep::profileRep.spec -uses-> anchor::anchor.cell_dom
@@ -1933,8 +1944,11 @@ psiBuf -hard-> eta
 psiBuf -hard-> kappa
 psiBuf -hard-> rawCoeff
 psiBuf -hard-> rawTerm
+psiBuf::TentParams.zero_le_a_vanishes -uses-> kappa::kappa.eq_zero_of_le_a
 psiBuf::TentParams.zero_le_a_vanishes -hard-> psiBuf
+psiBuf::TentParams.zero_le_a_vanishes -uses-> rawCoeff::rawCoeff.eq_zero_of_le_a
 psiBuf::psiBuf.bound -uses-> approxOp::approxOp.eq_ofReal_of_finite
+psiBuf::psiBuf.bound -uses-> kappa::kappa.le_cap
 psiBuf::psiBuf.bound -uses-> kappa::kappa.le_linear
 psiBuf::psiBuf.bound -uses-> kappa::kappa.nonneg
 psiBuf::psiBuf.bound -hard-> psiBuf
@@ -1959,7 +1973,6 @@ psiReal -hard-> coeffMax
 psiReal -hard-> eta
 psiReal -hard-> kappa
 psiReal -hard-> psiBuf
-psiReal -hard-> rawCoeff
 psiReal -hard-> rawTerm
 psiReal::psiReal.continuous -uses-> psiBuf::psiBuf.continuous
 psiReal::psiReal.continuous -hard-> psiReal
@@ -1976,8 +1989,10 @@ psiReal::psiReal.eq_zero_of_le_K0 -uses-> psiReal::psiReal.le_b_mul
 psiReal::psiReal.eq_zero_of_le_K0 -uses-> psiReal::psiReal.self_taper
 psiReal::psiReal.le_b_mul -uses-> psiBuf::psiBuf.bound
 psiReal::psiReal.le_b_mul -hard-> psiReal
+psiReal::psiReal.le_cap -uses-> kappa::kappa.le_cap
 psiReal::psiReal.le_cap -uses-> psiBuf::psiBuf.bound
 psiReal::psiReal.le_cap -hard-> psiReal
+psiReal::psiReal.le_cap -uses-> rawCoeff::rawCoeff.le_cap
 psiReal::psiReal.mono -uses-> approxOp::approxOp.mono
 psiReal::psiReal.mono -uses-> psiBuf::psiBuf.mono
 psiReal::psiReal.mono -hard-> psiReal
@@ -2020,7 +2035,6 @@ pushforward -hard-> profile
 pushforward -hard-> profileRange
 pushforward -hard-> profileRep
 pushforward -hard-> psiBuf
-pushforward -hard-> rawCoeff
 pushforward -hard-> rawTerm
 pushforward -hard-> upwardMoveUpdates
 pushforward::pushforward.add -hard-> pushforward
@@ -2045,8 +2059,12 @@ rawCoeff -hard-> anchorCoeff
 rawCoeff -hard-> approxOp
 rawCoeff -hard-> coeffMax
 rawCoeff -hard-> rawTerm
+rawCoeff::rawCoeff.eq_zero_of_le_a -uses-> anchorCoeff::anchorCoeff.eq_zero_of_le_a
+rawCoeff::rawCoeff.eq_zero_of_le_a -hard-> rawCoeff
 rawCoeff::rawCoeff.le_beta -uses-> anchorBound::anchorBound.le_capacity
 rawCoeff::rawCoeff.le_beta -hard-> rawCoeff
+rawCoeff::rawCoeff.le_cap -uses-> coeffMax::coeffMax.anchorCoeff_le
+rawCoeff::rawCoeff.le_cap -hard-> rawCoeff
 rawCoeff::rawCoeff.nonneg -uses-> anchorBound::anchorBound.le_capacity
 rawCoeff::rawCoeff.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 rawCoeff::rawCoeff.nonneg -uses-> approxOp::approxOp.le_anchorBound
@@ -2275,7 +2293,6 @@ wPlus -hard-> coeffMax
 wPlus -hard-> eta
 wPlus -hard-> kappa
 wPlus -hard-> psiBuf
-wPlus -hard-> rawCoeff
 wPlus -hard-> rawTerm
 wPlus::wPlus.continuous -uses-> psiBuf::psiBuf.continuous
 wPlus::wPlus.continuous -hard-> wPlus
@@ -2303,7 +2320,6 @@ wPlusReal -hard-> coeffMax
 wPlusReal -hard-> eta
 wPlusReal -hard-> kappa
 wPlusReal -hard-> psiBuf
-wPlusReal -hard-> rawCoeff
 wPlusReal -hard-> rawTerm
 wPlusReal -hard-> wPlus
 wPlusReal -hard-> wTentReal
@@ -2347,6 +2363,9 @@ wPlusReal::wPlusReal.eq_zero_of_le_a -uses-> FPlusReal::FPlusReal.diagonal_le_ca
 wPlusReal::wPlusReal.eq_zero_of_le_a -uses-> FPlusReal::FPlusReal.eq_zero_of_le_a
 wPlusReal::wPlusReal.eq_zero_of_le_a -uses-> WPlusReal::WPlusReal.convex_upper
 wPlusReal::wPlusReal.eq_zero_of_le_a -uses-> WPlusReal::WPlusReal.eq_zero_of_le_a
+wPlusReal::wPlusReal.eq_zero_of_le_a -uses-> anchorCoeff::anchorCoeff.eq_zero_of_le_a
+wPlusReal::wPlusReal.eq_zero_of_le_a -uses-> kappa::kappa.eq_zero_of_le_a
+wPlusReal::wPlusReal.eq_zero_of_le_a -uses-> rawCoeff::rawCoeff.eq_zero_of_le_a
 wPlusReal::wPlusReal.eq_zero_of_le_a -hard-> wPlusReal
 wPlusReal::wPlusReal.eq_zero_of_le_a -uses-> wPlusReal::wPlusReal.mono
 wPlusReal::wPlusReal.eq_zero_of_le_a -uses-> wTentReal::wTentReal.eq_zero_of_le_a
@@ -2409,6 +2428,7 @@ wTent::wTent.eq_one_on_plateau -hard-> wTent
 wTent::wTent.eq_zero_of_ofReal_K_le -uses-> approxOp::approxOp.eq_ofReal_of_finite
 wTent::wTent.eq_zero_of_ofReal_K_le -hard-> wTent
 wTent::wTent.le_one -uses-> rawCoeff::rawCoeff.le_beta
+wTent::wTent.le_one -uses-> rawCoeff::rawCoeff.le_cap
 wTent::wTent.le_one -hard-> wTent
 wTent::wTent.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 wTent::wTent.nonneg -uses-> approxOp::approxOp.eq_ofReal_of_finite
@@ -2439,7 +2459,6 @@ wTentReal -hard-> eta
 wTentReal -hard-> kappa
 wTentReal -hard-> psiBuf
 wTentReal -hard-> psiReal
-wTentReal -hard-> rawCoeff
 wTentReal -hard-> rawTerm
 wTentReal -hard-> wTent
 wTentReal::wTentReal.a1_le_K0 -hard-> wTentReal
@@ -2478,7 +2497,10 @@ wTentReal::wTentReal.eq_zero_of_K_le -uses-> wTent::wTent.eq_zero_of_ofReal_K_le
 wTentReal::wTentReal.eq_zero_of_K_le -hard-> wTentReal
 wTentReal::wTentReal.eq_zero_of_K_le -uses-> wTentReal::wTentReal.antitone_on_Ici_K0
 wTentReal::wTentReal.eq_zero_of_le_a -uses-> FPlusReal::FPlusReal.eq_zero_of_le_a
+wTentReal::wTentReal.eq_zero_of_le_a -uses-> anchorCoeff::anchorCoeff.eq_zero_of_le_a
+wTentReal::wTentReal.eq_zero_of_le_a -uses-> kappa::kappa.eq_zero_of_le_a
 wTentReal::wTentReal.eq_zero_of_le_a -uses-> psiBuf::TentParams.zero_le_a_vanishes
+wTentReal::wTentReal.eq_zero_of_le_a -uses-> rawCoeff::rawCoeff.eq_zero_of_le_a
 wTentReal::wTentReal.eq_zero_of_le_a -hard-> wTentReal
 wTentReal::wTentReal.le_one -uses-> wTent::wTent.le_one
 wTentReal::wTentReal.le_one -hard-> wTentReal

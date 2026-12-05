@@ -138,6 +138,7 @@ VERIFIED: set[str] = {
     "sqFamily",
     "Component1",
     "Component3",
+    "Component5",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

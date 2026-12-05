@@ -60,6 +60,13 @@ noncomputable def coeffMax {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f
 
 namespace coeffMax
 
+/-- **Subgoal** (coeffMax): `anchorCoeff ≤ coeffMax` (passs1 `anchorCoeff_le_coeffMax`). -/
+theorem anchorCoeff_le {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (hEta : eta P p < 1 / 2) (μ : ContValuation D) (S : Finset D) :
+    anchorCoeff P p μ S ≤ coeffMax P p := by
+  unfold anchorCoeff coeffMax
+  linarith [rawCoeff.le_cap P p hEta μ S, kappa.le_cap P p hEta μ S]
+
 end coeffMax
 
 end GoubaultLarrecq21

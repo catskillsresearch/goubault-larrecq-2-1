@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T13:24:48Z  
-**`sorry` occurrences:** 13 · 13 open · 5 blocked · 444 done + 5 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 5, 'provisional': 4, 'done': 65} · subgoals {'open': 13, 'blocked': 0, 'provisional': 1, 'done': 379} · 5 file(s) with `sorry`.
+**Updated:** 2026-12-05T13:30:50Z  
+**`sorry` occurrences:** 11 · 11 open · 4 blocked · 452 done + 6 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 4, 'provisional': 5, 'done': 65} · subgoals {'open': 11, 'blocked': 0, 'provisional': 1, 'done': 387} · 4 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -39,8 +39,8 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `Component3::ScottOpen.upper_preimage` | subgoal of Component 3.4c | 0 |
 | done | `Component3::component3_anchor_dom` | subgoal of Component 3 | 0 |
 | done | `Component5::active_upperClosure_props` | subgoal of Component 5.3 | 0 |
-| open | `Component5::component5_capacity_and_separation` | subgoal of component5_capacity_and_separation | 1 |
-| open | `Component5::component5_finite_separation` | subgoal of component5_finite_separation | 1 |
+| done | `Component5::component5_capacity_and_separation` | subgoal of Component 5 | 0 |
+| done | `Component5::component5_finite_separation` | subgoal of Component 5.4 | 0 |
 | done | `Component5::roundGrid_spec` | subgoal of Component 5.4a | 0 |
 | open | `Component6::component6_scott_continuous` | subgoal of component6_scott_continuous | 1 |
 | done | `Component6::eval_tendsto_of_dSup` | subgoal of Component 6: Scott continuity of Q (untagged) | 0 |
@@ -181,6 +181,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `anchorBound::anchorBound.apply` | subgoal of anchorBound | 0 |
 | done | `anchorBound::anchorBound.apply_eq_sum_active` | subgoal of anchorBound | 0 |
 | done | `anchorBound::anchorBound.le_capacity` | subgoal of anchorBound | 0 |
+| done | `anchorCoeff::anchorCoeff.eq_zero_of_le_a` | subgoal of anchorCoeff | 0 |
 | done | `anchorCoeff::anchorCoeff.nonneg` | subgoal of anchorCoeff | 0 |
 | done | `approxOp::approxOp.apply` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.dirac_apply_nonneg` | subgoal of approxOp | 0 |
@@ -230,6 +231,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `clamp::clamp.nonneg` | subgoal of clamp (untagged) | 0 |
 | done | `clamp::clamp.ofReal` | subgoal of clamp | 0 |
 | done | `clamp::clamp.ofReal_le` | subgoal of clamp | 0 |
+| done | `coeffMax::coeffMax.anchorCoeff_le` | subgoal of coeffMax | 0 |
 | done | `component3PushforwardSum::component3_pushforward_sum` | subgoal of Component 3 | 0 |
 | done | `component3Telescoping::component3_telescoping` | subgoal of Component 3 | 0 |
 | done | `component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd` | subgoal of Component 6.1c | 0 |
@@ -274,6 +276,8 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `gridVal::gridVal.apply_eq_sum_Jplus` | subgoal of Component 5.4b | 0 |
 | done | `indReal::indReal.dirac_apply_eq` | subgoal of indReal | 0 |
 | done | `indReal::indReal.nonneg` | subgoal of indReal (untagged) | 0 |
+| done | `kappa::kappa.eq_zero_of_le_a` | subgoal of kappa | 0 |
+| done | `kappa::kappa.le_cap` | subgoal of kappa | 0 |
 | done | `kappa::kappa.le_linear` | subgoal of kappa | 0 |
 | done | `kappa::kappa.nonneg` | subgoal of kappa | 0 |
 | done | `openB::openB.subset_A` | subgoal of openB | 0 |
@@ -314,7 +318,9 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `pushforward::pushforward.apply_eq_of_forall_eq` | subgoal of pushforward g_*μ (untagged) | 0 |
 | done | `pushforward::pushforward.le_apply_of_forall_le` | subgoal of pushforward g_*μ (untagged) | 0 |
 | done | `pushforward::pushforward.scott` | subgoal of pushforward | 0 |
+| done | `rawCoeff::rawCoeff.eq_zero_of_le_a` | subgoal of rawCoeff | 0 |
 | done | `rawCoeff::rawCoeff.le_beta` | subgoal of rawCoeff | 0 |
+| done | `rawCoeff::rawCoeff.le_cap` | subgoal of rawCoeff | 0 |
 | done | `rawCoeff::rawCoeff.nonneg` | subgoal of rawCoeff | 0 |
 | done | `rawTerm::rawTerm.apply_of_lt_K` | subgoal of rawTerm | 0 |
 | done | `rawTerm::rawTerm.le_anchor` | subgoal of rawTerm | 0 |
@@ -514,7 +520,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | provisional | `Component1` | Component 1: square saturation | 0 | `Misc`, `approxOp` |
 | provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc`, `approxOp` |
 | provisional | `Component3` | Component 3: cell valuations | 0 | `Component1`, `Component2`, `Misc`, `approxOp` |
-| blocked | `Component5` | Component 5: capacity & separation | 2 | `Component1`, `Component2`, `Component3`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Misc`, `approxOp` |
+| provisional | `Component5` | Component 5: capacity & separation | 0 | `Component1`, `Component2`, `Component3`, `Misc`, `approxOp` |
 | blocked | `Component6` | Component 6: Scott continuity of Q | 1 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::component6_scott_continuous`, `Misc`, `approxOp` |
 | blocked | `Component7` | Component 7: batch reaching | 3 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::single_fs_pushforward_reach`, `Misc`, `approxOp` |
 

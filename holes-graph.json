@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T13:24:48Z",
+ "updated": "2026-12-05T13:30:50Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 13,
+ "sorryCount": 11,
  "counts": {
-  "open": 13,
-  "blocked": 5,
-  "provisional": 5,
-  "done": 444
+  "open": 11,
+  "blocked": 4,
+  "provisional": 6,
+  "done": 452
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 5,
-  "provisional": 4,
+  "blocked": 4,
+  "provisional": 5,
   "done": 65
  },
  "subgoalCounts": {
-  "open": 13,
+  "open": 11,
   "blocked": 0,
   "provisional": 1,
-  "done": 379
+  "done": 387
  },
  "untagged": [
   "Component1::component1_square_saturation",
@@ -626,18 +626,15 @@
    "sectionTitle": "Proof components 1–7",
    "paper": "Component 5: capacity & separation",
    "file": "GoubaultLarrecq21/Component5.lean",
-   "sorryCount": 2,
-   "holes": [
-    "component5_capacity_and_separation",
-    "component5_finite_separation"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 4
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "provisional",
    "deps": [
     "Component1",
     "Component2",
@@ -647,6 +644,7 @@
     "Component5::component5_finite_separation",
     "Component5::roundGrid_spec",
     "ContValuation",
+    "ContValuation::ContValuation.finsetSum_apply",
     "ContinuousDcpo",
     "Dcpo",
     "DirectedHelpers",
@@ -668,17 +666,25 @@
     "activeProfiles",
     "anchor",
     "anchorBound",
+    "anchorBound::anchorBound.apply",
+    "anchorBound::anchorBound.le_capacity",
     "anchorCoeff",
+    "anchorCoeff::anchorCoeff.nonneg",
     "approxOp",
+    "approxOp::approxOp.apply",
     "approxOpReal",
     "cellC",
     "cellPushReal",
     "cellVal",
     "clamp",
     "coeffMax",
+    "coeffMax::coeffMax.anchorCoeff_le",
     "diffVal",
     "dirac",
+    "dirac::dirac.apply",
+    "dirac::dirac.apply_eq",
     "eta",
+    "eta::eta.one_sub_sq_pos",
     "gridMesh",
     "gridVal",
     "indReal",
@@ -704,12 +710,10 @@
     "Component1",
     "Component2",
     "Component3",
-    "Component5::component5_capacity_and_separation",
-    "Component5::component5_finite_separation",
     "Misc",
     "approxOp"
    ],
-   "detail": "2 sorry: component5_capacity_and_separation, component5_finite_separation"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
   },
   {
    "id": "Component5::active_upperClosure_props",
@@ -747,50 +751,30 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of component5_capacity_and_separation",
+   "paper": "subgoal of Component 5",
    "parentGoal": "Component5",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component5.lean",
-   "sorryCount": 1,
-   "holes": [
-    "component5_capacity_and_separation"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (component5_capacity_and_separation): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 5): capacity bound and finite separation for `approxOp`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "Component5::component5_finite_separation",
+    "approxOp::approxOp.le_capacity"
+   ],
    "blockers": [],
-   "detail": "sorry: component5_capacity_and_separation — subgoal of component5_capacity_and_separation (in Component5) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 57.5,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "78 tokens; 3 binders; cites 0; heavy: capacity, separation, component",
-    "features": {
-     "tokens": 78,
-     "binders": 3,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "capacity",
-      "separation",
-      "component"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: component5_capacity_and_separation — subgoal of Component 5 (in Component5) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component5::component5_finite_separation",
@@ -798,49 +782,37 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of component5_finite_separation",
+   "paper": "subgoal of Component 5.4",
    "parentGoal": "Component5",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component5.lean",
-   "sorryCount": 1,
-   "holes": [
-    "component5_finite_separation"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (component5_finite_separation): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 5.4): finite separator for `approxOp` via ceiling grid.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "Component5::roundGrid_spec",
+    "ContValuation::ContValuation.finsetSum_apply",
+    "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
+    "anchorCoeff::anchorCoeff.nonneg",
+    "approxOp::approxOp.le_anchorBound",
+    "coeffMax::coeffMax.anchorCoeff_le",
+    "eta::eta.one_sub_pos",
+    "gridMesh::gridMesh.pos",
+    "gridVal::gridVal.apply_eq_sum_Jplus"
+   ],
    "blockers": [],
-   "detail": "sorry: component5_finite_separation — subgoal of component5_finite_separation (in Component5) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 58.0,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "81 tokens; 3 binders; cites 0; heavy: separation, component",
-    "features": {
-     "tokens": 81,
-     "binders": 3,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "separation",
-      "component"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: component5_finite_separation — subgoal of Component 5.4 (in Component5) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component5::roundGrid_spec",
@@ -6480,7 +6452,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 1
+    "theorem": 2
    },
    "paperGoal": false,
    "verified": true,
@@ -6506,6 +6478,7 @@
     "WPlusReal",
     "WayBelow",
     "anchor",
+    "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
     "anchorCoeff::anchorCoeff.nonneg",
     "cellC",
     "cellVal",
@@ -6532,6 +6505,41 @@
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
+   "label": "eq_zero_of_le_a",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of anchorCoeff",
+   "parentGoal": "anchorCoeff",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/anchorCoeff.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (anchorCoeff): vanishes when `μ(A_S) ≤ ofReal a`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "FPlusReal::FPlusReal.eq_zero_of_le_a",
+    "WPlusReal::WPlusReal.eq_zero_of_le_a",
+    "kappa::kappa.eq_zero_of_le_a",
+    "rawCoeff::rawCoeff.eq_zero_of_le_a",
+    "wPlusReal::wPlusReal.eq_zero_of_le_a",
+    "wTentReal::wTentReal.eq_zero_of_le_a"
+   ],
+   "blockers": [],
+   "detail": "proved: anchorCoeff.eq_zero_of_le_a — subgoal of anchorCoeff (in anchorCoeff) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "anchorCoeff::anchorCoeff.nonneg",
@@ -8429,7 +8437,8 @@
    "sorryCount": 0,
    "holes": [],
    "declKinds": {
-    "def": 1
+    "def": 1,
+    "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
@@ -8459,6 +8468,7 @@
     "cellC",
     "cellVal",
     "clamp",
+    "coeffMax::coeffMax.anchorCoeff_le",
     "diffVal",
     "dirac",
     "eta",
@@ -8481,6 +8491,37 @@
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "coeffMax::coeffMax.anchorCoeff_le",
+   "label": "anchorCoeff_le",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of coeffMax",
+   "parentGoal": "coeffMax",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/coeffMax.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (coeffMax): `anchorCoeff ≤ coeffMax` (passs1 `anchorCoeff_le_coeffMax`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "kappa::kappa.le_cap",
+    "rawCoeff::rawCoeff.le_cap"
+   ],
+   "blockers": [],
+   "detail": "proved: coeffMax.anchorCoeff_le — subgoal of coeffMax (in coeffMax) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "component3PushforwardSum",
@@ -10168,7 +10209,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 2
+    "theorem": 4
    },
    "paperGoal": false,
    "verified": true,
@@ -10200,6 +10241,8 @@
     "diffVal",
     "dirac",
     "eta",
+    "kappa::kappa.eq_zero_of_le_a",
+    "kappa::kappa.le_cap",
     "kappa::kappa.le_linear",
     "kappa::kappa.nonneg",
     "openA",
@@ -10218,6 +10261,74 @@
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "kappa::kappa.eq_zero_of_le_a",
+   "label": "eq_zero_of_le_a",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of kappa",
+   "parentGoal": "kappa",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/kappa.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (kappa): vanishes when `μ(A_S) ≤ ofReal a` (passs1 `kappa_eq_zero_of_le_a`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "FPlusReal::FPlusReal.eq_zero_of_le_a",
+    "WPlusReal::WPlusReal.eq_zero_of_le_a",
+    "psiBuf::TentParams.zero_le_a_vanishes",
+    "wPlusReal::wPlusReal.eq_zero_of_le_a",
+    "wTentReal::wTentReal.eq_zero_of_le_a"
+   ],
+   "blockers": [],
+   "detail": "proved: kappa.eq_zero_of_le_a — subgoal of kappa (in kappa) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "kappa::kappa.le_cap",
+   "label": "le_cap",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of kappa",
+   "parentGoal": "kappa",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/kappa.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (kappa): uniform cap from C4 buffer bounds (passs1 `kappa_le_cap`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "FPlus::FPlus.bound",
+    "FPlusReal::FPlusReal.le_cap",
+    "eta::eta.one_sub_pos",
+    "psiBuf::psiBuf.bound",
+    "psiReal::psiReal.le_cap"
+   ],
+   "blockers": [],
+   "detail": "proved: kappa.le_cap — subgoal of kappa (in kappa) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "kappa::kappa.le_linear",
@@ -11898,7 +12009,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 2
+    "theorem": 4
    },
    "paperGoal": false,
    "verified": true,
@@ -11906,49 +12017,55 @@
    "status": "done",
    "deps": [
     "ContValuation",
-    "ContinuousDcpo",
     "Dcpo",
-    "DirectedHelpers",
     "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
     "ProfileData",
-    "ScottContinuous",
     "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
     "eta",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
     "psiBuf",
-    "psiReal",
-    "pushforward",
+    "rawCoeff::rawCoeff.eq_zero_of_le_a",
     "rawCoeff::rawCoeff.le_beta",
+    "rawCoeff::rawCoeff.le_cap",
     "rawCoeff::rawCoeff.nonneg",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "wTent"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "rawCoeff::rawCoeff.eq_zero_of_le_a",
+   "label": "eq_zero_of_le_a",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of rawCoeff",
+   "parentGoal": "rawCoeff",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/rawCoeff.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (rawCoeff): vanishes when `μ(A_S) ≤ ofReal a` (passs1 `rawCoeff_eq_zero_of_le_a`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "FPlusReal::FPlusReal.eq_zero_of_le_a",
+    "WPlusReal::WPlusReal.eq_zero_of_le_a",
+    "psiBuf::TentParams.zero_le_a_vanishes",
+    "wPlusReal::wPlusReal.eq_zero_of_le_a",
+    "wTentReal::wTentReal.eq_zero_of_le_a"
+   ],
+   "blockers": [],
+   "detail": "proved: rawCoeff.eq_zero_of_le_a — subgoal of rawCoeff (in rawCoeff) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "rawCoeff::rawCoeff.le_beta",
@@ -11983,6 +12100,39 @@
    "detail": "proved: rawCoeff.le_beta — subgoal of rawCoeff (in rawCoeff) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
+   "id": "rawCoeff::rawCoeff.le_cap",
+   "label": "le_cap",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of rawCoeff",
+   "parentGoal": "rawCoeff",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/rawCoeff.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (rawCoeff): uniform cap `(1 - η) K` (passs1 `rawCoeff_le_cap`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "FPlusReal::FPlusReal.le_cap",
+    "eta::eta.one_sub_pos",
+    "psiReal::psiReal.le_cap",
+    "wTent::wTent.le_one"
+   ],
+   "blockers": [],
+   "detail": "proved: rawCoeff.le_cap — subgoal of rawCoeff (in rawCoeff) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
    "id": "rawCoeff::rawCoeff.nonneg",
    "label": "nonneg",
    "kind": "subgoal",
@@ -12012,7 +12162,6 @@
     "clamp::clamp.nonneg",
     "eta::eta.nonneg",
     "eta::eta.one_sub_pos",
-    "kappa::kappa.nonneg",
     "psiReal::psiReal.nonneg",
     "wPlus::wPlus.nonneg",
     "wPlusReal::wPlusReal.nonneg",
@@ -15651,9 +15800,19 @@
    "kind": "subgoal"
   },
   {
+   "from": "Component5::component5_finite_separation",
+   "to": "Component5::component5_capacity_and_separation",
+   "kind": "uses"
+  },
+  {
    "from": "Component5::roundGrid_spec",
    "to": "Component5",
    "kind": "subgoal"
+  },
+  {
+   "from": "Component5::roundGrid_spec",
+   "to": "Component5::component5_finite_separation",
+   "kind": "uses"
   },
   {
    "from": "Component6",
@@ -16032,6 +16191,16 @@
   },
   {
    "from": "ContValuation::ContValuation.finsetSum_apply",
+   "to": "Component5",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.finsetSum_apply",
+   "to": "Component5::component5_finite_separation",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.finsetSum_apply",
    "to": "ContValuation",
    "kind": "subgoal"
   },
@@ -16263,11 +16432,6 @@
   {
    "from": "ContinuousDcpo",
    "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "rawCoeff",
    "kind": "hard"
   },
   {
@@ -16857,11 +17021,6 @@
   },
   {
    "from": "DirectedHelpers",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -17392,6 +17551,11 @@
   },
   {
    "from": "FPlus::FPlus.bound",
+   "to": "kappa::kappa.le_cap",
+   "kind": "uses"
+  },
+  {
+   "from": "FPlus::FPlus.bound",
    "to": "kappa::kappa.le_linear",
    "kind": "uses"
   },
@@ -17537,11 +17701,6 @@
   },
   {
    "from": "FPlusReal",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -17597,10 +17756,25 @@
   },
   {
    "from": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "to": "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "to": "kappa::kappa.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "FPlusReal::FPlusReal.eq_zero_of_le_a",
    "to": "psiBuf::TentParams.zero_le_a_vanishes",
    "kind": "uses"
   },
   {
+   "from": "FPlusReal::FPlusReal.eq_zero_of_le_a",
+   "to": "rawCoeff::rawCoeff.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
    "from": "FPlusReal::FPlusReal.le_b_mul_R",
    "to": "FPlus::FPlus.bound",
    "kind": "uses"
@@ -17619,6 +17793,16 @@
    "from": "FPlusReal::FPlusReal.le_cap",
    "to": "FPlusReal",
    "kind": "subgoal"
+  },
+  {
+   "from": "FPlusReal::FPlusReal.le_cap",
+   "to": "kappa::kappa.le_cap",
+   "kind": "uses"
+  },
+  {
+   "from": "FPlusReal::FPlusReal.le_cap",
+   "to": "rawCoeff::rawCoeff.le_cap",
+   "kind": "uses"
   },
   {
    "from": "FPlusReal::FPlusReal.le_diag",
@@ -17847,11 +18031,6 @@
   },
   {
    "from": "IsFSDomain",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -18023,11 +18202,6 @@
   {
    "from": "IsFinitelySeparated",
    "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "rawCoeff",
    "kind": "hard"
   },
   {
@@ -18223,11 +18397,6 @@
   {
    "from": "IsSimpleValuation",
    "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "rawCoeff",
    "kind": "hard"
   },
   {
@@ -18772,11 +18941,6 @@
   },
   {
    "from": "ProbValuation",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -19223,11 +19387,6 @@
   {
    "from": "ScottContinuous",
    "to": "pushforward",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "rawCoeff",
    "kind": "hard"
   },
   {
@@ -19892,11 +20051,6 @@
   },
   {
    "from": "SubprobSet",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -20043,11 +20197,6 @@
   {
    "from": "SubprobValuation",
    "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "rawCoeff",
    "kind": "hard"
   },
   {
@@ -20457,11 +20606,6 @@
   },
   {
    "from": "WPlusReal",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -20588,6 +20732,21 @@
   {
    "from": "WPlusReal::WPlusReal.eq_zero_of_le_a",
    "to": "WPlusReal::WPlusReal.convex_upper",
+   "kind": "uses"
+  },
+  {
+   "from": "WPlusReal::WPlusReal.eq_zero_of_le_a",
+   "to": "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "WPlusReal::WPlusReal.eq_zero_of_le_a",
+   "to": "kappa::kappa.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "WPlusReal::WPlusReal.eq_zero_of_le_a",
+   "to": "rawCoeff::rawCoeff.eq_zero_of_le_a",
    "kind": "uses"
   },
   {
@@ -20783,11 +20942,6 @@
   {
    "from": "WayBelow",
    "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "rawCoeff",
    "kind": "hard"
   },
   {
@@ -21182,11 +21336,6 @@
   },
   {
    "from": "anchor",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -21327,6 +21476,11 @@
   },
   {
    "from": "anchorBound::anchorBound.apply",
+   "to": "Component5",
+   "kind": "uses"
+  },
+  {
+   "from": "anchorBound::anchorBound.apply",
    "to": "anchorBound",
    "kind": "subgoal"
   },
@@ -21353,6 +21507,11 @@
   {
    "from": "anchorBound::anchorBound.apply_eq_sum_active",
    "to": "anchorBound::anchorBound.le_capacity",
+   "kind": "uses"
+  },
+  {
+   "from": "anchorBound::anchorBound.le_capacity",
+   "to": "Component5",
    "kind": "uses"
   },
   {
@@ -21421,6 +21580,26 @@
    "kind": "hard"
   },
   {
+   "from": "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
+   "to": "Component5::component5_finite_separation",
+   "kind": "uses"
+  },
+  {
+   "from": "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
+   "to": "anchorCoeff",
+   "kind": "subgoal"
+  },
+  {
+   "from": "anchorCoeff::anchorCoeff.nonneg",
+   "to": "Component5",
+   "kind": "uses"
+  },
+  {
+   "from": "anchorCoeff::anchorCoeff.nonneg",
+   "to": "Component5::component5_finite_separation",
+   "kind": "uses"
+  },
+  {
    "from": "anchorCoeff::anchorCoeff.nonneg",
    "to": "anchorCoeff",
    "kind": "subgoal"
@@ -21464,6 +21643,11 @@
    "from": "approxOp",
    "to": "Misc",
    "kind": "hard"
+  },
+  {
+   "from": "approxOp::approxOp.apply",
+   "to": "Component5",
+   "kind": "uses"
   },
   {
    "from": "approxOp::approxOp.apply",
@@ -21537,12 +21721,22 @@
   },
   {
    "from": "approxOp::approxOp.le_anchorBound",
+   "to": "Component5::component5_finite_separation",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.le_anchorBound",
    "to": "approxOp",
    "kind": "subgoal"
   },
   {
    "from": "approxOp::approxOp.le_anchorBound",
    "to": "approxOp::approxOp.le_capacity",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.le_capacity",
+   "to": "Component5::component5_capacity_and_separation",
    "kind": "uses"
   },
   {
@@ -21877,11 +22071,6 @@
   },
   {
    "from": "cellC",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -22157,11 +22346,6 @@
   },
   {
    "from": "cellVal",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -22313,11 +22497,6 @@
   {
    "from": "clamp",
    "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "rawCoeff",
    "kind": "hard"
   },
   {
@@ -22554,6 +22733,21 @@
    "from": "coeffMax",
    "to": "approxOp",
    "kind": "hard"
+  },
+  {
+   "from": "coeffMax::coeffMax.anchorCoeff_le",
+   "to": "Component5",
+   "kind": "uses"
+  },
+  {
+   "from": "coeffMax::coeffMax.anchorCoeff_le",
+   "to": "Component5::component5_finite_separation",
+   "kind": "uses"
+  },
+  {
+   "from": "coeffMax::coeffMax.anchorCoeff_le",
+   "to": "coeffMax",
+   "kind": "subgoal"
   },
   {
    "from": "component3PushforwardSum",
@@ -23007,11 +23201,6 @@
   },
   {
    "from": "diffVal",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -23267,11 +23456,6 @@
   },
   {
    "from": "dirac",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -23284,6 +23468,11 @@
    "from": "dirac",
    "to": "upwardMoveUpdates",
    "kind": "hard"
+  },
+  {
+   "from": "dirac::dirac.apply",
+   "to": "Component5",
+   "kind": "uses"
   },
   {
    "from": "dirac::dirac.apply",
@@ -23328,6 +23517,11 @@
   {
    "from": "dirac::dirac.apply",
    "to": "dirac::dirac.smul_wayBelow_of_wayBelow",
+   "kind": "uses"
+  },
+  {
+   "from": "dirac::dirac.apply_eq",
+   "to": "Component5",
    "kind": "uses"
   },
   {
@@ -23547,6 +23741,11 @@
   },
   {
    "from": "eta::eta.one_sub_pos",
+   "to": "Component5::component5_finite_separation",
+   "kind": "uses"
+  },
+  {
+   "from": "eta::eta.one_sub_pos",
    "to": "anchorBound::anchorBound.le_capacity",
    "kind": "uses"
   },
@@ -23572,6 +23771,11 @@
   },
   {
    "from": "eta::eta.one_sub_pos",
+   "to": "kappa::kappa.le_cap",
+   "kind": "uses"
+  },
+  {
+   "from": "eta::eta.one_sub_pos",
    "to": "kappa::kappa.le_linear",
    "kind": "uses"
   },
@@ -23587,12 +23791,22 @@
   },
   {
    "from": "eta::eta.one_sub_pos",
+   "to": "rawCoeff::rawCoeff.le_cap",
+   "kind": "uses"
+  },
+  {
+   "from": "eta::eta.one_sub_pos",
    "to": "rawCoeff::rawCoeff.nonneg",
    "kind": "uses"
   },
   {
    "from": "eta::eta.one_sub_pos",
    "to": "rawTerm::rawTerm.le_anchor",
+   "kind": "uses"
+  },
+  {
+   "from": "eta::eta.one_sub_sq_pos",
+   "to": "Component5",
    "kind": "uses"
   },
   {
@@ -23677,6 +23891,11 @@
   },
   {
    "from": "gridMesh::gridMesh.pos",
+   "to": "Component5::component5_finite_separation",
+   "kind": "uses"
+  },
+  {
+   "from": "gridMesh::gridMesh.pos",
    "to": "gridMesh",
    "kind": "subgoal"
   },
@@ -23719,6 +23938,11 @@
    "from": "gridVal",
    "to": "Misc",
    "kind": "hard"
+  },
+  {
+   "from": "gridVal::gridVal.apply_eq_sum_Jplus",
+   "to": "Component5::component5_finite_separation",
+   "kind": "uses"
   },
   {
    "from": "gridVal::gridVal.apply_eq_sum_Jplus",
@@ -23882,13 +24106,28 @@
   },
   {
    "from": "kappa",
-   "to": "rawCoeff",
+   "to": "rawTerm",
    "kind": "hard"
   },
   {
-   "from": "kappa",
-   "to": "rawTerm",
-   "kind": "hard"
+   "from": "kappa::kappa.eq_zero_of_le_a",
+   "to": "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "kappa::kappa.eq_zero_of_le_a",
+   "to": "kappa",
+   "kind": "subgoal"
+  },
+  {
+   "from": "kappa::kappa.le_cap",
+   "to": "coeffMax::coeffMax.anchorCoeff_le",
+   "kind": "uses"
+  },
+  {
+   "from": "kappa::kappa.le_cap",
+   "to": "kappa",
+   "kind": "subgoal"
   },
   {
    "from": "kappa::kappa.le_linear",
@@ -23919,11 +24158,6 @@
    "from": "kappa::kappa.nonneg",
    "to": "kappa",
    "kind": "subgoal"
-  },
-  {
-   "from": "kappa::kappa.nonneg",
-   "to": "rawCoeff::rawCoeff.nonneg",
-   "kind": "uses"
   },
   {
    "from": "openA",
@@ -24042,11 +24276,6 @@
   },
   {
    "from": "openA",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -24158,11 +24387,6 @@
   {
    "from": "openB",
    "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "rawCoeff",
    "kind": "hard"
   },
   {
@@ -24472,11 +24696,6 @@
   },
   {
    "from": "preimageUpperScottOpen",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -24613,11 +24832,6 @@
   {
    "from": "profile",
    "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "rawCoeff",
    "kind": "hard"
   },
   {
@@ -24922,11 +25136,6 @@
   },
   {
    "from": "profileRange",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -25067,11 +25276,6 @@
   },
   {
    "from": "profileRep",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -25187,12 +25391,27 @@
   },
   {
    "from": "psiBuf::TentParams.zero_le_a_vanishes",
+   "to": "kappa::kappa.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "psiBuf::TentParams.zero_le_a_vanishes",
    "to": "psiBuf",
    "kind": "subgoal"
   },
   {
+   "from": "psiBuf::TentParams.zero_le_a_vanishes",
+   "to": "rawCoeff::rawCoeff.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
    "from": "psiBuf::psiBuf.bound",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
+  },
+  {
+   "from": "psiBuf::psiBuf.bound",
+   "to": "kappa::kappa.le_cap",
    "kind": "uses"
   },
   {
@@ -25317,11 +25536,6 @@
   },
   {
    "from": "psiReal",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -25402,6 +25616,11 @@
   },
   {
    "from": "psiReal::psiReal.le_cap",
+   "to": "kappa::kappa.le_cap",
+   "kind": "uses"
+  },
+  {
+   "from": "psiReal::psiReal.le_cap",
    "to": "psiBuf::psiBuf.bound",
    "kind": "uses"
   },
@@ -25409,6 +25628,11 @@
    "from": "psiReal::psiReal.le_cap",
    "to": "psiReal",
    "kind": "subgoal"
+  },
+  {
+   "from": "psiReal::psiReal.le_cap",
+   "to": "rawCoeff::rawCoeff.le_cap",
+   "kind": "uses"
   },
   {
    "from": "psiReal::psiReal.mono",
@@ -25622,11 +25846,6 @@
   },
   {
    "from": "pushforward",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -25746,12 +25965,32 @@
    "kind": "hard"
   },
   {
+   "from": "rawCoeff::rawCoeff.eq_zero_of_le_a",
+   "to": "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "rawCoeff::rawCoeff.eq_zero_of_le_a",
+   "to": "rawCoeff",
+   "kind": "subgoal"
+  },
+  {
    "from": "rawCoeff::rawCoeff.le_beta",
    "to": "anchorBound::anchorBound.le_capacity",
    "kind": "uses"
   },
   {
    "from": "rawCoeff::rawCoeff.le_beta",
+   "to": "rawCoeff",
+   "kind": "subgoal"
+  },
+  {
+   "from": "rawCoeff::rawCoeff.le_cap",
+   "to": "coeffMax::coeffMax.anchorCoeff_le",
+   "kind": "uses"
+  },
+  {
+   "from": "rawCoeff::rawCoeff.le_cap",
    "to": "rawCoeff",
    "kind": "subgoal"
   },
@@ -26897,11 +27136,6 @@
   },
   {
    "from": "wPlus",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
    "to": "rawTerm",
    "kind": "hard"
   },
@@ -27033,11 +27267,6 @@
   {
    "from": "wPlusReal",
    "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "rawCoeff",
    "kind": "hard"
   },
   {
@@ -27253,6 +27482,21 @@
   {
    "from": "wPlusReal::wPlusReal.eq_zero_of_le_a",
    "to": "WPlusReal::WPlusReal.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.eq_zero_of_le_a",
+   "to": "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.eq_zero_of_le_a",
+   "to": "kappa::kappa.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "wPlusReal::wPlusReal.eq_zero_of_le_a",
+   "to": "rawCoeff::rawCoeff.eq_zero_of_le_a",
    "kind": "uses"
   },
   {
@@ -27567,6 +27811,11 @@
   },
   {
    "from": "wTent::wTent.le_one",
+   "to": "rawCoeff::rawCoeff.le_cap",
+   "kind": "uses"
+  },
+  {
+   "from": "wTent::wTent.le_one",
    "to": "wTent",
    "kind": "subgoal"
   },
@@ -27713,11 +27962,6 @@
   {
    "from": "wTentReal",
    "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "rawCoeff",
    "kind": "hard"
   },
   {
@@ -27912,7 +28156,22 @@
   },
   {
    "from": "wTentReal::wTentReal.eq_zero_of_le_a",
+   "to": "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_zero_of_le_a",
+   "to": "kappa::kappa.eq_zero_of_le_a",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_zero_of_le_a",
    "to": "psiBuf::TentParams.zero_le_a_vanishes",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_zero_of_le_a",
+   "to": "rawCoeff::rawCoeff.eq_zero_of_le_a",
    "kind": "uses"
   },
   {
@@ -28072,11 +28331,11 @@
   },
   {
    "from": "Component5::component5_finite_separation",
-   "to": "Component5"
+   "to": "Component5::component5_capacity_and_separation"
   },
   {
    "from": "Component5::roundGrid_spec",
-   "to": "Component5"
+   "to": "Component5::component5_finite_separation"
   },
   {
    "from": "Component6",
@@ -28569,6 +28828,10 @@
   {
    "from": "FPlusReal::FPlusReal.le_cap",
    "to": "FPlusReal"
+  },
+  {
+   "from": "FPlusReal::FPlusReal.le_cap",
+   "to": "rawCoeff::rawCoeff.le_cap"
   },
   {
    "from": "FPlusReal::FPlusReal.le_diag",
@@ -29491,6 +29754,18 @@
    "to": "coeffMax"
   },
   {
+   "from": "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
+   "to": "Component5::component5_finite_separation"
+  },
+  {
+   "from": "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
+   "to": "anchorCoeff"
+  },
+  {
+   "from": "anchorCoeff::anchorCoeff.nonneg",
+   "to": "Component5::component5_finite_separation"
+  },
+  {
    "from": "anchorCoeff::anchorCoeff.nonneg",
    "to": "anchorCoeff"
   },
@@ -29532,7 +29807,15 @@
   },
   {
    "from": "approxOp::approxOp.le_anchorBound",
+   "to": "Component5::component5_finite_separation"
+  },
+  {
+   "from": "approxOp::approxOp.le_anchorBound",
    "to": "approxOp::approxOp.le_capacity"
+  },
+  {
+   "from": "approxOp::approxOp.le_capacity",
+   "to": "Component5::component5_capacity_and_separation"
   },
   {
    "from": "approxOp::approxOp.le_capacity",
@@ -29875,6 +30158,14 @@
    "to": "anchorBound"
   },
   {
+   "from": "coeffMax::coeffMax.anchorCoeff_le",
+   "to": "Component5::component5_finite_separation"
+  },
+  {
+   "from": "coeffMax::coeffMax.anchorCoeff_le",
+   "to": "coeffMax"
+  },
+  {
    "from": "component3PushforwardSum",
    "to": "approxOp"
   },
@@ -30155,6 +30446,10 @@
    "to": "kappa"
   },
   {
+   "from": "eta",
+   "to": "rawCoeff"
+  },
+  {
    "from": "eta::eta.nonneg",
    "to": "eta::eta.one_sub_sq_pos"
   },
@@ -30163,12 +30458,20 @@
    "to": "kappa::kappa.nonneg"
   },
   {
+   "from": "eta::eta.nonneg",
+   "to": "rawCoeff::rawCoeff.nonneg"
+  },
+  {
    "from": "eta::eta.one_sub_pos",
    "to": "approxOp::approxOp.eq_ofReal_of_finite"
   },
   {
    "from": "eta::eta.one_sub_pos",
    "to": "eta"
+  },
+  {
+   "from": "eta::eta.one_sub_pos",
+   "to": "kappa::kappa.le_cap"
   },
   {
    "from": "eta::eta.one_sub_pos",
@@ -30181,6 +30484,14 @@
   {
    "from": "eta::eta.one_sub_pos",
    "to": "rawCoeff::rawCoeff.le_beta"
+  },
+  {
+   "from": "eta::eta.one_sub_pos",
+   "to": "rawCoeff::rawCoeff.le_cap"
+  },
+  {
+   "from": "eta::eta.one_sub_pos",
+   "to": "rawCoeff::rawCoeff.nonneg"
   },
   {
    "from": "eta::eta.one_sub_pos",
@@ -30220,11 +30531,19 @@
   },
   {
    "from": "gridMesh::gridMesh.pos",
+   "to": "Component5::component5_finite_separation"
+  },
+  {
+   "from": "gridMesh::gridMesh.pos",
    "to": "gridMesh"
   },
   {
    "from": "gridVal",
    "to": "Misc"
+  },
+  {
+   "from": "gridVal::gridVal.apply_eq_sum_Jplus",
+   "to": "Component5::component5_finite_separation"
   },
   {
    "from": "gridVal::gridVal.apply_eq_sum_Jplus",
@@ -30252,7 +30571,23 @@
   },
   {
    "from": "kappa",
-   "to": "rawCoeff"
+   "to": "rawTerm"
+  },
+  {
+   "from": "kappa::kappa.eq_zero_of_le_a",
+   "to": "anchorCoeff::anchorCoeff.eq_zero_of_le_a"
+  },
+  {
+   "from": "kappa::kappa.eq_zero_of_le_a",
+   "to": "kappa"
+  },
+  {
+   "from": "kappa::kappa.le_cap",
+   "to": "coeffMax::coeffMax.anchorCoeff_le"
+  },
+  {
+   "from": "kappa::kappa.le_cap",
+   "to": "kappa"
   },
   {
    "from": "kappa::kappa.le_linear",
@@ -30264,11 +30599,19 @@
   },
   {
    "from": "kappa::kappa.nonneg",
-   "to": "kappa"
+   "to": "anchorBound::anchorBound.le_capacity"
   },
   {
    "from": "kappa::kappa.nonneg",
-   "to": "rawCoeff::rawCoeff.nonneg"
+   "to": "anchorCoeff::anchorCoeff.nonneg"
+  },
+  {
+   "from": "kappa::kappa.nonneg",
+   "to": "approxOp::approxOp.le_anchorBound"
+  },
+  {
+   "from": "kappa::kappa.nonneg",
+   "to": "kappa"
   },
   {
    "from": "openA",
@@ -30504,11 +30847,23 @@
   },
   {
    "from": "psiBuf::TentParams.zero_le_a_vanishes",
+   "to": "kappa::kappa.eq_zero_of_le_a"
+  },
+  {
+   "from": "psiBuf::TentParams.zero_le_a_vanishes",
    "to": "psiBuf"
+  },
+  {
+   "from": "psiBuf::TentParams.zero_le_a_vanishes",
+   "to": "rawCoeff::rawCoeff.eq_zero_of_le_a"
   },
   {
    "from": "psiBuf::psiBuf.bound",
    "to": "approxOp::approxOp.eq_ofReal_of_finite"
+  },
+  {
+   "from": "psiBuf::psiBuf.bound",
+   "to": "kappa::kappa.le_cap"
   },
   {
    "from": "psiBuf::psiBuf.bound",
@@ -30603,6 +30958,10 @@
    "to": "psiReal"
   },
   {
+   "from": "psiReal::psiReal.le_cap",
+   "to": "rawCoeff::rawCoeff.le_cap"
+  },
+  {
    "from": "psiReal::psiReal.mono",
    "to": "psiBuf::psiBuf.mono"
   },
@@ -30675,11 +31034,27 @@
    "to": "rawTerm"
   },
   {
+   "from": "rawCoeff::rawCoeff.eq_zero_of_le_a",
+   "to": "anchorCoeff::anchorCoeff.eq_zero_of_le_a"
+  },
+  {
+   "from": "rawCoeff::rawCoeff.eq_zero_of_le_a",
+   "to": "rawCoeff"
+  },
+  {
    "from": "rawCoeff::rawCoeff.le_beta",
    "to": "anchorBound::anchorBound.le_capacity"
   },
   {
    "from": "rawCoeff::rawCoeff.le_beta",
+   "to": "rawCoeff"
+  },
+  {
+   "from": "rawCoeff::rawCoeff.le_cap",
+   "to": "coeffMax::coeffMax.anchorCoeff_le"
+  },
+  {
+   "from": "rawCoeff::rawCoeff.le_cap",
    "to": "rawCoeff"
   },
   {
@@ -31452,6 +31827,10 @@
   },
   {
    "from": "wTent::wTent.le_one",
+   "to": "rawCoeff::rawCoeff.le_cap"
+  },
+  {
+   "from": "wTent::wTent.le_one",
    "to": "wTent"
   },
   {
@@ -31648,7 +32027,7 @@
    "T1": 4,
    "T2": 0,
    "T3": 2,
-   "T4": 6,
+   "T4": 4,
    "T5": 1
   },
   "blocked": {

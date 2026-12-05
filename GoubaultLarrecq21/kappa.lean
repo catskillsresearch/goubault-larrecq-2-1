@@ -137,6 +137,49 @@ theorem le_linear {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : Te
     simp [ENNReal.ofReal_mul hηle, mul_assoc]
   exact hmul.trans (le_of_eq hbridge)
 
+/-- **Subgoal** (kappa): uniform cap from C4 buffer bounds (passs1 `kappa_le_cap`). -/
+theorem le_cap {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (hEta : eta P p < 1 / 2) (μ : ContValuation D) (S : Finset D) :
+    kappa P p μ S ≤
+      (1 - eta P p) * (p.b * (p.K - p.K0) + (P.R.card : ℝ) * p.b * (p.a1 - p.a)) := by
+  classical
+  dsimp [kappa]
+  set J := P.R.filter (fun T => S ⊂ T)
+  have hη : 0 ≤ 1 - eta P p := le_of_lt (eta.one_sub_pos P p hEta)
+  have hψ : psiBuf p (μ (P.A S)) ≤ p.b * (p.K - p.K0) := (psiBuf.bound p _).2.1
+  have hF : ∑ T ∈ J, FPlus p (μ (P.A S)) (μ (P.A T)) ≤
+      (P.R.card : ℝ) * (p.b * (p.a1 - p.a)) := by
+    have hterm : ∀ T ∈ J, FPlus p (μ (P.A S)) (μ (P.A T)) ≤ p.b * (p.a1 - p.a) :=
+      fun T _ => (FPlus.bound p _ _).2.1
+    have hsum := Finset.sum_le_sum hterm
+    have hcard : (J.card : ℝ) ≤ (P.R.card : ℝ) :=
+      Nat.cast_le.mpr (Finset.card_le_card (Finset.filter_subset _ _))
+    calc ∑ T ∈ J, FPlus p (μ (P.A S)) (μ (P.A T))
+        ≤ ∑ _T ∈ J, p.b * (p.a1 - p.a) := hsum
+      _ = (J.card : ℝ) * (p.b * (p.a1 - p.a)) := by simp [Finset.sum_const, nsmul_eq_mul]
+      _ ≤ (P.R.card : ℝ) * (p.b * (p.a1 - p.a)) :=
+          mul_le_mul_of_nonneg_right hcard (mul_nonneg (le_of_lt p.hb)
+            (sub_nonneg.mpr (le_of_lt p.a_lt_a1)))
+  have hinner :
+      psiBuf p (μ (P.A S)) + ∑ T ∈ J, FPlus p (μ (P.A S)) (μ (P.A T)) ≤
+        p.b * (p.K - p.K0) + (P.R.card : ℝ) * p.b * (p.a1 - p.a) := by
+    refine add_le_add hψ ?_
+    simpa [mul_assoc] using hF
+  exact mul_le_mul_of_nonneg_left hinner hη
+
+/-- **Subgoal** (kappa): vanishes when `μ(A_S) ≤ ofReal a` (passs1 `kappa_eq_zero_of_le_a`). -/
+theorem eq_zero_of_le_a {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (μ : ContValuation D) {S : Finset D} (hr : μ (P.A S) ≤ ENNReal.ofReal p.a) :
+    kappa P p μ S = 0 := by
+  classical
+  dsimp [kappa]
+  have hψ : psiBuf p (μ (P.A S)) = 0 :=
+    (TentParams.zero_le_a_vanishes p (0 : ℝ≥0∞) hr).2.1
+  have hF : ∀ T ∈ P.R.filter (fun T => S ⊂ T),
+      FPlus p (μ (P.A S)) (μ (P.A T)) = 0 :=
+    fun T _ => (TentParams.zero_le_a_vanishes p (μ (P.A T)) hr).2.2
+  simp [hψ, Finset.sum_eq_zero hF]
+
 end kappa
 
 end GoubaultLarrecq21

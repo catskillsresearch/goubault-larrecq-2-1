@@ -67,21 +67,7 @@ public import GoubaultLarrecq21.Component3
 open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
-/-- **Subgoal** (component5_capacity_and_separation): open tip — body contains `sorry`. -/
 
-theorem component5_capacity_and_separation {D : Type*} [Dcpo D] {f : D → D}
-    (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
-    (hg : ScottContinuous (f ∘ f)) :
-    ∃ M : Finset (ContValuation D), ∀ μ, ∃ lam ∈ M, approxOp P p hg μ ≤ lam ∧ lam ≤ μ :=
-  sorry
-/-- **Subgoal** (component5_finite_separation): open tip — body contains `sorry`. -/
-
-theorem component5_finite_separation {D : Type*} [Dcpo D] {f : D → D}
-    (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
-    (hg : ScottContinuous (f ∘ f)) :
-    ∃ M : Finset (ContValuation D),
-      ∀ μ : ContValuation D, ∃ m ∈ M, approxOp P p hg μ ≤ m ∧ m ≤ μ :=
-  sorry
 /-- **Subgoal** (Component 5.3): upward closure of active profiles (alias of
 `activeProfiles.upperClosure_props`). -/
 theorem active_upperClosure_props {D : Type*} [Dcpo D] {f : D → D}
@@ -144,5 +130,129 @@ theorem roundGrid_spec {C δ : ℝ} (hC : 0 ≤ C) (hδ : 0 < δ) :
       exact le_of_lt hδ
   · intro c hc
     simp [not_lt.mpr hc, mul_zero]
+
+/-- **Subgoal** (Component 5.4): finite separator for `approxOp` via ceiling grid. -/
+theorem component5_finite_separation {D : Type*} [Dcpo D] [DecidableEq D] {f : D → D}
+    (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
+    (hg : ScottContinuous (f ∘ f)) :
+    ∃ M : Finset (ContValuation D),
+      ∀ μ : ContValuation D, ∃ m ∈ M, approxOp P p hg μ ≤ m ∧ m ≤ μ := by
+  classical
+  rcases P.R.eq_empty_or_nonempty with hRempty | hRne
+  · refine ⟨{ContValuation.zero}, fun μ => ⟨ContValuation.zero, by simp, ?_, ?_⟩⟩
+    · intro U
+      simp [approxOp, hRempty, ContValuation.finsetSum_apply, ContValuation.zero]
+    · intro U; exact bot_le
+  · have hδ : 0 < gridMesh P p := gridMesh.pos P p hRne
+    have hCmax : 0 ≤ coeffMax P p := by
+      unfold coeffMax
+      exact mul_nonneg (le_of_lt (eta.one_sub_pos P p hEta))
+        (add_nonneg (add_nonneg (le_of_lt p.K_pos)
+          (mul_nonneg (le_of_lt p.hb) (sub_nonneg.mpr (le_of_lt p.K0_lt_K))))
+          (mul_nonneg (mul_nonneg (Nat.cast_nonneg _) (le_of_lt p.hb))
+            (sub_nonneg.mpr (le_of_lt p.a_lt_a1))))
+    obtain ⟨N, idx, hidx_bounds, hidx_zero⟩ := roundGrid_spec hCmax hδ
+    let M : Finset (ContValuation D) :=
+      Finset.univ.image (fun g : ({S // S ∈ P.R} → Fin (N + 1)) =>
+        gridVal P (gridMesh P p) N g)
+    refine ⟨M, fun μ => ?_⟩
+    let gμ : {S // S ∈ P.R} → Fin (N + 1) := fun S => idx (anchorCoeff P p μ S.1)
+    let lam : ContValuation D := gridVal P (gridMesh P p) N gμ
+    refine ⟨lam, Finset.mem_image_of_mem _ (Finset.mem_univ gμ), ?_, ?_⟩
+    · refine (approxOp.le_anchorBound P p hEta hg μ).trans ?_
+      intro U
+      simp only [anchorBound, lam, gridVal, ContValuation.finsetSum_apply, ContValuation.smul]
+      refine Finset.sum_le_sum fun S _ => ?_
+      have hle := (hidx_bounds (anchorCoeff P p μ S.1)
+        (anchorCoeff.nonneg P p hEta μ S.1)
+        (coeffMax.anchorCoeff_le P p hEta μ S.1)).1
+      exact mul_le_mul' (ENNReal.ofReal_le_ofReal hle) le_rfl
+    · intro U
+      have hzero : ∀ S : {S // S ∈ P.R}, μ (P.A S.1) ≤ ENNReal.ofReal p.a →
+          (gμ S : ℝ) * gridMesh P p = 0 := fun S hr =>
+        hidx_zero _ (le_of_eq (anchorCoeff.eq_zero_of_le_a P p μ hr))
+      set Jplus := P.R.attach.filter
+        (fun S => P.h S.1 S.2 ∈ U.carrier ∧ ENNReal.ofReal p.a < μ (P.A S.1))
+      have hlam_eq :
+          lam U = ∑ S ∈ Jplus, ENNReal.ofReal ((gμ S : ℝ) * gridMesh P p) :=
+        gridVal.apply_eq_sum_Jplus P p.a (gridMesh P p) N gμ μ hzero U
+      rw [hlam_eq]
+      rcases Jplus.eq_empty_or_nonempty with hJempty | ⟨S₀, hS₀⟩
+      · simp [hJempty]
+      · have hS₀_mem : P.h S₀.1 S₀.2 ∈ U.carrier ∧ ENNReal.ofReal p.a < μ (P.A S₀.1) :=
+          (Finset.mem_filter.mp hS₀).2
+        have hA₀_sub : (P.A S₀.1 : Set D) ⊆ (U : Set D) := fun y hy =>
+          U.isUpper (P.upper_dom S₀.1 S₀.2 y ((P.A_def S₀.1 y).mp hy)) hS₀_mem.1
+        have ha_le_U : ENNReal.ofReal p.a ≤ μ U :=
+          (le_of_lt hS₀_mem.2).trans (μ.mono _ _ hA₀_sub)
+        have hstep1 : ∑ S ∈ Jplus, ENNReal.ofReal ((gμ S : ℝ) * gridMesh P p) ≤
+            (∑ S ∈ Jplus, ENNReal.ofReal (anchorCoeff P p μ S.1)) +
+            (Jplus.card : ℝ≥0∞) * ENNReal.ofReal (gridMesh P p) := by
+          rw [← nsmul_eq_mul, ← Finset.sum_const, ← Finset.sum_add_distrib]
+          refine Finset.sum_le_sum fun S _ => ?_
+          rw [← ENNReal.ofReal_add (anchorCoeff.nonneg P p hEta μ S.1) (le_of_lt hδ)]
+          exact ENNReal.ofReal_le_ofReal
+            (hidx_bounds _ (anchorCoeff.nonneg P p hEta μ S.1)
+              (coeffMax.anchorCoeff_le P p hEta μ S.1)).2
+        have hstep2 : ∑ S ∈ Jplus, ENNReal.ofReal (anchorCoeff P p μ S.1) ≤
+            ENNReal.ofReal (1 - (eta P p) ^ 2) * μ U := by
+          have hle_tau :
+              ∑ S ∈ Jplus, ENNReal.ofReal (anchorCoeff P p μ S.1) ≤
+                anchorBound P p μ U := by
+            simp only [anchorBound, ContValuation.finsetSum_apply, ContValuation.smul]
+            have h1 :
+                ∑ S ∈ Jplus, ENNReal.ofReal (anchorCoeff P p μ S.1) =
+                  ∑ S ∈ Jplus,
+                    ENNReal.ofReal (anchorCoeff P p μ S.1) * dirac (P.h S.1 S.2) U := by
+              refine Finset.sum_congr rfl fun S hS => ?_
+              have hhU : P.h S.1 S.2 ∈ U.carrier := (Finset.mem_filter.mp hS).2.1
+              simp [dirac.apply_eq, hhU]
+            rw [h1]
+            exact Finset.sum_le_sum_of_subset (Finset.filter_subset _ _)
+          exact hle_tau.trans (anchorBound.le_capacity P p hEta μ U)
+        have hstep3 : (Jplus.card : ℝ≥0∞) * ENNReal.ofReal (gridMesh P p) ≤
+            ENNReal.ofReal ((eta P p) ^ 2) * μ U := by
+          have hcard : (Jplus.card : ℝ) ≤ (P.R.card : ℝ) := by
+            have := Finset.card_le_card (Finset.filter_subset
+              (fun S : {S // S ∈ P.R} =>
+                P.h S.1 S.2 ∈ U.carrier ∧ ENNReal.ofReal p.a < μ (P.A S.1))
+              P.R.attach)
+            rw [Finset.card_attach] at this
+            exact Nat.cast_le.mpr this
+          have hcard_pos : (P.R.card : ℝ) ≠ 0 :=
+            ne_of_gt (Nat.cast_pos.mpr hRne.card_pos)
+          have hmul : (Jplus.card : ℝ≥0∞) * ENNReal.ofReal (gridMesh P p) ≤
+              ENNReal.ofReal ((eta P p) ^ 2 * p.a) := by
+            rw [← ENNReal.ofReal_natCast Jplus.card,
+                ← ENNReal.ofReal_mul (Nat.cast_nonneg Jplus.card)]
+            apply ENNReal.ofReal_le_ofReal
+            calc (Jplus.card : ℝ) * gridMesh P p
+                ≤ (P.R.card : ℝ) * gridMesh P p :=
+                  mul_le_mul_of_nonneg_right hcard (le_of_lt hδ)
+              _ = (eta P p) ^ 2 * p.a := by
+                  unfold gridMesh; field_simp [hcard_pos]
+          calc (Jplus.card : ℝ≥0∞) * ENNReal.ofReal (gridMesh P p)
+              ≤ ENNReal.ofReal ((eta P p) ^ 2 * p.a) := hmul
+            _ = ENNReal.ofReal ((eta P p) ^ 2) * ENNReal.ofReal p.a :=
+                ENNReal.ofReal_mul (sq_nonneg _)
+            _ ≤ ENNReal.ofReal ((eta P p) ^ 2) * μ U := mul_le_mul' le_rfl ha_le_U
+        calc ∑ S ∈ Jplus, ENNReal.ofReal ((gμ S : ℝ) * gridMesh P p)
+            ≤ ENNReal.ofReal (1 - (eta P p) ^ 2) * μ U +
+              ENNReal.ofReal ((eta P p) ^ 2) * μ U :=
+                hstep1.trans (add_le_add hstep2 hstep3)
+          _ = (ENNReal.ofReal (1 - (eta P p) ^ 2) +
+                ENNReal.ofReal ((eta P p) ^ 2)) * μ U := (add_mul _ _ _).symm
+          _ = μ U := by
+              rw [← ENNReal.ofReal_add (le_of_lt (eta.one_sub_sq_pos P p hEta))
+                (sq_nonneg _)]
+              simp
+
+/-- **Subgoal** (Component 5): capacity bound and finite separation for `approxOp`. -/
+theorem component5_capacity_and_separation {D : Type*} [Dcpo D] [DecidableEq D] {f : D → D}
+    (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
+    (hg : ScottContinuous (f ∘ f)) :
+    (∀ μ U, approxOp P p hg μ U ≤ ENNReal.ofReal (1 - (eta P p) ^ 2) * μ U) ∧
+    (∃ M : Finset (ContValuation D), ∀ μ, ∃ lam ∈ M, approxOp P p hg μ ≤ lam ∧ lam ≤ μ) :=
+  ⟨approxOp.le_capacity P p hEta hg, component5_finite_separation P p hEta hg⟩
 
 end GoubaultLarrecq21
