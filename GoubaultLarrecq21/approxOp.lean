@@ -51,6 +51,8 @@ public import GoubaultLarrecq21.coeffMax
 public import GoubaultLarrecq21.anchorBound
 public import GoubaultLarrecq21.approxOpReal
 public import GoubaultLarrecq21.component3PushforwardSum
+public import GoubaultLarrecq21.atomAddUpdates
+public import GoubaultLarrecq21.cellSelfTaperLe
 
 @[expose] public section
 
@@ -274,12 +276,57 @@ theorem mono_simple {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     (hle : μ ≤ ν) :
     approxOp P p hg μ ≤ approxOp P p hg ν := sorry
 
+/-- **Subgoal** (approxOp): monotonicity of `Q` under atom addition `μ' = μ + q δ_y`. -/
 theorem mono_atom_add {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     (p : TentParams) (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f))
     {μ μ' : ContValuation D}
     (hfin : μ (ScottOpen.univ D) < ⊤) (hfin' : μ' (ScottOpen.univ D) < ⊤)
     {q : NNReal} {y : D} (hadd : ∀ U, μ' U = μ U + (q : ℝ≥0∞) * dirac y U) :
-    approxOp P p hg μ ≤ approxOp P p hg μ' := sorry
+    approxOp P p hg μ ≤ approxOp P p hg μ' := by
+  classical
+  intro U
+  rw [eq_ofReal_of_finite P p hEta hg hfin U, eq_ofReal_of_finite P p hEta hg hfin' U]
+  refine ENNReal.ofReal_le_ofReal ?_
+  refine mul_le_mul_of_nonneg_left ?_ (le_of_lt (eta.one_sub_pos P p hEta))
+  obtain ⟨hr_le, hcell_le⟩ := atom_add_updates P hg hfin hfin' hadd U
+  dsimp [approxOpReal]
+  refine Finset.sum_le_sum fun V _ => ?_
+  set S : Finset D := V.1
+  have hS : S ∈ P.R := V.2
+  have hr_fin : μ (P.A S) ≠ ⊤ :=
+    ne_of_lt (lt_of_le_of_lt (μ.mono _ _ fun _ _ => Set.mem_univ _) hfin)
+  have hr'_fin : μ' (P.A S) ≠ ⊤ :=
+    ne_of_lt (lt_of_le_of_lt (μ'.mono _ _ fun _ _ => Set.mem_univ _) hfin')
+  have h1 :
+      wTent p (μ (P.A S)) * cellPushReal P hg μ S U +
+          psiBuf p (μ (P.A S)) * indReal (P.h S hS) U ≤
+        wTent p (μ' (P.A S)) * cellPushReal P hg μ' S U +
+          psiBuf p (μ' (P.A S)) * indReal (P.h S hS) U := by
+    have hst :=
+      cell_self_taper_le p (ENNReal.toReal_nonneg : 0 ≤ (μ (P.A S)).toReal)
+        (ENNReal.toReal_mono hr'_fin (hr_le S))
+        (cellPushReal.bounds P hg (μ := μ) (hfin := hfin) (V := S) (hV := hS) U).1
+        (indReal.nonneg (P.h S hS) U)
+        (cellPushReal.bounds P hg (μ := μ) (hfin := hfin) (V := S) (hV := hS) U).2
+    have hst' :
+        wTent p (μ (P.A S)) * cellPushReal P hg μ S U +
+            psiBuf p (μ (P.A S)) * indReal (P.h S hS) U ≤
+          wTent p (μ' (P.A S)) * cellPushReal P hg μ S U +
+            psiBuf p (μ' (P.A S)) * indReal (P.h S hS) U := by
+      simpa [ENNReal.ofReal_toReal hr_fin, ENNReal.ofReal_toReal hr'_fin] using hst
+    have hnew :
+        wTent p (μ' (P.A S)) * cellPushReal P hg μ S U ≤
+          wTent p (μ' (P.A S)) * cellPushReal P hg μ' S U :=
+      mul_le_mul_of_nonneg_left (hcell_le S) (wTent.nonneg p _)
+    linarith
+  have h2 :
+      (∑ W ∈ P.R.filter (fun W => S ⊂ W), FPlus p (μ (P.A S)) (μ (P.A W))) *
+          indReal (P.h S hS) U ≤
+        (∑ W ∈ P.R.filter (fun W => S ⊂ W), FPlus p (μ' (P.A S)) (μ' (P.A W))) *
+          indReal (P.h S hS) U := by
+    refine mul_le_mul_of_nonneg_right ?_ (indReal.nonneg (P.h S hS) U)
+    exact Finset.sum_le_sum fun W _ => FPlus.mono p (hr_le S) (hr_le W)
+  linarith
 
 theorem mono_upward_move {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     (p : TentParams) (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f))

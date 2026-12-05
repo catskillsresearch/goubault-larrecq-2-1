@@ -129,6 +129,7 @@ VERIFIED: set[str] = {
     "approxOpReal",
     "cellPushReal",
     "cellSelfTaperLe",
+    "atomAddUpdates",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

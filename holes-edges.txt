@@ -16,7 +16,6 @@ Component1 -hard-> Component5::component5_capacity_and_separation
 Component1 -hard-> Component5::component5_finite_separation
 Component1 -hard-> Component5::roundGrid_spec
 Component1 -hard-> Component6
-Component1 -hard-> Component6::atom_add_updates
 Component1 -hard-> Component6::component6_elementary_transport
 Component1 -hard-> Component6::component6_scott_continuous
 Component1 -hard-> Component6::directed_subtype_atTop_neBot
@@ -51,7 +50,6 @@ Component2 -hard-> Component5::component5_capacity_and_separation
 Component2 -hard-> Component5::component5_finite_separation
 Component2 -hard-> Component5::roundGrid_spec
 Component2 -hard-> Component6
-Component2 -hard-> Component6::atom_add_updates
 Component2 -hard-> Component6::component6_elementary_transport
 Component2 -hard-> Component6::component6_scott_continuous
 Component2 -hard-> Component6::directed_subtype_atTop_neBot
@@ -80,7 +78,6 @@ Component3 -hard-> Component5::component5_capacity_and_separation
 Component3 -hard-> Component5::component5_finite_separation
 Component3 -hard-> Component5::roundGrid_spec
 Component3 -hard-> Component6
-Component3 -hard-> Component6::atom_add_updates
 Component3 -hard-> Component6::component6_elementary_transport
 Component3 -hard-> Component6::component6_scott_continuous
 Component3 -hard-> Component6::directed_subtype_atTop_neBot
@@ -107,7 +104,6 @@ Component3::ennreal_eq_add_tsub_of_add_eq -hard-> Component3
 Component3::finset_exists_minimal_subset -hard-> Component3
 Component3::upper_erase_minimal_props -hard-> Component3
 Component5 -hard-> Component6
-Component5 -hard-> Component6::atom_add_updates
 Component5 -hard-> Component6::component6_elementary_transport
 Component5 -hard-> Component6::component6_scott_continuous
 Component5 -hard-> Component6::directed_subtype_atTop_neBot
@@ -143,7 +139,6 @@ Component6 -hard-> Main::V_le_one_isFS
 Component6 -hard-> Main::V_one_isFS_of_pointed
 Component6 -hard-> Main::V_one_twoPoint_not_FS
 Component6 -hard-> Main::prob_retract_of_subprob
-Component6::atom_add_updates -hard-> Component6
 Component6::component6_elementary_transport -hard-> Component6
 Component6::component6_scott_continuous -hard-> Component6
 Component6::directed_subtype_atTop_neBot -hard-> Component6
@@ -182,7 +177,6 @@ ContValuation -hard-> Component5::component5_capacity_and_separation
 ContValuation -hard-> Component5::component5_finite_separation
 ContValuation -hard-> Component5::roundGrid_spec
 ContValuation -hard-> Component6
-ContValuation -hard-> Component6::atom_add_updates
 ContValuation -hard-> Component6::component6_elementary_transport
 ContValuation -hard-> Component6::component6_scott_continuous
 ContValuation -hard-> Component6::directed_subtype_atTop_neBot
@@ -304,6 +298,12 @@ ContValuation -hard-> approxOp::approxOp.mono_simple
 ContValuation -hard-> approxOp::approxOp.mono_upward_move
 ContValuation -hard-> approxOp::approxOp.tendsto_along_directed
 ContValuation -hard-> approxOpReal
+ContValuation -hard-> atomAddUpdates
+ContValuation -hard-> atomAddUpdates::A_lt_top_of_univ_lt
+ContValuation -hard-> atomAddUpdates::atom_add_updates
+ContValuation -hard-> atomAddUpdates::cellVal_le_atom_add
+ContValuation -hard-> atomAddUpdates::diffVal_le_atom_add
+ContValuation -hard-> atomAddUpdates::profile_mass_le_atom_add
 ContValuation -hard-> cellC
 ContValuation -hard-> cellC::openA.antitone
 ContValuation -hard-> cellC::openA.preimage_insert_union
@@ -311,6 +311,7 @@ ContValuation -hard-> cellC::openA.preimage_inter_eq_B
 ContValuation -hard-> cellC::openA.sdiff_B_eq_C
 ContValuation -hard-> cellC::openA.subset_B_of_ssubset
 ContValuation -hard-> cellPushReal
+ContValuation -hard-> cellPushReal::cellPushReal.bounds
 ContValuation -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
 ContValuation -hard-> cellPushReal::cellPushReal.nonneg
 ContValuation -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
@@ -390,6 +391,7 @@ ContValuation -hard-> psiBuf::psiBuf.continuous
 ContValuation -hard-> psiBuf::psiBuf.mono
 ContValuation -hard-> psiBuf::psiBuf.self_taper_comp
 ContValuation -hard-> pushforward
+ContValuation -hard-> pushforward::pushforward.le_apply_of_forall_le
 ContValuation -hard-> pushforward::pushforward.scott
 ContValuation -hard-> rawCoeff
 ContValuation -hard-> rawCoeff::rawCoeff.le_beta
@@ -453,7 +455,6 @@ ContinuousDcpo -hard-> Component5::component5_capacity_and_separation
 ContinuousDcpo -hard-> Component5::component5_finite_separation
 ContinuousDcpo -hard-> Component5::roundGrid_spec
 ContinuousDcpo -hard-> Component6
-ContinuousDcpo -hard-> Component6::atom_add_updates
 ContinuousDcpo -hard-> Component6::component6_elementary_transport
 ContinuousDcpo -hard-> Component6::component6_scott_continuous
 ContinuousDcpo -hard-> Component6::directed_subtype_atTop_neBot
@@ -683,7 +684,6 @@ Dcpo -hard-> Component5::component5_capacity_and_separation
 Dcpo -hard-> Component5::component5_finite_separation
 Dcpo -hard-> Component5::roundGrid_spec
 Dcpo -hard-> Component6
-Dcpo -hard-> Component6::atom_add_updates
 Dcpo -hard-> Component6::component6_elementary_transport
 Dcpo -hard-> Component6::component6_scott_continuous
 Dcpo -hard-> Component6::directed_subtype_atTop_neBot
@@ -817,6 +817,12 @@ Dcpo -hard-> approxOp::approxOp.mono_simple
 Dcpo -hard-> approxOp::approxOp.mono_upward_move
 Dcpo -hard-> approxOp::approxOp.tendsto_along_directed
 Dcpo -hard-> approxOpReal
+Dcpo -hard-> atomAddUpdates
+Dcpo -hard-> atomAddUpdates::A_lt_top_of_univ_lt
+Dcpo -hard-> atomAddUpdates::atom_add_updates
+Dcpo -hard-> atomAddUpdates::cellVal_le_atom_add
+Dcpo -hard-> atomAddUpdates::diffVal_le_atom_add
+Dcpo -hard-> atomAddUpdates::profile_mass_le_atom_add
 Dcpo -hard-> cellC
 Dcpo -hard-> cellC::openA.antitone
 Dcpo -hard-> cellC::openA.preimage_insert_union
@@ -824,6 +830,7 @@ Dcpo -hard-> cellC::openA.preimage_inter_eq_B
 Dcpo -hard-> cellC::openA.sdiff_B_eq_C
 Dcpo -hard-> cellC::openA.subset_B_of_ssubset
 Dcpo -hard-> cellPushReal
+Dcpo -hard-> cellPushReal::cellPushReal.bounds
 Dcpo -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
 Dcpo -hard-> cellPushReal::cellPushReal.nonneg
 Dcpo -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
@@ -906,6 +913,7 @@ Dcpo -hard-> psiBuf::psiBuf.continuous
 Dcpo -hard-> psiBuf::psiBuf.mono
 Dcpo -hard-> psiBuf::psiBuf.self_taper_comp
 Dcpo -hard-> pushforward
+Dcpo -hard-> pushforward::pushforward.le_apply_of_forall_le
 Dcpo -hard-> pushforward::pushforward.scott
 Dcpo -hard-> rawCoeff
 Dcpo -hard-> rawCoeff::rawCoeff.le_beta
@@ -962,7 +970,6 @@ DirectedHelpers -hard-> Component5::component5_capacity_and_separation
 DirectedHelpers -hard-> Component5::component5_finite_separation
 DirectedHelpers -hard-> Component5::roundGrid_spec
 DirectedHelpers -hard-> Component6
-DirectedHelpers -hard-> Component6::atom_add_updates
 DirectedHelpers -hard-> Component6::component6_elementary_transport
 DirectedHelpers -hard-> Component6::component6_scott_continuous
 DirectedHelpers -hard-> Component6::directed_subtype_atTop_neBot
@@ -1232,7 +1239,6 @@ FPlus -hard-> Component5::component5_capacity_and_separation
 FPlus -hard-> Component5::component5_finite_separation
 FPlus -hard-> Component5::roundGrid_spec
 FPlus -hard-> Component6
-FPlus -hard-> Component6::atom_add_updates
 FPlus -hard-> Component6::component6_elementary_transport
 FPlus -hard-> Component6::component6_scott_continuous
 FPlus -hard-> Component6::directed_subtype_atTop_neBot
@@ -1315,6 +1321,7 @@ FPlus::FPlus.continuous -uses-> psiBuf::psiBuf.continuous
 FPlus::FPlus.cross_transport_comp -hard-> FPlus
 FPlus::FPlus.mono -hard-> FPlus
 FPlus::FPlus.mono -uses-> approxOp::approxOp.mono
+FPlus::FPlus.mono -uses-> approxOp::approxOp.mono_atom_add
 FPlus::FPlus.mono -uses-> psiBuf::psiBuf.mono
 FPlusReal -hard-> Component1
 FPlusReal -hard-> Component1::batch_reaching_list
@@ -1336,7 +1343,6 @@ FPlusReal -hard-> Component5::component5_capacity_and_separation
 FPlusReal -hard-> Component5::component5_finite_separation
 FPlusReal -hard-> Component5::roundGrid_spec
 FPlusReal -hard-> Component6
-FPlusReal -hard-> Component6::atom_add_updates
 FPlusReal -hard-> Component6::component6_elementary_transport
 FPlusReal -hard-> Component6::component6_scott_continuous
 FPlusReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -1464,7 +1470,6 @@ IsFSDomain -hard-> Component5::component5_capacity_and_separation
 IsFSDomain -hard-> Component5::component5_finite_separation
 IsFSDomain -hard-> Component5::roundGrid_spec
 IsFSDomain -hard-> Component6
-IsFSDomain -hard-> Component6::atom_add_updates
 IsFSDomain -hard-> Component6::component6_elementary_transport
 IsFSDomain -hard-> Component6::component6_scott_continuous
 IsFSDomain -hard-> Component6::directed_subtype_atTop_neBot
@@ -1622,7 +1627,6 @@ IsFinitelySeparated -hard-> Component5::component5_capacity_and_separation
 IsFinitelySeparated -hard-> Component5::component5_finite_separation
 IsFinitelySeparated -hard-> Component5::roundGrid_spec
 IsFinitelySeparated -hard-> Component6
-IsFinitelySeparated -hard-> Component6::atom_add_updates
 IsFinitelySeparated -hard-> Component6::component6_elementary_transport
 IsFinitelySeparated -hard-> Component6::component6_scott_continuous
 IsFinitelySeparated -hard-> Component6::directed_subtype_atTop_neBot
@@ -1779,7 +1783,6 @@ IsSimpleValuation -hard-> Component5::component5_capacity_and_separation
 IsSimpleValuation -hard-> Component5::component5_finite_separation
 IsSimpleValuation -hard-> Component5::roundGrid_spec
 IsSimpleValuation -hard-> Component6
-IsSimpleValuation -hard-> Component6::atom_add_updates
 IsSimpleValuation -hard-> Component6::component6_elementary_transport
 IsSimpleValuation -hard-> Component6::component6_scott_continuous
 IsSimpleValuation -hard-> Component6::directed_subtype_atTop_neBot
@@ -1998,7 +2001,6 @@ Misc -hard-> Component5::component5_capacity_and_separation
 Misc -hard-> Component5::component5_finite_separation
 Misc -hard-> Component5::roundGrid_spec
 Misc -hard-> Component6
-Misc -hard-> Component6::atom_add_updates
 Misc -hard-> Component6::component6_elementary_transport
 Misc -hard-> Component6::component6_scott_continuous
 Misc -hard-> Component6::directed_subtype_atTop_neBot
@@ -2039,7 +2041,6 @@ ProbValuation -hard-> Component5::component5_capacity_and_separation
 ProbValuation -hard-> Component5::component5_finite_separation
 ProbValuation -hard-> Component5::roundGrid_spec
 ProbValuation -hard-> Component6
-ProbValuation -hard-> Component6::atom_add_updates
 ProbValuation -hard-> Component6::component6_elementary_transport
 ProbValuation -hard-> Component6::component6_scott_continuous
 ProbValuation -hard-> Component6::directed_subtype_atTop_neBot
@@ -2185,7 +2186,6 @@ ProfileData -hard-> Component5::component5_capacity_and_separation
 ProfileData -hard-> Component5::component5_finite_separation
 ProfileData -hard-> Component5::roundGrid_spec
 ProfileData -hard-> Component6
-ProfileData -hard-> Component6::atom_add_updates
 ProfileData -hard-> Component6::component6_elementary_transport
 ProfileData -hard-> Component6::component6_scott_continuous
 ProfileData -hard-> Component6::directed_subtype_atTop_neBot
@@ -2239,7 +2239,14 @@ ProfileData -hard-> approxOp::approxOp.mono_simple
 ProfileData -hard-> approxOp::approxOp.mono_upward_move
 ProfileData -hard-> approxOp::approxOp.tendsto_along_directed
 ProfileData -hard-> approxOpReal
+ProfileData -hard-> atomAddUpdates
+ProfileData -hard-> atomAddUpdates::A_lt_top_of_univ_lt
+ProfileData -hard-> atomAddUpdates::atom_add_updates
+ProfileData -hard-> atomAddUpdates::cellVal_le_atom_add
+ProfileData -hard-> atomAddUpdates::diffVal_le_atom_add
+ProfileData -hard-> atomAddUpdates::profile_mass_le_atom_add
 ProfileData -hard-> cellPushReal
+ProfileData -hard-> cellPushReal::cellPushReal.bounds
 ProfileData -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
 ProfileData -hard-> cellPushReal::cellPushReal.nonneg
 ProfileData -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
@@ -2296,6 +2303,7 @@ ProfileData -hard-> upperEraseMinimalProps::upper_erase_minimal_props
 ProfileData -hard-> upperPreimageScottOpen
 ProfileData -hard-> upperPreimageScottOpen::upper_preimage_scottOpen
 ProfileData::ProfileData.B_sub_A -hard-> ProfileData
+ProfileData::ProfileData.B_sub_A -uses-> atomAddUpdates::cellVal_le_atom_add
 ProfileData::ProfileData.B_sub_A -uses-> cellVal
 ProfileData::ProfileData.B_sub_A -uses-> cellVal::anchor_dom
 ProfileData::ProfileData.B_sub_A -uses-> rawCoeff::rawCoeff.le_beta
@@ -2331,7 +2339,6 @@ ScottContinuous -hard-> Component5::component5_capacity_and_separation
 ScottContinuous -hard-> Component5::component5_finite_separation
 ScottContinuous -hard-> Component5::roundGrid_spec
 ScottContinuous -hard-> Component6
-ScottContinuous -hard-> Component6::atom_add_updates
 ScottContinuous -hard-> Component6::component6_elementary_transport
 ScottContinuous -hard-> Component6::component6_scott_continuous
 ScottContinuous -hard-> Component6::directed_subtype_atTop_neBot
@@ -2414,6 +2421,12 @@ ScottContinuous -hard-> approxOp::approxOp.mono_simple
 ScottContinuous -hard-> approxOp::approxOp.mono_upward_move
 ScottContinuous -hard-> approxOp::approxOp.tendsto_along_directed
 ScottContinuous -hard-> approxOpReal
+ScottContinuous -hard-> atomAddUpdates
+ScottContinuous -hard-> atomAddUpdates::A_lt_top_of_univ_lt
+ScottContinuous -hard-> atomAddUpdates::atom_add_updates
+ScottContinuous -hard-> atomAddUpdates::cellVal_le_atom_add
+ScottContinuous -hard-> atomAddUpdates::diffVal_le_atom_add
+ScottContinuous -hard-> atomAddUpdates::profile_mass_le_atom_add
 ScottContinuous -hard-> cellC
 ScottContinuous -hard-> cellC::openA.antitone
 ScottContinuous -hard-> cellC::openA.preimage_insert_union
@@ -2421,6 +2434,7 @@ ScottContinuous -hard-> cellC::openA.preimage_inter_eq_B
 ScottContinuous -hard-> cellC::openA.sdiff_B_eq_C
 ScottContinuous -hard-> cellC::openA.subset_B_of_ssubset
 ScottContinuous -hard-> cellPushReal
+ScottContinuous -hard-> cellPushReal::cellPushReal.bounds
 ScottContinuous -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
 ScottContinuous -hard-> cellPushReal::cellPushReal.nonneg
 ScottContinuous -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
@@ -2470,6 +2484,7 @@ ScottContinuous -hard-> psiBuf::psiBuf.continuous
 ScottContinuous -hard-> psiBuf::psiBuf.mono
 ScottContinuous -hard-> psiBuf::psiBuf.self_taper_comp
 ScottContinuous -hard-> pushforward
+ScottContinuous -hard-> pushforward::pushforward.le_apply_of_forall_le
 ScottContinuous -hard-> pushforward::pushforward.scott
 ScottContinuous -hard-> rawCoeff
 ScottContinuous -hard-> rawCoeff::rawCoeff.le_beta
@@ -2507,7 +2522,6 @@ ScottOpen -hard-> Component5::component5_capacity_and_separation
 ScottOpen -hard-> Component5::component5_finite_separation
 ScottOpen -hard-> Component5::roundGrid_spec
 ScottOpen -hard-> Component6
-ScottOpen -hard-> Component6::atom_add_updates
 ScottOpen -hard-> Component6::component6_elementary_transport
 ScottOpen -hard-> Component6::component6_scott_continuous
 ScottOpen -hard-> Component6::directed_subtype_atTop_neBot
@@ -2636,6 +2650,12 @@ ScottOpen -hard-> approxOp::approxOp.mono_simple
 ScottOpen -hard-> approxOp::approxOp.mono_upward_move
 ScottOpen -hard-> approxOp::approxOp.tendsto_along_directed
 ScottOpen -hard-> approxOpReal
+ScottOpen -hard-> atomAddUpdates
+ScottOpen -hard-> atomAddUpdates::A_lt_top_of_univ_lt
+ScottOpen -hard-> atomAddUpdates::atom_add_updates
+ScottOpen -hard-> atomAddUpdates::cellVal_le_atom_add
+ScottOpen -hard-> atomAddUpdates::diffVal_le_atom_add
+ScottOpen -hard-> atomAddUpdates::profile_mass_le_atom_add
 ScottOpen -hard-> cellC
 ScottOpen -hard-> cellC::openA.antitone
 ScottOpen -hard-> cellC::openA.preimage_insert_union
@@ -2643,6 +2663,7 @@ ScottOpen -hard-> cellC::openA.preimage_inter_eq_B
 ScottOpen -hard-> cellC::openA.sdiff_B_eq_C
 ScottOpen -hard-> cellC::openA.subset_B_of_ssubset
 ScottOpen -hard-> cellPushReal
+ScottOpen -hard-> cellPushReal::cellPushReal.bounds
 ScottOpen -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
 ScottOpen -hard-> cellPushReal::cellPushReal.nonneg
 ScottOpen -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
@@ -2725,6 +2746,7 @@ ScottOpen -hard-> psiBuf::psiBuf.continuous
 ScottOpen -hard-> psiBuf::psiBuf.mono
 ScottOpen -hard-> psiBuf::psiBuf.self_taper_comp
 ScottOpen -hard-> pushforward
+ScottOpen -hard-> pushforward::pushforward.le_apply_of_forall_le
 ScottOpen -hard-> pushforward::pushforward.scott
 ScottOpen -hard-> rawCoeff
 ScottOpen -hard-> rawCoeff::rawCoeff.le_beta
@@ -2805,7 +2827,6 @@ SubprobSet -hard-> Component5::component5_capacity_and_separation
 SubprobSet -hard-> Component5::component5_finite_separation
 SubprobSet -hard-> Component5::roundGrid_spec
 SubprobSet -hard-> Component6
-SubprobSet -hard-> Component6::atom_add_updates
 SubprobSet -hard-> Component6::component6_elementary_transport
 SubprobSet -hard-> Component6::component6_scott_continuous
 SubprobSet -hard-> Component6::directed_subtype_atTop_neBot
@@ -2958,7 +2979,6 @@ SubprobValuation -hard-> Component5::component5_capacity_and_separation
 SubprobValuation -hard-> Component5::component5_finite_separation
 SubprobValuation -hard-> Component5::roundGrid_spec
 SubprobValuation -hard-> Component6
-SubprobValuation -hard-> Component6::atom_add_updates
 SubprobValuation -hard-> Component6::component6_elementary_transport
 SubprobValuation -hard-> Component6::component6_scott_continuous
 SubprobValuation -hard-> Component6::directed_subtype_atTop_neBot
@@ -3109,7 +3129,6 @@ TentParams -hard-> Component5::component5_capacity_and_separation
 TentParams -hard-> Component5::component5_finite_separation
 TentParams -hard-> Component5::roundGrid_spec
 TentParams -hard-> Component6
-TentParams -hard-> Component6::atom_add_updates
 TentParams -hard-> Component6::component6_elementary_transport
 TentParams -hard-> Component6::component6_scott_continuous
 TentParams -hard-> Component6::directed_subtype_atTop_neBot
@@ -3319,7 +3338,6 @@ WPlusReal -hard-> Component5::component5_capacity_and_separation
 WPlusReal -hard-> Component5::component5_finite_separation
 WPlusReal -hard-> Component5::roundGrid_spec
 WPlusReal -hard-> Component6
-WPlusReal -hard-> Component6::atom_add_updates
 WPlusReal -hard-> Component6::component6_elementary_transport
 WPlusReal -hard-> Component6::component6_scott_continuous
 WPlusReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -3462,7 +3480,6 @@ WayBelow -hard-> Component5::component5_capacity_and_separation
 WayBelow -hard-> Component5::component5_finite_separation
 WayBelow -hard-> Component5::roundGrid_spec
 WayBelow -hard-> Component6
-WayBelow -hard-> Component6::atom_add_updates
 WayBelow -hard-> Component6::component6_elementary_transport
 WayBelow -hard-> Component6::component6_scott_continuous
 WayBelow -hard-> Component6::directed_subtype_atTop_neBot
@@ -3683,6 +3700,7 @@ WayBelow::WayBelow.le_trans -uses-> FPlusReal::FPlusReal.eq_zero_of_le_a
 WayBelow::WayBelow.le_trans -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests
 WayBelow::WayBelow.le_trans -uses-> IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow
 WayBelow::WayBelow.le_trans -hard-> WayBelow
+WayBelow::WayBelow.le_trans -uses-> atomAddUpdates::diffVal_le_atom_add
 WayBelow::WayBelow.le_trans -uses-> rawTerm::rawTerm.le_anchor
 WayBelow::WayBelow.trans_le -uses-> ContinuousDcpo::WayBelow.interpolation
 WayBelow::WayBelow.trans_le -uses-> IsSimpleValuation::IsSimpleValuation.basis_interpolation
@@ -3711,7 +3729,6 @@ activeProfiles -hard-> Component5::component5_capacity_and_separation
 activeProfiles -hard-> Component5::component5_finite_separation
 activeProfiles -hard-> Component5::roundGrid_spec
 activeProfiles -hard-> Component6
-activeProfiles -hard-> Component6::atom_add_updates
 activeProfiles -hard-> Component6::component6_elementary_transport
 activeProfiles -hard-> Component6::component6_scott_continuous
 activeProfiles -hard-> Component6::directed_subtype_atTop_neBot
@@ -3769,7 +3786,6 @@ anchor -hard-> Component5::component5_capacity_and_separation
 anchor -hard-> Component5::component5_finite_separation
 anchor -hard-> Component5::roundGrid_spec
 anchor -hard-> Component6
-anchor -hard-> Component6::atom_add_updates
 anchor -hard-> Component6::component6_elementary_transport
 anchor -hard-> Component6::component6_scott_continuous
 anchor -hard-> Component6::directed_subtype_atTop_neBot
@@ -3904,7 +3920,6 @@ anchorBound -hard-> Component5::component5_capacity_and_separation
 anchorBound -hard-> Component5::component5_finite_separation
 anchorBound -hard-> Component5::roundGrid_spec
 anchorBound -hard-> Component6
-anchorBound -hard-> Component6::atom_add_updates
 anchorBound -hard-> Component6::component6_elementary_transport
 anchorBound -hard-> Component6::component6_scott_continuous
 anchorBound -hard-> Component6::directed_subtype_atTop_neBot
@@ -3977,7 +3992,6 @@ anchorCoeff -hard-> Component5::component5_capacity_and_separation
 anchorCoeff -hard-> Component5::component5_finite_separation
 anchorCoeff -hard-> Component5::roundGrid_spec
 anchorCoeff -hard-> Component6
-anchorCoeff -hard-> Component6::atom_add_updates
 anchorCoeff -hard-> Component6::component6_elementary_transport
 anchorCoeff -hard-> Component6::component6_scott_continuous
 anchorCoeff -hard-> Component6::directed_subtype_atTop_neBot
@@ -4048,7 +4062,6 @@ approxOp -hard-> Component5::component5_capacity_and_separation
 approxOp -hard-> Component5::component5_finite_separation
 approxOp -hard-> Component5::roundGrid_spec
 approxOp -hard-> Component6
-approxOp -hard-> Component6::atom_add_updates
 approxOp -hard-> Component6::component6_elementary_transport
 approxOp -hard-> Component6::component6_scott_continuous
 approxOp -hard-> Component6::directed_subtype_atTop_neBot
@@ -4085,6 +4098,7 @@ approxOp::approxOp.apply -uses-> approxOp::approxOp.ge_sum_rawTerm
 approxOp::approxOp.dirac_apply_nonneg -hard-> approxOp
 approxOp::approxOp.dirac_apply_nonneg -uses-> approxOp::approxOp.ge_sum_rawTerm
 approxOp::approxOp.eq_ofReal_of_finite -hard-> approxOp
+approxOp::approxOp.eq_ofReal_of_finite -uses-> approxOp::approxOp.mono_atom_add
 approxOp::approxOp.finset_sum_ofReal -hard-> approxOp
 approxOp::approxOp.finset_sum_ofReal -uses-> approxOp::approxOp.eq_ofReal_of_finite
 approxOp::approxOp.ge_on_plateau -hard-> approxOp
@@ -4119,7 +4133,6 @@ approxOpReal -hard-> Component5::component5_capacity_and_separation
 approxOpReal -hard-> Component5::component5_finite_separation
 approxOpReal -hard-> Component5::roundGrid_spec
 approxOpReal -hard-> Component6
-approxOpReal -hard-> Component6::atom_add_updates
 approxOpReal -hard-> Component6::component6_elementary_transport
 approxOpReal -hard-> Component6::component6_scott_continuous
 approxOpReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -4162,6 +4175,39 @@ approxOpReal -hard-> sqFamily::sqFamily.dominated_pair
 approxOpReal -hard-> sqFamily::sqFamily.fs
 approxOpReal -hard-> sqFamily::sqFamily.isLUB
 approxOpReal -hard-> sqFamily::sqFamily.nonempty
+atomAddUpdates -hard-> Component6
+atomAddUpdates -hard-> Component6::component6_elementary_transport
+atomAddUpdates -hard-> Component6::component6_scott_continuous
+atomAddUpdates -hard-> Component6::directed_subtype_atTop_neBot
+atomAddUpdates -hard-> Component6::eval_tendsto_of_dSup
+atomAddUpdates -hard-> Component6::splitting_lemma_simple
+atomAddUpdates -hard-> Component6::upward_move_updates_eq
+atomAddUpdates -hard-> Component6::upward_move_updates_ssubset
+atomAddUpdates -hard-> approxOp
+atomAddUpdates -hard-> approxOp::approxOp.apply
+atomAddUpdates -hard-> approxOp::approxOp.dirac_apply_nonneg
+atomAddUpdates -hard-> approxOp::approxOp.eq_ofReal_of_finite
+atomAddUpdates -hard-> approxOp::approxOp.finset_sum_ofReal
+atomAddUpdates -hard-> approxOp::approxOp.ge_on_plateau
+atomAddUpdates -hard-> approxOp::approxOp.ge_sum_rawTerm
+atomAddUpdates -hard-> approxOp::approxOp.le_anchorBound
+atomAddUpdates -hard-> approxOp::approxOp.le_capacity
+atomAddUpdates -hard-> approxOp::approxOp.mono
+atomAddUpdates -hard-> approxOp::approxOp.mono_atom_add
+atomAddUpdates -hard-> approxOp::approxOp.mono_of_simple_wayBelow
+atomAddUpdates -hard-> approxOp::approxOp.mono_simple
+atomAddUpdates -hard-> approxOp::approxOp.mono_upward_move
+atomAddUpdates -hard-> approxOp::approxOp.tendsto_along_directed
+atomAddUpdates::A_lt_top_of_univ_lt -hard-> atomAddUpdates
+atomAddUpdates::A_lt_top_of_univ_lt -uses-> atomAddUpdates::atom_add_updates
+atomAddUpdates::atom_add_updates -uses-> approxOp::approxOp.mono_atom_add
+atomAddUpdates::atom_add_updates -hard-> atomAddUpdates
+atomAddUpdates::cellVal_le_atom_add -hard-> atomAddUpdates
+atomAddUpdates::cellVal_le_atom_add -uses-> atomAddUpdates::atom_add_updates
+atomAddUpdates::diffVal_le_atom_add -hard-> atomAddUpdates
+atomAddUpdates::diffVal_le_atom_add -uses-> atomAddUpdates::cellVal_le_atom_add
+atomAddUpdates::profile_mass_le_atom_add -hard-> atomAddUpdates
+atomAddUpdates::profile_mass_le_atom_add -uses-> atomAddUpdates::atom_add_updates
 cellC -hard-> Component1
 cellC -hard-> Component1::batch_reaching_list
 cellC -hard-> Component1::component1_square_saturation
@@ -4182,7 +4228,6 @@ cellC -hard-> Component5::component5_capacity_and_separation
 cellC -hard-> Component5::component5_finite_separation
 cellC -hard-> Component5::roundGrid_spec
 cellC -hard-> Component6
-cellC -hard-> Component6::atom_add_updates
 cellC -hard-> Component6::component6_elementary_transport
 cellC -hard-> Component6::component6_scott_continuous
 cellC -hard-> Component6::directed_subtype_atTop_neBot
@@ -4314,7 +4359,6 @@ cellPushReal -hard-> Component5::component5_capacity_and_separation
 cellPushReal -hard-> Component5::component5_finite_separation
 cellPushReal -hard-> Component5::roundGrid_spec
 cellPushReal -hard-> Component6
-cellPushReal -hard-> Component6::atom_add_updates
 cellPushReal -hard-> Component6::component6_elementary_transport
 cellPushReal -hard-> Component6::component6_scott_continuous
 cellPushReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -4337,19 +4381,28 @@ cellPushReal -hard-> Main::prob_retract_of_subprob
 cellPushReal -hard-> Misc
 cellPushReal -hard-> Misc::mul_log_div_le_sub
 cellPushReal -hard-> approxOpReal
+cellPushReal -hard-> atomAddUpdates
+cellPushReal -hard-> atomAddUpdates::A_lt_top_of_univ_lt
+cellPushReal -hard-> atomAddUpdates::atom_add_updates
+cellPushReal -hard-> atomAddUpdates::cellVal_le_atom_add
+cellPushReal -hard-> atomAddUpdates::diffVal_le_atom_add
+cellPushReal -hard-> atomAddUpdates::profile_mass_le_atom_add
 cellPushReal -hard-> sqFamily
 cellPushReal -hard-> sqFamily::sqFamily.directed
 cellPushReal -hard-> sqFamily::sqFamily.dominated_pair
 cellPushReal -hard-> sqFamily::sqFamily.fs
 cellPushReal -hard-> sqFamily::sqFamily.isLUB
 cellPushReal -hard-> sqFamily::sqFamily.nonempty
+cellPushReal::cellPushReal.bounds -uses-> approxOp::approxOp.mono_atom_add
+cellPushReal::cellPushReal.bounds -hard-> cellPushReal
 cellPushReal::cellPushReal.le_mass_mul_ind -hard-> cellPushReal
+cellPushReal::cellPushReal.le_mass_mul_ind -uses-> cellPushReal::cellPushReal.bounds
 cellPushReal::cellPushReal.nonneg -uses-> approxOp::approxOp.eq_ofReal_of_finite
 cellPushReal::cellPushReal.nonneg -hard-> cellPushReal
+cellPushReal::cellPushReal.nonneg -uses-> cellPushReal::cellPushReal.bounds
 cellPushReal::cellPushReal.pushforward_eq_ofReal -uses-> approxOp::approxOp.eq_ofReal_of_finite
 cellPushReal::cellPushReal.pushforward_eq_ofReal -hard-> cellPushReal
 cellSelfTaperLe -hard-> Component6
-cellSelfTaperLe -hard-> Component6::atom_add_updates
 cellSelfTaperLe -hard-> Component6::component6_elementary_transport
 cellSelfTaperLe -hard-> Component6::component6_scott_continuous
 cellSelfTaperLe -hard-> Component6::directed_subtype_atTop_neBot
@@ -4357,6 +4410,22 @@ cellSelfTaperLe -hard-> Component6::eval_tendsto_of_dSup
 cellSelfTaperLe -hard-> Component6::splitting_lemma_simple
 cellSelfTaperLe -hard-> Component6::upward_move_updates_eq
 cellSelfTaperLe -hard-> Component6::upward_move_updates_ssubset
+cellSelfTaperLe -hard-> approxOp
+cellSelfTaperLe -hard-> approxOp::approxOp.apply
+cellSelfTaperLe -hard-> approxOp::approxOp.dirac_apply_nonneg
+cellSelfTaperLe -hard-> approxOp::approxOp.eq_ofReal_of_finite
+cellSelfTaperLe -hard-> approxOp::approxOp.finset_sum_ofReal
+cellSelfTaperLe -hard-> approxOp::approxOp.ge_on_plateau
+cellSelfTaperLe -hard-> approxOp::approxOp.ge_sum_rawTerm
+cellSelfTaperLe -hard-> approxOp::approxOp.le_anchorBound
+cellSelfTaperLe -hard-> approxOp::approxOp.le_capacity
+cellSelfTaperLe -hard-> approxOp::approxOp.mono
+cellSelfTaperLe -hard-> approxOp::approxOp.mono_atom_add
+cellSelfTaperLe -hard-> approxOp::approxOp.mono_of_simple_wayBelow
+cellSelfTaperLe -hard-> approxOp::approxOp.mono_simple
+cellSelfTaperLe -hard-> approxOp::approxOp.mono_upward_move
+cellSelfTaperLe -hard-> approxOp::approxOp.tendsto_along_directed
+cellSelfTaperLe::cell_self_taper_le -uses-> approxOp::approxOp.mono_atom_add
 cellSelfTaperLe::cell_self_taper_le -hard-> cellSelfTaperLe
 cellVal -hard-> Component1
 cellVal -hard-> Component1::batch_reaching_list
@@ -4378,7 +4447,6 @@ cellVal -hard-> Component5::component5_capacity_and_separation
 cellVal -hard-> Component5::component5_finite_separation
 cellVal -hard-> Component5::roundGrid_spec
 cellVal -hard-> Component6
-cellVal -hard-> Component6::atom_add_updates
 cellVal -hard-> Component6::component6_elementary_transport
 cellVal -hard-> Component6::component6_scott_continuous
 cellVal -hard-> Component6::directed_subtype_atTop_neBot
@@ -4428,7 +4496,14 @@ cellVal -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 cellVal -hard-> approxOp::approxOp.mono_simple
 cellVal -hard-> approxOp::approxOp.mono_upward_move
 cellVal -hard-> approxOp::approxOp.tendsto_along_directed
+cellVal -hard-> atomAddUpdates
+cellVal -hard-> atomAddUpdates::A_lt_top_of_univ_lt
+cellVal -hard-> atomAddUpdates::atom_add_updates
+cellVal -hard-> atomAddUpdates::cellVal_le_atom_add
+cellVal -hard-> atomAddUpdates::diffVal_le_atom_add
+cellVal -hard-> atomAddUpdates::profile_mass_le_atom_add
 cellVal -hard-> cellPushReal
+cellVal -hard-> cellPushReal::cellPushReal.bounds
 cellVal -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
 cellVal -hard-> cellPushReal::cellPushReal.nonneg
 cellVal -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
@@ -4477,6 +4552,7 @@ cellVal::anchor_dom -uses-> cellPushReal::cellPushReal.le_mass_mul_ind
 cellVal::anchor_dom -hard-> cellVal
 cellVal::anchor_dom -uses-> rawTerm::rawTerm.le_anchor
 cellVal::cellVal.le_A -uses-> approxOp::approxOp.ge_on_plateau
+cellVal::cellVal.le_A -uses-> atomAddUpdates::atom_add_updates
 cellVal::cellVal.le_A -uses-> cellPushReal::cellPushReal.pushforward_eq_ofReal
 cellVal::cellVal.le_A -hard-> cellVal
 cellVal::cellVal.univ -hard-> cellVal
@@ -4501,7 +4577,6 @@ clamp -hard-> Component5::component5_capacity_and_separation
 clamp -hard-> Component5::component5_finite_separation
 clamp -hard-> Component5::roundGrid_spec
 clamp -hard-> Component6
-clamp -hard-> Component6::atom_add_updates
 clamp -hard-> Component6::component6_elementary_transport
 clamp -hard-> Component6::component6_scott_continuous
 clamp -hard-> Component6::directed_subtype_atTop_neBot
@@ -4644,7 +4719,6 @@ coeffMax -hard-> Component5::component5_capacity_and_separation
 coeffMax -hard-> Component5::component5_finite_separation
 coeffMax -hard-> Component5::roundGrid_spec
 coeffMax -hard-> Component6
-coeffMax -hard-> Component6::atom_add_updates
 coeffMax -hard-> Component6::component6_elementary_transport
 coeffMax -hard-> Component6::component6_scott_continuous
 coeffMax -hard-> Component6::directed_subtype_atTop_neBot
@@ -4751,7 +4825,6 @@ diffVal -hard-> Component5::component5_capacity_and_separation
 diffVal -hard-> Component5::component5_finite_separation
 diffVal -hard-> Component5::roundGrid_spec
 diffVal -hard-> Component6
-diffVal -hard-> Component6::atom_add_updates
 diffVal -hard-> Component6::component6_elementary_transport
 diffVal -hard-> Component6::component6_scott_continuous
 diffVal -hard-> Component6::directed_subtype_atTop_neBot
@@ -4814,6 +4887,12 @@ diffVal -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 diffVal -hard-> approxOp::approxOp.mono_simple
 diffVal -hard-> approxOp::approxOp.mono_upward_move
 diffVal -hard-> approxOp::approxOp.tendsto_along_directed
+diffVal -hard-> atomAddUpdates
+diffVal -hard-> atomAddUpdates::A_lt_top_of_univ_lt
+diffVal -hard-> atomAddUpdates::atom_add_updates
+diffVal -hard-> atomAddUpdates::cellVal_le_atom_add
+diffVal -hard-> atomAddUpdates::diffVal_le_atom_add
+diffVal -hard-> atomAddUpdates::profile_mass_le_atom_add
 diffVal -hard-> cellC
 diffVal -hard-> cellC::openA.antitone
 diffVal -hard-> cellC::openA.preimage_insert_union
@@ -4912,7 +4991,6 @@ dirac -hard-> Component5::component5_capacity_and_separation
 dirac -hard-> Component5::component5_finite_separation
 dirac -hard-> Component5::roundGrid_spec
 dirac -hard-> Component6
-dirac -hard-> Component6::atom_add_updates
 dirac -hard-> Component6::component6_elementary_transport
 dirac -hard-> Component6::component6_scott_continuous
 dirac -hard-> Component6::directed_subtype_atTop_neBot
@@ -5025,6 +5103,12 @@ dirac -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 dirac -hard-> approxOp::approxOp.mono_simple
 dirac -hard-> approxOp::approxOp.mono_upward_move
 dirac -hard-> approxOp::approxOp.tendsto_along_directed
+dirac -hard-> atomAddUpdates
+dirac -hard-> atomAddUpdates::A_lt_top_of_univ_lt
+dirac -hard-> atomAddUpdates::atom_add_updates
+dirac -hard-> atomAddUpdates::cellVal_le_atom_add
+dirac -hard-> atomAddUpdates::diffVal_le_atom_add
+dirac -hard-> atomAddUpdates::profile_mass_le_atom_add
 dirac -hard-> cellC
 dirac -hard-> cellC::openA.antitone
 dirac -hard-> cellC::openA.preimage_insert_union
@@ -5032,6 +5116,7 @@ dirac -hard-> cellC::openA.preimage_inter_eq_B
 dirac -hard-> cellC::openA.sdiff_B_eq_C
 dirac -hard-> cellC::openA.subset_B_of_ssubset
 dirac -hard-> cellPushReal
+dirac -hard-> cellPushReal::cellPushReal.bounds
 dirac -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
 dirac -hard-> cellPushReal::cellPushReal.nonneg
 dirac -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
@@ -5145,7 +5230,6 @@ eta -hard-> Component5::component5_capacity_and_separation
 eta -hard-> Component5::component5_finite_separation
 eta -hard-> Component5::roundGrid_spec
 eta -hard-> Component6
-eta -hard-> Component6::atom_add_updates
 eta -hard-> Component6::component6_elementary_transport
 eta -hard-> Component6::component6_scott_continuous
 eta -hard-> Component6::directed_subtype_atTop_neBot
@@ -5214,6 +5298,7 @@ eta::eta.nonneg -uses-> kappa::kappa.nonneg
 eta::eta.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 eta::eta.one_sub_pos -uses-> anchorBound::anchorBound.le_capacity
 eta::eta.one_sub_pos -uses-> approxOp::approxOp.eq_ofReal_of_finite
+eta::eta.one_sub_pos -uses-> approxOp::approxOp.mono_atom_add
 eta::eta.one_sub_pos -hard-> eta
 eta::eta.one_sub_pos -uses-> kappa::kappa.le_linear
 eta::eta.one_sub_pos -uses-> kappa::kappa.nonneg
@@ -5248,7 +5333,6 @@ gridMesh -hard-> Component5::component5_capacity_and_separation
 gridMesh -hard-> Component5::component5_finite_separation
 gridMesh -hard-> Component5::roundGrid_spec
 gridMesh -hard-> Component6
-gridMesh -hard-> Component6::atom_add_updates
 gridMesh -hard-> Component6::component6_elementary_transport
 gridMesh -hard-> Component6::component6_scott_continuous
 gridMesh -hard-> Component6::directed_subtype_atTop_neBot
@@ -5297,7 +5381,6 @@ gridVal -hard-> Component5::component5_capacity_and_separation
 gridVal -hard-> Component5::component5_finite_separation
 gridVal -hard-> Component5::roundGrid_spec
 gridVal -hard-> Component6
-gridVal -hard-> Component6::atom_add_updates
 gridVal -hard-> Component6::component6_elementary_transport
 gridVal -hard-> Component6::component6_scott_continuous
 gridVal -hard-> Component6::directed_subtype_atTop_neBot
@@ -5345,7 +5428,6 @@ indReal -hard-> Component5::component5_capacity_and_separation
 indReal -hard-> Component5::component5_finite_separation
 indReal -hard-> Component5::roundGrid_spec
 indReal -hard-> Component6
-indReal -hard-> Component6::atom_add_updates
 indReal -hard-> Component6::component6_elementary_transport
 indReal -hard-> Component6::component6_scott_continuous
 indReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -5369,6 +5451,7 @@ indReal -hard-> Misc
 indReal -hard-> Misc::mul_log_div_le_sub
 indReal -hard-> approxOpReal
 indReal -hard-> cellPushReal
+indReal -hard-> cellPushReal::cellPushReal.bounds
 indReal -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
 indReal -hard-> cellPushReal::cellPushReal.nonneg
 indReal -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
@@ -5381,6 +5464,7 @@ indReal -hard-> sqFamily::sqFamily.nonempty
 indReal::indReal.dirac_apply_eq -uses-> approxOp::approxOp.eq_ofReal_of_finite
 indReal::indReal.dirac_apply_eq -hard-> indReal
 indReal::indReal.nonneg -uses-> approxOp::approxOp.eq_ofReal_of_finite
+indReal::indReal.nonneg -uses-> approxOp::approxOp.mono_atom_add
 indReal::indReal.nonneg -uses-> cellPushReal::cellPushReal.nonneg
 indReal::indReal.nonneg -hard-> indReal
 kappa -hard-> Component1
@@ -5403,7 +5487,6 @@ kappa -hard-> Component5::component5_capacity_and_separation
 kappa -hard-> Component5::component5_finite_separation
 kappa -hard-> Component5::roundGrid_spec
 kappa -hard-> Component6
-kappa -hard-> Component6::atom_add_updates
 kappa -hard-> Component6::component6_elementary_transport
 kappa -hard-> Component6::component6_scott_continuous
 kappa -hard-> Component6::directed_subtype_atTop_neBot
@@ -5488,7 +5571,6 @@ openA -hard-> Component5::component5_capacity_and_separation
 openA -hard-> Component5::component5_finite_separation
 openA -hard-> Component5::roundGrid_spec
 openA -hard-> Component6
-openA -hard-> Component6::atom_add_updates
 openA -hard-> Component6::component6_elementary_transport
 openA -hard-> Component6::component6_scott_continuous
 openA -hard-> Component6::directed_subtype_atTop_neBot
@@ -5623,7 +5705,6 @@ openB -hard-> Component5::component5_capacity_and_separation
 openB -hard-> Component5::component5_finite_separation
 openB -hard-> Component5::roundGrid_spec
 openB -hard-> Component6
-openB -hard-> Component6::atom_add_updates
 openB -hard-> Component6::component6_elementary_transport
 openB -hard-> Component6::component6_scott_continuous
 openB -hard-> Component6::directed_subtype_atTop_neBot
@@ -5840,7 +5921,6 @@ preimageUpperScottOpen -hard-> Component5::component5_capacity_and_separation
 preimageUpperScottOpen -hard-> Component5::component5_finite_separation
 preimageUpperScottOpen -hard-> Component5::roundGrid_spec
 preimageUpperScottOpen -hard-> Component6
-preimageUpperScottOpen -hard-> Component6::atom_add_updates
 preimageUpperScottOpen -hard-> Component6::component6_elementary_transport
 preimageUpperScottOpen -hard-> Component6::component6_scott_continuous
 preimageUpperScottOpen -hard-> Component6::directed_subtype_atTop_neBot
@@ -5976,7 +6056,6 @@ profile -hard-> Component5::component5_capacity_and_separation
 profile -hard-> Component5::component5_finite_separation
 profile -hard-> Component5::roundGrid_spec
 profile -hard-> Component6
-profile -hard-> Component6::atom_add_updates
 profile -hard-> Component6::component6_elementary_transport
 profile -hard-> Component6::component6_scott_continuous
 profile -hard-> Component6::directed_subtype_atTop_neBot
@@ -6153,7 +6232,6 @@ profileRange -hard-> Component5::component5_capacity_and_separation
 profileRange -hard-> Component5::component5_finite_separation
 profileRange -hard-> Component5::roundGrid_spec
 profileRange -hard-> Component6
-profileRange -hard-> Component6::atom_add_updates
 profileRange -hard-> Component6::component6_elementary_transport
 profileRange -hard-> Component6::component6_scott_continuous
 profileRange -hard-> Component6::directed_subtype_atTop_neBot
@@ -6297,7 +6375,6 @@ profileRep -hard-> Component5::component5_capacity_and_separation
 profileRep -hard-> Component5::component5_finite_separation
 profileRep -hard-> Component5::roundGrid_spec
 profileRep -hard-> Component6
-profileRep -hard-> Component6::atom_add_updates
 profileRep -hard-> Component6::component6_elementary_transport
 profileRep -hard-> Component6::component6_scott_continuous
 profileRep -hard-> Component6::directed_subtype_atTop_neBot
@@ -6425,7 +6502,6 @@ psiBuf -hard-> Component5::component5_capacity_and_separation
 psiBuf -hard-> Component5::component5_finite_separation
 psiBuf -hard-> Component5::roundGrid_spec
 psiBuf -hard-> Component6
-psiBuf -hard-> Component6::atom_add_updates
 psiBuf -hard-> Component6::component6_elementary_transport
 psiBuf -hard-> Component6::component6_scott_continuous
 psiBuf -hard-> Component6::directed_subtype_atTop_neBot
@@ -6525,7 +6601,6 @@ psiReal -hard-> Component5::component5_capacity_and_separation
 psiReal -hard-> Component5::component5_finite_separation
 psiReal -hard-> Component5::roundGrid_spec
 psiReal -hard-> Component6
-psiReal -hard-> Component6::atom_add_updates
 psiReal -hard-> Component6::component6_elementary_transport
 psiReal -hard-> Component6::component6_scott_continuous
 psiReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -6646,7 +6721,6 @@ pushforward -hard-> Component5::component5_capacity_and_separation
 pushforward -hard-> Component5::component5_finite_separation
 pushforward -hard-> Component5::roundGrid_spec
 pushforward -hard-> Component6
-pushforward -hard-> Component6::atom_add_updates
 pushforward -hard-> Component6::component6_elementary_transport
 pushforward -hard-> Component6::component6_scott_continuous
 pushforward -hard-> Component6::directed_subtype_atTop_neBot
@@ -6709,6 +6783,12 @@ pushforward -hard-> approxOp::approxOp.mono_of_simple_wayBelow
 pushforward -hard-> approxOp::approxOp.mono_simple
 pushforward -hard-> approxOp::approxOp.mono_upward_move
 pushforward -hard-> approxOp::approxOp.tendsto_along_directed
+pushforward -hard-> atomAddUpdates
+pushforward -hard-> atomAddUpdates::A_lt_top_of_univ_lt
+pushforward -hard-> atomAddUpdates::atom_add_updates
+pushforward -hard-> atomAddUpdates::cellVal_le_atom_add
+pushforward -hard-> atomAddUpdates::diffVal_le_atom_add
+pushforward -hard-> atomAddUpdates::profile_mass_le_atom_add
 pushforward -hard-> cellC
 pushforward -hard-> cellC::openA.antitone
 pushforward -hard-> cellC::openA.preimage_insert_union
@@ -6716,6 +6796,7 @@ pushforward -hard-> cellC::openA.preimage_inter_eq_B
 pushforward -hard-> cellC::openA.sdiff_B_eq_C
 pushforward -hard-> cellC::openA.subset_B_of_ssubset
 pushforward -hard-> cellPushReal
+pushforward -hard-> cellPushReal::cellPushReal.bounds
 pushforward -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
 pushforward -hard-> cellPushReal::cellPushReal.nonneg
 pushforward -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
@@ -6778,6 +6859,8 @@ pushforward -hard-> sqFamily::sqFamily.dominated_pair
 pushforward -hard-> sqFamily::sqFamily.fs
 pushforward -hard-> sqFamily::sqFamily.isLUB
 pushforward -hard-> sqFamily::sqFamily.nonempty
+pushforward::pushforward.le_apply_of_forall_le -uses-> atomAddUpdates::atom_add_updates
+pushforward::pushforward.le_apply_of_forall_le -hard-> pushforward
 pushforward::pushforward.scott -uses-> activeProfiles::activeProfiles.upperClosure_props
 pushforward::pushforward.scott -uses-> preimageUpperScottOpen
 pushforward::pushforward.scott -hard-> pushforward
@@ -6802,7 +6885,6 @@ rawCoeff -hard-> Component5::component5_capacity_and_separation
 rawCoeff -hard-> Component5::component5_finite_separation
 rawCoeff -hard-> Component5::roundGrid_spec
 rawCoeff -hard-> Component6
-rawCoeff -hard-> Component6::atom_add_updates
 rawCoeff -hard-> Component6::component6_elementary_transport
 rawCoeff -hard-> Component6::component6_scott_continuous
 rawCoeff -hard-> Component6::directed_subtype_atTop_neBot
@@ -6879,7 +6961,6 @@ rawTerm -hard-> Component5::component5_capacity_and_separation
 rawTerm -hard-> Component5::component5_finite_separation
 rawTerm -hard-> Component5::roundGrid_spec
 rawTerm -hard-> Component6
-rawTerm -hard-> Component6::atom_add_updates
 rawTerm -hard-> Component6::component6_elementary_transport
 rawTerm -hard-> Component6::component6_scott_continuous
 rawTerm -hard-> Component6::directed_subtype_atTop_neBot
@@ -6952,7 +7033,6 @@ sqFamily -hard-> Component5::component5_capacity_and_separation
 sqFamily -hard-> Component5::component5_finite_separation
 sqFamily -hard-> Component5::roundGrid_spec
 sqFamily -hard-> Component6
-sqFamily -hard-> Component6::atom_add_updates
 sqFamily -hard-> Component6::component6_elementary_transport
 sqFamily -hard-> Component6::component6_scott_continuous
 sqFamily -hard-> Component6::directed_subtype_atTop_neBot
@@ -7019,7 +7099,6 @@ wPlus -hard-> Component5::component5_capacity_and_separation
 wPlus -hard-> Component5::component5_finite_separation
 wPlus -hard-> Component5::roundGrid_spec
 wPlus -hard-> Component6
-wPlus -hard-> Component6::atom_add_updates
 wPlus -hard-> Component6::component6_elementary_transport
 wPlus -hard-> Component6::component6_scott_continuous
 wPlus -hard-> Component6::directed_subtype_atTop_neBot
@@ -7120,7 +7199,6 @@ wPlusReal -hard-> Component5::component5_capacity_and_separation
 wPlusReal -hard-> Component5::component5_finite_separation
 wPlusReal -hard-> Component5::roundGrid_spec
 wPlusReal -hard-> Component6
-wPlusReal -hard-> Component6::atom_add_updates
 wPlusReal -hard-> Component6::component6_elementary_transport
 wPlusReal -hard-> Component6::component6_scott_continuous
 wPlusReal -hard-> Component6::directed_subtype_atTop_neBot
@@ -7327,7 +7405,6 @@ wTent -hard-> Component5::component5_capacity_and_separation
 wTent -hard-> Component5::component5_finite_separation
 wTent -hard-> Component5::roundGrid_spec
 wTent -hard-> Component6
-wTent -hard-> Component6::atom_add_updates
 wTent -hard-> Component6::component6_elementary_transport
 wTent -hard-> Component6::component6_scott_continuous
 wTent -hard-> Component6::directed_subtype_atTop_neBot
@@ -7420,6 +7497,7 @@ wTent::wTent.le_one -uses-> rawCoeff::rawCoeff.le_beta
 wTent::wTent.le_one -hard-> wTent
 wTent::wTent.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 wTent::wTent.nonneg -uses-> approxOp::approxOp.eq_ofReal_of_finite
+wTent::wTent.nonneg -uses-> approxOp::approxOp.mono_atom_add
 wTent::wTent.nonneg -uses-> eta::eta.nonneg
 wTent::wTent.nonneg -uses-> kappa::kappa.nonneg
 wTent::wTent.nonneg -uses-> rawCoeff::rawCoeff.nonneg
@@ -7445,7 +7523,6 @@ wTentReal -hard-> Component5::component5_capacity_and_separation
 wTentReal -hard-> Component5::component5_finite_separation
 wTentReal -hard-> Component5::roundGrid_spec
 wTentReal -hard-> Component6
-wTentReal -hard-> Component6::atom_add_updates
 wTentReal -hard-> Component6::component6_elementary_transport
 wTentReal -hard-> Component6::component6_scott_continuous
 wTentReal -hard-> Component6::directed_subtype_atTop_neBot

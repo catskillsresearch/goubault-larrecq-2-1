@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T07:24:04Z",
+ "updated": "2026-12-05T07:45:16Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 40,
+ "sorryCount": 38,
  "counts": {
-  "open": 6,
-  "blocked": 43,
-  "provisional": 8,
-  "done": 314
+  "open": 1,
+  "blocked": 47,
+  "provisional": 17,
+  "done": 313
  },
  "goalCounts": {
-  "open": 0,
+  "open": 1,
   "blocked": 11,
   "provisional": 1,
   "done": 58
  },
  "subgoalCounts": {
-  "open": 6,
-  "blocked": 32,
-  "provisional": 7,
-  "done": 256
+  "open": 0,
+  "blocked": 36,
+  "provisional": 16,
+  "done": 255
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -32,7 +32,6 @@
   "Component5::component5_capacity_and_separation",
   "Component5::component5_finite_separation",
   "Component5::roundGrid_spec",
-  "Component6::atom_add_updates",
   "Component6::component6_elementary_transport",
   "Component6::component6_scott_continuous",
   "Component6::directed_subtype_atTop_neBot",
@@ -89,11 +88,14 @@
   "anchor::upper_dom_aux",
   "approxOp::approxOp.finset_sum_ofReal",
   "approxOp::approxOp.mono",
-  "approxOp::approxOp.mono_atom_add",
   "approxOp::approxOp.mono_of_simple_wayBelow",
   "approxOp::approxOp.mono_simple",
   "approxOp::approxOp.mono_upward_move",
   "approxOp::approxOp.tendsto_along_directed",
+  "atomAddUpdates::A_lt_top_of_univ_lt",
+  "atomAddUpdates::cellVal_le_atom_add",
+  "atomAddUpdates::diffVal_le_atom_add",
+  "atomAddUpdates::profile_mass_le_atom_add",
   "clamp::clamp.clamp_eq_of_ofReal_le",
   "clamp::clamp.min_ofReal_ne_top",
   "clamp::clamp.nonneg",
@@ -105,6 +107,7 @@
   "psiReal::psiReal.le_cap",
   "psiReal::psiReal.mono",
   "psiReal::psiReal.nonneg",
+  "pushforward::pushforward.le_apply_of_forall_le",
   "sqFamily::sqFamily.directed",
   "sqFamily::sqFamily.dominated_pair",
   "sqFamily::sqFamily.fs",
@@ -2044,19 +2047,18 @@
    "sectionTitle": "Proof components 1–7",
    "paper": "Component 6: Scott continuity of Q",
    "file": "GoubaultLarrecq21/Component6.lean",
-   "sorryCount": 8,
+   "sorryCount": 7,
    "holes": [
     "component6_elementary_transport",
     "component6_scott_continuous",
     "splitting_lemma_simple",
-    "atom_add_updates",
     "upward_move_updates_eq",
     "upward_move_updates_ssubset",
     "directed_subtype_atTop_neBot",
     "eval_tendsto_of_dSup"
    ],
    "declKinds": {
-    "theorem": 8
+    "theorem": 7
    },
    "paperGoal": false,
    "verified": false,
@@ -2067,7 +2069,6 @@
     "Component2",
     "Component3",
     "Component5",
-    "Component6::atom_add_updates",
     "Component6::component6_elementary_transport",
     "Component6::component6_scott_continuous",
     "Component6::directed_subtype_atTop_neBot",
@@ -2100,6 +2101,7 @@
     "anchorCoeff",
     "approxOp",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
     "cellPushReal",
     "cellSelfTaperLe",
@@ -2135,7 +2137,6 @@
     "Component2",
     "Component3",
     "Component5",
-    "Component6::atom_add_updates",
     "Component6::component6_elementary_transport",
     "Component6::component6_scott_continuous",
     "Component6::directed_subtype_atTop_neBot",
@@ -2145,121 +2146,12 @@
     "Component6::upward_move_updates_ssubset",
     "Misc",
     "approxOp",
+    "atomAddUpdates",
     "gridMesh",
     "gridVal",
     "sqFamily"
    ],
-   "detail": "8 sorry: component6_elementary_transport, component6_scott_continuous, splitting_lemma_simple, atom_add_updates, upward_move_updates_eq, upward_move_updates_ssubset, directed_subtype_atTop_neBot, eval_tendsto_of_dSup"
-  },
-  {
-   "id": "Component6::atom_add_updates",
-   "label": "atom_add_updates",
-   "kind": "subgoal",
-   "section": "Component",
-   "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of Component 6: Scott continuity of Q",
-   "parentGoal": "Component6",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/Component6.lean",
-   "sorryCount": 1,
-   "holes": [
-    "atom_add_updates"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "blocked",
-   "deps": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellSelfTaperLe",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
-   ],
-   "blockers": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
-    "Misc",
-    "approxOp",
-    "gridMesh",
-    "gridVal",
-    "sqFamily"
-   ],
-   "detail": "sorry: atom_add_updates — subgoal of Component 6: Scott continuity of Q (in Component6) [UNTAGGED: add **Subgoal** (…) to its docstring]",
-   "difficulty": {
-    "score": 12.3,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "14 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 14,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "7 sorry: component6_elementary_transport, component6_scott_continuous, splitting_lemma_simple, upward_move_updates_eq, upward_move_updates_ssubset, directed_subtype_atTop_neBot, eval_tendsto_of_dSup"
   },
   {
    "id": "Component6::component6_elementary_transport",
@@ -2312,6 +2204,7 @@
     "anchorCoeff",
     "approxOp",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
     "cellPushReal",
     "cellSelfTaperLe",
@@ -2349,6 +2242,7 @@
     "Component5",
     "Misc",
     "approxOp",
+    "atomAddUpdates",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2424,6 +2318,7 @@
     "anchorCoeff",
     "approxOp",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
     "cellPushReal",
     "cellSelfTaperLe",
@@ -2461,6 +2356,7 @@
     "Component5",
     "Misc",
     "approxOp",
+    "atomAddUpdates",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2536,6 +2432,7 @@
     "anchorCoeff",
     "approxOp",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
     "cellPushReal",
     "cellSelfTaperLe",
@@ -2573,6 +2470,7 @@
     "Component5",
     "Misc",
     "approxOp",
+    "atomAddUpdates",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2646,6 +2544,7 @@
     "anchorCoeff",
     "approxOp",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
     "cellPushReal",
     "cellSelfTaperLe",
@@ -2683,6 +2582,7 @@
     "Component5",
     "Misc",
     "approxOp",
+    "atomAddUpdates",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2758,6 +2658,7 @@
     "anchorCoeff",
     "approxOp",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
     "cellPushReal",
     "cellSelfTaperLe",
@@ -2795,6 +2696,7 @@
     "Component5",
     "Misc",
     "approxOp",
+    "atomAddUpdates",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2868,6 +2770,7 @@
     "anchorCoeff",
     "approxOp",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
     "cellPushReal",
     "cellSelfTaperLe",
@@ -2905,6 +2808,7 @@
     "Component5",
     "Misc",
     "approxOp",
+    "atomAddUpdates",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2978,6 +2882,7 @@
     "anchorCoeff",
     "approxOp",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
     "cellPushReal",
     "cellSelfTaperLe",
@@ -3015,6 +2920,7 @@
     "Component5",
     "Misc",
     "approxOp",
+    "atomAddUpdates",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -9903,11 +9809,10 @@
    "sectionTitle": "Approximating operator Q",
    "paper": "approximating operator Q (Component 5)",
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 6,
+   "sorryCount": 5,
    "holes": [
     "mono",
     "mono_simple",
-    "mono_atom_add",
     "mono_upward_move",
     "mono_of_simple_wayBelow",
     "tendsto_along_directed"
@@ -9958,7 +9863,9 @@
     "approxOp::approxOp.mono_upward_move",
     "approxOp::approxOp.tendsto_along_directed",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
+    "cellSelfTaperLe",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -9984,14 +9891,23 @@
     "wTentReal"
    ],
    "blockers": [
+    "approxOp::approxOp.apply",
+    "approxOp::approxOp.dirac_apply_nonneg",
+    "approxOp::approxOp.eq_ofReal_of_finite",
+    "approxOp::approxOp.finset_sum_ofReal",
+    "approxOp::approxOp.ge_on_plateau",
+    "approxOp::approxOp.ge_sum_rawTerm",
+    "approxOp::approxOp.le_anchorBound",
+    "approxOp::approxOp.le_capacity",
     "approxOp::approxOp.mono",
     "approxOp::approxOp.mono_atom_add",
     "approxOp::approxOp.mono_of_simple_wayBelow",
     "approxOp::approxOp.mono_simple",
     "approxOp::approxOp.mono_upward_move",
-    "approxOp::approxOp.tendsto_along_directed"
+    "approxOp::approxOp.tendsto_along_directed",
+    "atomAddUpdates"
    ],
-   "detail": "6 sorry: mono, mono_simple, mono_atom_add, mono_upward_move, mono_of_simple_wayBelow, tendsto_along_directed"
+   "detail": "5 sorry: mono, mono_simple, mono_upward_move, mono_of_simple_wayBelow, tendsto_along_directed"
   },
   {
    "id": "approxOp::approxOp.apply",
@@ -10011,7 +9927,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): evaluation formula (passs1 `approxOp_apply`).",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContValuation::ContValuation.finsetSum_apply",
@@ -10037,7 +9953,9 @@
     "anchorBound::anchorBound.apply",
     "anchorCoeff",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
+    "cellSelfTaperLe",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -10063,8 +9981,10 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.apply — subgoal of approxOp (in approxOp)"
+   "blockers": [
+    "atomAddUpdates"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.apply — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.dirac_apply_nonneg",
@@ -10084,7 +10004,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): Dirac evaluation is nonnegative.",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10108,7 +10028,9 @@
     "anchorBound",
     "anchorCoeff",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
+    "cellSelfTaperLe",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -10133,8 +10055,10 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.dirac_apply_nonneg — subgoal of approxOp (in approxOp)"
+   "blockers": [
+    "atomAddUpdates"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.dirac_apply_nonneg — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.eq_ofReal_of_finite",
@@ -10154,7 +10078,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): finite-real formula (passs1 `approxOp_eq_ofReal_of_finite`).",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10181,9 +10105,11 @@
     "approxOp::approxOp.apply",
     "approxOp::approxOp.finset_sum_ofReal",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
     "cellPushReal::cellPushReal.nonneg",
     "cellPushReal::cellPushReal.pushforward_eq_ofReal",
+    "cellSelfTaperLe",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -10215,8 +10141,12 @@
     "wTent::wTent.nonneg",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.eq_ofReal_of_finite — subgoal of approxOp (in approxOp)"
+   "blockers": [
+    "approxOp::approxOp.apply",
+    "approxOp::approxOp.finset_sum_ofReal",
+    "atomAddUpdates"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.eq_ofReal_of_finite — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.finset_sum_ofReal",
@@ -10236,7 +10166,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10260,7 +10190,9 @@
     "anchorBound",
     "anchorCoeff",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
+    "cellSelfTaperLe",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -10285,8 +10217,10 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.finset_sum_ofReal — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+   "blockers": [
+    "atomAddUpdates"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.finset_sum_ofReal — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "approxOp::approxOp.ge_on_plateau",
@@ -10306,7 +10240,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): plateau lower bound (passs1 `approxOp_ge_on_plateau`).",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10332,7 +10266,9 @@
     "approxOp::approxOp.apply",
     "approxOp::approxOp.ge_sum_rawTerm",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
+    "cellSelfTaperLe",
     "cellVal",
     "cellVal::cellVal.le_A",
     "clamp",
@@ -10361,8 +10297,12 @@
     "wTent::wTent.eq_one_on_plateau",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.ge_on_plateau — subgoal of approxOp (in approxOp)"
+   "blockers": [
+    "approxOp::approxOp.apply",
+    "approxOp::approxOp.ge_sum_rawTerm",
+    "atomAddUpdates"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.ge_on_plateau — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.ge_sum_rawTerm",
@@ -10382,7 +10322,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): raw terms sum below `Q` (passs1 `approxOp_ge_sum_rawTerm`).",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10408,7 +10348,9 @@
     "approxOp::approxOp.apply",
     "approxOp::approxOp.dirac_apply_nonneg",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
+    "cellSelfTaperLe",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -10433,8 +10375,12 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.ge_sum_rawTerm — subgoal of approxOp (in approxOp)"
+   "blockers": [
+    "approxOp::approxOp.apply",
+    "approxOp::approxOp.dirac_apply_nonneg",
+    "atomAddUpdates"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.ge_sum_rawTerm — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.le_anchorBound",
@@ -10454,7 +10400,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): `Q(μ) ≤ τ(μ)` (passs1 `approxOp_le_anchorBound`).",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContValuation::ContValuation.finsetSum_apply",
@@ -10479,7 +10425,9 @@
     "anchorBound",
     "anchorCoeff",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
+    "cellSelfTaperLe",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -10507,8 +10455,10 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.le_anchorBound — subgoal of approxOp (in approxOp)"
+   "blockers": [
+    "atomAddUpdates"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.le_anchorBound — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.le_capacity",
@@ -10528,7 +10478,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): capacity bound (passs1 `approxOp_le_capacity`).",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10554,7 +10504,9 @@
     "anchorCoeff",
     "approxOp::approxOp.le_anchorBound",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
+    "cellSelfTaperLe",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -10579,8 +10531,11 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.le_capacity — subgoal of approxOp (in approxOp)"
+   "blockers": [
+    "approxOp::approxOp.le_anchorBound",
+    "atomAddUpdates"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.le_capacity — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.mono",
@@ -10602,7 +10557,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "open",
+   "status": "blocked",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10627,7 +10582,9 @@
     "anchorBound",
     "anchorCoeff",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
+    "cellSelfTaperLe",
     "cellVal",
     "clamp",
     "clamp::clamp.mono",
@@ -10658,7 +10615,9 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
+   "blockers": [
+    "atomAddUpdates"
+   ],
    "detail": "sorry: approxOp.mono — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 69.5,
@@ -10685,27 +10644,26 @@
    "kind": "subgoal",
    "section": "Operator",
    "sectionTitle": "Approximating operator Q",
-   "paper": "subgoal of approximating operator Q (Component 5)",
+   "paper": "subgoal of approxOp",
    "parentGoal": "approxOp",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 1,
-   "holes": [
-    "approxOp.mono_atom_add"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
-   "status": "open",
+   "doc": "**Subgoal** (approxOp): monotonicity of `Q` under atom addition `μ' = μ + q δ_y`.",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
     "DirectedHelpers",
     "FPlus",
+    "FPlus::FPlus.mono",
     "FPlusReal",
     "IsFSDomain",
     "IsFinitelySeparated",
@@ -10722,8 +10680,14 @@
     "anchor",
     "anchorBound",
     "anchorCoeff",
+    "approxOp::approxOp.eq_ofReal_of_finite",
     "approxOpReal",
+    "atomAddUpdates",
+    "atomAddUpdates::atom_add_updates",
     "cellC",
+    "cellPushReal::cellPushReal.bounds",
+    "cellSelfTaperLe",
+    "cellSelfTaperLe::cell_self_taper_le",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -10731,6 +10695,8 @@
     "diffVal",
     "dirac",
     "eta",
+    "eta::eta.one_sub_pos",
+    "indReal::indReal.nonneg",
     "kappa",
     "openA",
     "openB",
@@ -10746,28 +10712,14 @@
     "wPlus",
     "wPlusReal",
     "wTent",
+    "wTent::wTent.nonneg",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "sorry: approxOp.mono_atom_add — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
-   "difficulty": {
-    "score": 62.8,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "128 tokens; 1 binders; cites 0; heavy: approxOp",
-    "features": {
-     "tokens": 128,
-     "binders": 1,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "approxOp"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [
+    "approxOp::approxOp.eq_ofReal_of_finite",
+    "atomAddUpdates"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.mono_atom_add — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.mono_of_simple_wayBelow",
@@ -10789,7 +10741,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "open",
+   "status": "blocked",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10813,7 +10765,9 @@
     "anchorBound",
     "anchorCoeff",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
+    "cellSelfTaperLe",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -10838,7 +10792,9 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
+   "blockers": [
+    "atomAddUpdates"
+   ],
    "detail": "sorry: approxOp.mono_of_simple_wayBelow — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 53.7,
@@ -10879,7 +10835,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "open",
+   "status": "blocked",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10903,7 +10859,9 @@
     "anchorBound",
     "anchorCoeff",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
+    "cellSelfTaperLe",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -10928,7 +10886,9 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
+   "blockers": [
+    "atomAddUpdates"
+   ],
    "detail": "sorry: approxOp.mono_simple — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 54.8,
@@ -10969,7 +10929,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "open",
+   "status": "blocked",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10993,7 +10953,9 @@
     "anchorBound",
     "anchorCoeff",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
+    "cellSelfTaperLe",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -11018,7 +10980,9 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
+   "blockers": [
+    "atomAddUpdates"
+   ],
    "detail": "sorry: approxOp.mono_upward_move — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 66.2,
@@ -11059,7 +11023,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "open",
+   "status": "blocked",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11083,7 +11047,9 @@
     "anchorBound",
     "anchorCoeff",
     "approxOpReal",
+    "atomAddUpdates",
     "cellC",
+    "cellSelfTaperLe",
     "cellVal",
     "clamp",
     "coeffMax",
@@ -11108,7 +11074,9 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
+   "blockers": [
+    "atomAddUpdates"
+   ],
    "detail": "sorry: approxOp.tendsto_along_directed — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 59.0,
@@ -11160,6 +11128,220 @@
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "atomAddUpdates",
+   "label": "atomAddUpdates",
+   "section": "atomAddUpdates",
+   "sectionTitle": "atomAddUpdates",
+   "paper": null,
+   "file": "GoubaultLarrecq21/atomAddUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 5
+   },
+   "paperGoal": false,
+   "verified": false,
+   "kind": "goal",
+   "status": "open",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "atomAddUpdates::A_lt_top_of_univ_lt",
+    "atomAddUpdates::atom_add_updates",
+    "atomAddUpdates::cellVal_le_atom_add",
+    "atomAddUpdates::diffVal_le_atom_add",
+    "atomAddUpdates::profile_mass_le_atom_add",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "No sorry; not yet in VERIFIED (build + review, then add)."
+  },
+  {
+   "id": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "label": "A_lt_top_of_univ_lt",
+   "kind": "subgoal",
+   "section": "atomAddUpdates",
+   "sectionTitle": "atomAddUpdates",
+   "paper": "subgoal of atomAddUpdates",
+   "parentGoal": "atomAddUpdates",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/atomAddUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: A_lt_top_of_univ_lt — subgoal of atomAddUpdates (in atomAddUpdates) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "atomAddUpdates::atom_add_updates",
+   "label": "atom_add_updates",
+   "kind": "subgoal",
+   "section": "atomAddUpdates",
+   "sectionTitle": "atomAddUpdates",
+   "paper": "subgoal of Component 6",
+   "parentGoal": "atomAddUpdates",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/atomAddUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6): profile-mass and cell pushforward updates for `μ' = μ + q δ_y`.",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "atomAddUpdates::A_lt_top_of_univ_lt",
+    "atomAddUpdates::cellVal_le_atom_add",
+    "atomAddUpdates::profile_mass_le_atom_add",
+    "cellPushReal",
+    "cellVal",
+    "cellVal::cellVal.le_A",
+    "diffVal",
+    "dirac",
+    "pushforward",
+    "pushforward::pushforward.le_apply_of_forall_le"
+   ],
+   "blockers": [],
+   "detail": "proved: atom_add_updates — subgoal of Component 6 (in atomAddUpdates)"
+  },
+  {
+   "id": "atomAddUpdates::cellVal_le_atom_add",
+   "label": "cellVal_le_atom_add",
+   "kind": "subgoal",
+   "section": "atomAddUpdates",
+   "sectionTitle": "atomAddUpdates",
+   "paper": "subgoal of atomAddUpdates",
+   "parentGoal": "atomAddUpdates",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/atomAddUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ProfileData::ProfileData.B_sub_A",
+    "ScottContinuous",
+    "ScottOpen",
+    "atomAddUpdates::diffVal_le_atom_add",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: cellVal_le_atom_add — subgoal of atomAddUpdates (in atomAddUpdates) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "atomAddUpdates::diffVal_le_atom_add",
+   "label": "diffVal_le_atom_add",
+   "kind": "subgoal",
+   "section": "atomAddUpdates",
+   "sectionTitle": "atomAddUpdates",
+   "paper": "subgoal of atomAddUpdates",
+   "parentGoal": "atomAddUpdates",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/atomAddUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "WayBelow::WayBelow.le_trans",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: diffVal_le_atom_add — subgoal of atomAddUpdates (in atomAddUpdates) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "atomAddUpdates::profile_mass_le_atom_add",
+   "label": "profile_mass_le_atom_add",
+   "kind": "subgoal",
+   "section": "atomAddUpdates",
+   "sectionTitle": "atomAddUpdates",
+   "paper": "subgoal of atomAddUpdates",
+   "parentGoal": "atomAddUpdates",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/atomAddUpdates.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal",
+    "cellVal",
+    "diffVal",
+    "dirac",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: profile_mass_le_atom_add — subgoal of atomAddUpdates (in atomAddUpdates) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "cellC",
@@ -11447,7 +11629,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 3
+    "theorem": 4
    },
    "paperGoal": false,
    "verified": true,
@@ -11459,6 +11641,7 @@
     "ProfileData",
     "ScottContinuous",
     "ScottOpen",
+    "cellPushReal::cellPushReal.bounds",
     "cellPushReal::cellPushReal.le_mass_mul_ind",
     "cellPushReal::cellPushReal.nonneg",
     "cellPushReal::cellPushReal.pushforward_eq_ofReal",
@@ -11469,6 +11652,41 @@
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "cellPushReal::cellPushReal.bounds",
+   "label": "bounds",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of cellPushReal",
+   "parentGoal": "cellPushReal",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/cellPushReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (cellPushReal): nonnegativity and mass bound (passs1 `cellPushReal_bounds`).",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal::cellPushReal.le_mass_mul_ind",
+    "cellPushReal::cellPushReal.nonneg",
+    "cellVal",
+    "dirac",
+    "indReal",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: cellPushReal.bounds — subgoal of cellPushReal (in cellPushReal)"
   },
   {
    "id": "cellPushReal::cellPushReal.le_mass_mul_ind",
@@ -15428,7 +15646,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 1
+    "theorem": 2
    },
    "paperGoal": false,
    "verified": true,
@@ -15439,10 +15657,39 @@
     "Dcpo",
     "ScottContinuous",
     "ScottOpen",
+    "pushforward::pushforward.le_apply_of_forall_le",
     "pushforward::pushforward.scott"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "pushforward::pushforward.le_apply_of_forall_le",
+   "label": "le_apply_of_forall_le",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of pushforward g_*μ",
+   "parentGoal": "pushforward",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/pushforward.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "Pointwise domination of valuations lifts to pushforward.",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ScottContinuous",
+    "ScottOpen"
+   ],
+   "blockers": [],
+   "detail": "proved: pushforward.le_apply_of_forall_le — subgoal of pushforward g_*μ (in pushforward) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "pushforward::pushforward.scott",
@@ -17841,11 +18088,6 @@
   },
   {
    "from": "Component1",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "Component1",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -18016,11 +18258,6 @@
   },
   {
    "from": "Component2",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "Component2",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -18161,11 +18398,6 @@
   },
   {
    "from": "Component3",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "Component3",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -18292,11 +18524,6 @@
   {
    "from": "Component5",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "Component5",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -18473,11 +18700,6 @@
    "from": "Component6",
    "to": "Main::prob_retract_of_subprob",
    "kind": "hard"
-  },
-  {
-   "from": "Component6::atom_add_updates",
-   "to": "Component6",
-   "kind": "subgoal"
   },
   {
    "from": "Component6::component6_elementary_transport",
@@ -18667,11 +18889,6 @@
   {
    "from": "ContValuation",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -19281,6 +19498,36 @@
   },
   {
    "from": "ContValuation",
+   "to": "atomAddUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "atomAddUpdates::cellVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "atomAddUpdates::diffVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "atomAddUpdates::profile_mass_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "cellC",
    "kind": "hard"
   },
@@ -19312,6 +19559,11 @@
   {
    "from": "ContValuation",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "cellPushReal::cellPushReal.bounds",
    "kind": "hard"
   },
   {
@@ -19711,6 +19963,11 @@
   },
   {
    "from": "ContValuation",
+   "to": "pushforward::pushforward.le_apply_of_forall_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "pushforward::pushforward.scott",
    "kind": "hard"
   },
@@ -20022,11 +20279,6 @@
   {
    "from": "ContinuousDcpo",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -21172,11 +21424,6 @@
   {
    "from": "Dcpo",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -21846,6 +22093,36 @@
   },
   {
    "from": "Dcpo",
+   "to": "atomAddUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "atomAddUpdates::cellVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "atomAddUpdates::diffVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "atomAddUpdates::profile_mass_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "cellC",
    "kind": "hard"
   },
@@ -21877,6 +22154,11 @@
   {
    "from": "Dcpo",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "cellPushReal::cellPushReal.bounds",
    "kind": "hard"
   },
   {
@@ -22291,6 +22573,11 @@
   },
   {
    "from": "Dcpo",
+   "to": "pushforward::pushforward.le_apply_of_forall_le",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "pushforward::pushforward.scott",
    "kind": "hard"
   },
@@ -22567,11 +22854,6 @@
   {
    "from": "DirectedHelpers",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -23921,11 +24203,6 @@
   },
   {
    "from": "FPlus",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -24336,6 +24613,11 @@
   },
   {
    "from": "FPlus::FPlus.mono",
+   "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "FPlus::FPlus.mono",
    "to": "psiBuf::psiBuf.mono",
    "kind": "uses"
   },
@@ -24437,11 +24719,6 @@
   {
    "from": "FPlusReal",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -25077,11 +25354,6 @@
   {
    "from": "IsFSDomain",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -25871,11 +26143,6 @@
   },
   {
    "from": "IsFinitelySeparated",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -26652,11 +26919,6 @@
   {
    "from": "IsSimpleValuation",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -27751,11 +28013,6 @@
   },
   {
    "from": "Misc",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "Misc",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -27952,11 +28209,6 @@
   {
    "from": "ProbValuation",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -28686,11 +28938,6 @@
   },
   {
    "from": "ProfileData",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -28956,7 +29203,42 @@
   },
   {
    "from": "ProfileData",
+   "to": "atomAddUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "atomAddUpdates::cellVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "atomAddUpdates::diffVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "atomAddUpdates::profile_mass_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "cellPushReal::cellPushReal.bounds",
    "kind": "hard"
   },
   {
@@ -29241,6 +29523,11 @@
   },
   {
    "from": "ProfileData::ProfileData.B_sub_A",
+   "to": "atomAddUpdates::cellVal_le_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "ProfileData::ProfileData.B_sub_A",
    "to": "cellVal",
    "kind": "uses"
   },
@@ -29412,11 +29699,6 @@
   {
    "from": "ScottContinuous",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -29831,6 +30113,36 @@
   },
   {
    "from": "ScottContinuous",
+   "to": "atomAddUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "atomAddUpdates::cellVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "atomAddUpdates::diffVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "atomAddUpdates::profile_mass_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
    "to": "cellC",
    "kind": "hard"
   },
@@ -29862,6 +30174,11 @@
   {
    "from": "ScottContinuous",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "cellPushReal::cellPushReal.bounds",
    "kind": "hard"
   },
   {
@@ -30111,6 +30428,11 @@
   },
   {
    "from": "ScottContinuous",
+   "to": "pushforward::pushforward.le_apply_of_forall_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
    "to": "pushforward::pushforward.scott",
    "kind": "hard"
   },
@@ -30292,11 +30614,6 @@
   {
    "from": "ScottOpen",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -30941,6 +31258,36 @@
   },
   {
    "from": "ScottOpen",
+   "to": "atomAddUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "atomAddUpdates::cellVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "atomAddUpdates::diffVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "atomAddUpdates::profile_mass_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "cellC",
    "kind": "hard"
   },
@@ -30972,6 +31319,11 @@
   {
    "from": "ScottOpen",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "cellPushReal::cellPushReal.bounds",
    "kind": "hard"
   },
   {
@@ -31386,6 +31738,11 @@
   },
   {
    "from": "ScottOpen",
+   "to": "pushforward::pushforward.le_apply_of_forall_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "pushforward::pushforward.scott",
    "kind": "hard"
   },
@@ -31782,11 +32139,6 @@
   {
    "from": "SubprobSet",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -32547,11 +32899,6 @@
   {
    "from": "SubprobValuation",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -33302,11 +33649,6 @@
   {
    "from": "TentParams",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -34356,11 +34698,6 @@
   },
   {
    "from": "WPlusReal",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -35067,11 +35404,6 @@
   {
    "from": "WayBelow",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -36176,6 +36508,11 @@
   },
   {
    "from": "WayBelow::WayBelow.le_trans",
+   "to": "atomAddUpdates::diffVal_le_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le_trans",
    "to": "rawTerm::rawTerm.le_anchor",
    "kind": "uses"
   },
@@ -36312,11 +36649,6 @@
   {
    "from": "activeProfiles",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -36602,11 +36934,6 @@
   {
    "from": "anchor",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -37281,11 +37608,6 @@
   },
   {
    "from": "anchorBound",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -37642,11 +37964,6 @@
   {
    "from": "anchorCoeff",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -38001,11 +38318,6 @@
   },
   {
    "from": "approxOp",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -38185,6 +38497,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "approxOp::approxOp.eq_ofReal_of_finite",
+   "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "uses"
+  },
+  {
    "from": "approxOp::approxOp.finset_sum_ofReal",
    "to": "approxOp",
    "kind": "subgoal"
@@ -38352,11 +38669,6 @@
   {
    "from": "approxOpReal",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -38570,6 +38882,171 @@
    "kind": "hard"
   },
   {
+   "from": "atomAddUpdates",
+   "to": "Component6",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "Component6::component6_elementary_transport",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "Component6::component6_scott_continuous",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "Component6::directed_subtype_atTop_neBot",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "Component6::eval_tendsto_of_dSup",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "Component6::splitting_lemma_simple",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "Component6::upward_move_updates_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "Component6::upward_move_updates_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.apply",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.dirac_apply_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.ge_on_plateau",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.ge_sum_rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.le_anchorBound",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.le_capacity",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.mono",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.mono_of_simple_wayBelow",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.mono_simple",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.mono_upward_move",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.tendsto_along_directed",
+   "kind": "hard"
+  },
+  {
+   "from": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "to": "atomAddUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "uses"
+  },
+  {
+   "from": "atomAddUpdates::atom_add_updates",
+   "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "atomAddUpdates::atom_add_updates",
+   "to": "atomAddUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "atomAddUpdates::cellVal_le_atom_add",
+   "to": "atomAddUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "atomAddUpdates::cellVal_le_atom_add",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "uses"
+  },
+  {
+   "from": "atomAddUpdates::diffVal_le_atom_add",
+   "to": "atomAddUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "atomAddUpdates::diffVal_le_atom_add",
+   "to": "atomAddUpdates::cellVal_le_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "atomAddUpdates::profile_mass_le_atom_add",
+   "to": "atomAddUpdates",
+   "kind": "subgoal"
+  },
+  {
+   "from": "atomAddUpdates::profile_mass_le_atom_add",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "uses"
+  },
+  {
    "from": "cellC",
    "to": "Component1",
    "kind": "hard"
@@ -38667,11 +39144,6 @@
   {
    "from": "cellC",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -39331,11 +39803,6 @@
   },
   {
    "from": "cellPushReal",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -39446,6 +39913,36 @@
   },
   {
    "from": "cellPushReal",
+   "to": "atomAddUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "atomAddUpdates::cellVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "atomAddUpdates::diffVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "atomAddUpdates::profile_mass_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "cellPushReal",
    "to": "sqFamily",
    "kind": "hard"
   },
@@ -39475,9 +39972,24 @@
    "kind": "hard"
   },
   {
+   "from": "cellPushReal::cellPushReal.bounds",
+   "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "cellPushReal::cellPushReal.bounds",
+   "to": "cellPushReal",
+   "kind": "subgoal"
+  },
+  {
    "from": "cellPushReal::cellPushReal.le_mass_mul_ind",
    "to": "cellPushReal",
    "kind": "subgoal"
+  },
+  {
+   "from": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "to": "cellPushReal::cellPushReal.bounds",
+   "kind": "uses"
   },
   {
    "from": "cellPushReal::cellPushReal.nonneg",
@@ -39488,6 +40000,11 @@
    "from": "cellPushReal::cellPushReal.nonneg",
    "to": "cellPushReal",
    "kind": "subgoal"
+  },
+  {
+   "from": "cellPushReal::cellPushReal.nonneg",
+   "to": "cellPushReal::cellPushReal.bounds",
+   "kind": "uses"
   },
   {
    "from": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
@@ -39502,11 +40019,6 @@
   {
    "from": "cellSelfTaperLe",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "cellSelfTaperLe",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -39543,6 +40055,86 @@
    "from": "cellSelfTaperLe",
    "to": "Component6::upward_move_updates_ssubset",
    "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.apply",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.dirac_apply_nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.ge_on_plateau",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.ge_sum_rawTerm",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.le_anchorBound",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.le_capacity",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.mono",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.mono_of_simple_wayBelow",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.mono_simple",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.mono_upward_move",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.tendsto_along_directed",
+   "kind": "hard"
+  },
+  {
+   "from": "cellSelfTaperLe::cell_self_taper_le",
+   "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "uses"
   },
   {
    "from": "cellSelfTaperLe::cell_self_taper_le",
@@ -39647,11 +40239,6 @@
   {
    "from": "cellVal",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -39901,7 +40488,42 @@
   },
   {
    "from": "cellVal",
+   "to": "atomAddUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "atomAddUpdates::cellVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "atomAddUpdates::diffVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "atomAddUpdates::profile_mass_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "cellPushReal::cellPushReal.bounds",
    "kind": "hard"
   },
   {
@@ -40146,6 +40768,11 @@
   },
   {
    "from": "cellVal::cellVal.le_A",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "uses"
+  },
+  {
+   "from": "cellVal::cellVal.le_A",
    "to": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
    "kind": "uses"
   },
@@ -40262,11 +40889,6 @@
   {
    "from": "clamp",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -40981,11 +41603,6 @@
   },
   {
    "from": "coeffMax",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -41516,11 +42133,6 @@
   },
   {
    "from": "diffVal",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -41827,6 +42439,36 @@
   {
    "from": "diffVal",
    "to": "approxOp::approxOp.tendsto_along_directed",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "atomAddUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "atomAddUpdates::cellVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "atomAddUpdates::diffVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "atomAddUpdates::profile_mass_le_atom_add",
    "kind": "hard"
   },
   {
@@ -42317,11 +42959,6 @@
   {
    "from": "dirac",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -42886,6 +43523,36 @@
   },
   {
    "from": "dirac",
+   "to": "atomAddUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "atomAddUpdates::cellVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "atomAddUpdates::diffVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "atomAddUpdates::profile_mass_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
    "to": "cellC",
    "kind": "hard"
   },
@@ -42917,6 +43584,11 @@
   {
    "from": "dirac",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "cellPushReal::cellPushReal.bounds",
    "kind": "hard"
   },
   {
@@ -43486,11 +44158,6 @@
   },
   {
    "from": "eta",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -43831,6 +44498,11 @@
   },
   {
    "from": "eta::eta.one_sub_pos",
+   "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "eta::eta.one_sub_pos",
    "to": "eta",
    "kind": "subgoal"
   },
@@ -43997,11 +44669,6 @@
   {
    "from": "gridMesh",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -44246,11 +44913,6 @@
   },
   {
    "from": "gridVal",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -44482,11 +45144,6 @@
   {
    "from": "indReal",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -44606,6 +45263,11 @@
   },
   {
    "from": "indReal",
+   "to": "cellPushReal::cellPushReal.bounds",
+   "kind": "hard"
+  },
+  {
+   "from": "indReal",
    "to": "cellPushReal::cellPushReal.le_mass_mul_ind",
    "kind": "hard"
   },
@@ -44662,6 +45324,11 @@
   {
    "from": "indReal::indReal.nonneg",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
+  },
+  {
+   "from": "indReal::indReal.nonneg",
+   "to": "approxOp::approxOp.mono_atom_add",
    "kind": "uses"
   },
   {
@@ -44772,11 +45439,6 @@
   {
    "from": "kappa",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -45197,11 +45859,6 @@
   {
    "from": "openA",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -45872,11 +46529,6 @@
   {
    "from": "openB",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -46961,11 +47613,6 @@
   },
   {
    "from": "preimageUpperScottOpen",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -47637,11 +48284,6 @@
   {
    "from": "profile",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -48526,11 +49168,6 @@
   },
   {
    "from": "profileRange",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -49246,11 +49883,6 @@
   },
   {
    "from": "profileRep",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -49882,11 +50514,6 @@
   {
    "from": "psiBuf",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -50386,11 +51013,6 @@
   },
   {
    "from": "psiReal",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -50987,11 +51609,6 @@
   {
    "from": "pushforward",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -51306,6 +51923,36 @@
   },
   {
    "from": "pushforward",
+   "to": "atomAddUpdates",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "atomAddUpdates::cellVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "atomAddUpdates::diffVal_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "atomAddUpdates::profile_mass_le_atom_add",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
    "to": "cellC",
    "kind": "hard"
   },
@@ -51337,6 +51984,11 @@
   {
    "from": "pushforward",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "cellPushReal::cellPushReal.bounds",
    "kind": "hard"
   },
   {
@@ -51650,6 +52302,16 @@
    "kind": "hard"
   },
   {
+   "from": "pushforward::pushforward.le_apply_of_forall_le",
+   "to": "atomAddUpdates::atom_add_updates",
+   "kind": "uses"
+  },
+  {
+   "from": "pushforward::pushforward.le_apply_of_forall_le",
+   "to": "pushforward",
+   "kind": "subgoal"
+  },
+  {
    "from": "pushforward::pushforward.scott",
    "to": "activeProfiles::activeProfiles.upperClosure_props",
    "kind": "uses"
@@ -51767,11 +52429,6 @@
   {
    "from": "rawCoeff",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -52156,11 +52813,6 @@
   },
   {
    "from": "rawTerm",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -52517,11 +53169,6 @@
   {
    "from": "sqFamily",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "sqFamily",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -52852,11 +53499,6 @@
   {
    "from": "wPlus",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -53357,11 +53999,6 @@
   {
    "from": "wPlusReal",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -54396,11 +55033,6 @@
   },
   {
    "from": "wTent",
-   "to": "Component6::atom_add_updates",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
    "to": "Component6::component6_elementary_transport",
    "kind": "hard"
   },
@@ -54861,6 +55493,11 @@
   },
   {
    "from": "wTent::wTent.nonneg",
+   "to": "approxOp::approxOp.mono_atom_add",
+   "kind": "uses"
+  },
+  {
+   "from": "wTent::wTent.nonneg",
    "to": "eta::eta.nonneg",
    "kind": "uses"
   },
@@ -54982,11 +55619,6 @@
   {
    "from": "wTentReal",
    "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "Component6::atom_add_updates",
    "kind": "hard"
   },
   {
@@ -55904,10 +56536,6 @@
   },
   {
    "from": "Component5",
-   "to": "Component6::atom_add_updates"
-  },
-  {
-   "from": "Component5",
    "to": "Component6::component6_elementary_transport"
   },
   {
@@ -55969,10 +56597,6 @@
   {
    "from": "Component6",
    "to": "Component7::single_fs_pushforward_reach"
-  },
-  {
-   "from": "Component6::atom_add_updates",
-   "to": "Component6"
   },
   {
    "from": "Component6::component6_elementary_transport",
@@ -56101,6 +56725,10 @@
   {
    "from": "ContValuation",
    "to": "openDiff::openDiff.telescope_pair"
+  },
+  {
+   "from": "ContValuation",
+   "to": "pushforward::pushforward.le_apply_of_forall_le"
   },
   {
    "from": "ContValuation",
@@ -57120,10 +57748,6 @@
   },
   {
    "from": "anchorBound",
-   "to": "approxOp::approxOp.mono_atom_add"
-  },
-  {
-   "from": "anchorBound",
    "to": "approxOp::approxOp.mono_of_simple_wayBelow"
   },
   {
@@ -57176,7 +57800,7 @@
   },
   {
    "from": "approxOp::approxOp.eq_ofReal_of_finite",
-   "to": "approxOp"
+   "to": "approxOp::approxOp.mono_atom_add"
   },
   {
    "from": "approxOp::approxOp.finset_sum_ofReal",
@@ -57244,10 +57868,6 @@
   },
   {
    "from": "approxOpReal",
-   "to": "approxOp::approxOp.mono_atom_add"
-  },
-  {
-   "from": "approxOpReal",
    "to": "approxOp::approxOp.mono_of_simple_wayBelow"
   },
   {
@@ -57261,6 +57881,62 @@
   {
    "from": "approxOpReal",
    "to": "approxOp::approxOp.tendsto_along_directed"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.apply"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.dirac_apply_nonneg"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.finset_sum_ofReal"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.le_anchorBound"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.mono"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.mono_of_simple_wayBelow"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.mono_simple"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.mono_upward_move"
+  },
+  {
+   "from": "atomAddUpdates",
+   "to": "approxOp::approxOp.tendsto_along_directed"
+  },
+  {
+   "from": "atomAddUpdates::A_lt_top_of_univ_lt",
+   "to": "atomAddUpdates::atom_add_updates"
+  },
+  {
+   "from": "atomAddUpdates::atom_add_updates",
+   "to": "atomAddUpdates"
+  },
+  {
+   "from": "atomAddUpdates::cellVal_le_atom_add",
+   "to": "atomAddUpdates::atom_add_updates"
+  },
+  {
+   "from": "atomAddUpdates::diffVal_le_atom_add",
+   "to": "atomAddUpdates::cellVal_le_atom_add"
+  },
+  {
+   "from": "atomAddUpdates::profile_mass_le_atom_add",
+   "to": "atomAddUpdates::atom_add_updates"
   },
   {
    "from": "cellC",
@@ -57291,12 +57967,28 @@
    "to": "approxOpReal"
   },
   {
-   "from": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "from": "cellPushReal",
+   "to": "atomAddUpdates::A_lt_top_of_univ_lt"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "atomAddUpdates::diffVal_le_atom_add"
+  },
+  {
+   "from": "cellPushReal",
+   "to": "atomAddUpdates::profile_mass_le_atom_add"
+  },
+  {
+   "from": "cellPushReal::cellPushReal.bounds",
    "to": "cellPushReal"
   },
   {
+   "from": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "to": "cellPushReal::cellPushReal.bounds"
+  },
+  {
    "from": "cellPushReal::cellPushReal.nonneg",
-   "to": "cellPushReal"
+   "to": "cellPushReal::cellPushReal.bounds"
   },
   {
    "from": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
@@ -57304,35 +57996,39 @@
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "Component6::atom_add_updates"
+   "to": "approxOp::approxOp.apply"
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "Component6::component6_elementary_transport"
+   "to": "approxOp::approxOp.dirac_apply_nonneg"
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "Component6::component6_scott_continuous"
+   "to": "approxOp::approxOp.finset_sum_ofReal"
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "Component6::directed_subtype_atTop_neBot"
+   "to": "approxOp::approxOp.le_anchorBound"
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "Component6::eval_tendsto_of_dSup"
+   "to": "approxOp::approxOp.mono"
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "Component6::splitting_lemma_simple"
+   "to": "approxOp::approxOp.mono_of_simple_wayBelow"
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "Component6::upward_move_updates_eq"
+   "to": "approxOp::approxOp.mono_simple"
   },
   {
    "from": "cellSelfTaperLe",
-   "to": "Component6::upward_move_updates_ssubset"
+   "to": "approxOp::approxOp.mono_upward_move"
+  },
+  {
+   "from": "cellSelfTaperLe",
+   "to": "approxOp::approxOp.tendsto_along_directed"
   },
   {
    "from": "cellSelfTaperLe::cell_self_taper_le",
@@ -57485,10 +58181,6 @@
   {
    "from": "component3PushforwardSum",
    "to": "approxOp::approxOp.mono"
-  },
-  {
-   "from": "component3PushforwardSum",
-   "to": "approxOp::approxOp.mono_atom_add"
   },
   {
    "from": "component3PushforwardSum",
@@ -58031,6 +58723,10 @@
    "to": "profile::profile.mem_iff"
   },
   {
+   "from": "pushforward::pushforward.le_apply_of_forall_le",
+   "to": "pushforward"
+  },
+  {
    "from": "pushforward::pushforward.scott",
    "to": "pushforward"
   },
@@ -58479,15 +59175,15 @@
   "open": {
    "T1": 0,
    "T2": 0,
-   "T3": 2,
-   "T4": 4,
+   "T3": 0,
+   "T4": 0,
    "T5": 0
   },
   "blocked": {
-   "T1": 21,
+   "T1": 20,
    "T2": 0,
-   "T3": 6,
-   "T4": 5,
+   "T3": 8,
+   "T4": 8,
    "T5": 0
   }
  }
