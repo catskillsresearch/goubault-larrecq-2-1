@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T04:13:33Z",
+ "updated": "2026-12-05T04:30:03Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 143,
+ "sorryCount": 142,
  "counts": {
-  "open": 2,
+  "open": 1,
   "blocked": 151,
-  "provisional": 8,
-  "done": 104
+  "provisional": 7,
+  "done": 111
  },
  "goalCounts": {
   "open": 0,
@@ -15,10 +15,10 @@
   "done": 15
  },
  "subgoalCounts": {
-  "open": 2,
+  "open": 1,
   "blocked": 106,
-  "provisional": 6,
-  "done": 89
+  "provisional": 5,
+  "done": 96
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -7557,14 +7557,13 @@
    "sectionTitle": "Continuous valuations",
    "paper": "simple valuations",
    "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
-   "sorryCount": 2,
+   "sorryCount": 1,
    "holes": [
-    "exists_simple_wayBelow_join",
     "basis_interpolation"
    ],
    "declKinds": {
     "def": 3,
-    "theorem": 20,
+    "theorem": 25,
     "instance": 1
    },
    "paperGoal": false,
@@ -7578,14 +7577,18 @@
     "Dissection",
     "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
     "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
+    "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
     "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
     "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
     "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
     "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
     "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
     "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
     "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
     "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
+    "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
     "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
     "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
     "IsSimpleValuation::IsSimpleValuation.isSimple_add",
@@ -7597,17 +7600,16 @@
     "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
     "IsSimpleValuation::IsSimpleValuation.total_lt_top",
     "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+    "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
     "ScottOpen",
     "WayBelow",
     "dirac",
     "openDiff"
    ],
    "blockers": [
-    "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
-    "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
-    "IsSimpleValuation::IsSimpleValuation.wayBelow_basis"
+    "IsSimpleValuation::IsSimpleValuation.basis_interpolation"
    ],
-   "detail": "2 sorry: exists_simple_wayBelow_join, basis_interpolation"
+   "detail": "1 sorry: basis_interpolation"
   },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
@@ -7709,6 +7711,48 @@
    ],
    "blockers": [],
    "detail": "proved: IsSimpleValuation.continuousDcpo_of_wayBelow_basis — subgoal of Jones Cor. 5.4 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "label": "exists_finite_open_or_top_point",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Thm 5.2, infinite-mass edge",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Thm 5.2, infinite-mass edge): a test `g < μ G` (or `g = 0`) is witnessed either by a finite-mass open `W ⊆ G` with `g ≤ r · μ W` for some `r < 1`, or by a point of `G` whose way-above open `V_y` has infinite mass.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+    "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
+    "ScottOpen::ScottOpen.wayBelow_mem",
+    "WayBelow",
+    "WayBelow::WayBelow.le",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.exists_finite_open_or_top_point — subgoal of Jones Thm 5.2, infinite-mass edge (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
@@ -7883,6 +7927,46 @@
    "detail": "proved: IsSimpleValuation.exists_simple_le_gt_on_crescent — subgoal of Jones Lemma 5.3 crescent step (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
+   "id": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "label": "exists_simple_le_gt_on_finset",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3): finset form — a simple `ν ≤ μ` with `r · μ W ≤ ν W` on each finite-mass open `W` of a finite family.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
+    "WayBelow",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.exists_simple_le_gt_on_finset — subgoal of Jones Lemma 5.3 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
    "id": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
    "label": "exists_simple_le_gt_on_opens",
    "kind": "subgoal",
@@ -7931,6 +8015,57 @@
    ],
    "blockers": [],
    "detail": "proved: IsSimpleValuation.exists_simple_le_gt_on_opens — subgoal of Jones Lemma 5.3, errata note 5 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+   "label": "exists_simple_passing_tests",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Thm 5.2 / Lemma 5.3",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Thm 5.2 / Lemma 5.3): any finite family of tests `g ≤ c(G)` that are strict under `μ` is passed by a simple valuation `c` which itself carries a finite strict test certificate under `μ` (so `c ≪ μ`, and any passer of its tests dominates it).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.finsetSum_apply",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+    "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+    "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+    "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+    "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+    "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+    "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
+    "IsSimpleValuation::IsSimpleValuation.total_lt_top",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.finsetInter_carrier",
+    "ScottOpen::ScottOpen.wayBelow_mem",
+    "WayBelow",
+    "WayBelow::WayBelow.le",
+    "WayBelow::WayBelow.le_trans",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.exists_simple_passing_tests — subgoal of Jones Thm 5.2 / Lemma 5.3 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
@@ -7990,10 +8125,8 @@
    "parentGoal": "IsSimpleValuation",
    "tagged": true,
    "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
-   "sorryCount": 1,
-   "holes": [
-    "IsSimpleValuation.exists_simple_wayBelow_join"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
@@ -8002,43 +8135,24 @@
    "doc": "**Subgoal** (Jones Thm 5.2 / Lemma 5.3): join two simples way-below `μ` under a common simple still way-below `μ`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
     "Dissection",
-    "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
-    "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+    "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
     "ScottOpen",
     "WayBelow",
     "dirac",
     "openDiff"
    ],
    "blockers": [],
-   "detail": "sorry: IsSimpleValuation.exists_simple_wayBelow_join — subgoal of Jones Thm 5.2 / Lemma 5.3 (in IsSimpleValuation) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 61.8,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "74 tokens; 1 binders; cites 2; heavy: way-below",
-    "features": {
-     "tokens": 74,
-     "binders": 1,
-     "uses": 2,
-     "deep": 0,
-     "heavy": [
-      "way-below"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: IsSimpleValuation.exists_simple_wayBelow_join — subgoal of Jones Thm 5.2 / Lemma 5.3 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
@@ -8080,6 +8194,46 @@
    ],
    "blockers": [],
    "detail": "proved: IsSimpleValuation.exists_simple_wayBelow_le — subgoal of Jones §4.4 / Lemma 4.12 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
+   "label": "exists_wayBelow_top_of_telescopingW_top",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1): if a telescoping union `⋃ V_{x_i}` (from `∅`) has infinite mass, then some `V_{x_i}` already has infinite mass.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
+    "WayBelow",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top — subgoal of Jones §5.1 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
@@ -8490,14 +8644,12 @@
    "doc": "**Subgoal** (Jones Thm 5.2 / Cor 5.4): simple valuations way-below `μ` form a directed basis with lub `μ`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "provisional",
+   "status": "done",
    "deps": [
     "ContValuation",
-    "ContValuation::ContValuation.congr_carrier",
     "ContinuousDcpo",
     "Dcpo",
     "Dissection",
@@ -8505,10 +8657,9 @@
     "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
     "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
     "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
-    "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+    "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
     "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
     "ScottOpen",
-    "ScottOpen::ScottOpen.finsetUnion_carrier",
     "ScottOpen::ScottOpen.wayBelow_mem",
     "WayBelow",
     "WayBelow::WayBelow.le",
@@ -8517,10 +8668,45 @@
     "dirac::dirac.apply",
     "openDiff"
    ],
-   "blockers": [
-    "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.wayBelow_basis — subgoal of Jones Thm 5.2 / Cor 5.4 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
+   "label": "wayBelow_of_finite_strict_tests",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 4.8 / Thm 5.2",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 4.8 / Thm 5.2): a valuation forced below every `c'` that passes finitely many tests `g ≤ c'(G)`, each strict under `μ` (`g < μ G`) or trivial (`g = 0`), is way-below `μ`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: IsSimpleValuation.wayBelow_basis — subgoal of Jones Thm 5.2 / Cor 5.4 (in IsSimpleValuation) · axioms: propext, sorryAx, Classical.choice, Quot.sound"
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "ScottOpen",
+    "WayBelow",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.wayBelow_of_finite_strict_tests — subgoal of Jones Lemma 4.8 / Thm 5.2 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Main",
@@ -22121,6 +22307,11 @@
   },
   {
    "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
    "kind": "hard"
   },
@@ -22141,7 +22332,17 @@
   },
   {
    "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "hard"
   },
   {
@@ -22157,6 +22358,11 @@
   {
    "from": "ContValuation",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
    "kind": "hard"
   },
   {
@@ -22212,6 +22418,11 @@
   {
    "from": "ContValuation",
    "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
    "kind": "hard"
   },
   {
@@ -22966,17 +23177,22 @@
   },
   {
    "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
    "kind": "uses"
   },
   {
    "from": "ContValuation::ContValuation.congr_carrier",
-   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
    "kind": "uses"
   },
   {
    "from": "ContValuation::ContValuation.congr_carrier",
-   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
    "kind": "uses"
   },
   {
@@ -23012,6 +23228,11 @@
   {
    "from": "ContValuation::ContValuation.finsetSum_apply",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.finsetSum_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "uses"
   },
   {
@@ -23401,6 +23622,11 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
    "kind": "hard"
   },
@@ -23421,7 +23647,17 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "hard"
   },
   {
@@ -23437,6 +23673,11 @@
   {
    "from": "ContinuousDcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
    "kind": "hard"
   },
   {
@@ -23492,6 +23733,11 @@
   {
    "from": "ContinuousDcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
    "kind": "hard"
   },
   {
@@ -24511,6 +24757,11 @@
   },
   {
    "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
    "kind": "hard"
   },
@@ -24531,7 +24782,17 @@
   },
   {
    "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "hard"
   },
   {
@@ -24547,6 +24808,11 @@
   {
    "from": "Dcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
    "kind": "hard"
   },
   {
@@ -24602,6 +24868,11 @@
   {
    "from": "Dcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
    "kind": "hard"
   },
   {
@@ -26366,6 +26637,11 @@
   },
   {
    "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
    "kind": "hard"
   },
@@ -26386,7 +26662,17 @@
   },
   {
    "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "hard"
   },
   {
@@ -26402,6 +26688,11 @@
   {
    "from": "Dissection",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
    "kind": "hard"
   },
   {
@@ -26460,6 +26751,11 @@
    "kind": "hard"
   },
   {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
+   "kind": "hard"
+  },
+  {
    "from": "Dissection::Dissection.crescent_subset_of_mem",
    "to": "Dissection",
    "kind": "subgoal"
@@ -26468,6 +26764,11 @@
    "from": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
    "to": "Dissection",
    "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "kind": "uses"
   },
   {
    "from": "Dissection::Dissection.exists_finsetApprox_gt_on_open",
@@ -30330,19 +30631,29 @@
    "kind": "subgoal"
   },
   {
-   "from": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
   },
   {
-   "from": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
-   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+   "kind": "uses"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
@@ -30375,9 +30686,34 @@
    "kind": "uses"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+   "kind": "uses"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "uses"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
@@ -30405,9 +30741,29 @@
    "kind": "subgoal"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "uses"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+   "kind": "uses"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
@@ -30440,13 +30796,18 @@
    "kind": "subgoal"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+   "kind": "uses"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
-   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "uses"
   },
   {
@@ -30460,6 +30821,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+   "kind": "uses"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
@@ -30470,13 +30836,18 @@
    "kind": "uses"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+   "kind": "uses"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
-   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
    "kind": "uses"
   },
   {
@@ -30525,6 +30896,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+   "kind": "uses"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
@@ -30532,6 +30908,16 @@
   {
    "from": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
    "to": "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
    "kind": "uses"
   },
   {
@@ -33456,6 +33842,11 @@
   },
   {
    "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
    "kind": "hard"
   },
@@ -33476,7 +33867,17 @@
   },
   {
    "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "hard"
   },
   {
@@ -33492,6 +33893,11 @@
   {
    "from": "ScottOpen",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
    "kind": "hard"
   },
   {
@@ -33547,6 +33953,11 @@
   {
    "from": "ScottOpen",
    "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
    "kind": "hard"
   },
   {
@@ -34291,6 +34702,11 @@
   },
   {
    "from": "ScottOpen::ScottOpen.finsetInter_carrier",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetInter_carrier",
    "to": "ScottOpen",
    "kind": "subgoal"
   },
@@ -34331,7 +34747,17 @@
   },
   {
    "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
    "kind": "uses"
   },
   {
@@ -34341,12 +34767,12 @@
   },
   {
    "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
-   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
    "kind": "uses"
   },
   {
    "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
-   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
    "kind": "uses"
   },
   {
@@ -34401,6 +34827,11 @@
   },
   {
    "from": "ScottOpen::ScottOpen.wayBelow_mem",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.wayBelow_mem",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
    "kind": "uses"
   },
@@ -34412,6 +34843,11 @@
   {
    "from": "ScottOpen::ScottOpen.wayBelow_mem",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.wayBelow_mem",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "uses"
   },
   {
@@ -37491,6 +37927,11 @@
   },
   {
    "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
    "kind": "hard"
   },
@@ -37511,7 +37952,17 @@
   },
   {
    "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "hard"
   },
   {
@@ -37527,6 +37978,11 @@
   {
    "from": "WayBelow",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
    "kind": "hard"
   },
   {
@@ -37582,6 +38038,11 @@
   {
    "from": "WayBelow",
    "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
    "kind": "hard"
   },
   {
@@ -38296,12 +38757,22 @@
   },
   {
    "from": "WayBelow::WayBelow.le",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent",
    "kind": "uses"
   },
   {
    "from": "WayBelow::WayBelow.le",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "uses"
   },
   {
@@ -38352,6 +38823,11 @@
   {
    "from": "WayBelow::WayBelow.le_trans",
    "to": "ContinuousDcpo::WayBelow.interpolation",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le_trans",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "uses"
   },
   {
@@ -44201,6 +44677,11 @@
   },
   {
    "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
    "kind": "hard"
   },
@@ -44221,7 +44702,17 @@
   },
   {
    "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "hard"
   },
   {
@@ -44237,6 +44728,11 @@
   {
    "from": "dirac",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
    "kind": "hard"
   },
   {
@@ -44292,6 +44788,11 @@
   {
    "from": "dirac",
    "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
    "kind": "hard"
   },
   {
@@ -48006,6 +48507,11 @@
   },
   {
    "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
    "kind": "hard"
   },
@@ -48026,7 +48532,17 @@
   },
   {
    "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "hard"
   },
   {
@@ -48042,6 +48558,11 @@
   {
    "from": "openDiff",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
    "kind": "hard"
   },
   {
@@ -48097,6 +48618,11 @@
   {
    "from": "openDiff",
    "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
    "kind": "hard"
   },
   {
@@ -56502,6 +57028,10 @@
    "to": "IsSimpleValuation::IsSimpleValuation.total_lt_top"
   },
   {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests"
+  },
+  {
    "from": "Dissection::Dissection.crescent_subset_of_mem",
    "to": "Dissection"
   },
@@ -56714,8 +57244,16 @@
    "to": "IsSimpleValuation"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
-   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
+   "to": "IsSimpleValuation"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_mem_wayBelow_of_mem_open",
@@ -56730,8 +57268,16 @@
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
-   "to": "IsSimpleValuation"
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
@@ -56744,6 +57290,10 @@
   {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
    "to": "IsSimpleValuation"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
@@ -56759,11 +57309,7 @@
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
-   "to": "IsSimpleValuation"
-  },
-  {
-   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
-   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
@@ -56771,7 +57317,7 @@
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
-   "to": "IsSimpleValuation"
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
@@ -56779,7 +57325,7 @@
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
-   "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis"
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
@@ -56803,11 +57349,15 @@
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.total_lt_top",
-   "to": "IsSimpleValuation"
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
    "to": "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
   },
   {
    "from": "Main::V_isFS",
@@ -57823,7 +58373,7 @@
    "T1": 0,
    "T2": 0,
    "T3": 1,
-   "T4": 1,
+   "T4": 0,
    "T5": 0
   },
   "blocked": {

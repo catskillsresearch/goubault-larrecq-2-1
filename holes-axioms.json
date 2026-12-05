@@ -313,6 +313,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge": [
    "propext",
    "Classical.choice",
@@ -332,7 +337,17 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_finset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -344,11 +359,15 @@
   ],
   "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -405,7 +424,11 @@
   ],
   "IsSimpleValuation::IsSimpleValuation.wayBelow_basis": [
    "propext",
-   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests": [
+   "propext",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -989,5 +1012,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T04:13:32Z"
+ "generated": "2026-12-05T04:30:02Z"
 }

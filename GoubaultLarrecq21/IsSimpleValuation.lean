@@ -1322,6 +1322,290 @@ theorem exists_simple_le_gt_on_opens {D : Type*} [ContinuousDcpo D]
                 (Finset.filter_subset _ _) fun _ _ _ => bot_le
           _ = ν UB := (ContValuation.finsetSum_apply _ _ _).symm
 
+/-- **Subgoal** (Jones Lemma 4.8 / Thm 5.2): a valuation forced below every `c'` that passes
+finitely many tests `g ≤ c'(G)`, each strict under `μ` (`g < μ G`) or trivial (`g = 0`),
+is way-below `μ`. -/
+theorem wayBelow_of_finite_strict_tests {D : Type*} [Dcpo D]
+    (μ c : ContValuation D) (T : Finset (ScottOpen D × ℝ≥0∞))
+    (hT : ∀ p ∈ T, p.2 = 0 ∨ p.2 < μ p.1)
+    (hc : ∀ c' : ContValuation D, (∀ p ∈ T, p.2 ≤ c' p.1) → c ≤ c') :
+    c ≪ μ := by
+  intro S hne hdir hle
+  have hWit : ∀ p ∈ T, ∃ ν ∈ S, p.2 ≤ ν p.1 := by
+    intro p hp
+    rcases hT p hp with h0 | hlt
+    · obtain ⟨ν, hν⟩ := hne
+      exact ⟨ν, hν, by simp [h0]⟩
+    · have hlt' : p.2 < Dcpo.dSup S hne hdir p.1 := hlt.trans_le (hle p.1)
+      have hdsup_eq : Dcpo.dSup S hne hdir p.1 = ⨆ ν : S, (ν : ContValuation D) p.1 := rfl
+      rw [hdsup_eq] at hlt'
+      obtain ⟨ν, hν⟩ := lt_iSup_iff.mp hlt'
+      exact ⟨ν, ν.2, hν.le⟩
+  have fold : ∀ T' : Finset (ScottOpen D × ℝ≥0∞), T' ⊆ T →
+      ∃ ν ∈ S, ∀ p ∈ T', p.2 ≤ ν p.1 := by
+    intro T'
+    induction T' using Finset.induction with
+    | empty =>
+      intro _
+      obtain ⟨a, ha⟩ := hne
+      exact ⟨a, ha, fun p hp => (Finset.notMem_empty p hp).elim⟩
+    | insert p T' hp ih =>
+      intro hsub
+      obtain ⟨ν1, hν1S, hν1⟩ := ih fun q hq => hsub (Finset.mem_insert_of_mem hq)
+      obtain ⟨ν2, hν2S, hν2⟩ := hWit p (hsub (Finset.mem_insert_self _ _))
+      obtain ⟨ν, hνS, h1, h2⟩ := hdir ν1 hν1S ν2 hν2S
+      refine ⟨ν, hνS, fun q hq => ?_⟩
+      rcases Finset.mem_insert.mp hq with rfl | hq'
+      · exact hν2.trans (h2 _)
+      · exact (hν1 q hq').trans (h1 _)
+  obtain ⟨ν, hνS, hν⟩ := fold T (Finset.Subset.refl T)
+  exact ⟨ν, hνS, hc ν hν⟩
+
+/-- **Subgoal** (Jones §5.1): if a telescoping union `⋃ V_{x_i}` (from `∅`) has infinite
+mass, then some `V_{x_i}` already has infinite mass. -/
+theorem exists_wayBelow_top_of_telescopingW_top {D : Type*} [ContinuousDcpo D]
+    (μ : ContValuation D) {n : ℕ} (x : Fin n → D)
+    (hLast : μ (Dissection.telescopingW (ScottOpen.empty D) x (Fin.last n)) = ∞) :
+    ∃ i, μ (ScottOpen.wayBelow (x i)) = ∞ := by
+  by_contra h
+  push Not at h
+  have hEq :
+      (Dissection.telescopingW (ScottOpen.empty D) x (Fin.last n)).carrier =
+        (ScottOpen.finsetUnion (Finset.univ : Finset (Fin n))
+          fun i => ScottOpen.wayBelow (x i)).carrier := by
+    simp [Dissection.telescopingW, ScottOpen.union, ScottOpen.finsetUnion_carrier,
+      ScottOpen.empty]
+  have hμEq := ContValuation.congr_carrier μ hEq
+  have hle :=
+    mu_finsetUnion_le_sum μ (Finset.univ : Finset (Fin n))
+      fun i => ScottOpen.wayBelow (x i)
+  have hsum_top : ∑ i : Fin n, μ (ScottOpen.wayBelow (x i)) = ∞ := by
+    rw [← hμEq, hLast] at hle
+    exact top_unique hle
+  exact (ENNReal.sum_ne_top.mpr fun i _ => h i) hsum_top
+
+/-- **Subgoal** (Jones Thm 5.2, infinite-mass edge): a test `g < μ G` (or `g = 0`) is
+witnessed either by a finite-mass open `W ⊆ G` with `g ≤ r · μ W` for some `r < 1`, or by
+a point of `G` whose way-above open `V_y` has infinite mass. -/
+theorem exists_finite_open_or_top_point {D : Type*} [ContinuousDcpo D]
+    (μ : ContValuation D) (G : ScottOpen D) (g : ℝ≥0∞) :
+    ∃ (W : ScottOpen D) (r : ℝ≥0∞) (Y : Finset D),
+      W.carrier ⊆ G.carrier ∧ μ W ≠ ∞ ∧ r < 1 ∧
+        (∀ y ∈ Y, y ∈ G.carrier ∧ μ (ScottOpen.wayBelow y) = ∞) ∧
+        ((g = 0 ∨ g < μ G) → g ≤ r * μ W ∨ Y.Nonempty) := by
+  have hE : μ (ScottOpen.empty D) = 0 := μ.strict (ScottOpen.empty D) rfl
+  by_cases hlt : g < μ G
+  · obtain ⟨n, x, hxG, hgt⟩ := Dissection.exists_finsetApprox_gt_on_open μ G hlt
+    by_cases hLast : μ (Dissection.telescopingW (ScottOpen.empty D) x (Fin.last n)) = ∞
+    · obtain ⟨i, hi⟩ := exists_wayBelow_top_of_telescopingW_top μ x hLast
+      refine ⟨ScottOpen.empty D, 0, {x i}, Set.empty_subset _, by simp [hE], by norm_num,
+        ?_, fun _ => Or.inr (Finset.singleton_nonempty _)⟩
+      intro y hy
+      rw [Finset.mem_singleton.mp hy]
+      exact ⟨hxG i, hi⟩
+    · have hpos : 0 < μ (Dissection.telescopingW (ScottOpen.empty D) x (Fin.last n)) :=
+        zero_le.trans_lt hgt
+      refine ⟨Dissection.telescopingW (ScottOpen.empty D) x (Fin.last n),
+        g / μ (Dissection.telescopingW (ScottOpen.empty D) x (Fin.last n)), ∅,
+        ?_, hLast, ?_, by simp, fun _ => Or.inl ?_⟩
+      · intro z hz
+        simp only [Dissection.telescopingW, ScottOpen.union, ScottOpen.finsetUnion_carrier,
+          Set.mem_union, Set.mem_iUnion, ScottOpen.empty] at hz
+        rcases hz with hE' | ⟨i, _, hzi⟩
+        · exact hE'.elim
+        · exact G.isUpper (WayBelow.le ((ScottOpen.wayBelow_mem (x i) z).mp hzi)) (hxG i)
+      · exact (ENNReal.div_lt_iff (Or.inl hpos.ne') (Or.inl hLast)).2 (by simpa using hgt)
+      · exact (ENNReal.div_mul_cancel hpos.ne' hLast).ge
+  · refine ⟨ScottOpen.empty D, 0, ∅, Set.empty_subset _, by simp [hE], by norm_num, by simp,
+      fun h => Or.inl ?_⟩
+    rcases h with h0 | h1
+    · simp [h0]
+    · exact (hlt h1).elim
+
+/-- **Subgoal** (Jones Lemma 5.3): finset form — a simple `ν ≤ μ` with `r · μ W ≤ ν W` on
+each finite-mass open `W` of a finite family. -/
+theorem exists_simple_le_gt_on_finset {D : Type*} [ContinuousDcpo D]
+    (μ : ContValuation D) (𝒲 : Finset (ScottOpen D))
+    {r : ℝ≥0∞} (hr0 : 0 < r) (hr1 : r < 1) :
+    ∃ ν : ContValuation D, IsSimpleValuation ν ∧ ν ≤ μ ∧
+      ∀ W ∈ 𝒲, μ W ≠ ∞ → r * μ W ≤ ν W := by
+  let O : Fin 𝒲.card → ScottOpen D := fun j => ((𝒲.equivFin.symm j : 𝒲) : ScottOpen D)
+  obtain ⟨ν, hS, hle, h⟩ := exists_simple_le_gt_on_opens μ O hr0 hr1
+  refine ⟨ν, hS, hle, fun W hW hfin => ?_⟩
+  have hcar :
+      (ScottOpen.finsetUnion {𝒲.equivFin ⟨W, hW⟩} O).carrier = W.carrier := by
+    simp [ScottOpen.finsetUnion_carrier, O]
+  have h1 := h {𝒲.equivFin ⟨W, hW⟩} (by rwa [ContValuation.congr_carrier μ hcar])
+  rwa [ContValuation.congr_carrier μ hcar, ContValuation.congr_carrier ν hcar] at h1
+
+/-- **Subgoal** (Jones Thm 5.2 / Lemma 5.3): any finite family of tests `g ≤ c(G)` that are
+strict under `μ` is passed by a simple valuation `c` which itself carries a finite strict
+test certificate under `μ` (so `c ≪ μ`, and any passer of its tests dominates it). -/
+theorem exists_simple_passing_tests {D : Type*} [ContinuousDcpo D]
+    (μ : ContValuation D) (T : Finset (ScottOpen D × ℝ≥0∞))
+    (hT : ∀ p ∈ T, p.2 = 0 ∨ p.2 < μ p.1) :
+    ∃ c : ContValuation D, IsSimpleValuation c ∧ (∀ p ∈ T, p.2 ≤ c p.1) ∧
+      ∃ T' : Finset (ScottOpen D × ℝ≥0∞),
+        (∀ p ∈ T', p.2 = 0 ∨ p.2 < μ p.1) ∧
+        ∀ c' : ContValuation D, (∀ p ∈ T', p.2 ≤ c' p.1) → c ≤ c' := by
+  -- Per-test reduction: finite-mass witness open `W p` with ratio `r p`, or top points `Y p`.
+  choose W r Y hWG hWfin hr1 hY hWr using
+    fun p : ScottOpen D × ℝ≥0∞ => exists_finite_open_or_top_point μ p.1 p.2
+  -- Uniform ratio `r0 < 1`, split as `r0 = s * rr` with `s, rr < 1`.
+  let r0 : ℝ≥0∞ := max 2⁻¹ (T.sup r)
+  have hr0_lt : r0 < 1 :=
+    max_lt ENNReal.one_half_lt_one
+      ((Finset.sup_lt_iff (by norm_num : (⊥ : ℝ≥0∞) < 1)).2 fun p _ => hr1 p)
+  have hr0_pos : 0 < r0 :=
+    lt_of_lt_of_le (ENNReal.inv_pos.2 (by norm_num)) (le_max_left _ _)
+  obtain ⟨s, hr0s, hs1⟩ := exists_between hr0_lt
+  have hs0 : s ≠ 0 := (hr0_pos.trans hr0s).ne'
+  have hsT : s ≠ ∞ := hs1.ne_top
+  let rr : ℝ≥0∞ := r0 / s
+  have hrr0 : 0 < rr := ENNReal.div_pos hr0_pos.ne' hsT
+  have hrr1 : rr < 1 :=
+    (ENNReal.div_lt_iff (Or.inl hs0) (Or.inl hsT)).2 (by simpa using hr0s)
+  have hsrr : s * rr = r0 := ENNReal.mul_div_cancel hs0 hsT
+  -- Lemma 5.3 on the finite-mass witness opens.
+  obtain ⟨ν, hνS, hνμ, hν⟩ := exists_simple_le_gt_on_finset μ (T.image W) hrr0 hrr1
+  obtain ⟨n, γ, z, hνeq⟩ := hνS
+  -- Lower each support point, staying inside every witness open that contains it.
+  have hu : ∀ k : Fin n, ∃ u : D, u ≪ z k ∧
+      ∀ p ∈ T, z k ∈ (W p).carrier → u ∈ (W p).carrier := by
+    intro k
+    have hz : z k ∈
+        (ScottOpen.finsetInter (T.filter fun p => z k ∈ (W p).carrier) W).carrier := by
+      simp only [ScottOpen.finsetInter_carrier, Set.mem_iInter]
+      intro p hp
+      exact (Finset.mem_filter.mp hp).2
+    obtain ⟨u, huO, huz⟩ := exists_mem_wayBelow_of_mem_open _ hz
+    refine ⟨u, huz, fun p hp hzp => ?_⟩
+    simp only [ScottOpen.finsetInter_carrier, Set.mem_iInter] at huO
+    exact huO p (Finset.mem_filter.mpr ⟨hp, hzp⟩)
+  choose u huz huW using hu
+  -- Light part: scaled Diracs at the lowered points.
+  let sN : NNReal := s.toNNReal
+  have hsN : (sN : ℝ≥0∞) = s := ENNReal.coe_toNNReal hsT
+  let wL : Fin n → NNReal := fun k => sN * γ k
+  let cL : ContValuation D :=
+    ContValuation.finsetSum Finset.univ
+      (fun k : Fin n => ContValuation.smul (wL k : ℝ≥0∞) (dirac (u k)))
+  have hcLS : IsSimpleValuation cL := isSimple_finsetDirac wL u
+  -- Heavy part: Diracs at the top points.
+  let dH : ScottOpen D × ℝ≥0∞ → ContValuation D := fun p =>
+    ContValuation.finsetSum (Y p) (fun y => ContValuation.smul p.2 (dirac y))
+  let cH : ContValuation D := ContValuation.finsetSum T dH
+  have hcHS : IsSimpleValuation cH :=
+    isSimple_finsetSum T dH fun p hp =>
+      isSimple_finsetSum (Y p) _ fun y _ => by
+        have hfin : p.2 ≠ ∞ := by
+          rcases hT p hp with h0 | hlt
+          · simp [h0]
+          · exact hlt.ne_top
+        refine ⟨1, fun _ => p.2.toNNReal, fun _ => y, fun U => ?_⟩
+        simp [ContValuation.smul, ENNReal.coe_toNNReal hfin]
+  let c : ContValuation D := ContValuation.add cL cH
+  have hcS : IsSimpleValuation c := isSimple_add hcLS hcHS
+  have hc_fin : c (ScottOpen.univ D) < ∞ := total_lt_top hcS
+  -- The certificate of `c`.
+  let UL : Finset (Fin n) → ScottOpen D := fun L =>
+    ScottOpen.finsetUnion L fun k => ScottOpen.wayBelow (u k)
+  let gL : Finset (Fin n) → ℝ≥0∞ := fun L => ∑ k ∈ L, (wL k : ℝ≥0∞)
+  let YY : Finset D := T.biUnion Y
+  let T' : Finset (ScottOpen D × ℝ≥0∞) :=
+    ((Finset.univ : Finset (Fin n)).powerset.image fun L => (UL L, gL L)) ∪
+      (YY.image fun y => (ScottOpen.wayBelow y, c (ScottOpen.univ D)))
+  refine ⟨c, hcS, ?pass, T', ?strict, ?sound⟩
+  case pass =>
+    intro p hp
+    rcases hWr p (hT p hp) with hlight | hheavy
+    · have h1 : p.2 ≤ r0 * μ (W p) :=
+        hlight.trans (mul_le_mul' ((Finset.le_sup hp).trans (le_max_right _ _)) le_rfl)
+      have h2 : r0 * μ (W p) ≤ s * ν (W p) := by
+        rw [← hsrr, mul_assoc]
+        exact mul_le_mul' le_rfl (hν (W p) (Finset.mem_image_of_mem W hp) (hWfin p))
+      have h3 : s * ν (W p) ≤ cL (W p) := by
+        rw [finsetDirac_apply, hνeq, Finset.mul_sum]
+        refine Finset.sum_le_sum fun k _ => ?_
+        by_cases hz : z k ∈ (W p).carrier
+        · have hu' := huW k p hp hz
+          simp [dirac, hz, hu', wL, ENNReal.coe_mul, hsN]
+        · simp [dirac, hz]
+      exact h1.trans (h2.trans (h3.trans ((cL.mono _ _ (hWG p)).trans le_self_add)))
+    · obtain ⟨y, hy⟩ := hheavy
+      have hyG := (hY p y hy).1
+      have h1 : p.2 ≤ cH p.1 := by
+        change p.2 ≤ ContValuation.finsetSum T dH p.1
+        rw [ContValuation.finsetSum_apply]
+        refine le_trans ?_
+          (Finset.single_le_sum (f := fun q => dH q p.1) (fun _ _ => zero_le) hp)
+        change p.2 ≤
+          ContValuation.finsetSum (Y p) (fun y => ContValuation.smul p.2 (dirac y)) p.1
+        rw [ContValuation.finsetSum_apply]
+        refine le_trans ?_
+          (Finset.single_le_sum (f := fun y => ContValuation.smul p.2 (dirac y) p.1)
+            (fun _ _ => zero_le) hy)
+        simp [ContValuation.smul, dirac, hyG]
+      exact h1.trans le_add_self
+  case strict =>
+    intro q hq
+    rcases Finset.mem_union.mp hq with hq | hq
+    · obtain ⟨L, _, rfl⟩ := Finset.mem_image.mp hq
+      change gL L = 0 ∨ gL L < μ (UL L)
+      have hsum : gL L = s * ∑ k ∈ L, (γ k : ℝ≥0∞) := by
+        rw [Finset.mul_sum]
+        exact Finset.sum_congr rfl fun k _ => by simp [wL, ENNReal.coe_mul, hsN]
+      have hzU : ∀ k ∈ L, z k ∈ (UL L).carrier := fun k hk =>
+        (Set.mem_iUnion₂).2 ⟨k, hk, (ScottOpen.wayBelow_mem (u k) (z k)).mpr (huz k)⟩
+      have hXle : ∑ k ∈ L, (γ k : ℝ≥0∞) ≤ μ (UL L) := by
+        refine le_trans ?_ (hνμ _)
+        rw [hνeq]
+        calc ∑ k ∈ L, (γ k : ℝ≥0∞)
+            = ∑ k ∈ L, (γ k : ℝ≥0∞) * dirac (z k) (UL L) :=
+              Finset.sum_congr rfl fun k hk => by simp [dirac, hzU k hk]
+          _ ≤ ∑ k : Fin n, (γ k : ℝ≥0∞) * dirac (z k) (UL L) :=
+              Finset.sum_le_sum_of_subset (Finset.subset_univ L)
+      by_cases hX0 : ∑ k ∈ L, (γ k : ℝ≥0∞) = 0
+      · exact Or.inl (by rw [hsum, hX0, mul_zero])
+      · have hXfin : ∑ k ∈ L, (γ k : ℝ≥0∞) ≠ ∞ :=
+          (ENNReal.sum_lt_top.mpr fun k _ => ENNReal.coe_lt_top).ne
+        have hlt : s * ∑ k ∈ L, (γ k : ℝ≥0∞) < ∑ k ∈ L, (γ k : ℝ≥0∞) := by
+          simpa using (ENNReal.mul_lt_mul_iff_left hX0 hXfin).2 hs1
+        exact Or.inr (by rw [hsum]; exact hlt.trans_le hXle)
+    · obtain ⟨y, hyYY, rfl⟩ := Finset.mem_image.mp hq
+      obtain ⟨p, _, hyp⟩ := Finset.mem_biUnion.mp hyYY
+      change c (ScottOpen.univ D) = 0 ∨ c (ScottOpen.univ D) < μ (ScottOpen.wayBelow y)
+      exact Or.inr (by rw [(hY p y hyp).2]; exact hc_fin)
+  case sound =>
+    intro c' hc' O
+    by_cases hO : ∃ y ∈ YY, y ∈ O.carrier
+    · obtain ⟨y, hyYY, hyO⟩ := hO
+      have h1 : c (ScottOpen.univ D) ≤ c' (ScottOpen.wayBelow y) :=
+        hc' (ScottOpen.wayBelow y, c (ScottOpen.univ D))
+          (Finset.mem_union_right _ (Finset.mem_image.mpr ⟨y, hyYY, rfl⟩))
+      have hsub : (ScottOpen.wayBelow y).carrier ⊆ O.carrier := fun w hw =>
+        O.isUpper (WayBelow.le ((ScottOpen.wayBelow_mem y w).mp hw)) hyO
+      exact (c.mono O (ScottOpen.univ D) fun _ _ => trivial).trans
+        (h1.trans (c'.mono _ _ hsub))
+    · push Not at hO
+      have hcH0 : cH O = 0 := by
+        change ContValuation.finsetSum T dH O = 0
+        rw [ContValuation.finsetSum_apply]
+        refine Finset.sum_eq_zero fun q hq => ?_
+        change ContValuation.finsetSum (Y q) (fun y => ContValuation.smul q.2 (dirac y)) O = 0
+        rw [ContValuation.finsetSum_apply]
+        refine Finset.sum_eq_zero fun y hy => ?_
+        have hyO : y ∉ O.carrier := hO y (Finset.mem_biUnion.mpr ⟨q, hq, hy⟩)
+        simp [ContValuation.smul, dirac, hyO]
+      have hcL : cL ≤ c' :=
+        finsetDirac_le_of_le_on_wayBelow_unions wL u c' fun K =>
+          hc' (UL K, gL K)
+            (Finset.mem_union_left _
+              (Finset.mem_image.mpr ⟨K, Finset.mem_powerset.mpr (Finset.subset_univ K), rfl⟩))
+      change cL O + cH O ≤ c' O
+      rw [hcH0, add_zero]
+      exact hcL O
+
 /-- **Subgoal** (Jones Thm 5.2 / Lemma 5.3): join two simples way-below `μ` under a
 common simple still way-below `μ`. -/
 theorem exists_simple_wayBelow_join {D : Type*} [ContinuousDcpo D]
@@ -1329,20 +1613,37 @@ theorem exists_simple_wayBelow_join {D : Type*} [ContinuousDcpo D]
     (haS : IsSimpleValuation a) (ha : a ≪ μ)
     (hbS : IsSimpleValuation b) (hb : b ≪ μ) :
     ∃ c : ContValuation D, (IsSimpleValuation c ∧ c ≪ μ) ∧ a ≤ c ∧ b ≤ c := by
-  obtain ⟨t1, ht1, ha1⟩ := exists_lt_one_smul_ge ha
-  obtain ⟨t2, ht2, hb1⟩ := exists_lt_one_smul_ge hb
-  -- Common simple upper bound `c₀ = a + b` (concatenate supports).
-  let c0 : ContValuation D := ContValuation.add a b
-  have hc0S : IsSimpleValuation c0 := isSimple_add haS hbS
-  have hac0 : a ≤ c0 := fun U => le_self_add
-  have hbc0 : b ≤ c0 := fun U => le_add_self
-  -- `c₀ ≤ (t1+t2)·μ`; when `t1+t2 < 1` refine by 4.12. Otherwise apply Lemma 5.3
-  -- to merged `V`-opens with `r > max t1 t2`, then refine.
-  -- Jones path: Lemma 5.3 on the merged support opens of `a` and `b`, then refine by 4.12.
-  -- (Naive `c₀ = a+b` then lower-points loses `a ≤ ρ` / `b ≤ ρ`.)
-  have := ht1; have := ht2; have := ha1; have := hb1
-  have := hac0; have := hbc0; have := hc0S; have := c0
-  sorry
+  -- Jones' directed family: simples carrying a finite strict test certificate under `μ`.
+  let J : Set (ContValuation D) :=
+    { c | IsSimpleValuation c ∧
+        ∃ T : Finset (ScottOpen D × ℝ≥0∞),
+          (∀ p ∈ T, p.2 = 0 ∨ p.2 < μ p.1) ∧
+          ∀ c' : ContValuation D, (∀ p ∈ T, p.2 ≤ c' p.1) → c ≤ c' }
+  have hJne : J.Nonempty := by
+    obtain ⟨c, hcS, _, hcert⟩ := exists_simple_passing_tests μ ∅ (by simp)
+    exact ⟨c, hcS, hcert⟩
+  have hJdir : DirectedOn (· ≤ ·) J := by
+    rintro c1 ⟨_, T1, hT1, hc1⟩ c2 ⟨_, T2, hT2, hc2⟩
+    obtain ⟨c, hcS, hpass, hcert⟩ :=
+      exists_simple_passing_tests μ (T1 ∪ T2)
+        fun p hp => (Finset.mem_union.mp hp).elim (hT1 p) (hT2 p)
+    exact ⟨c, ⟨hcS, hcert⟩,
+      hc1 c fun p hp => hpass p (Finset.mem_union_left _ hp),
+      hc2 c fun p hp => hpass p (Finset.mem_union_right _ hp)⟩
+  have hμJ : μ ≤ Dcpo.dSup J hJne hJdir := by
+    intro O
+    change μ O ≤ ⨆ c : J, (c : ContValuation D) O
+    refine le_of_forall_lt_imp_le_of_dense fun t ht => ?_
+    obtain ⟨c, hcS, hpass, hcert⟩ :=
+      exists_simple_passing_tests μ {(O, t)} fun p hp => by
+        rw [Finset.mem_singleton.mp hp]; exact Or.inr ht
+    have h1 : t ≤ c O := hpass (O, t) (Finset.mem_singleton_self _)
+    exact h1.trans (le_iSup (fun c : J => (c : ContValuation D) O) ⟨c, hcS, hcert⟩)
+  obtain ⟨j1, hj1, haj1⟩ := ha J hJne hJdir hμJ
+  obtain ⟨j2, hj2, hbj2⟩ := hb J hJne hJdir hμJ
+  obtain ⟨c, ⟨hcS, T, hT, hc⟩, hj1c, hj2c⟩ := hJdir j1 hj1 j2 hj2
+  exact ⟨c, ⟨hcS, wayBelow_of_finite_strict_tests μ c T hT hc⟩,
+    haj1.trans hj1c, hbj2.trans hj2c⟩
 
 /-- **Subgoal** (Jones Thm 5.2 / Cor 5.4): simple valuations way-below `μ` form a
 directed basis with lub `μ`. -/
@@ -1367,28 +1668,7 @@ theorem wayBelow_basis {D : Type*} [ContinuousDcpo D] (μ : ContValuation D) :
     obtain ⟨n, x, hxO, hgt⟩ := Dissection.exists_finsetApprox_gt_on_open μ O ht
     by_cases hLast : μ (Dissection.telescopingW (ScottOpen.empty D) x (Fin.last n)) = ∞
     · -- Infinite-mass approx: some `V_{x_i}` is infinite; take a large finite Dirac.
-      have hex : ∃ i, μ (ScottOpen.wayBelow (x i)) = ∞ := by
-        by_contra h
-        push Not at h
-        have hWfin :
-            μ (Dissection.telescopingW (ScottOpen.empty D) x (Fin.last n)) ≠ ∞ := by
-          have hEq :
-              (Dissection.telescopingW (ScottOpen.empty D) x (Fin.last n)).carrier =
-                (ScottOpen.finsetUnion (Finset.univ : Finset (Fin n))
-                  fun i => ScottOpen.wayBelow (x i)).carrier := by
-            simp [Dissection.telescopingW, ScottOpen.union, ScottOpen.finsetUnion_carrier,
-              ScottOpen.empty]
-          have hμEq := ContValuation.congr_carrier μ hEq
-          have hle :=
-            mu_finsetUnion_le_sum μ (Finset.univ : Finset (Fin n))
-              fun i => ScottOpen.wayBelow (x i)
-          intro htop
-          have hsum_top : ∑ i : Fin n, μ (ScottOpen.wayBelow (x i)) = ∞ := by
-            rw [← hμEq, htop] at hle
-            exact top_unique hle
-          exact (ENNReal.sum_ne_top.mpr fun i _ => h i) hsum_top
-        exact hWfin hLast
-      obtain ⟨i, hi⟩ := hex
+      obtain ⟨i, hi⟩ := exists_wayBelow_top_of_telescopingW_top μ x hLast
       obtain ⟨y, hyO, hyx⟩ := exists_mem_wayBelow_of_mem_open O (hxO i)
       have hy_top : μ (ScottOpen.wayBelow y) = ∞ := by
         have hsub : (ScottOpen.wayBelow (x i)).carrier ⊆ (ScottOpen.wayBelow y).carrier := by
