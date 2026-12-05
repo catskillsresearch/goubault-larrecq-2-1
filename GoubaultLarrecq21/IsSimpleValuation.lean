@@ -160,6 +160,39 @@ theorem isSimple_finsetDirac {D : Type*} [Dcpo D] {n : ℕ}
     · simp [hx, dirac]
     · simp [hx, dirac]⟩
 
+/-- **Subgoal** (Jones §5.1): sum of two simples is simple (concatenate supports). -/
+theorem isSimple_add {D : Type*} [Dcpo D] {μ ν : ContValuation D}
+    (hμ : IsSimpleValuation μ) (hν : IsSimpleValuation ν) :
+    IsSimpleValuation (ContValuation.add μ ν) := by
+  obtain ⟨n, α, x, hμeq⟩ := hμ
+  obtain ⟨k, β, y, hνeq⟩ := hν
+  refine ⟨n + k, Fin.addCases α β, Fin.addCases x y, fun U => ?_⟩
+  simp only [ContValuation.add]
+  rw [hμeq, hνeq, Fin.sum_univ_add]
+  refine congrArg₂ _ ?_ ?_
+  · exact Finset.sum_congr rfl fun i _ => by simp [Fin.addCases_left]
+  · exact Finset.sum_congr rfl fun j _ => by simp [Fin.addCases_right]
+
+/-- **Subgoal** (Jones §5.1): finite sum of simples is simple. -/
+theorem isSimple_finsetSum {D : Type*} [Dcpo D] {ι : Type*} (s : Finset ι)
+    (v : ι → ContValuation D) (hv : ∀ i ∈ s, IsSimpleValuation (v i)) :
+    IsSimpleValuation (ContValuation.finsetSum s v) := by
+  classical
+  induction s using Finset.induction with
+  | empty =>
+    refine ⟨0, Fin.elim0, Fin.elim0, fun U => ?_⟩
+    simp [ContValuation.finsetSum_apply]
+  | insert a s ha ih =>
+    have hadd :
+        ContValuation.finsetSum (insert a s) v =
+          ContValuation.add (v a) (ContValuation.finsetSum s v) := by
+      refine le_antisymm ?_ ?_ <;> intro U <;>
+        simp [ContValuation.finsetSum_apply, ContValuation.add, Finset.sum_insert ha,
+          add_comm]
+    rw [hadd]
+    exact isSimple_add (hv a (Finset.mem_insert_self _ _))
+      (ih fun i hi => hv i (Finset.mem_insert_of_mem hi))
+
 
 /-- **Subgoal** (Jones Lemma 4.12): if `y i ≪ x i` then
 `(1-ε) ∑ α_i η_{y_i} ≪ ∑ α_i η_{x_i}` for `0 < ε < 1` and finite `α`. -/
@@ -586,7 +619,8 @@ theorem exists_simple_wayBelow_le {D : Type*} [ContinuousDcpo D]
             rw [← Finset.mul_sum]
 
 /-- **Subgoal** (Jones Lemma 5.3 crescent step): approximate finite crescent mass
-`δ_μ(O, V)` by a telescoping simple `ν ≤ μ` with `r · δ ≤ ν(O ∪ V)`. -/
+`δ_μ(O, V)` by a telescoping simple `ν ≤ μ` with `r · δ ≤ ν(O ∪ V)`, and with
+the pointwise bound `ν W ≤ δ_μ(W ∩ (O ∪ V), W ∩ V)` used for atom summation. -/
 theorem exists_simple_le_gt_on_crescent {D : Type*} [ContinuousDcpo D]
     (μ : ContValuation D) (O V : ScottOpen D)
     {r : ℝ≥0∞} (_hr0 : 0 < r) (hr1 : r < 1)
@@ -594,13 +628,20 @@ theorem exists_simple_le_gt_on_crescent {D : Type*} [ContinuousDcpo D]
     ∃ (ν : ContValuation D) (n : ℕ) (x : Fin n → D),
       IsSimpleValuation ν ∧ ν ≤ μ ∧
         (∀ i, x i ∈ O.carrier ∧ x i ∉ V.carrier) ∧
-        r * openDiff μ O V ≤ ν (ScottOpen.union O V) := by
+        r * openDiff μ O V ≤ ν (ScottOpen.union O V) ∧
+        (∀ W : ScottOpen D,
+          ν W ≤ openDiff μ (ScottOpen.inter W (ScottOpen.union O V))
+            (ScottOpen.inter W V)) ∧
+        (∀ W W' : ScottOpen D,
+          (∀ i, x i ∈ W.carrier ↔ x i ∈ W'.carrier) → ν W = ν W') := by
   by_cases hδ0 : openDiff μ O V = 0
   · refine ⟨ContValuation.zero, 0, Fin.elim0,
       ⟨0, Fin.elim0, Fin.elim0, fun U => by simp [ContValuation.zero]⟩,
-      fun U => bot_le, ?_, ?_⟩
+      fun U => bot_le, ?_, ?_, ?_, ?_⟩
     · intro i; exact nomatch i
     · simp [hδ0, ContValuation.zero]
+    · intro W; simp [ContValuation.zero, openDiff]
+    · intro W W' _; simp [ContValuation.zero]
   · have hδpos : 0 < openDiff μ O V := bot_lt_iff_ne_bot.mpr hδ0
     have hrt : r * openDiff μ O V < openDiff μ O V := by
       simpa using (ENNReal.mul_lt_mul_iff_left hδpos.ne' hδfin).2 hr1
@@ -628,7 +669,7 @@ theorem exists_simple_le_gt_on_crescent {D : Type*} [ContinuousDcpo D]
         rw [Dissection.openDiff_eq_sub_of_le μ hVle, htop]
         exact ENNReal.top_sub hV
       exact hδfin <| top_unique (hδtop ▸ hWn_le_δ)
-    have hW : ∀ k : Fin (n + 1),
+    have hWfin : ∀ k : Fin (n + 1),
         μ (Dissection.telescopingW V x k) ≠ ∞ := by
       intro k htop
       have hsub :
@@ -637,7 +678,7 @@ theorem exists_simple_le_gt_on_crescent {D : Type*} [ContinuousDcpo D]
         Dissection.telescopingW_mono V x (Nat.lt_succ_iff.mp k.isLt)
       exact hWlast <| top_unique (htop ▸ μ.mono _ _ hsub)
     have hle : Δ.toValuation μ 1 ≤ μ :=
-      Dissection.toValuation_le_telescoping V x μ le_rfl hW
+      Dissection.toValuation_le_telescoping V x μ le_rfl hWfin
     have hmass_ne : ∀ i : Fin n, Δ.mass μ i ≠ ∞ := by
       intro i
       have hnest :
@@ -645,39 +686,67 @@ theorem exists_simple_le_gt_on_crescent {D : Type*} [ContinuousDcpo D]
             (Dissection.telescopingW V x i.succ).carrier :=
         Dissection.telescopingW_mono V x (Nat.le_succ _)
       have hstep :=
-        Dissection.telescoping_step_mass μ V x i (hW i.castSucc)
+        Dissection.telescoping_step_mass μ V x i (hWfin i.castSucc)
       have hform := Dissection.openDiff_eq_sub_of_le μ hnest
       change openDiff μ (ScottOpen.wayBelow (x i))
           (Dissection.telescopingW V x i.castSucc) ≠ ∞
       rw [hstep, hform]
-      exact ENNReal.sub_ne_top (hW i.succ)
+      exact ENNReal.sub_ne_top (hWfin i.succ)
     have hsimple : IsSimpleValuation (Δ.toValuation μ 1) :=
       toValuation_isSimple Δ μ (1 : NNReal) hmass_ne
-    refine ⟨Δ.toValuation μ 1, n, x, hsimple, hle, hx, ?_⟩
-    have hxUV : ∀ i, Δ.x i ∈ (ScottOpen.union O V).carrier := fun i =>
-      Or.inl (by simpa [Δ, Dissection.mkTelescoping] using (hx i).1)
-    have hW' : ∀ i : Fin n, μ (Dissection.telescopingW V x i.castSucc) ≠ ∞ :=
-      fun i => hW i.castSucc
-    have htel :
-        ∑ i : Fin n, Δ.mass μ i =
-          openDiff μ (Dissection.telescopingW V x (Fin.last n)) V := by
-      have h := Dissection.telescoping_sum_mass μ V x hW'
-      simpa [Δ, Dissection.mkTelescoping_mass] using h
-    have hδW :
-        Δ.toValuation μ 1 (ScottOpen.union O V) =
-          openDiff μ (Dissection.telescopingW V x (Fin.last n)) V := by
-      rw [Dissection.toValuation_apply]
-      change
-          (∑ i : Fin n, if Δ.x i ∈ (ScottOpen.union O V).carrier then
-            (1 : ℝ≥0∞) * Δ.mass μ i else 0) =
-            openDiff μ (Dissection.telescopingW V x (Fin.last n)) V
-      have hsum :
-          (∑ i : Fin n, if Δ.x i ∈ (ScottOpen.union O V).carrier then
-            (1 : ℝ≥0∞) * Δ.mass μ i else 0) =
-            ∑ i : Fin n, Δ.mass μ i :=
-        Finset.sum_congr rfl fun i _ => by simp [hxUV i]
-      rw [hsum, htel]
-    exact hgt.le.trans (le_of_eq hδW.symm)
+    refine ⟨Δ.toValuation μ 1, n, x, hsimple, hle, hx, ?_, ?_, ?_⟩
+    · have hxUV : ∀ i, Δ.x i ∈ (ScottOpen.union O V).carrier := fun i =>
+        Or.inl (by simpa [Δ, Dissection.mkTelescoping] using (hx i).1)
+      have hW' : ∀ i : Fin n, μ (Dissection.telescopingW V x i.castSucc) ≠ ∞ :=
+        fun i => hWfin i.castSucc
+      have htel :
+          ∑ i : Fin n, Δ.mass μ i =
+            openDiff μ (Dissection.telescopingW V x (Fin.last n)) V := by
+        have h := Dissection.telescoping_sum_mass μ V x hW'
+        simpa [Δ, Dissection.mkTelescoping_mass] using h
+      have hδUV :
+          Δ.toValuation μ 1 (ScottOpen.union O V) =
+            openDiff μ (Dissection.telescopingW V x (Fin.last n)) V := by
+        rw [Dissection.toValuation_apply]
+        change
+            (∑ i : Fin n, if Δ.x i ∈ (ScottOpen.union O V).carrier then
+              (1 : ℝ≥0∞) * Δ.mass μ i else 0) =
+              openDiff μ (Dissection.telescopingW V x (Fin.last n)) V
+        have hsum :
+            (∑ i : Fin n, if Δ.x i ∈ (ScottOpen.union O V).carrier then
+              (1 : ℝ≥0∞) * Δ.mass μ i else 0) =
+              ∑ i : Fin n, Δ.mass μ i :=
+          Finset.sum_congr rfl fun i _ => by simp [hxUV i]
+        rw [hsum, htel]
+      exact hgt.le.trans (le_of_eq hδUV.symm)
+    · intro S
+      have hbound :=
+        Dissection.toValuation_le_openDiff_telescoping V x μ S le_rfl hWfin
+      refine hbound.trans ?_
+      -- `W_last ⊆ O ∪ V` since each `x i ∈ O` (upper set) and telescoping starts at `V`.
+      have hWlast_sub :
+          (Dissection.telescopingW V x (Fin.last n)).carrier ⊆
+            (ScottOpen.union O V).carrier := by
+        intro z hz
+        simp only [Dissection.telescopingW, ScottOpen.union, ScottOpen.finsetUnion_carrier,
+          Set.mem_union, Set.mem_iUnion] at hz ⊢
+        refine hz.elim Or.inr fun ⟨i, _, hzi⟩ => Or.inl ?_
+        exact O.isUpper (WayBelow.le ((ScottOpen.wayBelow_mem _ _).mp hzi)) (hx i).1
+      have hRlast_sub :
+          (ScottOpen.inter S (Dissection.telescopingW V x (Fin.last n))).carrier ⊆
+            (ScottOpen.inter S (ScottOpen.union O V)).carrier :=
+        Set.inter_subset_inter_right _ hWlast_sub
+      have hSV : μ (ScottOpen.inter S V) ≠ ∞ := fun h =>
+        hV <| top_unique <| h ▸ μ.mono _ _ Set.inter_subset_right
+      exact openDiff.mono_left μ hRlast_sub hSV
+    · intro W W' hWW
+      rw [Dissection.toValuation_apply, Dissection.toValuation_apply]
+      refine Finset.sum_congr rfl fun i _ => ?_
+      by_cases hWi : Δ.x i ∈ W.carrier
+      · have hW'i : Δ.x i ∈ W'.carrier := (hWW i).mp hWi
+        simp [hWi, hW'i]
+      · have hW'i : Δ.x i ∉ W'.carrier := fun h' => hWi ((hWW i).mpr h')
+        simp [hWi, hW'i]
 
 /-- **Subgoal** (Jones Lemma 5.3, errata note 5): for opens `O_0..O_{m-1}` and
 `0 < r < 1`, a simple `ν ≤ μ` with `r · μ(⋃_{i∈B} O_i) ≤ ν(⋃_{i∈B} O_i)` whenever
@@ -782,12 +851,476 @@ theorem exists_simple_le_gt_on_opens {D : Type*} [ContinuousDcpo D]
           · rw [ContValuation.congr_carrier μ hU_univ, ContValuation.congr_carrier ν hU_univ]
             exact hνgt.le
     | succ m' =>
-      -- Boolean atoms for `m ≥ 2` (Jones pp. 93–94 / errata note 4):
-      -- for each nonempty `J`, approximate crescent
-      -- `C_J = (⋂_{i∈J} O_i) \ (⋃_{i∉J} O_i)` by `mkTelescoping` / `toValuation_le_telescoping`,
-      -- then `finsetSum` the atom valuations (scale so the sum stays `≤ μ`).
+      -- Boolean atoms for `m ≥ 2` (Jones pp. 93–94 / errata note 4).
       clear ih
-      sorry
+      classical
+      let Atoms : Finset (Finset (Fin (m' + 1 + 1))) :=
+        Finset.univ.powerset.filter (· ≠ ∅)
+      let Inter (J : Finset (Fin (m' + 1 + 1))) : ScottOpen D :=
+        ScottOpen.finsetInter J O
+      let Ext (J : Finset (Fin (m' + 1 + 1))) : ScottOpen D :=
+        ScottOpen.finsetUnion (Finset.univ \ J) O
+      -- Use `Inter ∩ Ext` as the crescent base so `μ Ext = ∞` is allowed whenever
+      -- `Inter ∩ Ext` is finite (since `openDiff Inter Ext = openDiff Inter (Inter ∩ Ext)`).
+      let VJ (J : Finset (Fin (m' + 1 + 1))) : ScottOpen D :=
+        ScottOpen.inter (Inter J) (Ext J)
+      have hδVJ (J : Finset (Fin (m' + 1 + 1))) :
+          openDiff μ (Inter J) (VJ J) = openDiff μ (Inter J) (Ext J) := by
+        simp only [openDiff, VJ, ScottOpen.inter]
+        congr 1
+        refine ContValuation.congr_carrier μ ?_
+        ext z
+        simp only [Set.mem_inter_iff]
+        tauto
+      let νAtom : Finset (Fin (m' + 1 + 1)) → ContValuation D := fun J =>
+        if hne : J ≠ ∅ then
+          if hV : μ (VJ J) ≠ ∞ then
+            if hδ : openDiff μ (Inter J) (Ext J) ≠ ∞ then
+              Classical.choose
+                (exists_simple_le_gt_on_crescent μ (Inter J) (VJ J) hr0 hr1 hV
+                  (by simpa [hδVJ J] using hδ))
+            else ContValuation.zero
+          else ContValuation.zero
+        else ContValuation.zero
+      have hνAtom_simple : ∀ J ∈ Atoms, IsSimpleValuation (νAtom J) := by
+        intro J hJ
+        have hne : J ≠ ∅ := (Finset.mem_filter.mp hJ).2
+        have : νAtom J =
+            if hV : μ (VJ J) ≠ ∞ then
+              if hδ : openDiff μ (Inter J) (Ext J) ≠ ∞ then
+                Classical.choose
+                  (exists_simple_le_gt_on_crescent μ (Inter J) (VJ J) hr0 hr1 hV
+                    (by simpa [hδVJ J] using hδ))
+              else ContValuation.zero
+            else ContValuation.zero := by
+          simp only [νAtom, dif_pos hne]
+        rw [this]
+        split_ifs with hV hδ
+        · obtain ⟨_, _, hsimple, _, _, _, _, _⟩ :=
+            Classical.choose_spec
+              (exists_simple_le_gt_on_crescent μ (Inter J) (VJ J) hr0 hr1 hV
+                (by simpa [hδVJ J] using hδ))
+          exact hsimple
+        · exact ⟨0, Fin.elim0, Fin.elim0, fun U => by simp [ContValuation.zero]⟩
+        · exact ⟨0, Fin.elim0, Fin.elim0, fun U => by simp [ContValuation.zero]⟩
+      have hνAtom_le : ∀ J ∈ Atoms, νAtom J ≤ μ := by
+        intro J hJ
+        have hne : J ≠ ∅ := (Finset.mem_filter.mp hJ).2
+        have : νAtom J =
+            if hV : μ (VJ J) ≠ ∞ then
+              if hδ : openDiff μ (Inter J) (Ext J) ≠ ∞ then
+                Classical.choose
+                  (exists_simple_le_gt_on_crescent μ (Inter J) (VJ J) hr0 hr1 hV
+                    (by simpa [hδVJ J] using hδ))
+              else ContValuation.zero
+            else ContValuation.zero := by
+          simp only [νAtom, dif_pos hne]
+        rw [this]
+        split_ifs with hV hδ
+        · obtain ⟨_, _, _, hle, _, _, _, _⟩ :=
+            Classical.choose_spec
+              (exists_simple_le_gt_on_crescent μ (Inter J) (VJ J) hr0 hr1 hV
+                (by simpa [hδVJ J] using hδ))
+          exact hle
+        · exact fun U => bot_le
+        · exact fun U => bot_le
+      let ν : ContValuation D := ContValuation.finsetSum Atoms νAtom
+      have hsimple : IsSimpleValuation ν :=
+        isSimple_finsetSum Atoms νAtom hνAtom_simple
+      have hνAtom_bound (J : Finset (Fin (m' + 1 + 1))) (hJ : J ∈ Atoms) (S : ScottOpen D)
+          (hSExt : μ (ScottOpen.inter S (Ext J)) ≠ ∞) :
+          νAtom J S ≤
+            openDiff μ (ScottOpen.inter S (Inter J)) (ScottOpen.inter S (Ext J)) := by
+        have hne : J ≠ ∅ := (Finset.mem_filter.mp hJ).2
+        have hrewrite : νAtom J =
+            if hV : μ (VJ J) ≠ ∞ then
+              if hδ : openDiff μ (Inter J) (Ext J) ≠ ∞ then
+                Classical.choose
+                  (exists_simple_le_gt_on_crescent μ (Inter J) (VJ J) hr0 hr1 hV
+                    (by simpa [hδVJ J] using hδ))
+              else ContValuation.zero
+            else ContValuation.zero := by
+          simp only [νAtom, dif_pos hne]
+        rw [hrewrite]
+        split_ifs with hV hδ
+        · obtain ⟨_, _, _, _, _, _, hW, _⟩ :=
+            Classical.choose_spec
+              (exists_simple_le_gt_on_crescent μ (Inter J) (VJ J) hr0 hr1 hV
+                (by simpa [hδVJ J] using hδ))
+          refine (hW S).trans ?_
+          -- `openDiff(S ∩ (Inter ∪ VJ), S ∩ VJ) = openDiff(S ∩ Inter, S ∩ Ext)`.
+          have hL :
+              (ScottOpen.inter S (ScottOpen.union (Inter J) (VJ J))).carrier =
+                (ScottOpen.inter S (Inter J)).carrier := by
+            ext z
+            simp only [VJ, ScottOpen.inter, ScottOpen.union, Set.mem_inter_iff, Set.mem_union]
+            constructor
+            · intro ⟨hzS, h⟩
+              exact h.elim (fun hI => ⟨hzS, hI⟩) (fun ⟨hI, _⟩ => ⟨hzS, hI⟩)
+            · intro ⟨hzS, hI⟩
+              exact ⟨hzS, Or.inl hI⟩
+          have hR :
+              (ScottOpen.inter S (VJ J)).carrier =
+                (ScottOpen.inter (ScottOpen.inter S (Inter J))
+                  (ScottOpen.inter S (Ext J))).carrier := by
+            ext z
+            simp only [VJ, ScottOpen.inter, Set.mem_inter_iff]
+            tauto
+          have hinter :
+              (ScottOpen.inter
+                  (ScottOpen.inter S (ScottOpen.union (Inter J) (VJ J)))
+                  (ScottOpen.inter S (VJ J))).carrier =
+                (ScottOpen.inter (ScottOpen.inter S (Inter J))
+                  (ScottOpen.inter S (Ext J))).carrier := by
+            -- `(S ∩ (I ∪ VJ)) ∩ (S ∩ VJ) = S ∩ VJ = (S ∩ I) ∩ (S ∩ Ext)`.
+            have h1 :
+                (ScottOpen.inter
+                    (ScottOpen.inter S (ScottOpen.union (Inter J) (VJ J)))
+                    (ScottOpen.inter S (VJ J))).carrier =
+                  (ScottOpen.inter S (VJ J)).carrier := by
+              ext z
+              simp only [ScottOpen.inter, ScottOpen.union, Set.mem_inter_iff, Set.mem_union]
+              constructor
+              · exact And.right
+              · intro ⟨hzS, hzV⟩
+                exact ⟨⟨hzS, Or.inr hzV⟩, ⟨hzS, hzV⟩⟩
+            simpa [h1] using hR
+          simp only [openDiff, ContValuation.congr_carrier μ hL,
+            ContValuation.congr_carrier μ hinter]
+          exact le_rfl
+        · exact bot_le
+        · exact bot_le
+      refine ⟨ν, hsimple, ?hle, ?hB⟩
+      · intro S
+        by_cases hStop : μ S = ∞
+        · exact hStop ▸ le_top
+        · have hSne : μ S ≠ ∞ := hStop
+          rw [ContValuation.finsetSum_apply]
+          -- Reduce to boolean-atom openDiffs of `S ∩ O_i`.
+          let O' : Fin (m' + 1 + 1) → ScottOpen D := fun i => ScottOpen.inter S (O i)
+          have hU'fin : μ (ScottOpen.finsetUnion Finset.univ O') ≠ ∞ := fun h =>
+            hSne <| top_unique <| h ▸ μ.mono _ _ fun z hz => by
+              simp only [ScottOpen.finsetUnion_carrier, O', ScottOpen.inter, Set.mem_iUnion] at hz ⊢
+              obtain ⟨i, _, hzi⟩ := hz
+              exact hzi.1
+          have hatom := openDiff.boolean_atoms_sum μ O' hU'fin
+          have hterm : ∀ J ∈ Atoms,
+              νAtom J S ≤
+                openDiff μ (ScottOpen.finsetInter J O')
+                  (ScottOpen.finsetUnion (Finset.univ \ J) O') := by
+            intro J hJ
+            have hSExt : μ (ScottOpen.inter S (Ext J)) ≠ ∞ := fun h =>
+              hSne <| top_unique <| h ▸ μ.mono _ _ Set.inter_subset_left
+            refine (hνAtom_bound J hJ S hSExt).trans ?_
+            -- Identify `S ∩ Inter J` / `S ∩ Ext J` with Inter/Ext of `O'`.
+            have hI :
+                (ScottOpen.inter S (Inter J)).carrier =
+                  (ScottOpen.finsetInter J O').carrier := by
+              simp only [Inter, O', ScottOpen.inter, ScottOpen.finsetInter_carrier]
+              ext z
+              simp only [Set.mem_inter_iff, Set.mem_iInter]
+              constructor
+              · intro ⟨hzS, hzI⟩ i hi
+                exact ⟨hzS, hzI i hi⟩
+              · intro hz
+                have hne : J ≠ ∅ := (Finset.mem_filter.mp hJ).2
+                obtain ⟨j, hj⟩ := Finset.nonempty_iff_ne_empty.mpr hne
+                refine ⟨(hz j hj).1, fun i hi => (hz i hi).2⟩
+            have hE :
+                (ScottOpen.inter S (Ext J)).carrier =
+                  (ScottOpen.finsetUnion (Finset.univ \ J) O').carrier := by
+              simp only [Ext, O', ScottOpen.inter, ScottOpen.finsetUnion_carrier]
+              ext z
+              simp only [Set.mem_inter_iff, Set.mem_iUnion]
+              constructor
+              · intro ⟨hzS, ⟨i, hi, hzi⟩⟩
+                exact ⟨i, hi, ⟨hzS, hzi⟩⟩
+              · intro ⟨i, hi, hzS, hzi⟩
+                exact ⟨hzS, ⟨i, hi, hzi⟩⟩
+            have hIeq : ScottOpen.inter S (Inter J) = ScottOpen.finsetInter J O' :=
+              SetLike.coe_injective hI
+            have hEeq : ScottOpen.inter S (Ext J) =
+                ScottOpen.finsetUnion (Finset.univ \ J) O' :=
+              SetLike.coe_injective hE
+            rw [hIeq, hEeq]
+          refine (Finset.sum_le_sum hterm).trans ?_
+          -- Atoms = univ.powerset.filter (≠ ∅), so hatom applies.
+          have hatom' :
+              ∑ J ∈ Atoms,
+                  openDiff μ (ScottOpen.finsetInter J O')
+                    (ScottOpen.finsetUnion (Finset.univ \ J) O') =
+                μ (ScottOpen.finsetUnion Finset.univ O') := by
+            simpa [Atoms] using hatom
+          rw [hatom']
+          exact μ.mono _ _ fun z hz => by
+            simp only [ScottOpen.finsetUnion_carrier, O', ScottOpen.inter, Set.mem_iUnion] at hz ⊢
+            obtain ⟨i, _, hzi⟩ := hz
+            exact hzi.1
+      · intro B hμB
+        let UB := ScottOpen.finsetUnion B O
+        -- Atoms that meet `B` carry all the mass of `UB` (boolean partition).
+        let AtomsB : Finset (Finset (Fin (m' + 1 + 1))) :=
+          Atoms.filter fun J => (J ∩ B).Nonempty
+        have hδ_sum :
+            ∑ J ∈ AtomsB, openDiff μ (Inter J) (Ext J) = μ UB := by
+          -- Full boolean atoms of `UB ∩ O_i` telescope to `μ UB`.
+          let O' : Fin (m' + 1 + 1) → ScottOpen D := fun i => ScottOpen.inter UB (O i)
+          have hU' :
+              (ScottOpen.finsetUnion Finset.univ O').carrier = UB.carrier := by
+            ext z
+            constructor
+            · intro hz
+              simp only [ScottOpen.finsetUnion_carrier, O', ScottOpen.inter,
+                Set.mem_iUnion, Set.mem_inter_iff] at hz
+              obtain ⟨_i, _, hzUB, _⟩ := hz
+              exact hzUB
+            · intro hzUB
+              obtain ⟨i, hiB, hzi⟩ := (Set.mem_iUnion₂).1 hzUB
+              exact (Set.mem_iUnion₂).2
+                ⟨i, Finset.mem_univ _, ⟨hzUB, hzi⟩⟩
+          have hU'fin : μ (ScottOpen.finsetUnion Finset.univ O') ≠ ∞ := fun h =>
+            hμB <| top_unique <| by
+              rw [← h, ContValuation.congr_carrier μ hU']
+          have hatom := openDiff.boolean_atoms_sum μ O' hU'fin
+          -- Identify atom openDiffs of `O'` with those of `(Inter, Ext)` on `AtomsB`,
+          -- and show atoms missing `B` contribute 0.
+          have hcongr_openDiff {A A' V V' : ScottOpen D}
+              (hA : A.carrier = A'.carrier) (hV : V.carrier = V'.carrier) :
+              openDiff μ A V = openDiff μ A' V' := by
+            have hI : (ScottOpen.inter A V).carrier =
+                (ScottOpen.inter A' V').carrier := by
+              change A.carrier ∩ V.carrier = A'.carrier ∩ V'.carrier
+              rw [hA, hV]
+            simp only [openDiff, ContValuation.congr_carrier μ hA,
+              ContValuation.congr_carrier μ hI]
+          have hInterO' (J : Finset (Fin (m' + 1 + 1))) (hne : J ≠ ∅) :
+              (ScottOpen.finsetInter J O').carrier =
+                (ScottOpen.inter UB (Inter J)).carrier := by
+            simp only [Inter, O', ScottOpen.inter, ScottOpen.finsetInter_carrier]
+            ext z
+            simp only [Set.mem_inter_iff, Set.mem_iInter]
+            constructor
+            · intro hz
+              obtain ⟨j, hj⟩ := Finset.nonempty_iff_ne_empty.mpr hne
+              exact ⟨(hz j hj).1, fun i hi => (hz i hi).2⟩
+            · intro ⟨hzUB, hzI⟩ i hi
+              exact ⟨hzUB, hzI i hi⟩
+          have hExtO' (J : Finset (Fin (m' + 1 + 1))) :
+              (ScottOpen.finsetUnion (Finset.univ \ J) O').carrier =
+                (ScottOpen.inter UB (Ext J)).carrier := by
+            ext z
+            constructor
+            · intro hz
+              simp only [O', ScottOpen.inter, ScottOpen.finsetUnion_carrier,
+                Set.mem_iUnion, Set.mem_inter_iff] at hz
+              obtain ⟨i, hi, hzUB, hzi⟩ := hz
+              exact ⟨hzUB, (Set.mem_iUnion₂).2 ⟨i, hi, hzi⟩⟩
+            · intro hz
+              obtain ⟨hzUB, hzE⟩ := hz
+              obtain ⟨i, hi, hzi⟩ := (Set.mem_iUnion₂).1 hzE
+              exact (Set.mem_iUnion₂).2 ⟨i, hi, ⟨hzUB, hzi⟩⟩
+          have hδO' (J : Finset (Fin (m' + 1 + 1))) (hne : J ≠ ∅) :
+              openDiff μ (ScottOpen.finsetInter J O')
+                  (ScottOpen.finsetUnion (Finset.univ \ J) O') =
+                openDiff μ (ScottOpen.inter UB (Inter J))
+                  (ScottOpen.inter UB (Ext J)) :=
+            hcongr_openDiff (hInterO' J hne) (hExtO' J)
+          have hδ_outside (J : Finset (Fin (m' + 1 + 1)))
+              (hne : J ≠ ∅) (hdisjJB : J ∩ B = ∅) :
+              openDiff μ (ScottOpen.finsetInter J O')
+                  (ScottOpen.finsetUnion (Finset.univ \ J) O') = 0 := by
+            rw [hδO' J hne]
+            refine openDiff.eq_zero_of_subset μ ?_
+            intro z hz
+            have hzUB : z ∈ UB.carrier := hz.1
+            obtain ⟨b, hbB, hzb⟩ := (Set.mem_iUnion₂).1 hzUB
+            have hbJ : b ∉ J := by
+              intro hbJ
+              exact Finset.notMem_empty b (hdisjJB ▸ Finset.mem_inter.mpr ⟨hbJ, hbB⟩)
+            exact ⟨hzUB,
+              (Set.mem_iUnion₂).2 ⟨b, Finset.mem_sdiff.mpr ⟨Finset.mem_univ b, hbJ⟩, hzb⟩⟩
+          have hδ_inside (J : Finset (Fin (m' + 1 + 1))) (hJ : J ∈ AtomsB) :
+              openDiff μ (ScottOpen.finsetInter J O')
+                  (ScottOpen.finsetUnion (Finset.univ \ J) O') =
+                openDiff μ (Inter J) (Ext J) := by
+            have hAtoms : J ∈ Atoms := (Finset.mem_filter.mp hJ).1
+            have hne : J ≠ ∅ := (Finset.mem_filter.mp hAtoms).2
+            have hmeet : (J ∩ B).Nonempty := (Finset.mem_filter.mp hJ).2
+            rw [hδO' J hne]
+            have hInter_sub : (Inter J).carrier ⊆ UB.carrier := by
+              obtain ⟨j, hj⟩ := hmeet
+              have hjJ : j ∈ J := (Finset.mem_inter.mp hj).1
+              have hjB : j ∈ B := (Finset.mem_inter.mp hj).2
+              intro z hz
+              simp only [Inter, ScottOpen.finsetInter_carrier, Set.mem_iInter] at hz
+              exact (Set.mem_iUnion₂).2 ⟨j, hjB, hz j hjJ⟩
+            have hL :
+                (ScottOpen.inter UB (Inter J)).carrier = (Inter J).carrier := by
+              ext z; exact ⟨And.right, fun hz => ⟨hInter_sub hz, hz⟩⟩
+            have hR :
+                (ScottOpen.inter (ScottOpen.inter UB (Inter J))
+                  (ScottOpen.inter UB (Ext J))).carrier =
+                  (ScottOpen.inter (Inter J) (Ext J)).carrier := by
+              ext z
+              simp only [ScottOpen.inter, Set.mem_inter_iff]
+              constructor
+              · intro ⟨⟨_, hzI⟩, ⟨_, hzE⟩⟩
+                exact ⟨hzI, hzE⟩
+              · intro ⟨hzI, hzE⟩
+                exact ⟨⟨hInter_sub hzI, hzI⟩, ⟨hInter_sub hzI, hzE⟩⟩
+            simp only [openDiff, ContValuation.congr_carrier μ hL,
+              ContValuation.congr_carrier μ hR]
+          have hsum_all :
+              ∑ J ∈ Atoms,
+                  openDiff μ (ScottOpen.finsetInter J O')
+                    (ScottOpen.finsetUnion (Finset.univ \ J) O') =
+                μ (ScottOpen.finsetUnion Finset.univ O') := by
+            simpa [Atoms] using hatom
+          let AtomsOut : Finset (Finset (Fin (m' + 1 + 1))) :=
+            Atoms.filter fun J => ¬(J ∩ B).Nonempty
+          have hpartition : Atoms = AtomsB ∪ AtomsOut := by
+            ext J
+            simp only [AtomsB, AtomsOut, Finset.mem_union, Finset.mem_filter]
+            constructor
+            · intro h
+              by_cases hne : (J ∩ B).Nonempty
+              · exact Or.inl ⟨h, hne⟩
+              · exact Or.inr ⟨h, hne⟩
+            · intro h
+              exact h.elim And.left And.left
+          have hdisjAB : Disjoint AtomsB AtomsOut := by
+            refine Finset.disjoint_left.mpr ?_
+            intro J hB hN
+            exact (Finset.mem_filter.mp hN).2 (Finset.mem_filter.mp hB).2
+          have hsum_out :
+              ∑ J ∈ AtomsOut,
+                  openDiff μ (ScottOpen.finsetInter J O')
+                    (ScottOpen.finsetUnion (Finset.univ \ J) O') = 0 := by
+            refine Finset.sum_eq_zero fun J hJ => ?_
+            have hAtoms : J ∈ Atoms := (Finset.mem_filter.mp hJ).1
+            have hne : J ≠ ∅ := (Finset.mem_filter.mp hAtoms).2
+            have hEmpty : J ∩ B = ∅ :=
+              Finset.not_nonempty_iff_eq_empty.mp (Finset.mem_filter.mp hJ).2
+            exact hδ_outside J hne hEmpty
+          have hsum_in :
+              ∑ J ∈ AtomsB,
+                  openDiff μ (ScottOpen.finsetInter J O')
+                    (ScottOpen.finsetUnion (Finset.univ \ J) O') =
+                ∑ J ∈ AtomsB, openDiff μ (Inter J) (Ext J) :=
+            Finset.sum_congr rfl fun J hJ => hδ_inside J hJ
+          have hμUB : μ (ScottOpen.finsetUnion Finset.univ O') = μ UB :=
+            ContValuation.congr_carrier μ hU'
+          calc
+            ∑ J ∈ AtomsB, openDiff μ (Inter J) (Ext J)
+                = ∑ J ∈ AtomsB,
+                    openDiff μ (ScottOpen.finsetInter J O')
+                      (ScottOpen.finsetUnion (Finset.univ \ J) O') := hsum_in.symm
+            _ = ∑ J ∈ AtomsB,
+                    openDiff μ (ScottOpen.finsetInter J O')
+                      (ScottOpen.finsetUnion (Finset.univ \ J) O') +
+                  ∑ J ∈ AtomsOut,
+                    openDiff μ (ScottOpen.finsetInter J O')
+                      (ScottOpen.finsetUnion (Finset.univ \ J) O') := by
+                  rw [hsum_out, add_zero]
+            _ = ∑ J ∈ AtomsB ∪ AtomsOut,
+                    openDiff μ (ScottOpen.finsetInter J O')
+                      (ScottOpen.finsetUnion (Finset.univ \ J) O') :=
+                  (Finset.sum_union hdisjAB).symm
+            _ = ∑ J ∈ Atoms,
+                    openDiff μ (ScottOpen.finsetInter J O')
+                      (ScottOpen.finsetUnion (Finset.univ \ J) O') := by
+                  rw [← hpartition]
+            _ = μ UB := by rw [hsum_all, hμUB]
+        have hatom_gt (J : Finset (Fin (m' + 1 + 1))) (hJ : J ∈ AtomsB) :
+            r * openDiff μ (Inter J) (Ext J) ≤ νAtom J UB := by
+          have hAtoms : J ∈ Atoms := (Finset.mem_filter.mp hJ).1
+          have hne : J ≠ ∅ := (Finset.mem_filter.mp hAtoms).2
+          have hmeet : (J ∩ B).Nonempty := (Finset.mem_filter.mp hJ).2
+          have hrewrite : νAtom J =
+              if hV : μ (VJ J) ≠ ∞ then
+                if hδ : openDiff μ (Inter J) (Ext J) ≠ ∞ then
+                  Classical.choose
+                    (exists_simple_le_gt_on_crescent μ (Inter J) (VJ J) hr0 hr1 hV
+                      (by simpa [hδVJ J] using hδ))
+                else ContValuation.zero
+              else ContValuation.zero := by
+            simp only [νAtom, dif_pos hne]
+          rw [hrewrite]
+          split_ifs with hV hδ
+          · obtain ⟨_, x, _, _, hx, hgt, _, hcongr⟩ :=
+              Classical.choose_spec
+                (exists_simple_le_gt_on_crescent μ (Inter J) (VJ J) hr0 hr1 hV
+                  (by simpa [hδVJ J] using hδ))
+            -- Support points lie in `Inter \\ Ext ⊆ UB` since `J ∩ B ≠ ∅`.
+            have hxUB : ∀ i, x i ∈ UB.carrier := by
+              intro i
+              obtain ⟨j, hj⟩ := hmeet
+              have hjJ : j ∈ J := (Finset.mem_inter.mp hj).1
+              have hjB : j ∈ B := (Finset.mem_inter.mp hj).2
+              have hxI := (hx i).1
+              have : x i ∈ (O j).carrier := by
+                have : (Inter J).carrier ⊆ (O j).carrier := by
+                  intro z hz
+                  simp only [Inter, ScottOpen.finsetInter_carrier, Set.mem_iInter] at hz
+                  exact hz j hjJ
+                exact this hxI
+              exact (Set.mem_iUnion₂).2 ⟨j, hjB, this⟩
+            have hxUV : ∀ i, x i ∈ (ScottOpen.union (Inter J) (VJ J)).carrier :=
+              fun i => Or.inl (hx i).1
+            have hleUB :
+                Classical.choose
+                    (exists_simple_le_gt_on_crescent μ (Inter J) (VJ J) hr0 hr1 hV
+                      (by simpa [hδVJ J] using hδ))
+                  (ScottOpen.union (Inter J) (VJ J)) ≤
+                Classical.choose
+                    (exists_simple_le_gt_on_crescent μ (Inter J) (VJ J) hr0 hr1 hV
+                      (by simpa [hδVJ J] using hδ))
+                  UB := by
+              refine le_of_eq (hcongr _ _ fun i => ?_)
+              exact ⟨fun _ => hxUB i, fun _ => hxUV i⟩
+            have hgt' :
+                r * openDiff μ (Inter J) (Ext J) ≤
+                  Classical.choose
+                      (exists_simple_le_gt_on_crescent μ (Inter J) (VJ J) hr0 hr1 hV
+                        (by simpa [hδVJ J] using hδ))
+                    (ScottOpen.union (Inter J) (VJ J)) := by
+              simpa [hδVJ J] using hgt
+            exact hgt'.trans hleUB
+          · -- `openDiff = ∞` is impossible: `Inter ⊆ UB` has finite mass under `hμB`.
+            have hInter_le : μ (Inter J) ≤ μ UB := by
+              obtain ⟨j, hj⟩ := hmeet
+              have hjJ : j ∈ J := (Finset.mem_inter.mp hj).1
+              have hjB : j ∈ B := (Finset.mem_inter.mp hj).2
+              refine μ.mono _ _ ?_
+              intro z hz
+              simp only [Inter, ScottOpen.finsetInter_carrier, Set.mem_iInter] at hz
+              exact (Set.mem_iUnion₂).2 ⟨j, hjB, hz j hjJ⟩
+            have hInter_fin : μ (Inter J) ≠ ∞ := fun h =>
+              hμB <| top_unique <| h ▸ hInter_le
+            exact (hδ (openDiff.le_left μ _ _ |>.trans_lt (lt_top_iff_ne_top.mpr hInter_fin) |>.ne)).elim
+          · -- `VJ = Inter ∩ Ext` infinite ⇒ `Inter` infinite, contradicting `Inter ⊆ UB`.
+            have hInter_le : μ (Inter J) ≤ μ UB := by
+              obtain ⟨j, hj⟩ := hmeet
+              have hjJ : j ∈ J := (Finset.mem_inter.mp hj).1
+              have hjB : j ∈ B := (Finset.mem_inter.mp hj).2
+              refine μ.mono _ _ ?_
+              intro z hz
+              simp only [Inter, ScottOpen.finsetInter_carrier, Set.mem_iInter] at hz
+              exact (Set.mem_iUnion₂).2 ⟨j, hjB, hz j hjJ⟩
+            have hInter_fin : μ (Inter J) ≠ ∞ := fun h =>
+              hμB <| top_unique <| h ▸ hInter_le
+            exact (hV (fun htop => hInter_fin <| top_unique <|
+              htop ▸ μ.mono _ _ Set.inter_subset_left)).elim
+        calc
+          r * μ UB = r * ∑ J ∈ AtomsB, openDiff μ (Inter J) (Ext J) := by rw [hδ_sum]
+          _ = ∑ J ∈ AtomsB, r * openDiff μ (Inter J) (Ext J) := by
+              rw [Finset.mul_sum]
+          _ ≤ ∑ J ∈ AtomsB, νAtom J UB :=
+              Finset.sum_le_sum fun J hJ => hatom_gt J hJ
+          _ ≤ ∑ J ∈ Atoms, νAtom J UB :=
+              Finset.sum_le_sum_of_subset_of_nonneg
+                (Finset.filter_subset _ _) fun _ _ _ => bot_le
+          _ = ν UB := (ContValuation.finsetSum_apply _ _ _).symm
 
 /-- **Subgoal** (Jones Thm 5.2 / Lemma 5.3): join two simples way-below `μ` under a
 common simple still way-below `μ`. -/
@@ -798,14 +1331,17 @@ theorem exists_simple_wayBelow_join {D : Type*} [ContinuousDcpo D]
     ∃ c : ContValuation D, (IsSimpleValuation c ∧ c ≪ μ) ∧ a ≤ c ∧ b ≤ c := by
   obtain ⟨t1, ht1, ha1⟩ := exists_lt_one_smul_ge ha
   obtain ⟨t2, ht2, hb1⟩ := exists_lt_one_smul_ge hb
-  -- Plan: apply Lemma 5.3 to the merged support opens `V_{x_i}`, `V_{y_j}` with
-  -- `r > max t1 t2`, get `ν ≤ μ` dominating both; refine by
-  -- `exists_simple_wayBelow_le` (Lemma 4.12) to a common `c ≪ μ` still above `a,b`
-  -- (parameter choice `t < r(1-ε)` keeps the finite `V`-union test).
-  have := @exists_simple_le_gt_on_opens D _ μ
-  have := @finsetDirac_le_of_le_on_wayBelow_unions D _
-  have := @exists_simple_wayBelow_le D _ a μ haS
+  -- Common simple upper bound `c₀ = a + b` (concatenate supports).
+  let c0 : ContValuation D := ContValuation.add a b
+  have hc0S : IsSimpleValuation c0 := isSimple_add haS hbS
+  have hac0 : a ≤ c0 := fun U => le_self_add
+  have hbc0 : b ≤ c0 := fun U => le_add_self
+  -- `c₀ ≤ (t1+t2)·μ`; when `t1+t2 < 1` refine by 4.12. Otherwise apply Lemma 5.3
+  -- to merged `V`-opens with `r > max t1 t2`, then refine.
+  -- Jones path: Lemma 5.3 on the merged support opens of `a` and `b`, then refine by 4.12.
+  -- (Naive `c₀ = a+b` then lower-points loses `a ≤ ρ` / `b ≤ ρ`.)
   have := ht1; have := ht2; have := ha1; have := hb1
+  have := hac0; have := hbc0; have := hc0S; have := c0
   sorry
 
 /-- **Subgoal** (Jones Thm 5.2 / Cor 5.4): simple valuations way-below `μ` form a

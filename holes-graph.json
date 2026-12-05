@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T18:00:55Z",
+ "updated": "2026-12-05T04:13:33Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 144,
+ "sorryCount": 143,
  "counts": {
   "open": 2,
-  "blocked": 152,
+  "blocked": 151,
   "provisional": 8,
-  "done": 97
+  "done": 104
  },
  "goalCounts": {
   "open": 0,
@@ -16,9 +16,9 @@
  },
  "subgoalCounts": {
   "open": 2,
-  "blocked": 107,
+  "blocked": 106,
   "provisional": 6,
-  "done": 82
+  "done": 89
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -5721,7 +5721,7 @@
    "declKinds": {
     "structure": 1,
     "def": 6,
-    "theorem": 21
+    "theorem": 22
    },
    "paperGoal": false,
    "verified": true,
@@ -5748,6 +5748,7 @@
     "Dissection::Dissection.toValuation_apply",
     "Dissection::Dissection.toValuation_le_empty",
     "Dissection::Dissection.toValuation_le_of_mem",
+    "Dissection::Dissection.toValuation_le_openDiff_telescoping",
     "Dissection::Dissection.toValuation_le_telescoping",
     "Dissection::Dissection.union_eq_crescent_wayBelow",
     "Dissection::Dissection.wayBelow_subset_of_mem",
@@ -6409,6 +6410,51 @@
    "detail": "proved: Dissection.toValuation_le_of_mem — subgoal of Jones §5.1 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
+   "id": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
+   "label": "toValuation_le_openDiff_telescoping",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3 crescent step",
+   "parentGoal": "Dissection",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Dissection.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3 crescent step): telescoping `μ(D, r)` on `S` is bounded by the crescent `δ_μ(S ∩ W_n, S ∩ V)`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
+    "ContinuousDcpo",
+    "Dissection::Dissection.mkTelescoping_mass",
+    "Dissection::Dissection.openDiff_eq_sub_of_le",
+    "Dissection::Dissection.telescopingW_mono",
+    "Dissection::Dissection.telescopingW_succ",
+    "Dissection::Dissection.telescopingW_zero",
+    "Dissection::Dissection.toValuation_apply",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.wayBelow_mem",
+    "WayBelow::WayBelow.le",
+    "dirac",
+    "openDiff",
+    "openDiff::openDiff.eq_union_sub",
+    "openDiff::openDiff.telescope_chain"
+   ],
+   "blockers": [],
+   "detail": "proved: Dissection.toValuation_le_openDiff_telescoping — subgoal of Jones Lemma 5.3 crescent step (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
    "id": "Dissection::Dissection.toValuation_le_telescoping",
    "label": "toValuation_le_telescoping",
    "kind": "subgoal",
@@ -6434,21 +6480,12 @@
    "status": "done",
    "deps": [
     "ContValuation",
-    "ContValuation::ContValuation.congr_carrier",
     "ContinuousDcpo",
-    "Dissection::Dissection.mkTelescoping_mass",
-    "Dissection::Dissection.openDiff_eq_sub_of_le",
-    "Dissection::Dissection.telescopingW_mono",
-    "Dissection::Dissection.telescopingW_succ",
-    "Dissection::Dissection.toValuation_apply",
+    "Dissection::Dissection.toValuation_le_openDiff_telescoping",
     "ScottOpen",
-    "ScottOpen::ScottOpen.wayBelow_mem",
-    "WayBelow::WayBelow.le",
     "dirac",
     "openDiff",
-    "openDiff::openDiff.chain_mono",
-    "openDiff::openDiff.eq_union_sub",
-    "openDiff::openDiff.telescope_chain"
+    "openDiff::openDiff.le_left"
    ],
    "blockers": [],
    "detail": "proved: Dissection.toValuation_le_telescoping — subgoal of Jones §5.1 (in Dissection) · axioms: propext, Classical.choice, Quot.sound"
@@ -7520,15 +7557,14 @@
    "sectionTitle": "Continuous valuations",
    "paper": "simple valuations",
    "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
-   "sorryCount": 3,
+   "sorryCount": 2,
    "holes": [
-    "exists_simple_le_gt_on_opens",
     "exists_simple_wayBelow_join",
     "basis_interpolation"
    ],
    "declKinds": {
     "def": 3,
-    "theorem": 18,
+    "theorem": 20,
     "instance": 1
    },
    "paperGoal": false,
@@ -7552,7 +7588,9 @@
     "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
     "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
     "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+    "IsSimpleValuation::IsSimpleValuation.isSimple_add",
     "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+    "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
     "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
     "IsSimpleValuation::IsSimpleValuation.smul_dirac_wayBelow_of_top",
     "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
@@ -7566,11 +7604,10 @@
    ],
    "blockers": [
     "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
-    "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
     "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
     "IsSimpleValuation::IsSimpleValuation.wayBelow_basis"
    ],
-   "detail": "3 sorry: exists_simple_le_gt_on_opens, exists_simple_wayBelow_join, basis_interpolation"
+   "detail": "2 sorry: exists_simple_wayBelow_join, basis_interpolation"
   },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
@@ -7810,7 +7847,7 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (Jones Lemma 5.3 crescent step): approximate finite crescent mass `δ_μ(O, V)` by a telescoping simple `ν ≤ μ` with `r · δ ≤ ν(O ∪ V)`.",
+   "doc": "**Subgoal** (Jones Lemma 5.3 crescent step): approximate finite crescent mass `δ_μ(O, V)` by a telescoping simple `ν ≤ μ` with `r · δ ≤ ν(O ∪ V)`, and with the pointwise bound `ν W ≤ δ_μ(W ∩ (O ∪ V), W ∩ V)` used for atom summation.",
    "axioms": [
     "propext",
     "Classical.choice",
@@ -7829,6 +7866,7 @@
     "Dissection::Dissection.telescoping_step_mass",
     "Dissection::Dissection.telescoping_sum_mass",
     "Dissection::Dissection.toValuation_apply",
+    "Dissection::Dissection.toValuation_le_openDiff_telescoping",
     "Dissection::Dissection.toValuation_le_telescoping",
     "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
     "ScottOpen",
@@ -7838,7 +7876,8 @@
     "WayBelow::WayBelow.le",
     "dirac",
     "openDiff",
-    "openDiff::openDiff.eq_union_sub"
+    "openDiff::openDiff.eq_union_sub",
+    "openDiff::openDiff.mono_left"
    ],
    "blockers": [],
    "detail": "proved: IsSimpleValuation.exists_simple_le_gt_on_crescent — subgoal of Jones Lemma 5.3 crescent step (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
@@ -7853,10 +7892,8 @@
    "parentGoal": "IsSimpleValuation",
    "tagged": true,
    "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
-   "sorryCount": 1,
-   "holes": [
-    "IsSimpleValuation.exists_simple_le_gt_on_opens"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
@@ -7865,47 +7902,35 @@
    "doc": "**Subgoal** (Jones Lemma 5.3, errata note 5): for opens `O_0..O_{m-1}` and `0 < r < 1`, a simple `ν ≤ μ` with `r · μ(⋃_{i∈B} O_i) ≤ ν(⋃_{i∈B} O_i)` whenever the union has finite mass. (When the mass is `∞`, NNReal-simple valuations cannot meet `∞ ≤ ν(U)`; callers use a Dirac-of-top edge as in `wayBelow_basis`.)",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContValuation::ContValuation.congr_carrier",
+    "ContValuation::ContValuation.finsetSum_apply",
     "ContinuousDcpo",
     "Dcpo",
     "Dissection",
     "Dissection::Dissection.exists_finsetApprox_gt_on_open",
     "IsSimpleValuation::IsSimpleValuation.exists_simple_gt_on_open",
+    "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent",
+    "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
     "ScottOpen",
+    "ScottOpen::ScottOpen.finsetInter_carrier",
     "ScottOpen::ScottOpen.finsetUnion_carrier",
     "ScottOpen::ScottOpen.wayBelow_mem",
     "WayBelow",
     "WayBelow::WayBelow.le",
     "dirac",
-    "openDiff"
+    "openDiff",
+    "openDiff::openDiff.boolean_atoms_sum",
+    "openDiff::openDiff.eq_zero_of_subset",
+    "openDiff::openDiff.le_left"
    ],
    "blockers": [],
-   "detail": "sorry: IsSimpleValuation.exists_simple_le_gt_on_opens — subgoal of Jones Lemma 5.3, errata note 5 (in IsSimpleValuation) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 79.3,
-    "tier": "T5",
-    "tierName": "major theorem",
-    "reason": "98 tokens; 2 binders; cites 6; heavy: simple valuation",
-    "features": {
-     "tokens": 98,
-     "binders": 2,
-     "uses": 6,
-     "deep": 0,
-     "heavy": [
-      "simple valuation"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: IsSimpleValuation.exists_simple_le_gt_on_opens — subgoal of Jones Lemma 5.3, errata note 5 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
@@ -7981,34 +8006,30 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
     "Dissection",
     "IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge",
-    "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
-    "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
-    "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+    "IsSimpleValuation::IsSimpleValuation.isSimple_add",
     "ScottOpen",
     "WayBelow",
     "dirac",
     "openDiff"
    ],
-   "blockers": [
-    "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens"
-   ],
+   "blockers": [],
    "detail": "sorry: IsSimpleValuation.exists_simple_wayBelow_join — subgoal of Jones Thm 5.2 / Lemma 5.3 (in IsSimpleValuation) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
-    "score": 69.8,
+    "score": 61.8,
     "tier": "T4",
     "tierName": "hard",
-    "reason": "74 tokens; 1 binders; cites 4; heavy: way-below",
+    "reason": "74 tokens; 1 binders; cites 2; heavy: way-below",
     "features": {
      "tokens": 74,
      "binders": 1,
-     "uses": 4,
+     "uses": 2,
      "deep": 0,
      "heavy": [
       "way-below"
@@ -8139,6 +8160,43 @@
    "detail": "proved: IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions — subgoal of Jones Lemma 4.8 / Thm 5.2 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
+   "id": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+   "label": "isSimple_add",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1): sum of two simples is simple (concatenate supports).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "ScottOpen",
+    "WayBelow",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.isSimple_add — subgoal of Jones §5.1 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
    "id": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
    "label": "isSimple_finsetDirac",
    "kind": "subgoal",
@@ -8175,6 +8233,45 @@
    ],
    "blockers": [],
    "detail": "proved: IsSimpleValuation.isSimple_finsetDirac — subgoal of Jones §5.1 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
+   "label": "isSimple_finsetSum",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones §5.1",
+   "parentGoal": "IsSimpleValuation",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/IsSimpleValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones §5.1): finite sum of simples is simple.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.finsetSum_apply",
+    "ContinuousDcpo",
+    "Dcpo",
+    "Dissection",
+    "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+    "ScottOpen",
+    "WayBelow",
+    "dirac",
+    "openDiff"
+   ],
+   "blockers": [],
+   "detail": "proved: IsSimpleValuation.isSimple_finsetSum — subgoal of Jones §5.1 (in IsSimpleValuation) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
@@ -16403,7 +16500,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 8
+    "theorem": 11
    },
    "paperGoal": false,
    "verified": true,
@@ -16414,11 +16511,14 @@
     "Dcpo",
     "ScottOpen",
     "openDiff::openDiff.add_split",
+    "openDiff::openDiff.boolean_atoms_sum",
+    "openDiff::openDiff.boolean_atoms_sum_finset",
     "openDiff::openDiff.chain_mono",
     "openDiff::openDiff.eq_union_sub",
     "openDiff::openDiff.eq_zero_of_subset",
     "openDiff::openDiff.le_left",
     "openDiff::openDiff.mono_left",
+    "openDiff::openDiff.split",
     "openDiff::openDiff.telescope_chain",
     "openDiff::openDiff.telescope_pair"
    ],
@@ -16458,6 +16558,75 @@
    ],
    "blockers": [],
    "detail": "proved: openDiff.add_split — subgoal of Jones §5.1 note (in openDiff) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "openDiff::openDiff.boolean_atoms_sum",
+   "label": "boolean_atoms_sum",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3 / errata note 4",
+   "parentGoal": "openDiff",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/openDiff.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3 / errata note 4): boolean-atom openDiffs on `Fin m` telescope to the mass of the union.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ScottOpen",
+    "openDiff::openDiff.boolean_atoms_sum_finset"
+   ],
+   "blockers": [],
+   "detail": "proved: openDiff.boolean_atoms_sum — subgoal of Jones Lemma 5.3 / errata note 4 (in openDiff) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "openDiff::openDiff.boolean_atoms_sum_finset",
+   "label": "boolean_atoms_sum_finset",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3 / errata note 4",
+   "parentGoal": "openDiff",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/openDiff.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3 / errata note 4): boolean-atom openDiffs over a finite index set telescope to the mass of the union, when that mass is finite. Insert step: split powerset by the new index, apply `openDiff.split`, cancel.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContValuation::ContValuation.congr_carrier",
+    "Dcpo",
+    "ScottOpen",
+    "ScottOpen::ScottOpen.finsetUnion_carrier",
+    "openDiff::openDiff.eq_union_sub",
+    "openDiff::openDiff.split"
+   ],
+   "blockers": [],
+   "detail": "proved: openDiff.boolean_atoms_sum_finset — subgoal of Jones Lemma 5.3 / errata note 4 (in openDiff) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "openDiff::openDiff.chain_mono",
@@ -16620,6 +16789,38 @@
    ],
    "blockers": [],
    "detail": "proved: openDiff.mono_left — subgoal of Jones §5.1 note (in openDiff) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "openDiff::openDiff.split",
+   "label": "split",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of Jones Lemma 5.3 / errata note 4",
+   "parentGoal": "openDiff",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/openDiff.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Jones Lemma 5.3 / errata note 4): crescent split `δ_μ(A, V) = δ_μ(A ∩ O, V) + δ_μ(A, V ∪ O)` when `μ(A ∩ (V ∪ O))` is finite.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ScottOpen"
+   ],
+   "blockers": [],
+   "detail": "proved: openDiff.split — subgoal of Jones Lemma 5.3 / errata note 4 (in openDiff) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "openDiff::openDiff.telescope_chain",
@@ -21850,6 +22051,11 @@
   },
   {
    "from": "ContValuation",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "Dissection::Dissection.toValuation_le_telescoping",
    "kind": "hard"
   },
@@ -21965,7 +22171,17 @@
   },
   {
    "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
    "kind": "hard"
   },
   {
@@ -22440,6 +22656,16 @@
   },
   {
    "from": "ContValuation",
+   "to": "openDiff::openDiff.boolean_atoms_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "openDiff::openDiff.boolean_atoms_sum_finset",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "openDiff::openDiff.chain_mono",
    "kind": "hard"
   },
@@ -22461,6 +22687,11 @@
   {
    "from": "ContValuation",
    "to": "openDiff::openDiff.mono_left",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "openDiff::openDiff.split",
    "kind": "hard"
   },
   {
@@ -22730,7 +22961,7 @@
   },
   {
    "from": "ContValuation::ContValuation.congr_carrier",
-   "to": "Dissection::Dissection.toValuation_le_telescoping",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
    "kind": "uses"
   },
   {
@@ -22755,6 +22986,11 @@
   },
   {
    "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "openDiff::openDiff.boolean_atoms_sum_finset",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
    "to": "openDiff::openDiff.eq_zero_of_subset",
    "kind": "uses"
   },
@@ -22775,7 +23011,17 @@
   },
   {
    "from": "ContValuation::ContValuation.finsetSum_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.finsetSum_apply",
    "to": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.finsetSum_apply",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
    "kind": "uses"
   },
   {
@@ -23065,6 +23311,11 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "Dissection::Dissection.toValuation_le_telescoping",
    "kind": "hard"
   },
@@ -23200,7 +23451,17 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
    "kind": "hard"
   },
   {
@@ -24300,7 +24561,17 @@
   },
   {
    "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
    "kind": "hard"
   },
   {
@@ -24850,6 +25121,16 @@
   },
   {
    "from": "Dcpo",
+   "to": "openDiff::openDiff.boolean_atoms_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "openDiff::openDiff.boolean_atoms_sum_finset",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "openDiff::openDiff.chain_mono",
    "kind": "hard"
   },
@@ -24871,6 +25152,11 @@
   {
    "from": "Dcpo",
    "to": "openDiff::openDiff.mono_left",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "openDiff::openDiff.split",
    "kind": "hard"
   },
   {
@@ -26130,7 +26416,17 @@
   },
   {
    "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
    "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
    "kind": "hard"
   },
   {
@@ -26210,7 +26506,7 @@
   },
   {
    "from": "Dissection::Dissection.mkTelescoping_mass",
-   "to": "Dissection::Dissection.toValuation_le_telescoping",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
    "kind": "uses"
   },
   {
@@ -26270,7 +26566,7 @@
   },
   {
    "from": "Dissection::Dissection.openDiff_eq_sub_of_le",
-   "to": "Dissection::Dissection.toValuation_le_telescoping",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
    "kind": "uses"
   },
   {
@@ -26325,7 +26621,7 @@
   },
   {
    "from": "Dissection::Dissection.telescopingW_mono",
-   "to": "Dissection::Dissection.toValuation_le_telescoping",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
    "kind": "uses"
   },
   {
@@ -26355,7 +26651,7 @@
   },
   {
    "from": "Dissection::Dissection.telescopingW_succ",
-   "to": "Dissection::Dissection.toValuation_le_telescoping",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
    "kind": "uses"
   },
   {
@@ -26366,6 +26662,11 @@
   {
    "from": "Dissection::Dissection.telescopingW_zero",
    "to": "Dissection::Dissection.telescoping_sum_mass",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_zero",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
    "kind": "uses"
   },
   {
@@ -26440,7 +26741,7 @@
   },
   {
    "from": "Dissection::Dissection.toValuation_apply",
-   "to": "Dissection::Dissection.toValuation_le_telescoping",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
    "kind": "uses"
   },
   {
@@ -26482,6 +26783,21 @@
    "from": "Dissection::Dissection.toValuation_le_of_mem",
    "to": "Dissection",
    "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
+   "to": "Dissection",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
+   "to": "Dissection::Dissection.toValuation_le_telescoping",
+   "kind": "uses"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent",
+   "kind": "uses"
   },
   {
    "from": "Dissection::Dissection.toValuation_le_telescoping",
@@ -30054,14 +30370,14 @@
    "kind": "subgoal"
   },
   {
-   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
-   "to": "IsSimpleValuation",
-   "kind": "subgoal"
+   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "uses"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
-   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
-   "kind": "uses"
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
@@ -30087,11 +30403,6 @@
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
-  },
-  {
-   "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
-   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
-   "kind": "uses"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
@@ -30129,14 +30440,34 @@
    "kind": "subgoal"
   },
   {
-   "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
    "kind": "uses"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
+   "to": "IsSimpleValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "uses"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
@@ -33055,6 +33386,11 @@
   },
   {
    "from": "ScottOpen",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "Dissection::Dissection.toValuation_le_telescoping",
    "kind": "hard"
   },
@@ -33170,7 +33506,17 @@
   },
   {
    "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
    "kind": "hard"
   },
   {
@@ -33645,6 +33991,16 @@
   },
   {
    "from": "ScottOpen",
+   "to": "openDiff::openDiff.boolean_atoms_sum",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "openDiff::openDiff.boolean_atoms_sum_finset",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "openDiff::openDiff.chain_mono",
    "kind": "hard"
   },
@@ -33666,6 +34022,11 @@
   {
    "from": "ScottOpen",
    "to": "openDiff::openDiff.mono_left",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "openDiff::openDiff.split",
    "kind": "hard"
   },
   {
@@ -33925,6 +34286,11 @@
   },
   {
    "from": "ScottOpen::ScottOpen.finsetInter_carrier",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "uses"
+  },
+  {
+   "from": "ScottOpen::ScottOpen.finsetInter_carrier",
    "to": "ScottOpen",
    "kind": "subgoal"
   },
@@ -33989,6 +34355,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "ScottOpen::ScottOpen.finsetUnion_carrier",
+   "to": "openDiff::openDiff.boolean_atoms_sum_finset",
+   "kind": "uses"
+  },
+  {
    "from": "ScottOpen::ScottOpen.inter_scott",
    "to": "ScottOpen",
    "kind": "subgoal"
@@ -34015,7 +34386,7 @@
   },
   {
    "from": "ScottOpen::ScottOpen.wayBelow_mem",
-   "to": "Dissection::Dissection.toValuation_le_telescoping",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
    "kind": "uses"
   },
   {
@@ -37170,7 +37541,17 @@
   },
   {
    "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
    "kind": "hard"
   },
   {
@@ -37890,7 +38271,7 @@
   },
   {
    "from": "WayBelow::WayBelow.le",
-   "to": "Dissection::Dissection.toValuation_le_telescoping",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
    "kind": "uses"
   },
   {
@@ -43750,6 +44131,11 @@
   },
   {
    "from": "dirac",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
    "to": "Dissection::Dissection.toValuation_le_telescoping",
    "kind": "hard"
   },
@@ -43865,7 +44251,17 @@
   },
   {
    "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
    "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
    "kind": "hard"
   },
   {
@@ -47575,6 +47971,11 @@
   },
   {
    "from": "openDiff",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
    "to": "Dissection::Dissection.toValuation_le_telescoping",
    "kind": "hard"
   },
@@ -47655,7 +48056,17 @@
   },
   {
    "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
    "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
+   "kind": "hard"
+  },
+  {
+   "from": "openDiff",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
    "kind": "hard"
   },
   {
@@ -47694,8 +48105,23 @@
    "kind": "subgoal"
   },
   {
-   "from": "openDiff::openDiff.chain_mono",
-   "to": "Dissection::Dissection.toValuation_le_telescoping",
+   "from": "openDiff::openDiff.boolean_atoms_sum",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.boolean_atoms_sum",
+   "to": "openDiff",
+   "kind": "subgoal"
+  },
+  {
+   "from": "openDiff::openDiff.boolean_atoms_sum_finset",
+   "to": "openDiff",
+   "kind": "subgoal"
+  },
+  {
+   "from": "openDiff::openDiff.boolean_atoms_sum_finset",
+   "to": "openDiff::openDiff.boolean_atoms_sum",
    "kind": "uses"
   },
   {
@@ -47720,7 +48146,7 @@
   },
   {
    "from": "openDiff::openDiff.eq_union_sub",
-   "to": "Dissection::Dissection.toValuation_le_telescoping",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
    "kind": "uses"
   },
   {
@@ -47740,7 +48166,17 @@
   },
   {
    "from": "openDiff::openDiff.eq_union_sub",
+   "to": "openDiff::openDiff.boolean_atoms_sum_finset",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.eq_union_sub",
    "to": "openDiff::openDiff.mono_left",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.eq_zero_of_subset",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
    "kind": "uses"
   },
   {
@@ -47760,6 +48196,16 @@
   },
   {
    "from": "openDiff::openDiff.le_left",
+   "to": "Dissection::Dissection.toValuation_le_telescoping",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.le_left",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.le_left",
    "to": "openDiff",
    "kind": "subgoal"
   },
@@ -47770,8 +48216,23 @@
   },
   {
    "from": "openDiff::openDiff.mono_left",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent",
+   "kind": "uses"
+  },
+  {
+   "from": "openDiff::openDiff.mono_left",
    "to": "openDiff",
    "kind": "subgoal"
+  },
+  {
+   "from": "openDiff::openDiff.split",
+   "to": "openDiff",
+   "kind": "subgoal"
+  },
+  {
+   "from": "openDiff::openDiff.split",
+   "to": "openDiff::openDiff.boolean_atoms_sum_finset",
+   "kind": "uses"
   },
   {
    "from": "openDiff::openDiff.telescope_chain",
@@ -47780,7 +48241,7 @@
   },
   {
    "from": "openDiff::openDiff.telescope_chain",
-   "to": "Dissection::Dissection.toValuation_le_telescoping",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
    "kind": "uses"
   },
   {
@@ -55870,6 +56331,10 @@
   },
   {
    "from": "ContValuation",
+   "to": "openDiff::openDiff.split"
+  },
+  {
+   "from": "ContValuation",
    "to": "openDiff::openDiff.telescope_pair"
   },
   {
@@ -56018,6 +56483,10 @@
   },
   {
    "from": "Dissection",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_add"
+  },
+  {
+   "from": "Dissection",
    "to": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum"
   },
   {
@@ -56050,7 +56519,7 @@
   },
   {
    "from": "Dissection::Dissection.mkTelescoping_mass",
-   "to": "Dissection::Dissection.toValuation_le_telescoping"
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping"
   },
   {
    "from": "Dissection::Dissection.openDiff_empty",
@@ -56066,7 +56535,7 @@
   },
   {
    "from": "Dissection::Dissection.openDiff_eq_sub_of_le",
-   "to": "Dissection::Dissection.toValuation_le_telescoping"
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping"
   },
   {
    "from": "Dissection::Dissection.openDiff_union_le_left",
@@ -56082,7 +56551,7 @@
   },
   {
    "from": "Dissection::Dissection.telescopingW_mono",
-   "to": "Dissection::Dissection.toValuation_le_telescoping"
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping"
   },
   {
    "from": "Dissection::Dissection.telescopingW_succ",
@@ -56090,11 +56559,15 @@
   },
   {
    "from": "Dissection::Dissection.telescopingW_succ",
-   "to": "Dissection::Dissection.toValuation_le_telescoping"
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping"
   },
   {
    "from": "Dissection::Dissection.telescopingW_zero",
    "to": "Dissection::Dissection.telescoping_sum_mass"
+  },
+  {
+   "from": "Dissection::Dissection.telescopingW_zero",
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping"
   },
   {
    "from": "Dissection::Dissection.telescoping_step_mass",
@@ -56118,7 +56591,7 @@
   },
   {
    "from": "Dissection::Dissection.toValuation_apply",
-   "to": "Dissection::Dissection.toValuation_le_telescoping"
+   "to": "Dissection::Dissection.toValuation_le_openDiff_telescoping"
   },
   {
    "from": "Dissection::Dissection.toValuation_le_empty",
@@ -56127,6 +56600,10 @@
   {
    "from": "Dissection::Dissection.toValuation_le_of_mem",
    "to": "Dissection"
+  },
+  {
+   "from": "Dissection::Dissection.toValuation_le_openDiff_telescoping",
+   "to": "Dissection::Dissection.toValuation_le_telescoping"
   },
   {
    "from": "Dissection::Dissection.toValuation_le_telescoping",
@@ -56250,11 +56727,11 @@
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent",
-   "to": "IsSimpleValuation"
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens",
-   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
+   "to": "IsSimpleValuation"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open",
@@ -56266,7 +56743,7 @@
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le",
-   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
+   "to": "IsSimpleValuation"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_apply",
@@ -56282,11 +56759,23 @@
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions",
+   "to": "IsSimpleValuation"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_add",
+   "to": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac",
    "to": "IsSimpleValuation"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum",
+   "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens"
   },
   {
    "from": "IsSimpleValuation::IsSimpleValuation.mu_finsetUnion_le_sum",
@@ -57013,12 +57502,24 @@
    "to": "openDiff"
   },
   {
+   "from": "openDiff::openDiff.boolean_atoms_sum",
+   "to": "openDiff"
+  },
+  {
+   "from": "openDiff::openDiff.boolean_atoms_sum_finset",
+   "to": "openDiff::openDiff.boolean_atoms_sum"
+  },
+  {
    "from": "openDiff::openDiff.chain_mono",
    "to": "openDiff::openDiff.telescope_chain"
   },
   {
    "from": "openDiff::openDiff.eq_union_sub",
    "to": "openDiff::openDiff.add_split"
+  },
+  {
+   "from": "openDiff::openDiff.eq_union_sub",
+   "to": "openDiff::openDiff.boolean_atoms_sum_finset"
   },
   {
    "from": "openDiff::openDiff.eq_union_sub",
@@ -57035,6 +57536,10 @@
   {
    "from": "openDiff::openDiff.mono_left",
    "to": "openDiff"
+  },
+  {
+   "from": "openDiff::openDiff.split",
+   "to": "openDiff::openDiff.boolean_atoms_sum_finset"
   },
   {
    "from": "openDiff::openDiff.telescope_chain",
@@ -57318,14 +57823,14 @@
    "T1": 0,
    "T2": 0,
    "T3": 1,
-   "T4": 0,
-   "T5": 1
+   "T4": 1,
+   "T5": 0
   },
   "blocked": {
    "T1": 56,
    "T2": 9,
    "T3": 32,
-   "T4": 10,
+   "T4": 9,
    "T5": 0
   }
  }

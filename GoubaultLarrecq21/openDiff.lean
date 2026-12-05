@@ -198,6 +198,207 @@ theorem add_split {D : Type*} [Dcpo D] (μ : ContValuation D)
   have hAC : A ≤ C := μ.mono _ _ Set.subset_union_right
   rw [hμA, hμC, ← tsub_add_tsub_cancel hAC hAB, add_comm]
 
+/-- **Subgoal** (Jones Lemma 5.3 / errata note 4): crescent split
+`δ_μ(A, V) = δ_μ(A ∩ O, V) + δ_μ(A, V ∪ O)` when `μ(A ∩ (V ∪ O))` is finite. -/
+theorem split {D : Type*} [Dcpo D] (μ : ContValuation D)
+    (A V O : ScottOpen D) (hfin : μ (ScottOpen.inter A (ScottOpen.union V O)) ≠ ∞) :
+    openDiff μ A V =
+      openDiff μ (ScottOpen.inter A O) V +
+        openDiff μ A (ScottOpen.union V O) := by
+  have hcup :
+      (ScottOpen.inter A (ScottOpen.union V O)).carrier =
+        (ScottOpen.inter A V).carrier ∪ (ScottOpen.inter A O).carrier := by
+    ext x
+    simp only [ScottOpen.union, ScottOpen.inter, Set.mem_union, Set.mem_inter_iff]
+    constructor
+    · intro ⟨hA, hVO⟩
+      exact hVO.elim (fun hV => Or.inl ⟨hA, hV⟩) (fun hO => Or.inr ⟨hA, hO⟩)
+    · intro h
+      rcases h with ⟨hA, hV⟩ | ⟨hA, hO⟩
+      · exact ⟨hA, Or.inl hV⟩
+      · exact ⟨hA, Or.inr hO⟩
+  have hcap :
+      (ScottOpen.inter (ScottOpen.inter A O) V).carrier =
+        (ScottOpen.inter A V).carrier ∩ (ScottOpen.inter A O).carrier := by
+    ext x
+    simp only [ScottOpen.inter, Set.mem_inter_iff]
+    tauto
+  have hmod :=
+    μ.modular (ScottOpen.inter A V) (ScottOpen.inter A O)
+      (ScottOpen.inter A (ScottOpen.union V O))
+      (ScottOpen.inter (ScottOpen.inter A O) V) hcup hcap
+  set v := μ (ScottOpen.inter A V)
+  set o := μ (ScottOpen.inter A O)
+  set w := μ (ScottOpen.inter A (ScottOpen.union V O))
+  set i := μ (ScottOpen.inter (ScottOpen.inter A O) V)
+  set a := μ A
+  have hAV_le_w : v ≤ w :=
+    μ.mono _ _ (Set.inter_subset_inter_right _ Set.subset_union_left)
+  have hw_le_A : w ≤ a := μ.mono _ _ Set.inter_subset_left
+  have hi_le_o : i ≤ o := μ.mono _ _ Set.inter_subset_left
+  have hAV : v ≠ ∞ := fun h => hfin <| top_unique <| h ▸ hAV_le_w
+  have hAO : o ≠ ∞ := fun h =>
+    hfin <| top_unique <| by
+      change μ (ScottOpen.inter A O) = ∞ at h
+      rw [← h]
+      exact μ.mono _ _ (Set.inter_subset_inter_right _ Set.subset_union_right)
+  have hI : i ≠ ∞ := fun h => hAO <| top_unique <| h ▸ hi_le_o
+  have hw_eq : w = v + (o - i) := by
+    have hw0 : w = v + o - i := ENNReal.eq_sub_of_add_eq hI hmod.symm
+    rw [hw0]
+    -- `(v + o) - i = v + (o - i)`.
+    have hre : v + o - i = (o - i) + v := by
+      rw [add_comm v o, ← ENNReal.sub_add_eq_add_sub hi_le_o hI]
+    rw [hre, add_comm]
+  have hstep : w - v = o - i := by
+    rw [hw_eq, ENNReal.add_sub_cancel_left hAV]
+  simp only [openDiff, v, o, w, i, a] at hstep hw_le_A hAV_le_w ⊢
+  -- Change goals back through the `set` abbreviations.
+  change a - v = (o - i) + (a - w)
+  calc
+    a - v = a - w + (w - v) := (tsub_add_tsub_cancel hw_le_A hAV_le_w).symm
+    _ = a - w + (o - i) := by rw [hstep]
+    _ = (o - i) + (a - w) := add_comm _ _
+
+
+/-- **Subgoal** (Jones Lemma 5.3 / errata note 4): boolean-atom openDiffs over a
+finite index set telescope to the mass of the union, when that mass is finite.
+Insert step: split powerset by the new index, apply `openDiff.split`, cancel. -/
+theorem boolean_atoms_sum_finset {D : Type*} [Dcpo D] {ι : Type*} [DecidableEq ι]
+    (μ : ContValuation D) (s : Finset ι) (O : ι → ScottOpen D)
+    (hfin : μ (ScottOpen.finsetUnion s O) ≠ ∞) :
+    ∑ J ∈ s.powerset.filter (· ≠ ∅),
+      openDiff μ (ScottOpen.finsetInter J O) (ScottOpen.finsetUnion (s \ J) O) =
+      μ (ScottOpen.finsetUnion s O) := by
+  classical
+  induction s using Finset.induction_on generalizing O with
+  | empty =>
+    simp [ScottOpen.finsetUnion_carrier]
+    exact (μ.strict _ (by simp [ScottOpen.finsetUnion_carrier])).symm
+  | insert a s ha ih =>
+    -- Crescents only depend on the carriers of their two arguments.
+    have hcongr : ∀ {A A' V V' : ScottOpen D}, A.carrier = A'.carrier →
+        V.carrier = V'.carrier → openDiff μ A V = openDiff μ A' V' := by
+      intro A A' V V' hA hV
+      have hI : (ScottOpen.inter A V).carrier = (ScottOpen.inter A' V').carrier := by
+        change A.carrier ∩ V.carrier = A'.carrier ∩ V'.carrier
+        rw [hA, hV]
+      simp only [openDiff, ContValuation.congr_carrier μ hA, ContValuation.congr_carrier μ hI]
+    -- Finiteness of the smaller union, and the induction hypothesis.
+    have hUcar : (ScottOpen.finsetUnion (insert a s) O).carrier =
+        (ScottOpen.union (O a) (ScottOpen.finsetUnion s O)).carrier := by
+      simp [ScottOpen.union, Finset.set_biUnion_insert]
+    have hs_le : μ (ScottOpen.finsetUnion s O) ≤
+        μ (ScottOpen.union (O a) (ScottOpen.finsetUnion s O)) :=
+      μ.mono _ _ Set.subset_union_right
+    have hs_fin : μ (ScottOpen.finsetUnion s O) ≠ ∞ := fun h =>
+      hfin <| top_unique <| by
+        rw [← h, ContValuation.congr_carrier μ hUcar]; exact hs_le
+    have hIH := ih O hs_fin
+    -- Split the atoms of `insert a s` into those omitting `a` and those containing `a`.
+    have hidx : (insert a s).powerset.filter (· ≠ ∅) =
+        s.powerset.filter (· ≠ ∅) ∪ s.powerset.image (insert a) := by
+      rw [Finset.powerset_insert, Finset.filter_union]
+      congr 1
+      refine Finset.filter_true_of_mem ?_
+      intro K hK
+      obtain ⟨K', _, rfl⟩ := Finset.mem_image.mp hK
+      exact Finset.insert_ne_empty a K'
+    have hdisj : Disjoint (s.powerset.filter (· ≠ ∅)) (s.powerset.image (insert a)) := by
+      rw [Finset.disjoint_left]
+      intro J hJ hJ'
+      obtain ⟨K, _, rfl⟩ := Finset.mem_image.mp hJ'
+      have hsub : insert a K ⊆ s := Finset.mem_powerset.mp (Finset.mem_filter.mp hJ).1
+      exact ha (hsub (Finset.mem_insert_self a K))
+    have hinj : Set.InjOn (insert a : Finset ι → Finset ι) ↑s.powerset := by
+      intro K hK K' hK' h
+      have hK : a ∉ K := fun h' => ha (Finset.mem_powerset.mp hK h')
+      have hK' : a ∉ K' := fun h' => ha (Finset.mem_powerset.mp hK' h')
+      rw [← Finset.erase_insert hK, ← Finset.erase_insert hK', h]
+    -- Atoms omitting `a`: the exterior gains `O a`.
+    have hA : ∀ J ∈ s.powerset.filter (· ≠ ∅),
+        openDiff μ (ScottOpen.finsetInter J O)
+            (ScottOpen.finsetUnion (insert a s \ J) O) =
+          openDiff μ (ScottOpen.finsetInter J O)
+            (ScottOpen.union (ScottOpen.finsetUnion (s \ J) O) (O a)) := by
+      intro J hJ
+      have haJ : a ∉ J := fun h' =>
+        ha (Finset.mem_powerset.mp (Finset.mem_filter.mp hJ).1 h')
+      refine hcongr rfl ?_
+      rw [Finset.insert_sdiff_of_notMem _ haJ]
+      simp [ScottOpen.union, Finset.set_biUnion_insert, Set.union_comm]
+    -- Atoms containing `a`: the interior is cut by `O a`, the exterior is unchanged.
+    have hC : ∀ K ∈ s.powerset,
+        openDiff μ (ScottOpen.finsetInter (insert a K) O)
+            (ScottOpen.finsetUnion (insert a s \ insert a K) O) =
+          openDiff μ (ScottOpen.inter (ScottOpen.finsetInter K O) (O a))
+            (ScottOpen.finsetUnion (s \ K) O) := by
+      intro K hK
+      have hsd : insert a s \ insert a K = s \ K := by
+        ext x
+        simp only [Finset.mem_sdiff, Finset.mem_insert]
+        constructor
+        · rintro ⟨hx | hx, hn⟩
+          · exact absurd (Or.inl hx) hn
+          · exact ⟨hx, fun h => hn (Or.inr h)⟩
+        · rintro ⟨hx, hn⟩
+          exact ⟨Or.inr hx, fun h => h.elim (fun h => ha (h ▸ hx)) hn⟩
+      rw [hsd]
+      refine hcongr ?_ rfl
+      simp [ScottOpen.inter, Finset.set_biInter_insert, Set.inter_comm]
+    -- `openDiff.split` on each atom of `s`, summed, and combined with the IH.
+    have hsplit :
+        ∑ J ∈ s.powerset.filter (· ≠ ∅),
+            openDiff μ (ScottOpen.inter (ScottOpen.finsetInter J O) (O a))
+              (ScottOpen.finsetUnion (s \ J) O) +
+          ∑ J ∈ s.powerset.filter (· ≠ ∅),
+            openDiff μ (ScottOpen.finsetInter J O)
+              (ScottOpen.union (ScottOpen.finsetUnion (s \ J) O) (O a)) =
+          μ (ScottOpen.finsetUnion s O) := by
+      rw [← hIH, ← Finset.sum_add_distrib]
+      refine Finset.sum_congr rfl fun J hJ => (split μ _ _ (O a) ?_).symm
+      refine fun h => hfin <| top_unique <| by
+        rw [← h]
+        refine μ.mono _ _ ?_
+        rintro x ⟨-, hx | hx⟩
+        · obtain ⟨i, hi, hxi⟩ := Set.mem_iUnion₂.1 hx
+          exact Set.mem_iUnion₂.2
+            ⟨i, Finset.mem_insert_of_mem (Finset.mem_sdiff.mp hi).1, hxi⟩
+        · exact Set.mem_iUnion₂.2 ⟨a, Finset.mem_insert_self a s, hx⟩
+    -- The `K = ∅` contain-atom is the crescent `δ(O a, ⋃ s)`.
+    have hempty : s.powerset.filter (fun K => ¬ K ≠ ∅) = {∅} := by
+      ext K
+      simp only [Finset.mem_filter, Finset.mem_powerset, not_not, Finset.mem_singleton]
+      exact ⟨And.right, fun h => ⟨h ▸ Finset.empty_subset s, h⟩⟩
+    have hzero :
+        openDiff μ (ScottOpen.inter (ScottOpen.finsetInter ∅ O) (O a))
+            (ScottOpen.finsetUnion (s \ ∅) O) =
+          μ (ScottOpen.union (O a) (ScottOpen.finsetUnion s O)) -
+            μ (ScottOpen.finsetUnion s O) := by
+      rw [← eq_union_sub μ _ _ hs_fin]
+      refine hcongr ?_ ?_
+      · simp [ScottOpen.inter]
+      · rw [Finset.sdiff_empty]
+    rw [hidx, Finset.sum_union hdisj, Finset.sum_image hinj,
+      Finset.sum_congr rfl hA, Finset.sum_congr rfl hC,
+      ← Finset.sum_filter_add_sum_filter_not s.powerset (· ≠ ∅)
+        (fun K => openDiff μ (ScottOpen.inter (ScottOpen.finsetInter K O) (O a))
+          (ScottOpen.finsetUnion (s \ K) O)),
+      hempty, Finset.sum_singleton, hzero, ← add_assoc, add_comm (∑ J ∈ _, _) (∑ J ∈ _, _),
+      hsplit, add_tsub_cancel_of_le hs_le]
+    exact (ContValuation.congr_carrier μ hUcar).symm
+
+/-- **Subgoal** (Jones Lemma 5.3 / errata note 4): boolean-atom openDiffs on
+`Fin m` telescope to the mass of the union. -/
+theorem boolean_atoms_sum {D : Type*} [Dcpo D] {m : ℕ}
+    (μ : ContValuation D) (O : Fin m → ScottOpen D)
+    (hfin : μ (ScottOpen.finsetUnion (Finset.univ : Finset (Fin m)) O) ≠ ∞) :
+    ∑ J ∈ (Finset.univ : Finset (Fin m)).powerset.filter (· ≠ ∅),
+      openDiff μ (ScottOpen.finsetInter J O)
+        (ScottOpen.finsetUnion ((Finset.univ : Finset (Fin m)) \ J) O) =
+      μ (ScottOpen.finsetUnion (Finset.univ : Finset (Fin m)) O) :=
+  boolean_atoms_sum_finset μ Finset.univ O hfin
+
 end openDiff
 
 end GoubaultLarrecq21

@@ -228,6 +228,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "Dissection::Dissection.toValuation_le_openDiff_telescoping": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "Dissection::Dissection.toValuation_le_telescoping": [
    "propext",
    "Classical.choice",
@@ -329,7 +334,6 @@
   ],
   "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_opens": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -359,7 +363,17 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "IsSimpleValuation::IsSimpleValuation.isSimple_add": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "IsSimpleValuation::IsSimpleValuation.isSimple_finsetDirac": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -754,6 +768,16 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "openDiff::openDiff.boolean_atoms_sum": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openDiff::openDiff.boolean_atoms_sum_finset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "openDiff::openDiff.chain_mono": [
    "propext",
    "Classical.choice",
@@ -775,6 +799,11 @@
    "Quot.sound"
   ],
   "openDiff::openDiff.mono_left": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "openDiff::openDiff.split": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -960,5 +989,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-04T18:00:36Z"
+ "generated": "2026-12-05T04:13:32Z"
 }

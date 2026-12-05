@@ -484,16 +484,17 @@ theorem exists_finsetApprox_gt_on_open (μ : ContValuation D) (O : ScottOpen D)
     Set.empty_subset _
   rwa [openDiff_eq_sub_of_le μ hsub, μ.strict (ScottOpen.empty D) rfl, tsub_zero] at hgt
 
-/-- **Subgoal** (Jones §5.1): `μ(D, r) ≤ μ` for a telescoping dissection relative to
-any open `V` when every `W_k` has finite mass and `r ≤ 1`. -/
-theorem toValuation_le_telescoping {n : ℕ} (V : ScottOpen D) (x : Fin n → D)
-    (μ : ContValuation D) {r : ℝ≥0∞} (hr : r ≤ 1)
+/-- **Subgoal** (Jones Lemma 5.3 crescent step): telescoping `μ(D, r)` on `S` is
+bounded by the crescent `δ_μ(S ∩ W_n, S ∩ V)`. -/
+theorem toValuation_le_openDiff_telescoping {n : ℕ} (V : ScottOpen D) (x : Fin n → D)
+    (μ : ContValuation D) (S : ScottOpen D) {r : ℝ≥0∞} (hr : r ≤ 1)
     (hW : ∀ k : Fin (n + 1), μ (telescopingW V x k) ≠ ∞) :
-    (mkTelescoping V x).toValuation μ r ≤ μ := by
-  intro O
+    (mkTelescoping V x).toValuation μ r S ≤
+      openDiff μ (ScottOpen.inter S (telescopingW V x (Fin.last n)))
+        (ScottOpen.inter S V) := by
   let Δ := mkTelescoping V x
   let W : Fin (n + 1) → ScottOpen D := telescopingW V x
-  let R : Fin (n + 1) → ScottOpen D := fun k => ScottOpen.inter O (W k)
+  let R : Fin (n + 1) → ScottOpen D := fun k => ScottOpen.inter S (W k)
   have hRfin : ∀ k, μ (R k) ≠ ∞ := fun k h =>
     hW k <| top_unique <| by
       rw [← h]; exact μ.mono _ _ Set.inter_subset_right
@@ -502,25 +503,22 @@ theorem toValuation_le_telescoping {n : ℕ} (V : ScottOpen D) (x : Fin n → D)
     have hWW : (W i.castSucc).carrier ⊆ (W i.succ).carrier :=
       telescopingW_mono V x
         (show (i.castSucc : ℕ) ≤ (i.succ : ℕ) from by simp [Fin.val_castSucc, Fin.val_succ])
-    exact Set.inter_subset_inter_right (u := O.carrier) hWW
+    exact Set.inter_subset_inter_right (u := S.carrier) hWW
   have htelR :
       ∑ i : Fin n, openDiff μ (R i.succ) (R i.castSucc) =
         openDiff μ (R (Fin.last n)) (R 0) :=
     openDiff.telescope_chain μ R hnestR
-  have hR0_sub : (R 0).carrier ⊆ (R (Fin.last n)).carrier :=
-    openDiff.chain_mono R hnestR (Nat.zero_le _)
-  have htelμ :
-      ∑ i : Fin n, openDiff μ (R i.succ) (R i.castSucc) ≤ μ (R (Fin.last n)) := by
-    rw [htelR, openDiff_eq_sub_of_le μ hR0_sub]
-    exact tsub_le_self
+  have hR0 : (R 0).carrier = (ScottOpen.inter S V).carrier := by
+    simp only [R, W, ScottOpen.inter]
+    rw [telescopingW_zero V x]
   have hterm : ∀ i : Fin n,
-      (if x i ∈ O.carrier then Δ.mass μ i else 0) ≤
+      (if x i ∈ S.carrier then Δ.mass μ i else 0) ≤
         openDiff μ (R i.succ) (R i.castSucc) := by
     intro i
-    by_cases hxi : x i ∈ O.carrier
-    · have hxV : (ScottOpen.wayBelow (x i)).carrier ⊆ O.carrier := by
+    by_cases hxi : x i ∈ S.carrier
+    · have hxV : (ScottOpen.wayBelow (x i)).carrier ⊆ S.carrier := by
         intro y hy
-        exact O.isUpper (WayBelow.le ((ScottOpen.wayBelow_mem _ _).mp hy)) hxi
+        exact S.isUpper (WayBelow.le ((ScottOpen.wayBelow_mem _ _).mp hy)) hxi
       have hWsubR : (R i.castSucc).carrier ⊆ (W i.castSucc).carrier :=
         Set.inter_subset_right
       have hmass_le_R :
@@ -537,15 +535,15 @@ theorem toValuation_le_telescoping {n : ℕ} (V : ScottOpen D) (x : Fin n → D)
         ext y
         simp only [R, W, ScottOpen.inter, ScottOpen.union, Set.mem_inter_iff, Set.mem_union]
         constructor
-        · intro ⟨hyO, hyW⟩
+        · intro ⟨hyS, hyW⟩
           have hyW' : y ∈ (W i.castSucc).carrier ∪ (ScottOpen.wayBelow (x i)).carrier := by
             rwa [hsucc] at hyW
           rcases hyW' with hWi | hx
-          · exact Or.inl ⟨hyO, hWi⟩
+          · exact Or.inl ⟨hyS, hWi⟩
           · exact Or.inr hx
         · intro hy
-          rcases hy with ⟨hyO, hyW⟩ | hyx
-          · exact ⟨hyO, by rw [hsucc]; exact Or.inl hyW⟩
+          rcases hy with ⟨hyS, hyW⟩ | hyx
+          · exact ⟨hyS, by rw [hsucc]; exact Or.inl hyW⟩
           · exact ⟨hxV hyx, by rw [hsucc]; exact Or.inr hyx⟩
       have hEq :
           openDiff μ (ScottOpen.wayBelow (x i)) (R i.castSucc) =
@@ -567,18 +565,33 @@ theorem toValuation_le_telescoping {n : ℕ} (V : ScottOpen D) (x : Fin n → D)
     · simp only [hxi, ↓reduceIte]
       exact bot_le
   rw [toValuation_apply]
-  change (∑ i : Fin n, if x i ∈ O.carrier then r * Δ.mass μ i else 0) ≤ μ O
+  change (∑ i : Fin n, if x i ∈ S.carrier then r * Δ.mass μ i else 0) ≤
+    openDiff μ (ScottOpen.inter S (telescopingW V x (Fin.last n))) (ScottOpen.inter S V)
   calc
-    ∑ i : Fin n, (if x i ∈ O.carrier then r * Δ.mass μ i else 0)
-        ≤ ∑ i : Fin n, (if x i ∈ O.carrier then Δ.mass μ i else 0) := by
+    ∑ i : Fin n, (if x i ∈ S.carrier then r * Δ.mass μ i else 0)
+        ≤ ∑ i : Fin n, (if x i ∈ S.carrier then Δ.mass μ i else 0) := by
           refine Finset.sum_le_sum fun i _ => ?_
           split_ifs
           · exact mul_le_of_le_one_left bot_le hr
           · exact le_rfl
     _ ≤ ∑ i : Fin n, openDiff μ (R i.succ) (R i.castSucc) :=
       Finset.sum_le_sum fun i _ => hterm i
-    _ ≤ μ (R (Fin.last n)) := htelμ
-    _ ≤ μ O := μ.mono _ _ Set.inter_subset_left
+    _ = openDiff μ (R (Fin.last n)) (R 0) := htelR
+    _ = openDiff μ (ScottOpen.inter S (telescopingW V x (Fin.last n)))
+          (ScottOpen.inter S V) := by
+        have hR0eq : R 0 = ScottOpen.inter S V := SetLike.coe_injective hR0
+        simp only [R, W, hR0eq]
+
+/-- **Subgoal** (Jones §5.1): `μ(D, r) ≤ μ` for a telescoping dissection relative to
+any open `V` when every `W_k` has finite mass and `r ≤ 1`. -/
+theorem toValuation_le_telescoping {n : ℕ} (V : ScottOpen D) (x : Fin n → D)
+    (μ : ContValuation D) {r : ℝ≥0∞} (hr : r ≤ 1)
+    (hW : ∀ k : Fin (n + 1), μ (telescopingW V x k) ≠ ∞) :
+    (mkTelescoping V x).toValuation μ r ≤ μ := by
+  intro O
+  refine (toValuation_le_openDiff_telescoping V x μ O hr hW).trans ?_
+  exact (openDiff.le_left μ _ _).trans <|
+    μ.mono _ _ Set.inter_subset_left
 
 /-- **Subgoal** (Jones §5.1): `μ(D, r) ≤ μ` for a telescoping dissection of `∅`
 when every `W_k` (`k ≤ n`) has finite mass and `r ≤ 1`. -/
