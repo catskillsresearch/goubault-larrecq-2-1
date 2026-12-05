@@ -10,4 +10,4 @@ unpointed FS-domains. Chen–Kou–Lyu's $\omega\mathbf{FVA}$ (arXiv:2608.03073)
 as a related but different Jung–Tix solution. The development is organized as a
 five-act blueprint: square saturation; profile–cell geometry; two-sided log tent and
 buffers; Scott continuity of $Q$ via elementary transport; batch reaching and readout.
-The library is sorry-free. Palomar registration is TBD.
+The library is sorry-free.

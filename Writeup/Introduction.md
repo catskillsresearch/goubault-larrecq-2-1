@@ -5,7 +5,7 @@
 This note is a Lean 4 [@lean4; @gh-lean4] / Mathlib [@mathlib2020; @gh-mathlib4]
 formalization of answers to Goubault-Larrecq's Problem 2.1 [@GoubaultLarrecqProblems]:
 whether the continuous-valuation functors $\mathbf{V}$, $\mathbf{V}_{\le 1}$ and
-$\mathbf{V}_1$ preserve FS-domains. Palomar registration is TBD.
+$\mathbf{V}_1$ preserve FS-domains.
 
 ## Prior English proofs and what is new
 
@@ -61,3 +61,8 @@ reproduced with a link to GitHub [@gh-goubault-larrecq-2-1].
 The library `GoubaultLarrecq21` is sorry-free and declares no Lean `axiom` beyond Lean's
 standard `propext`, `Classical.choice` and `Quot.sound`. Jean Goubault-Larrecq, Xi–Shen–Zhao,
 and Chen–Kou–Lyu did not participate in or endorse this formalization.
+
+Lars Warren Ericson directed and reviewed the development and takes responsibility for the
+mathematical claims. AI assistance is recorded in `scripts/ai_model_cards.py` and expanded in
+the Acknowledgments section of the PDF (COPE guidance [@COPE24]: no AI system is listed as an
+author).

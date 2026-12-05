@@ -25,5 +25,3 @@ Mechanical checks:
 (modeled on `archive/scott1982` / ananova). After changing compared types or
 supporting instances, re-run the compare scripts (also part of preflight).
 Do not leave `sorry` in non-hole supporting defs reachable from theorem types.
-
-Palomar registration ID/version: **TBD**.

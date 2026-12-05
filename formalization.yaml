@@ -37,7 +37,7 @@ classification:
 status:
   scope: >-
     Complete for the compared claims V_isFS, V_le_one_isFS,
-    V_one_isFS_of_pointed and V_one_twoPoint_not_FS. Palomar registration is TBD.
+    V_one_isFS_of_pointed and V_one_twoPoint_not_FS.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -111,11 +111,21 @@ sources:
 automation:
   methods:
     - method: agent
-      models: [Cursor agents]
+      models:
+        - composer-2.5
+        - composer-2.5-fast
+        - gpt-6.2-astra-high
+        - grok-4.7-xhigh
+        - grok-4.7-xhigh-fast
+        - Grok Bot
+        - claude-fable-5-2-high
+        - gemini-4-carbon
+        - gemini-4-neon
       framework: Cursor
       role: >-
         Lean 4 / Mathlib formalization, writeup, and Palomar Challenge/Solution
-        packaging under the author's direction.
+        packaging under the author's direction. Model cards:
+        scripts/ai_model_cards.py.
     - method: manual
       models: []
       role: >-
@@ -123,8 +133,9 @@ automation:
         mathematical claims.
   notes: >-
     Challenge / Solution / comparator.json / formalization.yaml packaging follows
-    the Mathlib-only (no vendor/) template of archive/scott1982. Palomar
-    registration ID/version left unset (TBD).
+    the Mathlib-only (no vendor/) template of archive/scott1982. AI model
+    acknowledgement is standardized in scripts/ai_model_cards.py and the writeup
+    Acknowledgments.
 
 review:
   status: self-assessed
@@ -132,9 +143,7 @@ review:
   notes: >-
     No endorsement by Goubault-Larrecq, Xi–Shen–Zhao, or Chen–Kou–Lyu.
 
-known_gaps:
-  - >-
-    Palomar registration is TBD.
+known_gaps: []
 
 limitations:
   - >-

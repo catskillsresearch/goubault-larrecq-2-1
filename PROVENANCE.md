@@ -18,10 +18,6 @@ Chen–Kou–Lyu, arXiv:2608.03073 ($\omega\mathbf{FVA}$), is related Jung–Tix
 - Lean / Mathlib only (`lake-manifest.json`). **No `vendor/` tree.**
 - Challenge packaging follows the Mathlib-only Palomar template of `archive/scott1982`.
 
-## Registration
-
-Palomar registration: **TBD**.
-
 ## Endorsement
 
 Jean Goubault-Larrecq, Xi–Shen–Zhao, and Chen–Kou–Lyu did not participate in, review, or endorse this formalization.

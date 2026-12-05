@@ -1,7 +1,19 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Directed supremum of probability valuations is a probability valuation.
+Image of a directed set of probability valuations under `Subtype.val`.
 
 **Definition** (`ProbValuation`). Stated and proved in Lean; see the source listing below.
+
+**Instance** (`instPartialOrderProb`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`ProbValuation.valImage`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`ProbValuation.valImage_nonempty`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`ProbValuation.valImage_directed`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`ProbValuation.dSupVal`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`ProbValuation.isLUB_dSupVal`). Stated and proved in Lean; see the source listing below.
 
 **Instance** (`instDcpoProb`). Stated and proved in Lean; see the source listing below.

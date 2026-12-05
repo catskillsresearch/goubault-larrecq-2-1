@@ -13,8 +13,7 @@ extended valuations and unpointed FS-domains. Chen–Kou–Lyu
 cited as related Jung–Tix background, not as the compared Main theorems.
 
 Mathlib is the only Lake dependency. **No `vendor/` tree.** Palomar packaging
-follows the Mathlib-only template of `archive/scott1982`. Palomar registration is
-**TBD**.
+follows the Mathlib-only template of `archive/scott1982`.
 
 ## Files (Palomar)
 

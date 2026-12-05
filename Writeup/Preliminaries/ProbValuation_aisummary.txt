@@ -1,1 +1,1 @@
-Directed supremum of probability valuations is a probability valuation.
+Image of a directed set of probability valuations under `Subtype.val`.

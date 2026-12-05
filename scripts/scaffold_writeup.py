@@ -521,8 +521,6 @@ def ensure_intro_stub() -> None:
                 "**exactly**. Novel material (extended $\\mathbf{V}$, two-sided tent, "
                 "unpointed cases) is marked as such in the English account.",
                 "",
-                "Palomar registration is TBD.",
-                "",
             ]
         ),
         encoding="utf-8",
@@ -548,7 +546,7 @@ def ensure_abstract_stub() -> None:
                 "Pointed $\\mathbf{V}_{\\le 1}$/$\\mathbf{V}_1$ recover Xi–Shen–Zhao "
                 "as the $K_0=1$ / retraction specializations; extended $\\mathbf{V}$ "
                 "and unpointed cases are treated explicitly. The library is "
-                "sorry-free. Palomar registration is TBD.",
+                "sorry-free.",
                 "",
             ]
         ),

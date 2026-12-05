@@ -9,6 +9,5 @@
   "challenge": "Challenge.lean",
   "solution": "Solution.lean",
   "formalization_yaml": "formalization.yaml",
-  "palomar_registration": "TBD",
   "preflight": "bash scripts/palomar_preflight.sh"
 }

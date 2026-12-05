@@ -52,6 +52,22 @@ Pointed `V_≤1` / `V_1` were settled informally by Xi–Shen–Zhao (`arXiv:261
 
 **Inductive type** (`DiscreteBool`). Stated and proved in Lean; see the source listing below.
 
+**Definition** (`le`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_refl`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_trans`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_antisymm`). Stated and proved in Lean; see the source listing below.
+
+**Instance** (`instPartialOrder`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`dSupVal`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`isLUB_dSupVal`). Stated and proved in Lean; see the source listing below.
+
+**Instance** (`instDcpo`). Stated and proved in Lean; see the source listing below.
+
 **Definition** (`scott`). Stated and proved in Lean; see the source listing below.
 
 **Definition** (`bernoulli`). Stated and proved in Lean; see the source listing below.

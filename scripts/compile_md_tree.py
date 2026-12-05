@@ -58,7 +58,7 @@ HEADING_RE = re.compile(r"^(#{1,6})[ \t]+(.+)$", re.MULTILINE)
 DEFAULT_ABSTRACT = """\
 We formalize, in Lean 4 on Mathlib, answers to Goubault-Larrecq's Problem 2.1
 on whether the continuous-valuation functors preserve FS-domains. The library
-is sorry-free. Palomar registration is TBD.
+is sorry-free.
 """
 
 

@@ -4,6 +4,10 @@ Finite union of Scott-opens (Jones dissections / Lemma 5.3).
 
 **Structure** (`ScottOpen`). Stated and proved in Lean; see the source listing below.
 
+**Theorem** (`ScottOpen.coe_injective'`). Stated and proved in Lean; see the source listing below.
+
+**Instance** (`instSetLikeScottOpen`). Stated and proved in Lean; see the source listing below.
+
 **Definition** (`empty`). Stated and proved in Lean; see the source listing below.
 
 **Definition** (`univ`). Stated and proved in Lean; see the source listing below.

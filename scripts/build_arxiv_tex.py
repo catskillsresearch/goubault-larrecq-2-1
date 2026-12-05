@@ -28,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS))
+from ai_model_cards import inject_model_cards
 from lean_listing_sanitize import chunk_line_ranges, sanitize_lean_for_arxiv
 
 SRC = ROOT / "arxiv_with_code.md"
@@ -41,8 +42,8 @@ LISTING_CHUNK_LINES = 400
 AUTHOR = "Lars Warren Ericson"
 COMPANY = "Catskills Research Company"
 GITHUB_URL = r"https://github.com/catskillsresearch/goubault-larrecq-2-1"
-# Palomar registry entry URL (title page).
-PALOMAR_URL = ""  # TBD until registration
+# Palomar registry entry URL (title page). Empty → omit the registration line.
+PALOMAR_URL = ""
 ORCID = "0000-0001-8299-9361"
 EMAIL = "lars.ericson@catskillsresearch.com"
 
@@ -845,7 +846,21 @@ def replace_body_unicode(text: str) -> str:
 
 
 def build_title_page(abstract_latex: str) -> str:
-    palomar_latex = f"\\url{{{PALOMAR_URL}}}" if PALOMAR_URL else "TBD"
+    if PALOMAR_URL:
+        palomar_block = (
+            "        \\begin{center}\n"
+            "          \\small\n"
+            f"          \\textbf{{ORCID:}} {ORCID} \\\\\n"
+            f"          \\textbf{{Palomar Registration:}} \\url{{{PALOMAR_URL}}}\n"
+            "        \\end{center}"
+        )
+    else:
+        palomar_block = (
+            "        \\begin{center}\n"
+            "          \\small\n"
+            f"          \\textbf{{ORCID:}} {ORCID}\n"
+            "        \\end{center}"
+        )
     return textwrap.dedent(
         f"""
         \\title{{\\textbf{{{TITLE}}}}}
@@ -861,11 +876,7 @@ def build_title_page(abstract_latex: str) -> str:
 
         \\maketitle
 
-        \\begin{{center}}
-          \\small
-          \\textbf{{ORCID:}} {ORCID} \\\\
-          \\textbf{{Palomar Registration:}} {palomar_latex}
-        \\end{{center}}
+{palomar_block}
 
         \\begin{{abstract}}
         \\footnotesize
@@ -905,6 +916,7 @@ def main() -> int:
     raw = SRC.read_text(encoding="utf-8")
     body = drop_github_nav(raw)
     figure_captions = parse_figure_captions(body)
+    body = inject_model_cards(body)
     body = strip_html_comments(body)
     body = normalize_appendix_headings(body)
     abstract_md, body = extract_abstract(body)
