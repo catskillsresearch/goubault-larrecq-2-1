@@ -83,7 +83,27 @@ theorem preimage_insert_union {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
     (hf : ScottContinuous f) (W₀ : Finset (Finset D)) (S : Finset D)
     (hAbove : ∀ T ∈ profileRange M f, S ⊂ T → T ∈ W₀) :
     (profile M f ⁻¹' ((W₀ ∪ {S}) : Set (Finset D))) =
-      (profile M f ⁻¹' (W₀ : Set (Finset D))) ∪ (openA M f hf S : Set D) := sorry
+      (profile M f ⁻¹' (W₀ : Set (Finset D))) ∪ (openA M f hf S : Set D) := by
+  ext x
+  simp only [Set.mem_preimage, Set.mem_union, Finset.mem_coe, Finset.mem_union,
+    Finset.mem_singleton]
+  constructor
+  · rintro (hW₀ | hEq)
+    · exact Or.inl hW₀
+    · refine Or.inr ?_
+      change x ∈ (openA M f hf S).carrier
+      simp [openA, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage]
+      rw [hEq]
+  · rintro (hW₀ | hA)
+    · exact Or.inl hW₀
+    · have hle : S ⊆ profile M f x := by
+        change x ∈ (openA M f hf S).carrier at hA
+        simpa [openA, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage] using hA
+      rcases eq_or_lt_of_le hle with heq | hlt
+      · exact Or.inr heq.symm
+      · have hmemR : profile M f x ∈ profileRange M f :=
+          (profileRange.mem_iff M f (profile M f x)).mpr ⟨x, rfl⟩
+        exact Or.inl (hAbove (profile M f x) hmemR hlt)
 
 /-- **Subgoal** (openA): overlap of preimage and new `A_S` is `B_S`. -/
 theorem preimage_inter_eq_B {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
@@ -91,7 +111,27 @@ theorem preimage_inter_eq_B {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
     (hS_not_mem : S ∉ W₀)
     (hAbove : ∀ T ∈ profileRange M f, S ⊂ T → T ∈ W₀) :
     (profile M f ⁻¹' (W₀ : Set (Finset D))) ∩ (openA M f hf S : Set D) =
-      (openB M f hf S : Set D) := sorry
+      (openB M f hf S : Set D) := by
+  ext x
+  simp only [Set.mem_inter_iff, Set.mem_preimage, Finset.mem_coe]
+  constructor
+  · rintro ⟨hW₀, hA⟩
+    have hne : profile M f x ≠ S := fun heq => hS_not_mem (heq ▸ hW₀)
+    have hA' : S ⊆ profile M f x := by
+      change x ∈ (openA M f hf S).carrier at hA
+      simpa [openA, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage] using hA
+    change x ∈ (openB M f hf S).carrier
+    simpa [openB, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage] using
+      (Finset.ssubset_iff_subset_ne.mpr ⟨hA', hne.symm⟩)
+  · intro hB
+    have hlt : S ⊂ profile M f x := by
+      change x ∈ (openB M f hf S).carrier at hB
+      simpa [openB, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage] using hB
+    have hT : profile M f x ∈ profileRange M f :=
+      (profileRange.mem_iff M f (profile M f x)).mpr ⟨x, rfl⟩
+    refine ⟨hAbove (profile M f x) hT hlt, ?_⟩
+    change x ∈ (openA M f hf S).carrier
+    simpa [openA, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage] using le_of_lt hlt
 
 end openA
 

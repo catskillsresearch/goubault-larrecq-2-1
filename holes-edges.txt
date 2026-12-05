@@ -313,8 +313,6 @@ ContValuation -hard-> approxOp::approxOp.tendsto_along_directed
 ContValuation -hard-> approxOpReal
 ContValuation -hard-> cellC
 ContValuation -hard-> cellC::openA.antitone
-ContValuation -hard-> cellC::openA.mem_A_iff
-ContValuation -hard-> cellC::openA.mem_B_iff
 ContValuation -hard-> cellC::openA.preimage_insert_union
 ContValuation -hard-> cellC::openA.preimage_inter_eq_B
 ContValuation -hard-> cellC::openA.sdiff_B_eq_C
@@ -588,8 +586,6 @@ ContinuousDcpo -hard-> approxOp::approxOp.tendsto_along_directed
 ContinuousDcpo -hard-> approxOpReal
 ContinuousDcpo -hard-> cellC
 ContinuousDcpo -hard-> cellC::openA.antitone
-ContinuousDcpo -hard-> cellC::openA.mem_A_iff
-ContinuousDcpo -hard-> cellC::openA.mem_B_iff
 ContinuousDcpo -hard-> cellC::openA.preimage_insert_union
 ContinuousDcpo -hard-> cellC::openA.preimage_inter_eq_B
 ContinuousDcpo -hard-> cellC::openA.sdiff_B_eq_C
@@ -821,8 +817,6 @@ Dcpo -hard-> approxOp::approxOp.tendsto_along_directed
 Dcpo -hard-> approxOpReal
 Dcpo -hard-> cellC
 Dcpo -hard-> cellC::openA.antitone
-Dcpo -hard-> cellC::openA.mem_A_iff
-Dcpo -hard-> cellC::openA.mem_B_iff
 Dcpo -hard-> cellC::openA.preimage_insert_union
 Dcpo -hard-> cellC::openA.preimage_inter_eq_B
 Dcpo -hard-> cellC::openA.sdiff_B_eq_C
@@ -1033,8 +1027,6 @@ DirectedHelpers -hard-> approxOp::approxOp.tendsto_along_directed
 DirectedHelpers -hard-> approxOpReal
 DirectedHelpers -hard-> cellC
 DirectedHelpers -hard-> cellC::openA.antitone
-DirectedHelpers -hard-> cellC::openA.mem_A_iff
-DirectedHelpers -hard-> cellC::openA.mem_B_iff
 DirectedHelpers -hard-> cellC::openA.preimage_insert_union
 DirectedHelpers -hard-> cellC::openA.preimage_inter_eq_B
 DirectedHelpers -hard-> cellC::openA.sdiff_B_eq_C
@@ -1505,8 +1497,6 @@ IsFSDomain -hard-> approxOp::approxOp.tendsto_along_directed
 IsFSDomain -hard-> approxOpReal
 IsFSDomain -hard-> cellC
 IsFSDomain -hard-> cellC::openA.antitone
-IsFSDomain -hard-> cellC::openA.mem_A_iff
-IsFSDomain -hard-> cellC::openA.mem_B_iff
 IsFSDomain -hard-> cellC::openA.preimage_insert_union
 IsFSDomain -hard-> cellC::openA.preimage_inter_eq_B
 IsFSDomain -hard-> cellC::openA.sdiff_B_eq_C
@@ -1669,8 +1659,6 @@ IsFinitelySeparated -hard-> approxOp::approxOp.tendsto_along_directed
 IsFinitelySeparated -hard-> approxOpReal
 IsFinitelySeparated -hard-> cellC
 IsFinitelySeparated -hard-> cellC::openA.antitone
-IsFinitelySeparated -hard-> cellC::openA.mem_A_iff
-IsFinitelySeparated -hard-> cellC::openA.mem_B_iff
 IsFinitelySeparated -hard-> cellC::openA.preimage_insert_union
 IsFinitelySeparated -hard-> cellC::openA.preimage_inter_eq_B
 IsFinitelySeparated -hard-> cellC::openA.sdiff_B_eq_C
@@ -1832,8 +1820,6 @@ IsSimpleValuation -hard-> approxOp::approxOp.tendsto_along_directed
 IsSimpleValuation -hard-> approxOpReal
 IsSimpleValuation -hard-> cellC
 IsSimpleValuation -hard-> cellC::openA.antitone
-IsSimpleValuation -hard-> cellC::openA.mem_A_iff
-IsSimpleValuation -hard-> cellC::openA.mem_B_iff
 IsSimpleValuation -hard-> cellC::openA.preimage_insert_union
 IsSimpleValuation -hard-> cellC::openA.preimage_inter_eq_B
 IsSimpleValuation -hard-> cellC::openA.sdiff_B_eq_C
@@ -2096,8 +2082,6 @@ ProbValuation -hard-> approxOp::approxOp.tendsto_along_directed
 ProbValuation -hard-> approxOpReal
 ProbValuation -hard-> cellC
 ProbValuation -hard-> cellC::openA.antitone
-ProbValuation -hard-> cellC::openA.mem_A_iff
-ProbValuation -hard-> cellC::openA.mem_B_iff
 ProbValuation -hard-> cellC::openA.preimage_insert_union
 ProbValuation -hard-> cellC::openA.preimage_inter_eq_B
 ProbValuation -hard-> cellC::openA.sdiff_B_eq_C
@@ -2392,8 +2376,6 @@ ScottContinuous -hard-> approxOp::approxOp.tendsto_along_directed
 ScottContinuous -hard-> approxOpReal
 ScottContinuous -hard-> cellC
 ScottContinuous -hard-> cellC::openA.antitone
-ScottContinuous -hard-> cellC::openA.mem_A_iff
-ScottContinuous -hard-> cellC::openA.mem_B_iff
 ScottContinuous -hard-> cellC::openA.preimage_insert_union
 ScottContinuous -hard-> cellC::openA.preimage_inter_eq_B
 ScottContinuous -hard-> cellC::openA.sdiff_B_eq_C
@@ -2613,8 +2595,6 @@ ScottOpen -hard-> approxOp::approxOp.tendsto_along_directed
 ScottOpen -hard-> approxOpReal
 ScottOpen -hard-> cellC
 ScottOpen -hard-> cellC::openA.antitone
-ScottOpen -hard-> cellC::openA.mem_A_iff
-ScottOpen -hard-> cellC::openA.mem_B_iff
 ScottOpen -hard-> cellC::openA.preimage_insert_union
 ScottOpen -hard-> cellC::openA.preimage_inter_eq_B
 ScottOpen -hard-> cellC::openA.sdiff_B_eq_C
@@ -2841,8 +2821,6 @@ SubprobSet -hard-> approxOp::approxOp.tendsto_along_directed
 SubprobSet -hard-> approxOpReal
 SubprobSet -hard-> cellC
 SubprobSet -hard-> cellC::openA.antitone
-SubprobSet -hard-> cellC::openA.mem_A_iff
-SubprobSet -hard-> cellC::openA.mem_B_iff
 SubprobSet -hard-> cellC::openA.preimage_insert_union
 SubprobSet -hard-> cellC::openA.preimage_inter_eq_B
 SubprobSet -hard-> cellC::openA.sdiff_B_eq_C
@@ -2996,8 +2974,6 @@ SubprobValuation -hard-> approxOp::approxOp.tendsto_along_directed
 SubprobValuation -hard-> approxOpReal
 SubprobValuation -hard-> cellC
 SubprobValuation -hard-> cellC::openA.antitone
-SubprobValuation -hard-> cellC::openA.mem_A_iff
-SubprobValuation -hard-> cellC::openA.mem_B_iff
 SubprobValuation -hard-> cellC::openA.preimage_insert_union
 SubprobValuation -hard-> cellC::openA.preimage_inter_eq_B
 SubprobValuation -hard-> cellC::openA.sdiff_B_eq_C
@@ -3439,8 +3415,6 @@ WayBelow -hard-> approxOp::approxOp.tendsto_along_directed
 WayBelow -hard-> approxOpReal
 WayBelow -hard-> cellC
 WayBelow -hard-> cellC::openA.antitone
-WayBelow -hard-> cellC::openA.mem_A_iff
-WayBelow -hard-> cellC::openA.mem_B_iff
 WayBelow -hard-> cellC::openA.preimage_insert_union
 WayBelow -hard-> cellC::openA.preimage_inter_eq_B
 WayBelow -hard-> cellC::openA.sdiff_B_eq_C
@@ -4118,13 +4092,6 @@ cellC -hard-> wTent::wTent.nonneg
 cellC -hard-> wTentReal
 cellC -hard-> wTentReal::wTentReal.continuous
 cellC::openA.antitone -hard-> cellC
-cellC::openA.mem_A_iff -hard-> cellC
-cellC::openA.mem_A_iff -uses-> cellC::openA.antitone
-cellC::openA.mem_A_iff -uses-> cellC::openA.sdiff_B_eq_C
-cellC::openA.mem_A_iff -uses-> cellC::openA.subset_B_of_ssubset
-cellC::openA.mem_B_iff -hard-> cellC
-cellC::openA.mem_B_iff -uses-> cellC::openA.sdiff_B_eq_C
-cellC::openA.mem_B_iff -uses-> cellC::openA.subset_B_of_ssubset
 cellC::openA.preimage_insert_union -hard-> cellC
 cellC::openA.preimage_inter_eq_B -hard-> cellC
 cellC::openA.sdiff_B_eq_C -hard-> cellC
@@ -4580,8 +4547,6 @@ diffVal -hard-> approxOp::approxOp.tendsto_along_directed
 diffVal -hard-> approxOpReal
 diffVal -hard-> cellC
 diffVal -hard-> cellC::openA.antitone
-diffVal -hard-> cellC::openA.mem_A_iff
-diffVal -hard-> cellC::openA.mem_B_iff
 diffVal -hard-> cellC::openA.preimage_insert_union
 diffVal -hard-> cellC::openA.preimage_inter_eq_B
 diffVal -hard-> cellC::openA.sdiff_B_eq_C
@@ -4793,8 +4758,6 @@ dirac -hard-> approxOp::approxOp.tendsto_along_directed
 dirac -hard-> approxOpReal
 dirac -hard-> cellC
 dirac -hard-> cellC::openA.antitone
-dirac -hard-> cellC::openA.mem_A_iff
-dirac -hard-> cellC::openA.mem_B_iff
 dirac -hard-> cellC::openA.preimage_insert_union
 dirac -hard-> cellC::openA.preimage_inter_eq_B
 dirac -hard-> cellC::openA.sdiff_B_eq_C
@@ -5274,8 +5237,6 @@ openA -hard-> approxOp::approxOp.tendsto_along_directed
 openA -hard-> approxOpReal
 openA -hard-> cellC
 openA -hard-> cellC::openA.antitone
-openA -hard-> cellC::openA.mem_A_iff
-openA -hard-> cellC::openA.mem_B_iff
 openA -hard-> cellC::openA.preimage_insert_union
 openA -hard-> cellC::openA.preimage_inter_eq_B
 openA -hard-> cellC::openA.sdiff_B_eq_C
@@ -5416,8 +5377,6 @@ openB -hard-> approxOp::approxOp.tendsto_along_directed
 openB -hard-> approxOpReal
 openB -hard-> cellC
 openB -hard-> cellC::openA.antitone
-openB -hard-> cellC::openA.mem_A_iff
-openB -hard-> cellC::openA.mem_B_iff
 openB -hard-> cellC::openA.preimage_insert_union
 openB -hard-> cellC::openA.preimage_inter_eq_B
 openB -hard-> cellC::openA.sdiff_B_eq_C
@@ -5639,8 +5598,6 @@ preimageUpperScottOpen -hard-> approxOp::approxOp.tendsto_along_directed
 preimageUpperScottOpen -hard-> approxOpReal
 preimageUpperScottOpen -hard-> cellC
 preimageUpperScottOpen -hard-> cellC::openA.antitone
-preimageUpperScottOpen -hard-> cellC::openA.mem_A_iff
-preimageUpperScottOpen -hard-> cellC::openA.mem_B_iff
 preimageUpperScottOpen -hard-> cellC::openA.preimage_insert_union
 preimageUpperScottOpen -hard-> cellC::openA.preimage_inter_eq_B
 preimageUpperScottOpen -hard-> cellC::openA.sdiff_B_eq_C
@@ -5782,8 +5739,6 @@ profile -hard-> approxOp::approxOp.tendsto_along_directed
 profile -hard-> approxOpReal
 profile -hard-> cellC
 profile -hard-> cellC::openA.antitone
-profile -hard-> cellC::openA.mem_A_iff
-profile -hard-> cellC::openA.mem_B_iff
 profile -hard-> cellC::openA.preimage_insert_union
 profile -hard-> cellC::openA.preimage_inter_eq_B
 profile -hard-> cellC::openA.sdiff_B_eq_C
@@ -5948,8 +5903,6 @@ profileRange -hard-> approxOp::approxOp.tendsto_along_directed
 profileRange -hard-> approxOpReal
 profileRange -hard-> cellC
 profileRange -hard-> cellC::openA.antitone
-profileRange -hard-> cellC::openA.mem_A_iff
-profileRange -hard-> cellC::openA.mem_B_iff
 profileRange -hard-> cellC::openA.preimage_insert_union
 profileRange -hard-> cellC::openA.preimage_inter_eq_B
 profileRange -hard-> cellC::openA.sdiff_B_eq_C
@@ -6007,6 +5960,8 @@ profileRange -hard-> wTent::wTent.le_one
 profileRange -hard-> wTent::wTent.nonneg
 profileRange -hard-> wTentReal
 profileRange -hard-> wTentReal::wTentReal.continuous
+profileRange::profileRange.mem_iff -uses-> cellC::openA.preimage_insert_union
+profileRange::profileRange.mem_iff -uses-> cellC::openA.preimage_inter_eq_B
 profileRange::profileRange.mem_iff -hard-> profileRange
 profileRep -hard-> Component1
 profileRep -hard-> Component1::batch_reaching_list
@@ -6416,8 +6371,6 @@ pushforward -hard-> approxOp::approxOp.tendsto_along_directed
 pushforward -hard-> approxOpReal
 pushforward -hard-> cellC
 pushforward -hard-> cellC::openA.antitone
-pushforward -hard-> cellC::openA.mem_A_iff
-pushforward -hard-> cellC::openA.mem_B_iff
 pushforward -hard-> cellC::openA.preimage_insert_union
 pushforward -hard-> cellC::openA.preimage_inter_eq_B
 pushforward -hard-> cellC::openA.sdiff_B_eq_C

@@ -659,13 +659,11 @@
   ],
   "cellC::openA.preimage_insert_union": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "cellC::openA.preimage_inter_eq_B": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1007,5 +1005,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T04:39:35Z"
+ "generated": "2026-12-05T04:40:34Z"
 }
