@@ -273,6 +273,7 @@ ContValuation -hard-> Misc
 ContValuation -hard-> Misc::mul_log_div_le_sub
 ContValuation -hard-> ProbValuation
 ContValuation -hard-> ProfileData
+ContValuation -hard-> ProfileData::ProfileData.B_sub_A
 ContValuation -hard-> SubprobSet
 ContValuation -hard-> SubprobSet::SubprobSet.isLowerSet
 ContValuation -hard-> SubprobValuation
@@ -539,6 +540,7 @@ ContinuousDcpo -hard-> Main::prob_retract_of_subprob
 ContinuousDcpo -hard-> Misc
 ContinuousDcpo -hard-> Misc::mul_log_div_le_sub
 ContinuousDcpo -hard-> ProfileData
+ContinuousDcpo -hard-> ProfileData::ProfileData.B_sub_A
 ContinuousDcpo -hard-> ScottOpen
 ContinuousDcpo -hard-> ScottOpen::ScottOpen.compl_finset_Iic
 ContinuousDcpo -hard-> ScottOpen::ScottOpen.eq_iUnion_wayBelow
@@ -766,6 +768,7 @@ Dcpo -hard-> Misc
 Dcpo -hard-> Misc::mul_log_div_le_sub
 Dcpo -hard-> ProbValuation
 Dcpo -hard-> ProfileData
+Dcpo -hard-> ProfileData::ProfileData.B_sub_A
 Dcpo -hard-> ScottContinuous
 Dcpo -hard-> ScottContinuous::ScottContinuous.comp
 Dcpo -hard-> ScottOpen
@@ -989,6 +992,7 @@ DirectedHelpers -hard-> Main::prob_retract_of_subprob
 DirectedHelpers -hard-> Misc
 DirectedHelpers -hard-> Misc::mul_log_div_le_sub
 DirectedHelpers -hard-> ProfileData
+DirectedHelpers -hard-> ProfileData::ProfileData.B_sub_A
 DirectedHelpers -hard-> ScottOpen
 DirectedHelpers -hard-> ScottOpen::ScottOpen.compl_finset_Iic
 DirectedHelpers -hard-> ScottOpen::ScottOpen.eq_iUnion_wayBelow
@@ -1465,6 +1469,7 @@ IsFSDomain -hard-> Main::prob_retract_of_subprob
 IsFSDomain -hard-> Misc
 IsFSDomain -hard-> Misc::mul_log_div_le_sub
 IsFSDomain -hard-> ProfileData
+IsFSDomain -hard-> ProfileData::ProfileData.B_sub_A
 IsFSDomain -hard-> SubprobSet
 IsFSDomain -hard-> SubprobSet::SubprobSet.isLowerSet
 IsFSDomain -hard-> SubprobValuation
@@ -1634,6 +1639,7 @@ IsFinitelySeparated -hard-> Main::prob_retract_of_subprob
 IsFinitelySeparated -hard-> Misc
 IsFinitelySeparated -hard-> Misc::mul_log_div_le_sub
 IsFinitelySeparated -hard-> ProfileData
+IsFinitelySeparated -hard-> ProfileData::ProfileData.B_sub_A
 IsFinitelySeparated -hard-> SubprobSet
 IsFinitelySeparated -hard-> SubprobSet::SubprobSet.isLowerSet
 IsFinitelySeparated -hard-> TentParams
@@ -1794,6 +1800,7 @@ IsSimpleValuation -hard-> Main::prob_retract_of_subprob
 IsSimpleValuation -hard-> Misc
 IsSimpleValuation -hard-> Misc::mul_log_div_le_sub
 IsSimpleValuation -hard-> ProfileData
+IsSimpleValuation -hard-> ProfileData::ProfileData.B_sub_A
 IsSimpleValuation -hard-> SubprobValuation
 IsSimpleValuation -hard-> SubprobValuation::SubprobSet.closed_dSup
 IsSimpleValuation -hard-> SubprobValuation::SubprobValuation.eq_subtype
@@ -2063,6 +2070,7 @@ ProbValuation -hard-> Main::prob_retract_of_subprob
 ProbValuation -hard-> Misc
 ProbValuation -hard-> Misc::mul_log_div_le_sub
 ProbValuation -hard-> ProfileData
+ProbValuation -hard-> ProfileData::ProfileData.B_sub_A
 ProbValuation -hard-> TentParams
 ProbValuation -hard-> TentParams::TentParams.K0_lt_K
 ProbValuation -hard-> TentParams::TentParams.K0_pos
@@ -2288,6 +2296,8 @@ ProfileData -hard-> wTent::wTent.le_one
 ProfileData -hard-> wTent::wTent.nonneg
 ProfileData -hard-> wTentReal
 ProfileData -hard-> wTentReal::wTentReal.continuous
+ProfileData::ProfileData.B_sub_A -hard-> ProfileData
+ProfileData::ProfileData.B_sub_A -uses-> cellVal
 ScottContinuous -hard-> Component1
 ScottContinuous -hard-> Component1::batch_reaching_list
 ScottContinuous -hard-> Component1::component1_square_saturation
@@ -2348,6 +2358,7 @@ ScottContinuous -hard-> Main::prob_retract_of_subprob
 ScottContinuous -hard-> Misc
 ScottContinuous -hard-> Misc::mul_log_div_le_sub
 ScottContinuous -hard-> ProfileData
+ScottContinuous -hard-> ProfileData::ProfileData.B_sub_A
 ScottContinuous -hard-> ScottOpen
 ScottContinuous -hard-> ScottOpen::ScottOpen.compl_finset_Iic
 ScottContinuous -hard-> ScottOpen::ScottOpen.eq_iUnion_wayBelow
@@ -2573,6 +2584,7 @@ ScottOpen -hard-> Misc
 ScottOpen -hard-> Misc::mul_log_div_le_sub
 ScottOpen -hard-> ProbValuation
 ScottOpen -hard-> ProfileData
+ScottOpen -hard-> ProfileData::ProfileData.B_sub_A
 ScottOpen -hard-> SubprobSet
 ScottOpen -hard-> SubprobSet::SubprobSet.isLowerSet
 ScottOpen -hard-> SubprobValuation
@@ -2803,6 +2815,7 @@ SubprobSet -hard-> Main::prob_retract_of_subprob
 SubprobSet -hard-> Misc
 SubprobSet -hard-> Misc::mul_log_div_le_sub
 SubprobSet -hard-> ProfileData
+SubprobSet -hard-> ProfileData::ProfileData.B_sub_A
 SubprobSet -hard-> SubprobValuation
 SubprobSet -hard-> SubprobValuation::SubprobSet.closed_dSup
 SubprobSet -hard-> SubprobValuation::SubprobValuation.eq_subtype
@@ -2963,6 +2976,7 @@ SubprobValuation -hard-> Main::prob_retract_of_subprob
 SubprobValuation -hard-> Misc
 SubprobValuation -hard-> Misc::mul_log_div_le_sub
 SubprobValuation -hard-> ProfileData
+SubprobValuation -hard-> ProfileData::ProfileData.B_sub_A
 SubprobValuation -hard-> TentParams
 SubprobValuation -hard-> TentParams::TentParams.K0_lt_K
 SubprobValuation -hard-> TentParams::TentParams.K0_pos
@@ -3390,6 +3404,7 @@ WayBelow -hard-> Main::prob_retract_of_subprob
 WayBelow -hard-> Misc
 WayBelow -hard-> Misc::mul_log_div_le_sub
 WayBelow -hard-> ProfileData
+WayBelow -hard-> ProfileData::ProfileData.B_sub_A
 WayBelow -hard-> ScottOpen
 WayBelow -hard-> ScottOpen::ScottOpen.compl_finset_Iic
 WayBelow -hard-> ScottOpen::ScottOpen.eq_iUnion_wayBelow
@@ -3658,6 +3673,7 @@ anchor -hard-> Main::prob_retract_of_subprob
 anchor -hard-> Misc
 anchor -hard-> Misc::mul_log_div_le_sub
 anchor -hard-> ProfileData
+anchor -hard-> ProfileData::ProfileData.B_sub_A
 anchor -hard-> TentParams
 anchor -hard-> TentParams::TentParams.K0_lt_K
 anchor -hard-> TentParams::TentParams.K0_pos
@@ -4048,6 +4064,7 @@ cellC -hard-> Main::prob_retract_of_subprob
 cellC -hard-> Misc
 cellC -hard-> Misc::mul_log_div_le_sub
 cellC -hard-> ProfileData
+cellC -hard-> ProfileData::ProfileData.B_sub_A
 cellC -hard-> TentParams
 cellC -hard-> TentParams::TentParams.K0_lt_K
 cellC -hard-> TentParams::TentParams.K0_pos
@@ -4553,6 +4570,7 @@ diffVal -hard-> Main::prob_retract_of_subprob
 diffVal -hard-> Misc
 diffVal -hard-> Misc::mul_log_div_le_sub
 diffVal -hard-> ProfileData
+diffVal -hard-> ProfileData::ProfileData.B_sub_A
 diffVal -hard-> TentParams
 diffVal -hard-> TentParams::TentParams.K0_lt_K
 diffVal -hard-> TentParams::TentParams.K0_pos
@@ -4766,6 +4784,7 @@ dirac -hard-> Main::prob_retract_of_subprob
 dirac -hard-> Misc
 dirac -hard-> Misc::mul_log_div_le_sub
 dirac -hard-> ProfileData
+dirac -hard-> ProfileData::ProfileData.B_sub_A
 dirac -hard-> TentParams
 dirac -hard-> TentParams::TentParams.K0_lt_K
 dirac -hard-> TentParams::TentParams.K0_pos
@@ -5247,6 +5266,7 @@ openA -hard-> Main::prob_retract_of_subprob
 openA -hard-> Misc
 openA -hard-> Misc::mul_log_div_le_sub
 openA -hard-> ProfileData
+openA -hard-> ProfileData::ProfileData.B_sub_A
 openA -hard-> TentParams
 openA -hard-> TentParams::TentParams.K0_lt_K
 openA -hard-> TentParams::TentParams.K0_pos
@@ -5389,6 +5409,7 @@ openB -hard-> Main::prob_retract_of_subprob
 openB -hard-> Misc
 openB -hard-> Misc::mul_log_div_le_sub
 openB -hard-> ProfileData
+openB -hard-> ProfileData::ProfileData.B_sub_A
 openB -hard-> TentParams
 openB -hard-> TentParams::TentParams.K0_lt_K
 openB -hard-> TentParams::TentParams.K0_pos
@@ -5612,6 +5633,7 @@ preimageUpperScottOpen -hard-> Main::prob_retract_of_subprob
 preimageUpperScottOpen -hard-> Misc
 preimageUpperScottOpen -hard-> Misc::mul_log_div_le_sub
 preimageUpperScottOpen -hard-> ProfileData
+preimageUpperScottOpen -hard-> ProfileData::ProfileData.B_sub_A
 preimageUpperScottOpen -hard-> TentParams
 preimageUpperScottOpen -hard-> TentParams::TentParams.K0_lt_K
 preimageUpperScottOpen -hard-> TentParams::TentParams.K0_pos
@@ -5755,6 +5777,7 @@ profile -hard-> Main::prob_retract_of_subprob
 profile -hard-> Misc
 profile -hard-> Misc::mul_log_div_le_sub
 profile -hard-> ProfileData
+profile -hard-> ProfileData::ProfileData.B_sub_A
 profile -hard-> TentParams
 profile -hard-> TentParams::TentParams.K0_lt_K
 profile -hard-> TentParams::TentParams.K0_pos
@@ -5927,6 +5950,7 @@ profileRange -hard-> Main::prob_retract_of_subprob
 profileRange -hard-> Misc
 profileRange -hard-> Misc::mul_log_div_le_sub
 profileRange -hard-> ProfileData
+profileRange -hard-> ProfileData::ProfileData.B_sub_A
 profileRange -hard-> TentParams
 profileRange -hard-> TentParams::TentParams.K0_lt_K
 profileRange -hard-> TentParams::TentParams.K0_pos
@@ -6077,6 +6101,7 @@ profileRep -hard-> Main::prob_retract_of_subprob
 profileRep -hard-> Misc
 profileRep -hard-> Misc::mul_log_div_le_sub
 profileRep -hard-> ProfileData
+profileRep -hard-> ProfileData::ProfileData.B_sub_A
 profileRep -hard-> TentParams
 profileRep -hard-> TentParams::TentParams.K0_lt_K
 profileRep -hard-> TentParams::TentParams.K0_pos
@@ -6404,6 +6429,7 @@ pushforward -hard-> Main::prob_retract_of_subprob
 pushforward -hard-> Misc
 pushforward -hard-> Misc::mul_log_div_le_sub
 pushforward -hard-> ProfileData
+pushforward -hard-> ProfileData::ProfileData.B_sub_A
 pushforward -hard-> TentParams
 pushforward -hard-> TentParams::TentParams.K0_lt_K
 pushforward -hard-> TentParams::TentParams.K0_pos

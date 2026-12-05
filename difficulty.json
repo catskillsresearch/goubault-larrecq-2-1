@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:45:12Z",
+ "updated": "2026-12-05T04:46:09Z",
  "formula": "Quick heuristic difficulty ranking of unfinished subgoals (no proving, no Lean runs).\n\nEach open or blocked subgoal gets a 0–100 score from cheap static features of its Lean statement\nand docstring, and a tier T1 (trivial) … T5 (major theorem):\n\n  score = 10 (base)\n        + length   min(30, tokens / 6)          statement size\n        + binders  min(15, 1.5 · #∀∃∑∫⨆⨅⋃fun)   quantifier / binder load\n        + uses     min(20, 4 · #cited subgoals)  how many other subgoals it assembles\n        + depth    min(15, 1.5 · #unfinished subgoals reachable only transitively through cited\n                   subgoals)  how much unfinished theory sits underneath it\n        + heavy    30 if it names a big theorem or theory (BDG, Fukushima, Riesz, Hausdorff,\n                   stopping times / first exit times, joint measurability, …),\n                   +10 more if the docstring cites a reference ([AM71], [Fuk93], …) or says\n                   \"standard\"; +10 for an assembly step (\"assembly\", \"proof\")\n        − light    15 if it looks like bookkeeping (coord, mono, congr, measurable, a.e.\n                   transfer, linearity, monotonicity, subsequence, trivial cases) and names no\n                   heavy theory\n  clamped to [0, 100].  Tiers: T1 < 20 ≤ T2 < 35 ≤ T3 < 55 ≤ T4 < 75 ≤ T5.",
  "counts": {
   "open": {
@@ -10,7 +10,7 @@
    "T5": 0
   },
   "blocked": {
-   "T1": 41,
+   "T1": 39,
    "T2": 9,
    "T3": 22,
    "T4": 6,
@@ -19,13 +19,13 @@
  },
  "open": [
   {
-   "id": "cellVal::cellVal.le_A",
-   "score": 16.5,
+   "id": "TentParams::TentParams.K0_lt_K",
+   "score": 11.8,
    "tier": "T1",
    "tierName": "trivial",
-   "reason": "39 tokens; 0 binders; cites 0",
+   "reason": "11 tokens; 0 binders; cites 0",
    "features": {
-    "tokens": 39,
+    "tokens": 11,
     "binders": 0,
     "uses": 0,
     "deep": 0,
@@ -34,16 +34,16 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of cellVal"
+   "paper": "subgoal of log-tent parameters (Component 4)"
   },
   {
-   "id": "cellVal::cellVal.univ",
-   "score": 16.5,
+   "id": "TentParams::TentParams.a_lt_a1",
+   "score": 11.8,
    "tier": "T1",
    "tierName": "trivial",
-   "reason": "39 tokens; 0 binders; cites 0",
+   "reason": "11 tokens; 0 binders; cites 0",
    "features": {
-    "tokens": 39,
+    "tokens": 11,
     "binders": 0,
     "uses": 0,
     "deep": 0,
@@ -52,7 +52,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of cellVal"
+   "paper": "subgoal of log-tent parameters (Component 4)"
   }
  ],
  "blocked": [
@@ -289,42 +289,6 @@
     "light": false
    },
    "paper": "subgoal of Component 3: cell valuations"
-  },
-  {
-   "id": "TentParams::TentParams.K0_lt_K",
-   "score": 11.8,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "11 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 11,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of log-tent parameters (Component 4)"
-  },
-  {
-   "id": "TentParams::TentParams.a_lt_a1",
-   "score": 11.8,
-   "tier": "T1",
-   "tierName": "trivial",
-   "reason": "11 tokens; 0 binders; cites 0",
-   "features": {
-    "tokens": 11,
-    "binders": 0,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of log-tent parameters (Component 4)"
   },
   {
    "id": "clamp::clamp.continuous",

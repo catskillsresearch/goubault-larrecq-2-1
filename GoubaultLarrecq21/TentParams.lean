@@ -51,11 +51,19 @@ namespace TentParams
 noncomputable def a1 (p : TentParams) : ℝ := p.a * Real.exp (1 / p.b)
 noncomputable def K (p : TentParams) : ℝ := p.K0 * Real.exp (1 / p.b)
 
-theorem a_lt_a1 (p : TentParams) : p.a < p.a1 := sorry
+/-- **Subgoal** (TentParams): `a < a₁` since `a₁ = a · e^(1/b)`. -/
+theorem a_lt_a1 (p : TentParams) : p.a < p.a1 := by
+  dsimp [a1]
+  refine (lt_mul_iff_one_lt_right p.ha).mpr ?_
+  simpa using Real.one_lt_exp_iff.mpr (div_pos one_pos p.hb)
 theorem a1_pos (p : TentParams) : 0 < p.a1 := lt_trans p.ha p.a_lt_a1
 theorem K0_pos (p : TentParams) : 0 < p.K0 := lt_of_lt_of_le p.a1_pos p.hK0
 theorem a_lt_K0 (p : TentParams) : p.a < p.K0 := lt_of_lt_of_le p.a_lt_a1 p.hK0
-theorem K0_lt_K (p : TentParams) : p.K0 < p.K := sorry
+/-- **Subgoal** (TentParams): `K₀ < K` since `K = K₀ · e^(1/b)`. -/
+theorem K0_lt_K (p : TentParams) : p.K0 < p.K := by
+  dsimp [K]
+  refine (lt_mul_iff_one_lt_right (K0_pos p)).mpr ?_
+  simpa using Real.one_lt_exp_iff.mpr (div_pos one_pos p.hb)
 theorem K_pos (p : TentParams) : 0 < p.K := lt_trans p.K0_pos p.K0_lt_K
 
 end TentParams

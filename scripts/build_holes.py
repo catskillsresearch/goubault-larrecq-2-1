@@ -99,6 +99,7 @@ VERIFIED: set[str] = {
     "Component2",
     "ProfileData",
     "cellVal",
+    "TentParams",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

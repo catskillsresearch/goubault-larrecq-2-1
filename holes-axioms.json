@@ -467,6 +467,11 @@
   "Misc::mul_log_div_le_sub": [
    "sorryAx"
   ],
+  "ProfileData::ProfileData.B_sub_A": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "ScottContinuous::ScottContinuous.comp": [
    "propext",
    "Quot.sound"
@@ -693,13 +698,11 @@
   ],
   "cellVal::cellVal.le_A": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "cellVal::cellVal.univ": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1018,5 +1021,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T04:45:11Z"
+ "generated": "2026-12-05T04:46:08Z"
 }

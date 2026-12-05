@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T04:45:12Z",
+ "updated": "2026-12-05T04:46:09Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 105,
+ "sorryCount": 102,
  "counts": {
   "open": 2,
-  "blocked": 112,
+  "blocked": 109,
   "provisional": 6,
-  "done": 153
+  "done": 157
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 34,
+  "blocked": 33,
   "provisional": 1,
-  "done": 27
+  "done": 28
  },
  "subgoalCounts": {
   "open": 2,
-  "blocked": 78,
+  "blocked": 76,
   "provisional": 5,
-  "done": 126
+  "done": 129
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -64,6 +64,7 @@
   "Main::V_one_twoPoint_not_FS",
   "Main::prob_retract_of_subprob",
   "Misc::mul_log_div_le_sub",
+  "ProfileData::ProfileData.B_sub_A",
   "ScottOpen::ScottOpen.finsetInter_carrier",
   "ScottOpen::ScottOpen.finsetUnion_carrier",
   "ScottOpen::ScottOpen.wayBelow_mem",
@@ -93,8 +94,6 @@
   "approxOp::approxOp.mono_simple",
   "approxOp::approxOp.mono_upward_move",
   "approxOp::approxOp.tendsto_along_directed",
-  "cellVal::cellVal.le_A",
-  "cellVal::cellVal.univ",
   "clamp::clamp.continuous",
   "clamp::clamp.ofReal_le",
   "eta::eta.nonneg",
@@ -232,7 +231,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -343,7 +341,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -475,7 +472,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -592,7 +588,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -975,7 +970,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -1093,7 +1087,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -1224,7 +1217,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -1358,7 +1350,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -1491,7 +1482,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -1624,7 +1614,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -1755,7 +1744,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -1886,7 +1874,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -2024,7 +2011,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -2141,7 +2127,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -2277,7 +2262,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -2417,7 +2401,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -2553,7 +2536,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -2708,7 +2690,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -2827,7 +2808,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -2965,7 +2945,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -3100,7 +3079,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -3240,7 +3218,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -3377,7 +3354,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -3512,7 +3488,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -3649,7 +3624,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -3784,7 +3758,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -3919,7 +3892,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -4064,7 +4036,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -4188,7 +4159,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -4329,7 +4299,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -4468,7 +4437,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -4605,7 +4573,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -4742,7 +4709,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -6039,7 +6005,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlus",
@@ -6117,7 +6082,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlus",
@@ -6221,7 +6185,6 @@
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "cellVal",
     "clamp",
     "clamp::clamp.continuous",
     "psiReal",
@@ -6321,7 +6284,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlus",
@@ -6417,7 +6379,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlus",
@@ -6501,7 +6462,6 @@
     "FPlusReal::FPlusReal.continuous",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "wPlusReal",
     "wTentReal"
@@ -6576,7 +6536,6 @@
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "cellVal",
     "clamp",
     "clamp::clamp.continuous",
     "wPlusReal",
@@ -8119,7 +8078,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -8245,7 +8203,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -8387,7 +8344,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -8529,7 +8485,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -8668,7 +8623,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -8810,7 +8764,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -8933,7 +8886,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -9042,7 +8994,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -9115,7 +9066,8 @@
    "sorryCount": 0,
    "holes": [],
    "declKinds": {
-    "structure": 1
+    "structure": 1,
+    "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
@@ -9130,6 +9082,7 @@
     "IsFinitelySeparated",
     "IsSimpleValuation",
     "ProbValuation",
+    "ProfileData::ProfileData.B_sub_A",
     "ScottContinuous",
     "ScottOpen",
     "SubprobSet",
@@ -9151,6 +9104,59 @@
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "ProfileData::ProfileData.B_sub_A",
+   "label": "B_sub_A",
+   "kind": "subgoal",
+   "section": "Profile",
+   "sectionTitle": "Profile–anchor decomposition",
+   "paper": "subgoal of profile–anchor data (Component 2)",
+   "parentGoal": "ProfileData",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/ProfileData.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "WayBelow",
+    "anchor",
+    "cellC",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "profileRep",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: ProfileData.B_sub_A — subgoal of profile–anchor data (Component 2) (in ProfileData) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "ScottContinuous",
@@ -9825,8 +9831,7 @@
     "TentParams::TentParams.K_pos",
     "TentParams::TentParams.a1_pos",
     "TentParams::TentParams.a_lt_K0",
-    "TentParams::TentParams.a_lt_a1",
-    "cellVal"
+    "TentParams::TentParams.a_lt_a1"
    ],
    "detail": "2 sorry: a_lt_a1, K0_lt_K"
   },
@@ -9856,7 +9861,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -9885,9 +9890,7 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "cellVal"
-   ],
+   "blockers": [],
    "detail": "sorry: TentParams.K0_lt_K — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 11.8,
@@ -9959,9 +9962,7 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "cellVal"
-   ],
+   "blockers": [],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K0_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
@@ -10017,9 +10018,7 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "cellVal"
-   ],
+   "blockers": [],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
@@ -10075,9 +10074,7 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "cellVal"
-   ],
+   "blockers": [],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a1_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
@@ -10133,9 +10130,7 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "cellVal"
-   ],
+   "blockers": [],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a_lt_K0 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
   },
   {
@@ -10164,7 +10159,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10193,9 +10188,7 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "cellVal"
-   ],
+   "blockers": [],
    "detail": "sorry: TentParams.a_lt_a1 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 11.8,
@@ -10270,7 +10263,6 @@
    "blockers": [
     "TentParams",
     "WPlusReal::WPlusReal.continuous",
-    "cellVal",
     "clamp",
     "wPlusReal",
     "wTentReal"
@@ -10341,7 +10333,6 @@
    ],
    "blockers": [
     "TentParams",
-    "cellVal",
     "clamp",
     "clamp::clamp.continuous",
     "wPlusReal",
@@ -10545,7 +10536,6 @@
     "anchorBound",
     "anchorCoeff",
     "approxOp",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -11003,7 +10993,6 @@
     "WPlusReal",
     "anchorCoeff",
     "approxOp",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -11085,7 +11074,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "eta",
     "kappa",
@@ -11206,7 +11194,6 @@
     "approxOp::approxOp.mono_simple",
     "approxOp::approxOp.mono_upward_move",
     "approxOp::approxOp.tendsto_along_directed",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -11301,7 +11288,6 @@
     "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -11413,7 +11399,6 @@
     "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -11525,7 +11510,6 @@
     "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -11638,7 +11622,6 @@
     "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -11750,7 +11733,6 @@
     "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -11863,7 +11845,6 @@
     "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -11981,7 +11962,6 @@
     "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -12094,7 +12074,6 @@
     "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -12206,7 +12185,6 @@
     "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -12318,7 +12296,6 @@
     "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -12430,7 +12407,6 @@
     "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -12542,7 +12518,6 @@
     "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -12653,7 +12628,6 @@
     "anchorBound",
     "anchorCoeff",
     "approxOp",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -13050,7 +13024,6 @@
     "anchorCoeff",
     "approxOp",
     "approxOpReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -13075,20 +13048,16 @@
    "sectionTitle": "Continuous valuations",
    "paper": null,
    "file": "GoubaultLarrecq21/cellVal.lean",
-   "sorryCount": 3,
-   "holes": [
-    "cellVal",
-    "univ",
-    "le_A"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
     "theorem": 2
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13099,6 +13068,7 @@
     "IsSimpleValuation",
     "ProbValuation",
     "ProfileData",
+    "ProfileData::ProfileData.B_sub_A",
     "ScottContinuous",
     "ScottOpen",
     "SubprobSet",
@@ -13118,11 +13088,8 @@
     "profileRep",
     "pushforward"
    ],
-   "blockers": [
-    "cellVal::cellVal.le_A",
-    "cellVal::cellVal.univ"
-   ],
-   "detail": "3 sorry: cellVal, univ, le_A"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "cellVal::cellVal.le_A",
@@ -13132,25 +13099,22 @@
    "sectionTitle": "Continuous valuations",
    "paper": "subgoal of cellVal",
    "parentGoal": "cellVal",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/cellVal.lean",
-   "sorryCount": 1,
-   "holes": [
-    "cellVal.le_A"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (cellVal): each open mass is bounded by `μ(A_S)`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13179,23 +13143,7 @@
     "pushforward"
    ],
    "blockers": [],
-   "detail": "sorry: cellVal.le_A — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 16.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "39 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 39,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: cellVal.le_A — subgoal of cellVal (in cellVal) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "cellVal::cellVal.univ",
@@ -13205,25 +13153,22 @@
    "sectionTitle": "Continuous valuations",
    "paper": "subgoal of cellVal",
    "parentGoal": "cellVal",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/cellVal.lean",
-   "sorryCount": 1,
-   "holes": [
-    "cellVal.univ"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (cellVal): mass on the whole domain is `μ(A_S) - μ(B_S)`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13252,23 +13197,7 @@
     "pushforward"
    ],
    "blockers": [],
-   "detail": "sorry: cellVal.univ — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 16.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "39 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 39,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: cellVal.univ — subgoal of cellVal (in cellVal) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "clamp",
@@ -13324,7 +13253,6 @@
    ],
    "blockers": [
     "TentParams",
-    "cellVal",
     "clamp::clamp.continuous",
     "clamp::clamp.ofReal_le"
    ],
@@ -13387,8 +13315,7 @@
     "pushforward"
    ],
    "blockers": [
-    "TentParams",
-    "cellVal"
+    "TentParams"
    ],
    "detail": "sorry: clamp.continuous — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -13465,8 +13392,7 @@
     "pushforward"
    ],
    "blockers": [
-    "TentParams",
-    "cellVal"
+    "TentParams"
    ],
    "detail": "sorry: clamp.ofReal_le — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -13554,7 +13480,6 @@
     "TentParams",
     "WPlusReal",
     "anchorCoeff",
-    "cellVal",
     "clamp",
     "eta",
     "kappa",
@@ -14083,7 +14008,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "eta::eta.nonneg",
     "eta::eta.one_sub_pos",
@@ -14171,7 +14095,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiBuf",
     "psiReal",
@@ -14271,7 +14194,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiBuf",
     "psiReal",
@@ -14369,7 +14291,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiBuf",
     "psiReal",
@@ -14467,7 +14388,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiBuf",
     "psiReal",
@@ -14569,7 +14489,6 @@
     "anchorBound",
     "anchorCoeff",
     "approxOp",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -14661,7 +14580,6 @@
     "anchorBound",
     "anchorCoeff",
     "approxOp",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -14759,7 +14677,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -14840,7 +14757,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "eta",
     "psiBuf",
@@ -16010,7 +15926,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiBuf::TentParams.zero_le_a_vanishes",
     "psiBuf::psiBuf.bound",
@@ -16095,7 +16010,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlus",
@@ -16193,7 +16107,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlus",
@@ -16301,7 +16214,6 @@
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "cellVal",
     "clamp",
     "clamp::clamp.continuous",
     "psiReal",
@@ -16407,7 +16319,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlus",
@@ -16503,7 +16414,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlus",
@@ -16588,7 +16498,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal::psiReal.continuous",
     "wPlusReal",
@@ -16668,7 +16577,6 @@
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "cellVal",
     "clamp",
     "clamp::clamp.continuous",
     "wPlusReal",
@@ -16819,7 +16727,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "eta",
     "kappa",
@@ -16897,7 +16804,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "eta",
     "kappa",
@@ -17001,7 +16907,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -17115,7 +17020,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -17240,7 +17144,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -17368,7 +17271,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -17496,7 +17398,6 @@
     "approxOp",
     "approxOpReal",
     "cellPushReal",
-    "cellVal",
     "clamp",
     "coeffMax",
     "eta",
@@ -17675,7 +17576,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlus::wPlus.continuous",
@@ -17761,7 +17661,6 @@
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "cellVal",
     "clamp",
     "clamp::clamp.continuous",
     "psiReal",
@@ -17855,7 +17754,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlusReal",
@@ -17947,7 +17845,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlusReal",
@@ -18037,7 +17934,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlusReal",
@@ -18114,7 +18010,6 @@
    ],
    "blockers": [
     "TentParams",
-    "cellVal",
     "clamp",
     "wPlusReal::wPlusReal.continuous"
    ],
@@ -18180,7 +18075,6 @@
    ],
    "blockers": [
     "TentParams",
-    "cellVal",
     "clamp",
     "clamp::clamp.continuous"
    ],
@@ -18269,7 +18163,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlus",
@@ -18358,7 +18251,6 @@
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
-    "cellVal",
     "clamp",
     "clamp::clamp.continuous",
     "psiReal",
@@ -18456,7 +18348,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlus",
@@ -18552,7 +18443,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlus",
@@ -18646,7 +18536,6 @@
     "FPlusReal",
     "TentParams",
     "WPlusReal",
-    "cellVal",
     "clamp",
     "psiReal",
     "wPlus",
@@ -18726,7 +18615,6 @@
    ],
    "blockers": [
     "TentParams",
-    "cellVal",
     "clamp",
     "wPlusReal",
     "wTentReal::wTentReal.continuous"
@@ -18795,7 +18683,6 @@
    ],
    "blockers": [
     "TentParams",
-    "cellVal",
     "clamp",
     "clamp::clamp.continuous",
     "wPlusReal",
@@ -20193,6 +20080,11 @@
   },
   {
    "from": "ContValuation",
+   "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "SubprobSet",
    "kind": "hard"
   },
@@ -21523,6 +21415,11 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "ScottOpen",
    "kind": "hard"
   },
@@ -22658,6 +22555,11 @@
   },
   {
    "from": "Dcpo",
+   "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "ScottContinuous",
    "kind": "hard"
   },
@@ -23769,6 +23671,11 @@
   {
    "from": "DirectedHelpers",
    "to": "ProfileData",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "ProfileData::ProfileData.B_sub_A",
    "kind": "hard"
   },
   {
@@ -26153,6 +26060,11 @@
   },
   {
    "from": "IsFSDomain",
+   "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
    "to": "SubprobSet",
    "kind": "hard"
   },
@@ -26998,6 +26910,11 @@
   },
   {
    "from": "IsFinitelySeparated",
+   "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
    "to": "SubprobSet",
    "kind": "hard"
   },
@@ -27794,6 +27711,11 @@
   {
    "from": "IsSimpleValuation",
    "to": "ProfileData",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "ProfileData::ProfileData.B_sub_A",
    "kind": "hard"
   },
   {
@@ -29143,6 +29065,11 @@
   },
   {
    "from": "ProbValuation",
+   "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -30267,6 +30194,16 @@
    "kind": "hard"
   },
   {
+   "from": "ProfileData::ProfileData.B_sub_A",
+   "to": "ProfileData",
+   "kind": "subgoal"
+  },
+  {
+   "from": "ProfileData::ProfileData.B_sub_A",
+   "to": "cellVal",
+   "kind": "uses"
+  },
+  {
    "from": "ScottContinuous",
    "to": "Component1",
    "kind": "hard"
@@ -30564,6 +30501,11 @@
   {
    "from": "ScottContinuous",
    "to": "ProfileData",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "ProfileData::ProfileData.B_sub_A",
    "kind": "hard"
   },
   {
@@ -31689,6 +31631,11 @@
   {
    "from": "ScottOpen",
    "to": "ProfileData",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "ProfileData::ProfileData.B_sub_A",
    "kind": "hard"
   },
   {
@@ -32843,6 +32790,11 @@
   },
   {
    "from": "SubprobSet",
+   "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
    "to": "SubprobValuation",
    "kind": "hard"
   },
@@ -33639,6 +33591,11 @@
   {
    "from": "SubprobValuation",
    "to": "ProfileData",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
+   "to": "ProfileData::ProfileData.B_sub_A",
    "kind": "hard"
   },
   {
@@ -35778,6 +35735,11 @@
   },
   {
    "from": "WayBelow",
+   "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "ScottOpen",
    "kind": "hard"
   },
@@ -37114,6 +37076,11 @@
   {
    "from": "anchor",
    "to": "ProfileData",
+   "kind": "hard"
+  },
+  {
+   "from": "anchor",
+   "to": "ProfileData::ProfileData.B_sub_A",
    "kind": "hard"
   },
   {
@@ -39064,6 +39031,11 @@
   {
    "from": "cellC",
    "to": "ProfileData",
+   "kind": "hard"
+  },
+  {
+   "from": "cellC",
+   "to": "ProfileData::ProfileData.B_sub_A",
    "kind": "hard"
   },
   {
@@ -41593,6 +41565,11 @@
   },
   {
    "from": "diffVal",
+   "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -42654,6 +42631,11 @@
   {
    "from": "dirac",
    "to": "ProfileData",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "ProfileData::ProfileData.B_sub_A",
    "kind": "hard"
   },
   {
@@ -45063,6 +45045,11 @@
   },
   {
    "from": "openA",
+   "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -45769,6 +45756,11 @@
   {
    "from": "openB",
    "to": "ProfileData",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "ProfileData::ProfileData.B_sub_A",
    "kind": "hard"
   },
   {
@@ -46888,6 +46880,11 @@
   },
   {
    "from": "preimageUpperScottOpen",
+   "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -47599,6 +47596,11 @@
   {
    "from": "profile",
    "to": "ProfileData",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "ProfileData::ProfileData.B_sub_A",
    "kind": "hard"
   },
   {
@@ -48463,6 +48465,11 @@
   },
   {
    "from": "profileRange",
+   "to": "ProfileData::ProfileData.B_sub_A",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -49209,6 +49216,11 @@
   {
    "from": "profileRep",
    "to": "ProfileData",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRep",
+   "to": "ProfileData::ProfileData.B_sub_A",
    "kind": "hard"
   },
   {
@@ -50844,6 +50856,11 @@
   {
    "from": "pushforward",
    "to": "ProfileData",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "ProfileData::ProfileData.B_sub_A",
    "kind": "hard"
   },
   {
@@ -55396,6 +55413,10 @@
    "to": "cellVal::cellVal.univ"
   },
   {
+   "from": "ProfileData::ProfileData.B_sub_A",
+   "to": "ProfileData"
+  },
+  {
    "from": "ScottContinuous",
    "to": "IsFinitelySeparated::IsFinitelySeparated.le_id"
   },
@@ -55581,7 +55602,7 @@
   },
   {
    "from": "anchor",
-   "to": "ProfileData"
+   "to": "ProfileData::ProfileData.B_sub_A"
   },
   {
    "from": "anchor::anchor.cell_dom",
@@ -56317,7 +56338,7 @@
    "T5": 0
   },
   "blocked": {
-   "T1": 41,
+   "T1": 39,
    "T2": 9,
    "T3": 22,
    "T4": 6,
