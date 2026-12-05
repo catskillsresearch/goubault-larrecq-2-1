@@ -1,21 +1,39 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Dirac valuation `δ_x`.
+Dirac continuous valuations and their interaction with $\ll$.
 
-**Definition** (`dirac`). Stated and proved in Lean; see the source listing below.
+**Definition** (`dirac`). For $x$ in a dcpo $D$, the *Dirac valuation* $\delta_x\in\mathbf{V}(D)$ is
+$$
+\delta_x(U)=\begin{cases}1,&x\in U,\\0,&x\notin U,\end{cases}
+$$
+on Scott-opens $U$. Strictness, monotonicity, modularity, and Scott continuity are verified by case analysis on membership of $x$.
 
-**Theorem** (`is_valuation`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`dirac.is_valuation`). There exists a continuous valuation with the Dirac evaluation rule above.
 
-**Theorem** (`apply`). Stated and proved in Lean; see the source listing below.
+*Proof.* Take $\delta_x$ itself.
 
-**Theorem** (`apply_eq`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`dirac.apply`). Evaluation of $\delta_x$: $\delta_x(U)=1$ if $x\in U$ and $=0$ otherwise.
 
-**Theorem** (`le_iff`). Stated and proved in Lean; see the source listing below.
+*Proof.* By definition.
 
-**Theorem** (`directed_image`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`dirac.apply_eq`). Closed form: $\delta_x(U)=\mathbf{1}_{x\in U}$.
 
-**Theorem** (`le_dSup_image`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`dirac.le_iff`). $\delta_a\le\delta_b$ if and only if $a\le b$.
 
-**Theorem** (`wayBelow_of_smul_wayBelow`). Stated and proved in Lean; see the source listing below.
+*Proof.* $(\Rightarrow)$ If $a\not\le b$, the Scott-open $U=\{x\mid x\not\le b\}$ (complement of a principal ideal) contains $a$ but not $b$, so $\delta_a(U)=1\not\le 0=\delta_b(U)$. $(\Leftarrow)$ If $a\le b$ and $a\in U$ then $b\in U$ by the upper-set property, so the Dirac values agree or the left side is $0$.
 
-**Theorem** (`smul_wayBelow_of_wayBelow`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`dirac.directed_image`). The image of a nonempty directed set under $x\mapsto\delta_x$ is directed.
+
+*Proof.* Combine directedness in $D$ with the order characterisation $\delta_a\le\delta_b\Leftrightarrow a\le b$.
+
+**Theorem** (`dirac.le_dSup_image`). If $b\le\operatorname{dSup}s$ then $\delta_b\le\operatorname{dSup}(\delta''(s))$.
+
+*Proof.* On an open $U$ containing $b$, Scott accessibility of $U$ yields $d\in s\cap U$, whence $\delta_d(U)=1$ and the directed supremum of Diracs is at least $1$ on $U$.
+
+**Theorem** (`dirac.wayBelow_of_smul_wayBelow`). (Jones 4.11 $\Rightarrow$) If $0<\varepsilon<1$ and $(1-\varepsilon)\,\delta_a\ll\delta_b$, then $a\ll b$.
+
+*Proof.* Given $b\le\operatorname{dSup}s$, the previous theorem yields $\delta_b\le\operatorname{dSup}(\delta''(s))$. Way-below supplies some $\delta_d$ in the image with $(1-\varepsilon)\delta_a\le\delta_d$. Comparing on opens containing $a$ forces $d$ into those opens (else the scaled mass $1-\varepsilon$ would be $\le 0$), whence $\delta_a\le\delta_d$ and thus $a\le d$.
+
+**Theorem** (`dirac.smul_wayBelow_of_wayBelow`). (Jones 4.11 $\Leftarrow$) On a continuous dcpo, if $0<\varepsilon<1$ and $a\ll b$, then $(1-\varepsilon)\,\delta_a\ll\delta_b$.
+
+*Proof.* Interpolate $a\ll x\ll b$. Then $\delta_b(V_x)=1$, so $\operatorname{dSup}s(V_x)\ge 1$. Hence some $\nu$ in the directed family has $\nu(V_x)>1-\varepsilon$. For an open $U$ containing $a$ one has $V_x\subseteq U$ (using $a\ll x$ and upper-set closure), so $\nu(U)\ge\nu(V_x)>1-\varepsilon$, which is the required comparison for $(1-\varepsilon)\delta_a$.

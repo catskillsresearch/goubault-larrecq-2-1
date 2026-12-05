@@ -1,1 +1,1 @@
-Image of a directed set of probability valuations under `Subtype.val`.
+Probability continuous valuations V₁(D): ambient directed suprema preserve mass 1 on the universe.

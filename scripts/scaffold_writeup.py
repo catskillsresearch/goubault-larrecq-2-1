@@ -17,6 +17,10 @@ Layout::
 Usage (repo root)::
 
     python3 scripts/scaffold_writeup.py
+    python3 scripts/scaffold_writeup.py --force-prose   # regenerate stub English
+
+By default, existing ``*_ailean.txt`` / ``*_aisummary.txt`` are preserved so
+hand-written mathematical English is not clobbered by PDF rebuilds.
 """
 
 from __future__ import annotations
@@ -201,7 +205,16 @@ def format_math(boxes: list[dict]) -> str:
     return "\n".join(parts)
 
 
+STUB_MARKER = "Stated and proved in Lean; see the source listing below."
+
+
 def english_of(mod: str, text: str) -> str:
+    """Placeholder English only. Prefer hand-written ``*_ailean.txt`` accounts.
+
+    Scaffold stubs must never claim a mathematical statement was 'stated and
+    proved' without giving the statement. Real prose is produced by translating
+    the Lean module into definitions, theorem statements, and proof sketches.
+    """
     parts = [
         "The following is a mathematical-English account of every definition, "
         "structure, class, theorem and lemma in this Lean module, written from "
@@ -238,10 +251,17 @@ def english_of(mod: str, text: str) -> str:
             parts.append(f"**{kind}** (`{d['name']}`). {d['doc']}\n")
         else:
             parts.append(
-                f"**{kind}** (`{d['name']}`). Stated and proved in Lean; "
-                "see the source listing below.\n"
+                f"**{kind}** (`{d['name']}`). "
+                f"[English account pending: translate from `GoubaultLarrecq21/{mod}.lean`.]\n"
             )
     return "\n".join(parts)
+
+
+def is_stub_prose(path: Path) -> bool:
+    if not path.is_file():
+        return True
+    text = path.read_text(encoding="utf-8")
+    return STUB_MARKER in text or "[English account pending:" in text
 
 
 def summary_of(mod: str, text: str) -> str:
@@ -258,7 +278,7 @@ def summary_of(mod: str, text: str) -> str:
     return s + "\n"
 
 
-def write_leaf(sec: str, mod: str) -> str:
+def write_leaf(sec: str, mod: str, *, force_prose: bool = False) -> str:
     leaf = leaf_name(mod)
     out = WRITEUP / sec
     out.mkdir(parents=True, exist_ok=True)
@@ -270,8 +290,15 @@ def write_leaf(sec: str, mod: str) -> str:
         math.write_text(format_math(boxes), encoding="utf-8")
     elif math.exists():
         math.unlink()
-    (out / f"{leaf}_aisummary.txt").write_text(summary_of(mod, text), encoding="utf-8")
-    (out / f"{leaf}_ailean.txt").write_text(english_of(mod, text), encoding="utf-8")
+    summary_path = out / f"{leaf}_aisummary.txt"
+    ailean_path = out / f"{leaf}_ailean.txt"
+    if force_prose or is_stub_prose(ailean_path):
+        # Only (re)write stubs. Hand-translated mathematical English is preserved.
+        if force_prose or is_stub_prose(summary_path):
+            summary_path.write_text(summary_of(mod, text), encoding="utf-8")
+        ailean_path.write_text(english_of(mod, text), encoding="utf-8")
+    elif not summary_path.is_file():
+        summary_path.write_text(summary_of(mod, text), encoding="utf-8")
     rel = lean_rel(mod)
     depth = "../" * 2
     lines = [f"# {title}", ""]
@@ -554,7 +581,17 @@ def ensure_abstract_stub() -> None:
     )
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
+    import argparse
+
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument(
+        "--force-prose",
+        action="store_true",
+        help="overwrite *_ailean.txt / *_aisummary.txt with scaffold stubs",
+    )
+    args = ap.parse_args(argv)
+
     WRITEUP.mkdir(parents=True, exist_ok=True)
     mods = all_modules() + ["ROOT"]
     missing = [m for m in mods if m not in MODULE_SECTION]
@@ -569,7 +606,9 @@ def main() -> int:
     total = 0
     for sec in SECTION_IDS:
         ordered = topo_order(by_sec[sec])
-        titles = {m: write_leaf(sec, m) for m in ordered}
+        titles = {
+            m: write_leaf(sec, m, force_prose=args.force_prose) for m in ordered
+        }
         write_barrel(sec, ordered, titles)
         build_section_svg(sec, ordered, titles)
         total += len(ordered)

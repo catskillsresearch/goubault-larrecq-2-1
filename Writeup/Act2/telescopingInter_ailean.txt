@@ -1,3 +1,12 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Theorem** (`telescoping_inter`). Stated and proved in Lean; see the source listing below.
+Upper-set telescoping for cell differences intersected with a fixed Scott-open (Component 3).
+
+**Theorem** (`telescoping_inter`). Let $P$ be profile–anchor data, $\mu$ a continuous valuation, and $V$ a Scott-open. Let $W\subseteq R$ be upper in $R$, write $U_W$ for the Scott-open with carrier $k^{-1}(W)$, and assume $\mu(U_W\cap V)<\infty$. Then
+$$\sum_{S\in W}\bigl(\mu(A_S\cap V)-\mu(B_S\cap V)\bigr)\;=\;\mu(U_W\cap V).$$
+
+*Proof.* Strong induction on $\lvert W\rvert$. The empty case is $\mu(\emptyset\cap V)=0$. For nonempty $W$, pick a $\subseteq$-minimal $S\in W$ and set $W_0:=W\setminus\{S\}$. Upper-erasure supplies that $W_0$ is upper, that every profile strictly above $S$ lies in $W_0$, and that $\lvert W_0\rvert<\lvert W\rvert$. Writing $U_0$ for the Scott-open $k^{-1}(W_0)$, the splitting identities
+$$U_W\cap V\;=\;(U_0\cap V)\cup(A_S\cap V),\qquad B_S\cap V\;=\;(U_0\cap V)\cap(A_S\cap V)$$
+together with modularity of $\mu$ rearrange to
+$$\mu(U_W\cap V)\;=\;\mu(U_0\cap V)+\bigl(\mu(A_S\cap V)-\mu(B_S\cap V)\bigr).$$
+The inductive hypothesis evaluates the $W_0$-sum as $\mu(U_0\cap V)$.

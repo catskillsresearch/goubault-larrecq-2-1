@@ -1,1 +1,1 @@
-Jones crescent mass on opens, bypassing Pettis: `δ_μ(O, V) := μ(O) - μ(O ∩ V)`.
+Jones crescent mass δ_μ(O,V)=μ(O)−μ(O∩V): monotonicity, telescopes, Boolean-atom sums equalling finite union mass.

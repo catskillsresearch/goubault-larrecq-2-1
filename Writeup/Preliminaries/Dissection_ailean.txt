@@ -1,61 +1,123 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Jones dissection: finite pairwise-disjoint crescents `V_{x_i} \ U_i`.
+Jones dissections: finite pairwise-disjoint crescents $V_{x_i}\setminus U_i$, the associated simple valuations $\mu(D,r)$, and telescoping approximations of crescent mass.
 
-**Structure** (`Dissection`). Stated and proved in Lean; see the source listing below.
+**Structure** (`Dissection`). On a continuous dcpo $D$, a *dissection* consists of $n\in\mathbb{N}$, points $x:\mathrm{Fin}\,n\to D$, and Scott-opens $U_i$, such that the crescents $V_{x_i}\setminus U_i$ are pairwise disjoint.
 
-**Definition** (`crescent`). Stated and proved in Lean; see the source listing below.
+**Definition** (`Dissection.crescent`). The $i$-th crescent carrier is $C_i:=V_{x_i}\setminus U_i$.
 
-**Definition** (`mass`). Stated and proved in Lean; see the source listing below.
+**Definition** (`Dissection.mass`). Crescent mass $\mu(C_i)$ in the openDiff sense: $\delta_\mu(V_{x_i},U_i)=\mu(V_{x_i})-\mu(V_{x_i}\cap U_i)$.
 
-**Definition** (`toValuation`). Stated and proved in Lean; see the source listing below.
+**Definition** (`Dissection.toValuation`). Jones' simple combination
+$$
+\mu(D,r)\ :=\ \sum_{i}\,(r\cdot\mu(C_i))\,\delta_{x_i}\in\mathbf{V}(D).
+$$
 
-**Theorem** (`toValuation_apply`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`Dissection.toValuation_apply`). On a Scott-open $O$,
+$$
+\mu(D,r)(O)=\sum_i\begin{cases}r\cdot\mu(C_i),&x_i\in O,\\0,&\text{otherwise.}\end{cases}
+$$
 
-**Theorem** (`crescent_subset_of_mem`). Stated and proved in Lean; see the source listing below.
+*Proof.* Expand the finite sum of scaled Diracs and evaluate.
 
-**Theorem** (`wayBelow_subset_of_mem`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`Dissection.crescent_subset_of_mem`). If $x_i\in O$ then $C_i\subseteq O$.
 
-**Definition** (`telescopingW`). Stated and proved in Lean; see the source listing below.
+*Proof.* Points of $V_{x_i}$ are $\ge x_i$ in the specialization order (via $x_i\ll y\Rightarrow x_i\le y$), and $O$ is an upper set.
 
-**Theorem** (`telescopingW_mono`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`Dissection.wayBelow_subset_of_mem`). If $x_i\in O$ then $V_{x_i}\subseteq O$.
 
-**Theorem** (`telescopingW_succ`). Stated and proved in Lean; see the source listing below.
+*Proof.* Same upper-set argument.
 
-**Theorem** (`telescopingW_zero`). Stated and proved in Lean; see the source listing below.
+**Definition** (`Dissection.telescopingW`). Telescoping opens relative to a base open $V$:
+$$
+W_k\ :=\ V\cup\bigcup_{j<k}V_{x_j}\qquad(W_0=V).
+$$
 
-**Theorem** (`telescoping_step_mass`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`Dissection.telescopingW_mono`). If $k_1\le k_2$ then $W_{k_1}\subseteq W_{k_2}$.
 
-**Theorem** (`telescoping_sum_mass`). Stated and proved in Lean; see the source listing below.
+*Proof.* The finite union only gains summands as the index grows.
 
-**Theorem** (`telescoping_sum_le`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`Dissection.telescopingW_succ`). $W_{i+1}=W_i\cup V_{x_i}$.
 
-**Definition** (`mkTelescoping`). Stated and proved in Lean; see the source listing below.
+*Proof.* Unfold the filtered finite union.
 
-**Theorem** (`mkTelescoping_mass`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`Dissection.telescopingW_zero`). $W_0=V$.
 
-**Theorem** (`openDiff_union_le_left`). Stated and proved in Lean; see the source listing below.
+*Proof.* The filter $j<0$ is empty.
 
-**Theorem** (`toValuation_le_of_mem`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`Dissection.telescoping_step_mass`). If $\mu(W_i)\neq\infty$, then $\delta_\mu(V_{x_i},W_i)=\delta_\mu(W_{i+1},W_i)$.
 
-**Definition** (`finsetApproxW`). Stated and proved in Lean; see the source listing below.
+*Proof.* From $W_{i+1}=W_i\cup V_{x_i}$ and the finite-mass union formula for openDiff.
 
-**Theorem** (`openDiff_eq_sub_of_le`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`Dissection.telescoping_sum_mass`). If every intermediate $\mu(W_i)$ ($i<n$) is finite, then
+$$
+\sum_i\delta_\mu(V_{x_i},W_i)=\delta_\mu(W_n,V).
+$$
 
-**Theorem** (`union_eq_crescent_wayBelow`). Stated and proved in Lean; see the source listing below.
+*Proof.* Replace each summand by $\delta_\mu(W_{i+1},W_i)$ and apply the nested-chain telescope; the base of the chain is $W_0=V$.
 
-**Theorem** (`openDiff_eq_iSup_finsetApprox`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`Dissection.telescoping_sum_le`). Under the same finiteness, $\sum_i\delta_\mu(V_{x_i},W_i)\le\mu(W_n)$.
 
-**Theorem** (`telescopingW_last_eq_finsetApprox`). Stated and proved in Lean; see the source listing below.
+*Proof.* The previous identity and $\delta_\mu(W_n,V)\le\mu(W_n)$.
 
-**Theorem** (`exists_telescoping_openDiff_gt`). Stated and proved in Lean; see the source listing below.
+**Definition** (`Dissection.mkTelescoping`). The telescoping dissection of a crescent relative to $V$: supports $x_i$ with exteriors $U_i=W_i$ (so crescents are $V_{x_i}\setminus W_i$). Pairwise disjointness follows from the nested filtration.
 
-**Theorem** (`openDiff_empty`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`Dissection.mkTelescoping_mass`). Masses of `mkTelescoping` equal the telescoping openDiffs $\delta_\mu(V_{x_i},W_i)$.
 
-**Theorem** (`exists_finsetApprox_gt_on_open`). Stated and proved in Lean; see the source listing below.
+*Proof.* By definition of `mass`.
 
-**Theorem** (`toValuation_le_openDiff_telescoping`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`Dissection.openDiff_union_le_left`). $\mu(O\cup V)-\mu(V)\le\mu(O)$ (as an openDiff inequality).
 
-**Theorem** (`toValuation_le_telescoping`). Stated and proved in Lean; see the source listing below.
+*Proof.* Monotonicity / openDiff bounds.
 
-**Theorem** (`toValuation_le_empty`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`Dissection.toValuation_le_of_mem`). If $r\le 1$, every $x_i$ lies in $O$, intermediate $W_i$ have finite mass, and $\mu(V)\neq\infty$, then $\mu(D,r)(O)\le\mu(O)$.
+
+*Proof.* The evaluation becomes $r\sum\mu(C_i)\le\sum\delta_\mu(V_{x_i},W_i)=\delta_\mu(W_n,V)\le\mu(W_n)$; with all supports in $O$ one compares further to $\mu(O)$ via upper-set containment of the telescoping union in $O$ when applicable, or the packaged mass bound from the telescoping sum.
+
+**Definition** (`Dissection.finsetApproxW`). For finite $s\subseteq D$, the approximation open $V\cup\bigcup_{x\in s}V_x$.
+
+**Theorem** (`Dissection.openDiff_eq_sub_of_le`). If $V\subseteq W$ then $\delta_\mu(W,V)=\mu(W)-\mu(V)$.
+
+*Proof.* Then $W\cap V=V$.
+
+**Theorem** (`Dissection.union_eq_crescent_wayBelow`). 
+$$
+O\cup V=V\cup\bigcup_{x\in O\setminus V}V_x.
+$$
+
+*Proof.* The continuous-dcpo identity $O=\bigcup_{x\in O}V_x$ plus Boolean rearrangement with $V$.
+
+**Theorem** (`Dissection.openDiff_eq_iSup_finsetApprox`). If $\mu(V)\neq\infty$, then
+$$
+\delta_\mu(O,V)=\sup_{s\subseteq O\setminus V}\delta_\mu\bigl(V\cup\textstyle\bigcup_{x\in s}V_x,\,V\bigr).
+$$
+
+*Proof.* Scott continuity of $\mu$ on the directed system of finite approximations to $O\cup V$, rewritten via the union formula for openDiff.
+
+**Theorem** (`Dissection.telescopingW_last_eq_finsetApprox`). The carrier of $W_n$ equals `finsetApproxW` of the image of $x$.
+
+*Proof.* Compare the two presentations of the same finite union.
+
+**Theorem** (`Dissection.exists_telescoping_openDiff_gt`). If $\mu(V)\neq\infty$ and $t<\delta_\mu(O,V)$, then some finite telescoping $W_n$ (with supports in $O\setminus V$) satisfies $t<\delta_\mu(W_n,V)$.
+
+*Proof.* Beat $t$ by a finite approximation from the supremum formula, then reindex as a telescoping chain.
+
+**Theorem** (`Dissection.openDiff_empty`). $\delta_\mu(O,\emptyset)=\mu(O)$.
+
+*Proof.* $\mu(\emptyset)=0$.
+
+**Theorem** (`Dissection.exists_finsetApprox_gt_on_open`). If $t<\mu(O)$ then some finite way-below union $W=\bigcup_i V_{x_i}$ with $x_i\in O$ satisfies $t<\mu(W)$.
+
+*Proof.* Apply the previous existence theorem with $V=\emptyset$.
+
+**Theorem** (`Dissection.toValuation_le_openDiff_telescoping`). For $r\le 1$ and finite-mass telescoping opens, $\mu(D,r)$ evaluated on $S$ is $\le\delta_\mu(S\cap W_n,\,S\cap V)$.
+
+*Proof.* Compare the weighted crescent sum to a restricted telescoping openDiff on $S$ via modularity / monotonicity.
+
+**Theorem** (`Dissection.toValuation_le_telescoping`). If $r\le 1$ and every $W_k$ has finite mass, then $\mu(D,r)\le\mu$ pointwise.
+
+*Proof.* Instantiating the previous bound and using $\delta_\mu(S\cap W_n,S\cap V)\le\mu(S)$.
+
+**Theorem** (`Dissection.toValuation_le_empty`). The same domination for telescoping dissections relative to $\emptyset$.
+
+*Proof.* Specialise the previous theorem at $V=\emptyset$.

@@ -1,9 +1,11 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Alias of `sqFamily.batch_reaching_list` (Component 1.3a).
+Alias of `sqFamily.batch_reaching_list` (Component 1.3a), packaged as the closing lemma that turns batch reaching into the FS-domain axiom.
 
 **Novelty / provenance.** Finite-batch square saturation follows Xi–Shen–Zhao Lemma 2.3 (related to Chen–Kou–Lyu Lemma 4.4).
 
-**Abbreviation** (`batch_reaching_list`). Stated and proved in Lean; see the source listing below.
+**Abbreviation** (`batch_reaching_list`). Synonym for `sqFamily.batch_reaching_list`: finite list-form batch reaching for a family $H$.
 
-**Theorem** (`component1_square_saturation`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`component1_square_saturation`). Let $X$ be a continuous dcpo and $H\subseteq X\to X$ a nonempty family of finitely separated Scott-continuous maps. Suppose that for every $n\in\mathbb{N}$ and every finite batch $u_i\ll x_i$ ($i<n$) there exists $h\in H$ with $u_i\le h(x_i)$ for all $i$. Then $X$ is an FS-domain.
+
+*Proof.* Take $F:=\operatorname{sqFamily}(H)=\{h\circ h:h\in H\}$. Nonemptiness is immediate from nonemptiness of $H$. Finite separation of squares is `sqFamily.fs`. Directedness of $F$ is `sqFamily.directed`. The pointwise least-upper-bound condition $\sup_{q\in F}q(x)=x$ is `sqFamily.isLUB`. These four properties are exactly the definition of `IsFSDomain`.

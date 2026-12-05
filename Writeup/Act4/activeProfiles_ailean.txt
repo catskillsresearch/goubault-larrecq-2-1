@@ -1,11 +1,28 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Profiles whose anchor lies in `U` (passs1 Layer 5.3).
+Profiles whose anchor lies in a Scott-open $U$ (passs1 Layer 5.3). Writing $J:=\{S\in R:h_S\in U\}$, one forms the upward closure $W:=\uparrow J\cap R$ and the Scott-open preimage $UW:=k^{-1}(W)\subseteq U$, so that telescoping $\sum_{S\in J}\beta_S\le\mu(UW)\le\mu(U)$ is available for capacity estimates.
 
-**Definition** (`activeProfiles`). Stated and proved in Lean; see the source listing below.
+**Definition** (`activeProfiles`).
+$$
+\mathrm{activeProfiles}(P,U)
+:=
+\bigl\{S\in R:h_S\in U\bigr\}.
+$$
 
-**Theorem** (`mem_iff`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`mem_iff`).
+$S\in\mathrm{activeProfiles}(P,U)$ if and only if $S\in R$ and $h_S\in U$.
 
-**Theorem** (`upperClosure_props`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Unpack the `filter`/`image` construction on the subtype attachment of $R$.
 
-**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`upperClosure_props`).
+There exist a finite upper set $W\subseteq R$ and a Scott-open $UW$ such that
+\begin{align*}
+\mathrm{activeProfiles}(P,U)&\subseteq W\subseteq R,\\
+W&\text{ is upward closed in }R,\\
+UW&=k^{-1}(W)\subseteq U,\\
+\forall\,S\in\mathrm{activeProfiles}(P,U),\quad A_S&\subseteq UW.
+\end{align*}
+
+*Proof.*
+Take $W:=\{T\in R:\exists S\in J,\,S\subseteq T\}$ with $J:=\mathrm{activeProfiles}(P,U)$, and take $UW$ to be the Scott-open whose carrier is $k^{-1}(W)$ (upper set by monotonicity of $k$; Scott-open by attainment of profiles along directed suprema). Membership $J\subseteq W\subseteq R$ and upward closure are immediate. If $x\in UW$, some $S_0\in J$ satisfies $S_0\subseteq k(x)$, whence upper domination gives $h_{S_0}\le x$ and thus $x\in U$. Finally $A_S=k^{-1}(\uparrow S)$ lands in $UW$ for each $S\in J$.

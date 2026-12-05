@@ -1,1 +1,1 @@
-`C_S = {x | k x = S}` (the profile cell of `S`).
+Profile cell $C_S=A_S\setminus B_S=\{x:k(x)=S\}$ and upper-set splitting lemmas.

@@ -1,1 +1,1 @@
-Finite union of Scott-opens (Jones dissections / Lemma 5.3).
+Scott-opens: upper sets inaccessible by directed suprema; finite (co)limits, preimages, V_b, and O = ⋃_{x∈O} V_x.

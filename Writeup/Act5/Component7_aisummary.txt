@@ -1,1 +1,1 @@
-Finite-batch reaching.
+Finite-batch reaching for the approximating operators $Q$: scale FS pushforwards, choose tent parameters on the plateau, then apply $Q$.

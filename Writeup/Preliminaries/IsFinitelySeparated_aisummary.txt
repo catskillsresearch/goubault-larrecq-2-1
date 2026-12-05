@@ -1,1 +1,1 @@
-A Scott-continuous self-map finitely separated from `id`.
+Finitely separated Scott-continuous self-maps: q x ≤ x, squares remain separated, and q x ≪ x.

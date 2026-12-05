@@ -1,33 +1,51 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Reflexivity of the pointwise order (named to avoid Comparator `._proof_N`).
+Continuous valuations on a dcpo (Jones / Jung–Tix $\mathbf{V}(D)$), with the pointwise order and directed-supremum dcpo structure.
 
-**Structure** (`ContValuation.`). Stated and proved in Lean; see the source listing below.
+**Structure** (`ContValuation`). A *continuous valuation* on a dcpo $D$ is a map $\mu$ from Scott-opens of $D$ to the extended nonnegative reals $[0,\infty]$ such that:
+- *strictness*: $\mu(\emptyset)=0$;
+- *monotonicity*: $U\subseteq V\Rightarrow\mu(U)\le\mu(V)$;
+- *modularity*: $\mu(U)+\mu(V)=\mu(U\cup V)+\mu(U\cap V)$;
+- *Scott continuity*: for a nonempty directed family of Scott-opens with union $U_\top$, one has $\mu(U_\top)=\sup_i\mu(U_i)$.
 
-**Theorem** (`ContValuation.le_refl_pt`). Stated and proved in Lean; see the source listing below.
+**Instance** (coe). Continuous valuations coerce to functions $\mathrm{ScottOpen}\,D\to[0,\infty]$.
 
-**Theorem** (`ContValuation.le_trans_pt`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ContValuation.le_refl_pt`). Pointwise reflexivity: $\mu(U)\le\mu(U)$.
 
-**Theorem** (`ContValuation.le_antisymm_pt`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ContValuation.le_trans_pt`). Pointwise inequalities compose.
 
-**Instance** (`instPartialOrderContValuation`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ContValuation.le_antisymm_pt`). Mutual pointwise inequality implies equality of valuations (extensionality on opens).
 
-**Definition** (`zero`). Stated and proved in Lean; see the source listing below.
+*Proof.* Apply antisymmetry in $[0,\infty]$ openwise and rebuild the structure.
 
-**Definition** (`smul`). Stated and proved in Lean; see the source listing below.
+**Instance** (`instPartialOrderContValuation`). The pointwise order $\mu\le\nu\Leftrightarrow\forall U,\ \mu(U)\le\nu(U)$ is a partial order.
 
-**Definition** (`add`). Stated and proved in Lean; see the source listing below.
+**Definition** (`ContValuation.zero`). The zero valuation $U\mapsto 0$.
 
-**Theorem** (`finsetSum_exists`). Stated and proved in Lean; see the source listing below.
+**Definition** (`ContValuation.smul`). Scalar multiplication: $(c\cdot\mu)(U)=c\cdot\mu(U)$. Axioms follow from those of $\mu$ and distributivity of multiplication over addition / directed suprema in $[0,\infty]$.
 
-**Definition** (`finsetSum`). Stated and proved in Lean; see the source listing below.
+**Definition** (`ContValuation.add`). Pointwise sum $(\mu+\nu)(U)=\mu(U)+\nu(U)$. Modularity rearranges by commutativity of addition; Scott continuity uses the directed-supremum identity for sums in $[0,\infty]$ along a common upper index.
 
-**Theorem** (`finsetSum_apply`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ContValuation.finsetSum_exists`). For a finite family of continuous valuations there is a continuous valuation evaluating to the pointwise finite sum.
 
-**Theorem** (`congr_carrier`). Stated and proved in Lean; see the source listing below.
+*Proof.* Define $\mu(U)=\sum_{i\in s}v_i(U)$. Strictness/monotonicity/modularity are termwise. Scott continuity: interchange finite sums with directed suprema by induction on the finite index set, using $\sup(a_i+b_i)=\sup a+\sup b$ along directed families.
 
-**Definition** (`ContValuation.dSupVal`). Stated and proved in Lean; see the source listing below.
+**Definition** (`ContValuation.finsetSum`). A choice of such a finite-sum valuation.
 
-**Theorem** (`ContValuation.isLUB_dSupVal`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ContValuation.finsetSum_apply`). $\bigl(\sum_{i\in s}v_i\bigr)(U)=\sum_{i\in s}v_i(U)$.
 
-**Instance** (`instDcpoContValuation`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ContValuation.congr_carrier`). If two Scott-opens have the same carrier then a continuous valuation takes the same value on both.
+
+*Proof.* Mutual inclusion and monotonicity.
+
+**Definition** (`ContValuation.dSupVal`). The directed supremum of a nonempty directed family $S\subseteq\mathbf{V}(D)$ is the pointwise supremum
+$$
+\bigl(\operatorname{dSup}S\bigr)(U)=\sup_{\mu\in S}\mu(U).
+$$
+Strictness and monotonicity are pointwise. Modularity uses directedness of $S$ to interchange addition and directed suprema. Scott continuity interchanges the two directed supremum operations.
+
+**Theorem** (`ContValuation.isLUB_dSupVal`). This pointwise supremum is a least upper bound of $S$ in the pointwise order.
+
+*Proof.* Each $\mu\in S$ is bounded above pointwise by the supremum; any upper bound of $S$ bounds every $\mu(U)$ and hence the supremum.
+
+**Instance** (`instDcpoContValuation`). $\mathbf{V}(D)$ is a dcpo under $\mathrm{dSupVal}$.

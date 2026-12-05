@@ -1,11 +1,20 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-A Scott-continuous self-map finitely separated from `id`.
+Finitely separated Scott-continuous self-maps (the building blocks of FS-domains).
 
-**Definition** (`IsFinitelySeparated`). Stated and proved in Lean; see the source listing below.
+**Definition** (`IsFinitelySeparated`). A self-map $q:\alpha\to\alpha$ on a dcpo is *finitely separated* (from the identity) when it is Scott-continuous and there exists a finite set $M\subseteq\alpha$ such that for every $x\in\alpha$ some $m\in M$ interpolates
+$$
+qx\le m\le x.
+$$
 
-**Theorem** (`le_id`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsFinitelySeparated.le_id`). If $q$ is finitely separated, then $qx\le x$ for every $x$.
 
-**Theorem** (`comp_self`). Stated and proved in Lean; see the source listing below.
+*Proof.* Choose $m$ with $qx\le m\le x$ and compose the inequalities.
 
-**Theorem** (`wayBelow`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsFinitelySeparated.comp_self`). If $q$ is finitely separated, then so is $q\circ q$, with the same finite separator $M$.
+
+*Proof.* Scott continuity of the square follows by composition. For the separator: given $x$, pick $m\in M$ with $qx\le m\le x$; then $(q\circ q)x=q(qx)\le qx\le m$ by the previous theorem applied at $qx$, and $m\le x$.
+
+**Theorem** (`IsFinitelySeparated.wayBelow`). If $q$ is finitely separated, then $qx\ll x$ for every $x$.
+
+*Proof.* Let $s$ be nonempty directed with $x\le\mathrm{dSup}\,s$, and let $M$ be a finite separator for $q$. By the cofinal covering lemma there is $m\in M$ such that for every $d\in s$ some $d'\ge d$ in $s$ satisfies $qd'\le m\le d'$. Fix any $d_0\in s$ and pick $d_1\in s$ with $m\le d_1$. The set of upper bounds of $q(s)$ contains $m$: for $d\in s$ pick $d'\ge d$ with $qd'\le m$, whence $qd\le qd'\le m$ by monotonicity. Scott continuity of $q$ therefore gives $q(\mathrm{dSup}\,s)\le m$. Combining $x\le\mathrm{dSup}\,s$ with monotonicity yields $qx\le q(\mathrm{dSup}\,s)\le m\le d_1$, so $d_1$ witnesses $qx\ll x$.

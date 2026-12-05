@@ -1,103 +1,35 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Theorem** (`mem_profile_A_iff`). Stated and proved in Lean; see the source listing below.
+Profile-mass and real cell-pushforward updates under an upward move $\mu'+q\,\delta_x=\mu+q\,\delta_y$ with $x\le y$ (Component 6). The equal-profile case $k(x)=k(y)$ leaves all open masses $r_V$ unchanged while cell pushforwards rise; the strict case $k(x)\subsetneq k(y)$ records the precise mass transfer between the source and target cells that $F_+$ later compensates.
 
-**Theorem** (`mem_profile_B_iff`). Stated and proved in Lean; see the source listing below.
+(The file contains numerous private membership / difference-valuation lemmas supporting the two public statements below; their content is absorbed into the proof sketches.)
 
-**Theorem** (`mem_AI_of_mem_AI`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`upward_move_updates_eq`).
+Assume finite total masses, $x\le y$, $k(x)=k(y)$, and $\mu'+q\,\delta_x=\mu+q\,\delta_y$ on every Scott-open. Then for every Scott-open $U$ and every profile $V$,
+$$
+\mu'(A_V)=\mu(A_V)
+\qquad\text{and}\qquad
+\mathrm{cellPushReal}(P,g,\mu,V,U)\le\mathrm{cellPushReal}(P,g,\mu',V,U).
+$$
 
-**Theorem** (`dirac_eq_on_profile_A`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Because $x$ and $y$ lie in exactly the same opens of the form $A_V$ (equal profiles), the Dirac terms cancel in the moved-mass identity, so open masses agree. Cell valuations remain comparable by the same cancellation on $A\cap U$ and $B\cap U$; pushforward and `toReal` preserve the inequality.
 
-**Theorem** (`profile_mass_eq_of_k_eq`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`upward_move_updates_ssubset`).
+Assume finite total masses, $x\le y$, $S:=k(x)\subsetneq k(y)=:T$, and $\mu'+q\,\delta_x=\mu+q\,\delta_y$. Then, writing real masses $r_V:=\mu(A_V).\mathrm{toReal}$,
+\begin{align*}
+\mu(A_V)&\le\mu'(A_V)
+\quad\text{for all }V,\\
+\mu'(A_S)&=\mu(A_S),\\
+\mu'(A_T).\mathrm{toReal}&=r_T+q,\\
+r_T+q&\le r_S,\\
+\mathrm{cellPushReal}(\mu',V,U)&=\mathrm{cellPushReal}(\mu,V,U)
+\quad(V\notin\{S,T\}),\\
+\mathrm{cellPushReal}(\mu,S,U)
+&=\mathrm{cellPushReal}(\mu',S,U)+q\cdot 1_{g(x)\in U},\\
+\mathrm{cellPushReal}(\mu',T,U)
+&=\mathrm{cellPushReal}(\mu,T,U)+q\cdot 1_{g(y)\in U}.
+\end{align*}
 
-**Theorem** (`diffVal_le_upward_k_eq`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`cellVal_le_upward_k_eq`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`A_lt_top_of_univ_lt`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`profile_mass_move`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`mem_A_x_iff`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`mem_A_y_iff`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`mem_A_y_of_mem_A_x`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`dirac_x_le_dirac_y_on_A`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`profile_mass_le_move`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`A_sub_A_of_subset`). Stated and proved in Lean; see the source listing below.
-
-**Definition** (`W`). Stated and proved in Lean; see the source listing below.
-
-**Definition** (`V`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`profile_mass_antitone`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`mem_B_y_iff`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`mem_B_x_iff`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`ENNReal_add_cancel_sandwich`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`ENNReal_sub_cancel_sandwich`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`ENNReal_dirac_mass_sub_cancel`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`le_mass_of_move_eq`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`ENNReal_add_tsub_eq_tsub_add`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`ENNReal_tsub_eq_tsub_add_tsub`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`ENNReal_add_le_of_le_sub`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`ENNReal_add_right_tsub`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`ENNReal_tsub_rearrange_add`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`ENNReal_tsub_cancel_add_right`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`ENNReal_tsub_unpack`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`mem_inter_carrier_iff`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`not_mem_inter_of_not_mem_left`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`interBI_subset_interAI`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`mem_A_neutral_dirac_balance`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`diffVal_eq_upward_neutral`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`cellPushReal_eq_of_diffVal_eq`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`upward_move_updates_eq`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`x_not_mem_B_S`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`y_mem_B_S`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`y_mem_preimage_iff`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`hT_mem_U_of_ffy_mem_U`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`diffVal_eq_upward_at_S`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`diffVal_eq_upward_at_T`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`profile_mass_add_T`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`upward_cellPush_neutral`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`upward_cellPush_S`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`upward_cellPush_T`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`upward_move_updates_ssubset`). Stated and proved in Lean; see the source listing below.
-
-**Definition** (`set`). Stated and proved in Lean; see the source listing below.
-
-**Definition** (`have`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Track membership of $x$ and $y$ in $A_V$ and $B_V$ via the profile preimages. On $A_S$ both points lie in, so the move cancels; on $A_T$ only $y$ enters, adding mass $q$; antitonicity of $V\mapsto\mu(A_V)$ along $S\subset T$ yields $r_T+q\le r_S$. Neutral cells see no net Dirac contribution. The $S$- and $T$-cell pushforwards differ from their counterparts by exactly the pushed mass $q$ at $g(x)$ and $g(y)$ respectively, by evaluating the cell difference on $g^{-1}(U)$.

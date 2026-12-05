@@ -1,1 +1,1 @@
-Logarithmic tent parameters.
+Tent parameters $(b,a,K_0)$ with derived cutoffs $a_1=a e^{1/b}$ and $K=K_0 e^{1/b}$.

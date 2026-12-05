@@ -1,13 +1,43 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Raw anchor mass coefficient `(1 - η) w(r_S) β_S` (passs1 Layer 5.2).
+Raw anchor mass coefficient $(1-\eta)\,w(r_S)\,\beta_S$ (passs1 Layer 5.2). Here $\beta_S:=\mu(A_S)-\mu(B_S)$ is the cell mass, and the coefficient is killed whenever the open mass $r_S=\mu(A_S)$ meets or exceeds the upper cutoff $K$.
 
-**Definition** (`rawCoeff`). Stated and proved in Lean; see the source listing below.
+**Definition** (`rawCoeff`).
+$$
+\mathrm{rawCoeff}(P,p,\mu,S)
+:=
+\begin{cases}
+(1-\eta)\,w(r_S)\,(\mu(A_S)-\mu(B_S)).\mathrm{toReal}
+& \text{if }r_S < \mathrm{ofReal}(K),\\
+0 & \text{otherwise.}
+\end{cases}
+$$
 
-**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`nonneg`).
+If $\eta<\tfrac12$, then $\mathrm{rawCoeff}(P,p,\mu,S)\ge 0$.
 
-**Theorem** (`le_beta`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Below the cutoff one has $1-\eta>0$, $w\ge 0$, and $(\mu(A_S)-\mu(B_S)).\mathrm{toReal}\ge 0$ by monotonicity $B_S\subseteq A_S$. Above the cutoff the value is identically zero.
 
-**Theorem** (`le_cap`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`le_beta`).
+If $\eta<\tfrac12$, then
+$$
+\mathrm{ofReal}(\mathrm{rawCoeff})
+\le
+\mathrm{ofReal}(1-\eta)\cdot\bigl(\mu(A_S)-\mu(B_S)\bigr).
+$$
 
-**Theorem** (`eq_zero_of_le_a`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Use $w\le 1$ to drop the weight, rewrite the real cell mass via $\mathrm{ofReal}\circ\mathrm{toReal}$ (finite because $r_S<K$), and compare.
+
+**Theorem** (`le_cap`).
+If $\eta<\tfrac12$, then $\mathrm{rawCoeff}(P,p,\mu,S)\le(1-\eta)K$.
+
+*Proof.*
+Below the cutoff, $w\le 1$ and the real cell mass is at most $r_S.\mathrm{toReal}<K$. Above the cutoff the left side is $0$ while the right side is positive.
+
+**Theorem** (`eq_zero_of_le_a`).
+If $\mu(A_S)\le\mathrm{ofReal}(a)$, then $\mathrm{rawCoeff}=0$.
+
+*Proof.*
+The hypothesis forces $r_S<K$ (since $a<K$) and $w(r_S)=0$ by tent vanishing below $a$.

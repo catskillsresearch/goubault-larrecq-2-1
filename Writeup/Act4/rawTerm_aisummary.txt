@@ -1,1 +1,1 @@
-Raw cell pushforward term `(1 - η) w(r_S) g_* μ_S` (passs1 Layer 5.2).
+Raw cell pushforward term $(1-\eta)w(r_S)\,g_*\mu_S$, set to zero when $r_S\ge K$, and dominated by the corresponding raw coefficient times $\delta_{h_S}$.

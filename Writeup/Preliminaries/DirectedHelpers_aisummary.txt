@@ -1,1 +1,1 @@
-Directed-set finitary lemmas.
+Finite upper bounds and cofinal pigeonhole covers in directed sets; nontrivial atTop on directed subtypes.

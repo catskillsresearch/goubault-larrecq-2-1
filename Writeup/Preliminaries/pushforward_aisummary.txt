@@ -1,1 +1,1 @@
-Pushforward of a continuous valuation along a Scott-continuous map.
+Pushforward g_*μ along Scott-continuous g: preserves order, equality, addition, and Scott continuity in the open.

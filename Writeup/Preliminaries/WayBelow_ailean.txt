@@ -1,11 +1,17 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-The way-below relation `u ≪ x`.
+The way-below relation on a dcpo.
 
-**Definition** (`WayBelow`). Stated and proved in Lean; see the source listing below.
+**Definition** (`WayBelow`). For elements $u,x$ of a dcpo $\alpha$, write $u\ll x$ when for every nonempty directed $s\subseteq\alpha$ with $x\le\mathrm{dSup}\,s$ there exists $a\in s$ such that $u\le a$. (Infix notation: $u\ll x$.)
 
-**Theorem** (`le`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`WayBelow.le`). If $u\ll x$, then $u\le x$.
 
-**Theorem** (`le_trans`). Stated and proved in Lean; see the source listing below.
+*Proof.* Apply the definition to the singleton directed set $\{x\}$: since $x\le\mathrm{dSup}\{x\}$, some $a\in\{x\}$ satisfies $u\le a$, hence $u\le x$.
 
-**Theorem** (`trans_le`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`WayBelow.le_trans`). If $x\le y$ and $y\ll z$, then $x\ll z$.
+
+*Proof.* Given a nonempty directed $s$ with $z\le\mathrm{dSup}\,s$, the hypothesis $y\ll z$ yields $a\in s$ with $y\le a$; then $x\le y\le a$.
+
+**Theorem** (`WayBelow.trans_le`). If $x\ll y$ and $y\le z$, then $x\ll z$.
+
+*Proof.* If $z\le\mathrm{dSup}\,s$ then $y\le\mathrm{dSup}\,s$, so $x\ll y$ supplies the required witness in $s$.

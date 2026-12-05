@@ -1,29 +1,51 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Neutral cells (`V ∉ {S,T}`) in the strict upward-move case.
+Real-valued $(1-\eta)^{-1}$-normalized formula for the evaluation $Q(\mu)(U)$ (passs1 Layer 6.2). Working in $\mathbb{R}$ makes the self-taper / $F_+$ compensations for atom additions and upward moves into ordinary inequalities.
 
-**Definition** (`cellRow`). Stated and proved in Lean; see the source listing below.
+**Definition** (`cellRow`).
+For $V\in R$,
+\begin{align*}
+\mathrm{cellRow}(P,p,g,\mu,U,V)
+&:=
+w(r_V)\,m_V
++\psi(r_V)\,d_V
++\Biggl(\sum_{W\supsetneq V}F_+(r_V,r_W)\Biggr)d_V,
+\end{align*}
+where $r_V=\mu(A_V)$, $m_V=\mathrm{cellPushReal}(P,g,\mu,V,U)$, and $d_V=\mathrm{indReal}(h_V,U)$.
 
-**Definition** (`realSum`). Stated and proved in Lean; see the source listing below.
+**Definition** (`realSum`).
+$\mathrm{realSum}:=\sum_{V\in R}\mathrm{cellRow}(\cdots,V)$.
 
-**Theorem** (`indReal_le_of_le`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`realSum_eq`).
+Unfolding `cellRow` recovers the explicit triple-sum formula for `realSum`.
 
-**Theorem** (`indReal_ffx_le_hS`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+By definition.
 
-**Theorem** (`mono_upward_ssubset_neutral`). Stated and proved in Lean; see the source listing below.
+**Definition** (`approxOpReal`).
+$$
+\mathrm{approxOpReal}(P,p,g,\mu,U)
+:=
+\sum_{V\in R}
+\Bigl(
+w(r_V)\,m_V
++\psi(r_V)\,d_V
++\Bigl(\sum_{W\supsetneq V}F_+(r_V,r_W)\Bigr)d_V
+\Bigr).
+$$
+When $\mu(D)<\infty$ one has $Q(\mu)(U)=\mathrm{ofReal}\bigl((1-\eta)\,\mathrm{approxOpReal}(\cdots)\bigr)$.
 
-**Theorem** (`moved_mass_nonneg`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`mono_upward_ssubset`).
+Assume $\mu(D),\mu'(D)<\infty$, $x\le y$, $k(x)\subsetneq k(y)$, and
+$$
+\mu'+q\,\delta_x=\mu+q\,\delta_y
+$$
+pointwise on Scott-opens. Then
+$$
+\mathrm{approxOpReal}(P,p,g,\mu,U)
+\le
+\mathrm{approxOpReal}(P,p,g,\mu',U).
+$$
 
-**Theorem** (`mono_upward_ssubset_ST`). Stated and proved in Lean; see the source listing below.
-
-**Definition** (`set`). Stated and proved in Lean; see the source listing below.
-
-**Definition** (`set`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`mono_upward_ssubset_realSum`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`realSum_eq`). Stated and proved in Lean; see the source listing below.
-
-**Definition** (`approxOpReal`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`mono_upward_ssubset`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Write $S:=k(x)$ and $T:=k(y)$. Profile-mass and cell updates from `upward_move_updates_ssubset` control the $S$- and $T$-rows: self-taper absorbs weight drops on unchanged cells, while the rise of $F_+(r_S,\cdot)$ compensates the mass moved from $S$ to $T$ (using $g(x)\le h_S$ and $g(x)\le g(y)$). Neutral rows $V\notin\{S,T\}$ are monotone by self-taper alone. Summing yields the claim.

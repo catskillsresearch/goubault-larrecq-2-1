@@ -1,1 +1,1 @@
-Simple valuations way-below `μ`.
+Simple valuations (finite Dirac sums) form a way-below basis for V(D); hence V(D) is a continuous dcpo (Jones 5.2/5.4).

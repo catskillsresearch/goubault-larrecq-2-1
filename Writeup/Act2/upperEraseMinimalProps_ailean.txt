@@ -1,3 +1,13 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Theorem** (`upper_erase_minimal_props`). Stated and proved in Lean; see the source listing below.
+Erasing a $\subseteq$-minimal element from an upper finset of realized profiles (Component 3 telescoping setup).
+
+**Theorem** (`upper_erase_minimal_props`). Let $P$ be profile–anchor data and let $W\subseteq R$ be upper in $R$ (if $S\in W$, $T\in R$, and $S\subseteq T$, then $T\in W$). Let $S_m\in W$ be $\subseteq$-minimal in $W$, and set $W_0:=W\setminus\{S_m\}$. Then:
+1. $W_0\subseteq R$;
+2. $W_0$ is likewise upper in $R$;
+3. every $T\in R$ with $S_m\subsetneq T$ lies in $W_0$;
+4. $W=\operatorname{insert}(S_m,W_0)$;
+5. $S_m\notin W_0$;
+6. $\lvert W_0\rvert<\lvert W\rvert$.
+
+*Proof.* (1),(4),(5),(6) are finset bookkeeping. For (2): if $T_1\in W_0$, $T_2\in R$, and $T_1\subseteq T_2$, upperness of $W$ places $T_2$ in $W$; if $T_2=S_m$ then $T_1\subseteq S_m$ and minimality force $T_1=S_m$, contradicting $T_1\in W_0$. For (3): upperness of $W$ places such a $T$ in $W$, and $T\neq S_m$.

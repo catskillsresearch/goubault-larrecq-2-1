@@ -1,5 +1,10 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Re-export of the elementary log inequality (proved in `WPlusReal`).
+A convenience re-export of an elementary real-log inequality proved in `WPlusReal`.
 
-**Theorem** (`mul_log_div_le_sub`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`mul_log_div_le_sub`). For real numbers $x,y>0$,
+$$
+x\cdot\log(y/x)\le y-x.
+$$
+
+*Proof.* Immediate from the corresponding theorem in `WPlusReal` (elementary calculus / concavity of the logarithm).

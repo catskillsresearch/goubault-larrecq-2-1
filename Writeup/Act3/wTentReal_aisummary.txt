@@ -1,1 +1,1 @@
-Two-sided logarithmic tent `w` on `ℝ` (passs1 Layer 4.2).
+Two-sided log tent $w$: rising $w_+$ up to $K_0$, descending $b\log(K/x)$ on $[K_0,K]$, then zero.

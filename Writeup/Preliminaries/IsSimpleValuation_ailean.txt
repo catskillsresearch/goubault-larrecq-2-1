@@ -1,63 +1,121 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Simple valuations way-below `μ`.
+Simple continuous valuations (finite Dirac combinations) and Jones' theorem that they form a way-below basis for $\mathbf{V}(D)$, whence $\mathbf{V}(D)$ is a continuous dcpo.
 
-**Definition** (`IsSimpleValuation`). Stated and proved in Lean; see the source listing below.
+**Definition** (`IsSimpleValuation`). A continuous valuation $\mu$ is *simple* when there exist $n$, weights $\alpha:\mathrm{Fin}\,n\to\mathbb{R}_{\ge0}$, and points $x:\mathrm{Fin}\,n\to D$ such that for every Scott-open $U$,
+$$
+\mu(U)=\sum_i\alpha_i\cdot\delta_{x_i}(U).
+$$
 
-**Theorem** (`total_lt_top`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.total_lt_top`). Every simple valuation has finite total mass: $\mu(D)<\infty$.
 
-**Theorem** (`toValuation_isSimple`). Stated and proved in Lean; see the source listing below.
+*Proof.* On the universe each Dirac contributes $1$, so the total mass is a finite sum of finite nonnegative reals.
 
-**Theorem** (`exists_simple_gt_on_open`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.toValuation_isSimple`). If $r\in\mathbb{R}_{\ge0}$ and all crescent masses of a dissection $\Delta$ are finite, then $\mu(D,r)$ is simple.
 
-**Theorem** (`exists_mem_wayBelow_of_mem_open`). Stated and proved in Lean; see the source listing below.
+*Proof.* Rewrite $\mu(D,r)$ as a finite Dirac combination with NNReal weights $r\cdot\mu(C_i)$ (converted from finite extended reals).
 
-**Theorem** (`finsetDirac_apply`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.exists_simple_gt_on_open`). Given a finite way-below approximation of an open $O$ with finite mass strictly above $t$, the telescoping $\mu(D,1)$ is a simple valuation $\le\mu$ with value $>t$ on $O$.
 
-**Theorem** (`isSimple_finsetDirac`). Stated and proved in Lean; see the source listing below.
+*Proof.* Package the points as `mkTelescoping` relative to $\emptyset$; finiteness of intermediate $W_k$ follows from the last stage; domination $\mu(D,1)\le\mu$ is `toValuation_le_empty`; evaluation on $O$ recovers $\mu(W_n)$ via the telescoping mass sum.
 
-**Theorem** (`isSimple_add`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.exists_mem_wayBelow_of_mem_open`). If $x\in O$ then some $y\in O$ satisfies $y\ll x$.
 
-**Theorem** (`isSimple_finsetSum`). Stated and proved in Lean; see the source listing below.
+*Proof.* Apply Scott accessibility of $O$ to $\Downarrow x$.
 
-**Theorem** (`smul_diracs_wayBelow`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.finsetDirac_apply`). Evaluation of $\sum_i\alpha_i\delta_{x_i}$ on $O$ is $\sum_{x_i\in O}\alpha_i$.
 
-**Theorem** (`exists_simple_wayBelow_gt_on_open`). Stated and proved in Lean; see the source listing below.
+*Proof.* Termwise Dirac evaluation.
 
-**Definition** (`simpleWayBelow`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.isSimple_finsetDirac`). Finite Dirac combinations with NNReal weights are simple.
 
-**Theorem** (`mu_finsetUnion_le_sum`). Stated and proved in Lean; see the source listing below.
+*Proof.* Immediate from the definition.
 
-**Theorem** (`smul_dirac_wayBelow_of_top`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.isSimple_add`). The sum of two simples is simple.
 
-**Theorem** (`finsetDirac_le_of_le_on_wayBelow_unions`). Stated and proved in Lean; see the source listing below.
+*Proof.* Concatenate the finite supports.
 
-**Theorem** (`exists_lt_one_smul_ge`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.isSimple_finsetSum`). A finite sum of simples is simple.
 
-**Theorem** (`exists_simple_wayBelow_le`). Stated and proved in Lean; see the source listing below.
+*Proof.* Induction / iterated addition.
 
-**Theorem** (`exists_simple_le_gt_on_crescent`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.smul_diracs_wayBelow`). (Jones 4.12.) If $y_i\ll x_i$ for all $i$ and $0<\varepsilon<1$, then
+$$
+(1-\varepsilon)\sum_i\alpha_i\delta_{y_i}\ \ll\ \sum_i\alpha_i\delta_{x_i}.
+$$
 
-**Theorem** (`exists_simple_le_gt_on_opens`). Stated and proved in Lean; see the source listing below.
+*Proof.* Reduce to the single-Dirac case (Jones 4.11) by working openwise on finite unions of $V_{y_i}$ and using directed-supremum comparisons for the finite family.
 
-**Theorem** (`wayBelow_of_finite_strict_tests`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.exists_simple_wayBelow_gt_on_open`). Package a finite-mass telescoping approximation of $O$ as a simple $\nu\ll\mu$ with $t<\nu(O)$.
 
-**Theorem** (`exists_wayBelow_top_of_telescopingW_top`). Stated and proved in Lean; see the source listing below.
+*Proof.* Start from the simple $\nu_0=\mu(D,1)\le\mu$ beating $t$, then refine by scaling on lower support points (Jones 4.12 / `exists_simple_wayBelow_le`) to obtain way-below while preserving the strict inequality on $O$.
 
-**Theorem** (`exists_finite_open_or_top_point`). Stated and proved in Lean; see the source listing below.
+**Definition** (`IsSimpleValuation.simpleWayBelow`). The set of simple valuations way-below a fixed $\mu$.
 
-**Theorem** (`exists_simple_le_gt_on_finset`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.mu_finsetUnion_le_sum`). $\mu\bigl(\bigcup_{i\in s}U_i\bigr)\le\sum_{i\in s}\mu(U_i)$.
 
-**Theorem** (`exists_simple_passing_tests`). Stated and proved in Lean; see the source listing below.
+*Proof.* Induction on the finite index set using modularity / monotonicity.
 
-**Theorem** (`exists_simple_wayBelow_join`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.smul_dirac_wayBelow_of_top`). If $\mu(V_y)=\infty$ and $r<\infty$, then $r\,\delta_y\ll\mu$.
 
-**Theorem** (`wayBelow_basis`). Stated and proved in Lean; see the source listing below.
+*Proof.* Any directed family with supremum $\ge\mu$ must eventually put infinite mass on $V_y$, hence mass $>r$ on every open containing $y$.
 
-**Structure** (`on`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.finsetDirac_le_of_le_on_wayBelow_unions`). (Jones 4.8.) A finite Dirac sum is $\le\nu$ as soon as it is dominated on all finite unions of the $V_{x_i}$.
 
-**Definition** (`continuousDcpo_of_wayBelow_basis`). Stated and proved in Lean; see the source listing below.
+*Proof.* For an arbitrary Scott-open $O$, the contributing indices are those with $x_i\in O$, and $V_{x_i}\subseteq O$; compare the subsum to $\nu$ on the corresponding finite union of $V_{x_i}$.
 
-**Instance** (`instContinuousDcpoContValuation`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`IsSimpleValuation.exists_lt_one_smul_ge`). If $\nu\ll\mu$ then some $t<1$ has $\nu\le t\cdot\mu$.
 
-**Theorem** (`basis_interpolation`). Stated and proved in Lean; see the source listing below.
+*Proof.* Apply way-below to the directed family $\{t\cdot\mu:t<1\}$ (directed under the pointwise order), whose supremum is $\mu$ when masses are interpreted in $[0,\infty]$.
+
+**Theorem** (`IsSimpleValuation.exists_simple_wayBelow_le`). (Jones 4.12 refinement.) From a simple $\nu\le\mu$ and $0<\varepsilon<1$, produce a simple $\rho\ll\mu$ with $\rho\le(1-\varepsilon)\nu$, by moving mass to strictly way-below support points.
+
+*Proof.* Interpolate each support point, scale by $1-\varepsilon$, and apply `smul_diracs_wayBelow`; domination by $(1-\varepsilon)\nu$ is immediate from $y_i\le x_i$.
+
+**Theorem** (`IsSimpleValuation.exists_simple_le_gt_on_crescent`). (Jones 5.3 crescent step.) For $0<r<1$ and finite crescent mass $\delta_\mu(O,V)$, there is a simple $\nu\le\mu$ supported in $O\setminus V$ with $r\cdot\delta_\mu(O,V)\le\nu(O\cup V)$ and the pointwise crescent bound $\nu(W)\le\delta_\mu(W\cap(O\cup V),\,W\cap V)$.
+
+*Proof.* Approximate the crescent by a telescoping dissection, form $\mu(D,r')$, and verify the openDiff domination used later for Boolean-atom summation.
+
+**Theorem** (`IsSimpleValuation.exists_simple_le_gt_on_opens`). (Jones 5.3, errata note 5.) For opens $O_0,\ldots,O_{m-1}$ and $0<r<1$, there is a simple $\nu\le\mu$ such that $r\cdot\mu\bigl(\bigcup_{i\in B}O_i\bigr)\le\nu\bigl(\bigcup_{i\in B}O_i\bigr)$ whenever the union has finite mass.
+
+*Proof.* Sum crescent approximations over Boolean atoms (via `openDiff.boolean_atoms_sum`) and assemble a single simple valuation; infinite-mass unions are excluded from the conclusion (handled by Dirac-of-top edges elsewhere).
+
+**Theorem** (`IsSimpleValuation.wayBelow_of_finite_strict_tests`). (Jones 4.8 / Thm 5.2.) If $c$ is forced below every valuation that passes a finite family of tests $g\le c'(G)$, each either trivial ($g=0$) or strict ($g<\mu(G)$), then $c\ll\mu$.
+
+*Proof.* Given a directed family with supremum $\ge\mu$, each strict test is eventually passed; the resulting upper bounds dominate $c$.
+
+**Theorem** (`IsSimpleValuation.exists_wayBelow_top_of_telescopingW_top`). If $\mu(W_n)=\infty$ for a telescoping union from $\emptyset$, then some single $V_{x_i}$ already has infinite mass.
+
+*Proof.* If every $V_{x_i}$ were finite, finite unions (and hence $W_n$) would be finite by iterated modular bounds.
+
+**Theorem** (`IsSimpleValuation.exists_finite_open_or_top_point`). (Infinite-mass edge.) A test $g<\mu(G)$ (or $g=0$) is witnessed either by a finite-mass open $W\subseteq G$ with $g\le r\cdot\mu(W)$ for some $r<1$, or by a nonempty finite set of points of $G$ with $\mu(V_y)=\infty$.
+
+*Proof.* Attempt a finite way-below approximation inside $G$; if the approximating mass is infinite, extract an infinite $V_y$ from the telescoping stage.
+
+**Theorem** (`IsSimpleValuation.exists_simple_le_gt_on_finset`). Finset form of the open approximation: a simple $\nu\le\mu$ with $r\cdot\mu(W)\le\nu(W)$ on each finite-mass member of a finite family of opens.
+
+*Proof.* Reduce to the Fin-indexed form by enumerating the family.
+
+**Theorem** (`IsSimpleValuation.exists_simple_passing_tests`). Any finite family of strict/trivial tests under $\mu$ is passed by a simple $c$ which itself carries a finite strict test certificate (hence $c\ll\mu$ by `wayBelow_of_finite_strict_tests`, and any passer of the certificate dominates $c$).
+
+*Proof.* For each test, use the finite-open / top-point dichotomy; build simples on finite-mass opens via `exists_simple_le_gt_on_finset` and infinite edges via scaled Diracs; join them.
+
+**Theorem** (`IsSimpleValuation.exists_simple_wayBelow_join`). Two simples way-below $\mu$ have a common simple upper bound still way-below $\mu$.
+
+*Proof.* Collect their test certificates, pass them simultaneously by `exists_simple_passing_tests`, and obtain a simple join.
+
+**Theorem** (`IsSimpleValuation.wayBelow_basis`). (Jones Thm 5.2 / Cor 5.4.) The simple valuations way-below $\mu$ form a nonempty directed family with least upper bound $\mu$.
+
+*Proof.* Nonemptiness: approximate $\mu$ on finite tests / use zero. Directedness: the join theorem. The lub property: any strict deficit of an upper bound against $\mu$ on some open yields a simple way-below witness exceeding the bound, a contradiction; infinite-mass edges are handled by Dirac-of-top simples.
+
+**Definition** (`IsSimpleValuation.continuousDcpo_of_wayBelow_basis`). Package a Jones basis into a `ContinuousDcpo` structure on $\mathbf{V}(D)$: $\Downarrow\mu$ is nonempty and directed, and its directed supremum is $\mu$.
+
+*Proof.* Same pattern as for $\mathbf{V}_{\le1}$: push way-below constraints into the basis and compare lubs.
+
+**Instance** (`IsSimpleValuation.instContinuousDcpoContValuation`). If $D$ is a continuous dcpo then so is $\mathbf{V}(D)$.
+
+*Proof.* Apply the packaging definition to `wayBelow_basis`.
+
+**Theorem** (`IsSimpleValuation.basis_interpolation`). If $\sigma\ll\mu$ then some simple $\nu$ satisfies $\sigma\ll\nu\le\mu$.
+
+*Proof.* Use denseness of simples in the way-below order (Jones §4.4): interpolate through the basis rather than mere domination.

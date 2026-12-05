@@ -1,1 +1,1 @@
-Approximating operator `Q(μ)` (passs1 Layer 5.2).
+Approximating operator $Q(\mu)=\sum_S\bigl((1-\eta)w(r_S)\,g_*\mu_S+\kappa_S(\mu)\,\delta_{h_S}\bigr)$, with capacity, plateau lower bound, transport monotonicity, and directed-limit continuity.

@@ -1,7 +1,12 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-A map is Scott-continuous iff it is monotone and preserves directed suprema.
+Scott continuity for maps between (unpointed) dcpos.
 
-**Definition** (`ScottContinuous`). Stated and proved in Lean; see the source listing below.
+**Definition** (`ScottContinuous`). A map $f:\alpha\to\beta$ between dcpos is *Scott-continuous* when it is monotone and preserves directed suprema: for every nonempty directed $s\subseteq\alpha$,
+$$
+f(\mathrm{dSup}\,s)\quad\text{is a least upper bound of}\quad f(s).
+$$
 
-**Theorem** (`comp`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ScottContinuous.comp`). If $f:\alpha\to\beta$ and $g:\beta\to\gamma$ are Scott-continuous, then so is $g\circ f$.
+
+*Proof.* Monotonicity composes. For a nonempty directed $s\subseteq\alpha$, the image $f(s)$ is nonempty and directed by monotonicity of $f$. Scott continuity of $f$ identifies $\mathrm{dSup}\,f(s)$ with $f(\mathrm{dSup}\,s)$. Applying Scott continuity of $g$ to $f(s)$ and rewriting the image identity $(g\circ f)(s)=g(f(s))$ yields that $(g\circ f)(\mathrm{dSup}\,s)$ is a least upper bound of $(g\circ f)(s)$.

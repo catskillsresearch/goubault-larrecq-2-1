@@ -1,13 +1,22 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Damping parameter `η = |R|² · b` (passs1 Layer 5.2).
+Damping parameter $\eta=n^2 b$ built from the profile range cardinality and the tent slope (Component 4 / Layer 5.2 interface).
 
-**Definition** (`eta`). Stated and proved in Lean; see the source listing below.
+**Definition** (`eta`). Given profile data $P$ and tent parameters $p$,
+$$\eta(P,p)\;:=\;\lvert R\rvert^2\cdot b.$$
 
-**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`eta.nonneg`). Always $0\le\eta$.
 
-**Theorem** (`pos_of_nonempty`). Stated and proved in Lean; see the source listing below.
+*Proof.* Squares are nonnegative and $b>0$.
 
-**Theorem** (`one_sub_pos`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`eta.pos_of_nonempty`). If $R$ is nonempty, then $0<\eta$.
 
-**Theorem** (`one_sub_sq_pos`). Stated and proved in Lean; see the source listing below.
+*Proof.* Both $\lvert R\rvert>0$ and $b>0$.
+
+**Theorem** (`eta.one_sub_pos`). If $\eta<1/2$, then $0<1-\eta$.
+
+*Proof.* Immediate from $\eta<1/2<1$.
+
+**Theorem** (`eta.one_sub_sq_pos`). If $\eta<1/2$, then $0<1-\eta^2$.
+
+*Proof.* Nonnegativity of $\eta$ and $\eta<1/2$ force $\eta^2<1/4<1$.

@@ -1,1 +1,1 @@
-Real-valued pushforward cell mass (passs1 Layer 6.2).
+Real-valued cell pushforward mass $(g_*\mu_V)(U).\mathrm{toReal}$, with nonnegativity and domination by $r_V\cdot 1_{h_V\in U}$.

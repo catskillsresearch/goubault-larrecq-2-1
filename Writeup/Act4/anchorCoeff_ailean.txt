@@ -1,9 +1,24 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Total anchor coefficient `c_S(μ) = rawCoeff + κ` (passs1 Layer 5.2).
+Total anchor coefficient $c_S(\mu)=\mathrm{rawCoeff}(P,p,\mu,S)+\kappa_S(\mu)$ (passs1 Layer 5.2). This is the real weight placed at the Dirac $\delta_{h_S}$ in the capacity majorant $\tau(\mu)$.
 
-**Definition** (`anchorCoeff`). Stated and proved in Lean; see the source listing below.
+**Definition** (`anchorCoeff`).
+$$
+c_S(\mu)
+:=
+\mathrm{anchorCoeff}(P,p,\mu,S)
+:=
+\mathrm{rawCoeff}(P,p,\mu,S)+\kappa(P,p,\mu,S).
+$$
 
-**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`nonneg`).
+If $\eta<\tfrac12$, then $c_S(\mu)\ge 0$.
 
-**Theorem** (`eq_zero_of_le_a`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Sum of the two nonnegative summands `rawCoeff.nonneg` and `kappa.nonneg`.
+
+**Theorem** (`eq_zero_of_le_a`).
+If $\mu(A_S)\le\mathrm{ofReal}(a)$, then $c_S(\mu)=0$.
+
+*Proof.*
+Both summands vanish by the corresponding `eq_zero_of_le_a` lemmas.

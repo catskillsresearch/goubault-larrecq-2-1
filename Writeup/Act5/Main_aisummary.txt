@@ -1,1 +1,1 @@
-Pointed `V_≤1` / `V_1` were settled informally by Xi–Shen–Zhao (`arXiv:2610.25051`, Oct 2026; local `sources/xi-shen-zhao-2026.pdf`).
+Main readout for Problem 2.1: $\mathbf{V}(D)$ and $\mathbf{V}_{\le 1}(D)$ are FS for every FS-domain $D$; pointed $\mathbf{V}_1$ via Scott retraction; unpointed $\mathbf{V}_1$ fails on the two-point antichain.

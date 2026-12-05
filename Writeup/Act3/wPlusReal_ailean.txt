@@ -1,27 +1,47 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Rising logarithmic ramp `w_+` on `ℝ` (passs1 Layer 4.2).
+Rising logarithmic ramp $w_+$ on $\mathbb{R}$ (Component 4).
 
-**Definition** (`wPlusReal`). Stated and proved in Lean; see the source listing below.
+**Definition** (`wPlusReal`). For tent parameters $p=(b,a,K_0)$ and $x\in\mathbb{R}$,
+$$w_+(x)\;:=\;
+\begin{cases}
+0 & \text{if }x\le a,\\
+b\log(x/a) & \text{if }a<x\le a_1,\\
+1 & \text{if }x>a_1.
+\end{cases}$$
 
-**Theorem** (`eq_of_mem_frontier_Iic`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`wPlusReal.b_mul_log_a1_a`). One has $b\log(a_1/a)=1$.
 
-**Theorem** (`b_mul_log_a1_a`). Stated and proved in Lean; see the source listing below.
+*Proof.* Substitute $a_1=a\,e^{1/b}$ and simplify.
 
-**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`wPlusReal.continuous`). The map $w_+$ is continuous on $\mathbb{R}$.
 
-**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+*Proof.* Glue the constant $0$, the continuous logarithm on $[a,\infty)$, and the constant $1$ across the frontiers $x=a$ and $x=a_1$, matching at $a$ by $\log 1=0$ and at $a_1$ by the height identity above.
 
-**Theorem** (`le_one`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`wPlusReal.nonneg`). Always $0\le w_+(x)$.
 
-**Theorem** (`eq_zero_of_le_a`). Stated and proved in Lean; see the source listing below.
+*Proof.* Casewise: zeros and ones are nonnegative; on the log interval one has $x/a\ge 1$.
 
-**Theorem** (`eq_log_of_mem_Ioo`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`wPlusReal.le_one`). Always $w_+(x)\le 1$.
 
-**Theorem** (`eq_one_of_gt_a1`). Stated and proved in Lean; see the source listing below.
+*Proof.* On the log interval, $\log(x/a)\le\log(a_1/a)$ since $x\le a_1$, hence $b\log(x/a)\le 1$.
 
-**Theorem** (`eq_one_of_ge_a1`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`wPlusReal.eq_zero_of_le_a`). If $x\le a$ then $w_+(x)=0$.
 
-**Theorem** (`min_a1`). Stated and proved in Lean; see the source listing below.
+*Proof.* First branch of the definition.
 
-**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`wPlusReal.eq_log_of_mem_Ioo`). If $a<x\le a_1$ then $w_+(x)=b\log(x/a)$.
+
+*Proof.* Second branch.
+
+**Theorem** (`wPlusReal.eq_one_of_gt_a1` / `eq_one_of_ge_a1`). If $a_1\le x$ then $w_+(x)=1$ (at $x=a_1$ by the height identity).
+
+*Proof.* Third branch, with the boundary case $x=a_1$ reducing to $b\log(a_1/a)=1$.
+
+**Theorem** (`wPlusReal.min_a1`). Always $w_+(\min(x,a_1))=w_+(x)$.
+
+*Proof.* If $x\le a_1$ there is nothing to prove; if $x\ge a_1$ both sides equal $1$.
+
+**Theorem** (`wPlusReal.mono`). The map $w_+$ is monotone on $\mathbb{R}$.
+
+*Proof.* Case analysis on the three regimes; on the log interval use monotonicity of $\log$.

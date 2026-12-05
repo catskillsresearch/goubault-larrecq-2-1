@@ -1,1 +1,1 @@
-ENNReal modularity rearrange.
+Finite ENNReal identity: $a+b=c+d$ and $d\le b<\infty$ imply $c=a+(b-d)$.

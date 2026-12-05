@@ -1,7 +1,18 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Ceiling-grid mesh `η² a / |R|` (Component 5.4).
+Ceiling-grid mesh $\delta:=\eta^2 a/|R|$ (Component 5.4). Rounding each nonzero $c_S$ up to the $\delta$-grid of $[0,C_{\max}+\delta]$ produces a finite separator for $Q$.
 
-**Definition** (`gridMesh`). Stated and proved in Lean; see the source listing below.
+**Definition** (`gridMesh`).
+$$
+\delta(P,p)
+:=
+\mathrm{gridMesh}(P,p)
+:=
+\frac{\eta(P,p)^2\cdot a}{|R|}.
+$$
 
-**Theorem** (`pos`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`pos`).
+If $R$ is nonempty, then $\delta(P,p)>0$.
+
+*Proof.*
+Nonemptiness of $R$ forces $\eta>0$; together with $a>0$ and $|R|\ge 1$ the quotient is positive.

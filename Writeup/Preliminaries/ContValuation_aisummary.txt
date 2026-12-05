@@ -1,1 +1,1 @@
-Reflexivity of the pointwise order (named to avoid Comparator `._proof_N`).
+Continuous valuations V(D): modular Scott-continuous [0,∞]-valued opens maps; pointwise order, sums, scalars, directed suprema.

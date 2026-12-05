@@ -1,1 +1,1 @@
-Library barrel.
+Library barrel re-exporting the project's public modules; no standalone mathematical declarations.

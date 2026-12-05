@@ -1,7 +1,15 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Theorem** (`directedOn_finset_ub`). Stated and proved in Lean; see the source listing below.
+Three elementary facts about directed sets used throughout the development.
 
-**Theorem** (`directed_finset_cover_cofinal`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`directedOn_finset_ub`). Let $X$ be a preorder and $s\subseteq X$ nonempty and directed. If $A\subseteq X$ is finite and $A\subseteq s$, then there exists $d\in s$ with $a\le d$ for every $a\in A$.
 
-**Theorem** (`directed_subtype_atTop_neBot`). Stated and proved in Lean; see the source listing below.
+*Proof.* Proceed by induction on $A$. The empty case uses nonemptiness of $s$. For the inductive step, given an upper bound $d\in s$ of $A$ and $a\in s$, directedness supplies a common upper bound $e\in s$ of $a$ and $d$, which then bounds the enlarged finite set.
+
+**Theorem** (`directed_finset_cover_cofinal`). Let $X$ be a preorder, $s\subseteq X$ nonempty and directed, $M$ a finite set, and $P:X\times M\to\mathrm{Prop}$ a predicate such that for every $d\in s$ there is some $m\in M$ with $P(d,m)$. Then there exists $m\in M$ that is *cofinal* for $P$ on $s$: for every $d\in s$ there is $d'\in s$ with $d\le d'$ and $P(d',m)$.
+
+*Proof.* Suppose not. For each $m\in M$ pick a witness $d_m\in s$ above which $P(\,\cdot\,,m)$ never holds. The finite set $\{d_m:m\in M\}$ has an upper bound $e\in s$ by the previous theorem. Covering $e$ by some $m$ with $P(e,m)$ contradicts the choice of $d_m$, since $d_m\le e$.
+
+**Theorem** (`directed_subtype_atTop_neBot`). Let $X$ be a partial order and $s\subseteq X$ nonempty and directed. Then the filter $\mathrm{atTop}$ on the subtype $s$ is nontrivial (in particular $s$ is directed as an ordered type, so $\mathrm{atTop}$ has the directedness needed for nonempty intersections of tails).
+
+*Proof.* Nonemptiness of $s$ gives a nonempty subtype; directedness of $s$ descends to the subtype order, whence $\mathrm{atTop}$ is a proper filter.

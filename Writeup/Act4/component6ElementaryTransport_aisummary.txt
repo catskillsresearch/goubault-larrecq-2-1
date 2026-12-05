@@ -1,1 +1,1 @@
-Finite Dirac combination with NNReal weights.
+Elementary transport chains: every comparable pair of finite simple valuations is linked by atom additions and upward moves.

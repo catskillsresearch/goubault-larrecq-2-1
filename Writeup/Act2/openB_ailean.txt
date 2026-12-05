@@ -1,7 +1,11 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-`B_S = {x | S ⊂ k x}` as a Scott-open subset of `D`.
+Strict upper profile set $B_S=\{x:S\subsetneq k(x)\}$ as a Scott-open (Component 2).
 
-**Definition** (`openB`). Stated and proved in Lean; see the source listing below.
+**Definition** (`openB`). For Scott-continuous $f$ and a finset $S$,
+$$B_S\;:=\;\operatorname{openB}(M,f,S)\;:=\;k^{-1}(\uparrow S\setminus\{S\})\;=\;\{x\in D:S\subsetneq k(x)\},$$
+obtained as `preimageUpperScottOpen` of $\{T:S\subsetneq T\}$.
 
-**Theorem** (`subset_A`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`openB.subset_A`). Always $B_S\subseteq A_S$.
+
+*Proof.* Strict inclusion $S\subsetneq k(x)$ implies ordinary inclusion $S\subseteq k(x)$.

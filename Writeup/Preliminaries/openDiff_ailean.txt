@@ -1,27 +1,69 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Jones crescent mass on opens, bypassing Pettis: `δ_μ(O, V) := μ(O) - μ(O ∩ V)`. When `μ(V) ≠ ∞` this equals `μ(O ∪ V) - μ(V)`.
+Jones crescent mass on Scott-opens (avoiding Pettis integrals): differences of continuous valuations along nested opens, with telescoping and Boolean-atom identities.
 
-**Definition** (`openDiff`). Stated and proved in Lean; see the source listing below.
+**Definition** (`openDiff`). For $\mu\in\mathbf{V}(D)$ and Scott-opens $O,V$,
+$$
+\delta_\mu(O,V)\ :=\ \mu(O)-\mu(O\cap V).
+$$
+When $\mu(V)<\infty$ this agrees with $\mu(O\cup V)-\mu(V)$ (next theorem).
 
-**Theorem** (`eq_union_sub`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`openDiff.eq_union_sub`). If $\mu(V)\neq\infty$, then $\delta_\mu(O,V)=\mu(O\cup V)-\mu(V)$.
 
-**Theorem** (`mono_left`). Stated and proved in Lean; see the source listing below.
+*Proof.* Modularity gives $\mu(O)+\mu(V)=\mu(O\cup V)+\mu(O\cap V)$. The intersection mass is finite (dominated by $\mu(V)$) and $\le\mu(O)$, so rearranging and cancelling yields the identity.
 
-**Theorem** (`eq_zero_of_subset`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`openDiff.mono_left`). If $O_1\subseteq O_2$ and $\mu(V)\neq\infty$, then $\delta_\mu(O_1,V)\le\delta_\mu(O_2,V)$.
 
-**Theorem** (`le_left`). Stated and proved in Lean; see the source listing below.
+*Proof.* Rewrite via the union formula; monotonicity of $\mu$ enlarges $O\cup V$.
 
-**Theorem** (`telescope_pair`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`openDiff.eq_zero_of_subset`). If $O\subseteq V$ then $\delta_\mu(O,V)=0$.
 
-**Theorem** (`chain_mono`). Stated and proved in Lean; see the source listing below.
+*Proof.* Then $O\cap V=O$, so the difference vanishes.
 
-**Theorem** (`telescope_chain`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`openDiff.le_left`). $\delta_\mu(O,V)\le\mu(O)$.
 
-**Theorem** (`add_split`). Stated and proved in Lean; see the source listing below.
+*Proof.* Subtracting a nonnegative quantity cannot increase the value.
 
-**Theorem** (`split`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`openDiff.telescope_pair`). If $W_0\subseteq W_1\subseteq W_2$, then
+$$
+\delta_\mu(W_1,W_0)+\delta_\mu(W_2,W_1)=\delta_\mu(W_2,W_0).
+$$
 
-**Theorem** (`boolean_atoms_sum_finset`). Stated and proved in Lean; see the source listing below.
+*Proof.* Under nesting the intersections reduce to the smaller opens, and the identity becomes the elementary cancellation $(W_1-W_0)+(W_2-W_1)=W_2-W_0$ in $[0,\infty]$.
 
-**Theorem** (`boolean_atoms_sum`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`openDiff.chain_mono`). Along a nested Fin-indexed chain $W_0\subseteq\cdots\subseteq W_n$, if $a\le b$ as natural numbers then $W_a\subseteq W_b$.
+
+*Proof.* Induction on the gap $b-a$, using the adjacent nesting hypotheses.
+
+**Theorem** (`openDiff.telescope_chain`). For a nested chain,
+$$
+\sum_{i=0}^{n-1}\delta_\mu(W_{i+1},W_i)=\delta_\mu(W_n,W_0).
+$$
+
+*Proof.* Induction on $n$: the inductive step splits the sum into a prefix telescope plus the last step and applies `telescope_pair`.
+
+**Theorem** (`openDiff.add_split`). If $\mu(V\cup O_1)\neq\infty$, then
+$$
+\delta_\mu(O_1\cup O_2,\,V)=\delta_\mu(O_1,V)+\delta_\mu(O_2,\,V\cup O_1).
+$$
+
+*Proof.* Pass to the union form of $\delta$; the resulting identity is the three-term cancellation $\mu(O_2\cup V\cup O_1)-\mu(V)=(\mu(V\cup O_1)-\mu(V))+(\mu(O_2\cup V\cup O_1)-\mu(V\cup O_1))$.
+
+**Theorem** (`openDiff.split`). (Jones 5.3 crescent split.) If $\mu\bigl(A\cap(V\cup O)\bigr)\neq\infty$, then
+$$
+\delta_\mu(A,V)=\delta_\mu(A\cap O,\,V)+\delta_\mu(A,\,V\cup O).
+$$
+
+*Proof.* Apply modularity to the pair $A\cap V$ and $A\cap O$; rearrange differences in $[0,\infty]$ using finiteness of the relevant masses.
+
+**Theorem** (`openDiff.boolean_atoms_sum_finset`). If $\mu\bigl(\bigcup_{i\in s}O_i\bigr)\neq\infty$, then summing crescent masses over nonempty Boolean atoms of a finite family telescopes to the mass of the union:
+$$
+\sum_{\emptyset\neq J\subseteq s}\delta_\mu\Bigl(\bigcap_{j\in J}O_j,\;\bigcup_{i\in s\setminus J}O_i\Bigr)
+=\mu\Bigl(\bigcup_{i\in s}O_i\Bigr).
+$$
+
+*Proof.* Induction on $s$. Inserting a new index $a$ splits the powerset into atoms omitting $a$ and atoms containing $a$; rewrite carriers, apply `split` atomwise, and cancel against the inductive hypothesis together with the crescent $\delta_\mu(O_a,\bigcup s)$.
+
+**Theorem** (`openDiff.boolean_atoms_sum`). The same identity specialised to $s=\mathrm{Fin}\,m$.
+
+*Proof.* Instantiate the finset form at the universe finset.

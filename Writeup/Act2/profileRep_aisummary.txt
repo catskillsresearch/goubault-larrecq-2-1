@@ -1,1 +1,1 @@
-Chosen representative `x_S ∈ C_S` for each realized profile `S ∈ R`.
+Representative $x_S\in C_S$ for each realized profile $S\in R$.

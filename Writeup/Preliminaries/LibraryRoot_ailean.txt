@@ -1,3 +1,3 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-This file introduces no additional mathematical declarations (it is an import barrel or a thin wrapper).
+This is the library barrel `GoubaultLarrecq21.lean`: it re-exports the project's public modules (domain-theoretic preliminaries, continuous valuations, Jones dissections, FS-domain infrastructure, and the Components 1–7 / Main theorems) and declares no mathematical definitions, theorems, or lemmas of its own.

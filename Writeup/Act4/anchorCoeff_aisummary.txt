@@ -1,1 +1,1 @@
-Total anchor coefficient `c_S(μ) = rawCoeff + κ` (passs1 Layer 5.2).
+Total anchor coefficient $c_S(\mu)=\mathrm{rawCoeff}+\kappa_S$, nonnegative and vanishing whenever $\mu(A_S)\le a$.

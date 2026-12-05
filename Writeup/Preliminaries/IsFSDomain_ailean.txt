@@ -1,13 +1,24 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Every FS-domain is a continuous dcpo.
+FS-domains (Jung): directed approximate identities by finitely separated Scott-continuous maps.
 
-**Definition** (`IsFSDomain`). Stated and proved in Lean; see the source listing below.
+**Definition** (`IsFSDomain`). A dcpo $\alpha$ is an *FS-domain* when there exists a nonempty directed family $F$ of self-maps $\alpha\to\alpha$ such that every $f\in F$ is finitely separated and, for every $x\in\alpha$,
+$$
+x=\operatorname{lub}\{f(x)\mid f\in F\}.
+$$
 
-**Definition** (`implies_continuous`). Stated and proved in Lean; see the source listing below.
+**Definition** (`IsFSDomain.implies_continuous`). Every FS-domain carries a continuous-dcpo structure.
 
-**Lemma** (`closed_under_retract`). Stated and proved in Lean; see the source listing below.
+*Construction / proof.* Let $F$ be an FS approximate identity. For fixed $x$, the image $\{f(x):f\in F\}$ is nonempty and directed (by directedness of $F$ and pointwise comparison), and its directed supremum equals $x$ by the lub axiom. Each $f(x)$ satisfies $f(x)\ll x$ by finite separation, so $\Downarrow x$ is nonempty. Directedness of $\Downarrow x$: given $u,v\ll x$, apply the way-below definition to $\{f(x)\}$ to obtain $f,g\in F$ with $u\le f(x)$ and $v\le g(x)$, then take a directed upper bound $h\in F$ of $f,g$; then $h(x)\ll x$ interpolates. Finally $\operatorname{dSup}(\Downarrow x)=x$ because every $f(x)$ lies in $\Downarrow x$ and their supremum is already $x$, while every way-below element is $\le x$.
 
-**Definition** (`dcpo_of_isLowerSet`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`IsFSDomain.closed_under_retract`). FS-domains are closed under Scott-continuous retracts: if $X$ is an FS-domain, $i:Y\to X$ and $r:X\to Y$ are Scott-continuous with $r\circ i=\mathrm{id}_Y$, then $Y$ is an FS-domain.
 
-**Theorem** (`subdcpo_of_isLowerSet`). Stated and proved in Lean; see the source listing below.
+*Proof.* Transport the approximate identity by $f\mapsto r\circ f\circ i$. Directedness is preserved by monotonicity of $r$. Finite separation: if $M$ separates $f$, then $r(M)$ separates $r\circ f\circ i$, using $r(m)\le r(i(y))=y$. The lub property at $y\in Y$ follows by applying Scott continuity of $r$ to the directed set $\{f(i(y))\}$ whose supremum is $i(y)$, then using $r(i(y))=y$.
+
+**Definition** (`IsFSDomain.dcpo_of_isLowerSet`). Let $Y\subseteq X$ be a subset of a dcpo that is closed under ambient directed suprema (whenever a nonempty directed $s\subseteq Y$, one has $\operatorname{dSup}s\in Y$). Then the subtype $\{x\mid x\in Y\}$ is a dcpo under the induced order, with directed supremum the ambient $\operatorname{dSup}$ of the image (which lands back in $Y$ by hypothesis).
+
+*Proof of the lub axiom.* The ambient lub restricts to an upper bound on the subtype, and leastness follows from ambient leastness.
+
+**Theorem** (`IsFSDomain.subdcpo_of_isLowerSet`). A lower subset $Y$ of an FS-domain $X$, closed under directed suprema, is itself an FS-domain under the induced dcpo structure.
+
+*Proof.* Restrict each $f\in F$ to $Y$: finite separation supplies $m$ with $f(y)\le m\le y$, and since $Y$ is a lower set one gets $f(y)\in Y$. The restricted family remains directed and finitely separated (separators are taken in $Y$ via $\mathrm{Finset.subtype}$). The lub property descends from the ambient one by comparing underlying elements.

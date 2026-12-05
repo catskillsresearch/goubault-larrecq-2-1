@@ -1,1 +1,1 @@
-Subprobability subset.
+Subprobability continuous valuations form a lower set in V(D).

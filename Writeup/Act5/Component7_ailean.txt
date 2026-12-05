@@ -1,11 +1,46 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Theorem** (`single_fs_pushforward_reach`). Stated and proved in Lean; see the source listing below.
+Component 7 closes the loop from an FS approximate identity on $D$ to finite-batch reaching for the operators $Q=\operatorname{approxOp}(P,p)$ on $\mathbf{V}(D)$: first reach by a scaled squared pushforward of a finitely separated map, then choose tent parameters so cell masses sit on the plateau of $w$, and finally compare to $Q$.
 
-**Theorem** (`fin_batch_fs_pushforward_reach`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`single_fs_pushforward_reach`). Let $F$ be a nonempty directed family of finitely separated endomaps on a continuous dcpo $D$, with pointwise least upper bound $\mathrm{id}$. If $\sigma\ll\nu$ in $\mathbf{V}(D)$, then there exist $\varepsilon\in(0,1/2)$ and $f\in F$ such that for every Scott-open $U$,
+$$
+\sigma(U)\;\le\;(1-\varepsilon)\cdot\bigl((f\circ f)_*\nu\bigr)(U).
+$$
 
-**Theorem** (`finset_pos_min_and_max`). Stated and proved in Lean; see the source listing below.
+*Proof.* Form the directed family $S$ of all scaled squared pushforwards $(1-\varepsilon)\,(f\circ f)_*\nu$ with $0<\varepsilon<1/2$ and $f\in F$. Directedness uses directedness of $F$ together with the observation that decreasing $\varepsilon$ and increasing $f$ both raise the scaled pushforward. The key comparison $\nu\le\operatorname{dSup}S$ follows because every Scott-open $U$ is the directed union of the preimages $(f\circ f)^{-1}(U)$ as $f$ runs through $F$ (Scott openness of $U$ hits the approximating family at each point), and because the coefficients $1-1/(n+3)$ increase to $1$, so $\nu(U)$ is recovered as a double supremum of scaled pushforward evaluations. Way-below then yields some member of $S$ above $\sigma$.
 
-**Theorem** (`choose`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`fin_batch_fs_pushforward_reach`). If $D$ is an FS-domain and $\sigma_i\ll\nu_i$ for $i<L$, then a single $\varepsilon\in(0,1/2)$ and a single finitely separated $f$ work simultaneously for the whole batch:
+$$
+\sigma_i(U)\;\le\;(1-\varepsilon)\cdot\bigl((f\circ f)_*\nu_i\bigr)(U)
+\quad\text{for all $i$ and all Scott-opens $U$.}
+$$
 
-**Theorem** (`component7_batch_reaching`). Stated and proved in Lean; see the source listing below.
+*Proof.* Apply the single-pair theorem to each $i$, obtaining $(\varepsilon_i,f_i)$. Take $\varepsilon_0:=\min_i\varepsilon_i$ and a directed upper bound $g\in F$ of the finite set $\{f_i\}$. Decreasing the scale and increasing the map only strengthens the inequalities, so $(\varepsilon_0,g)$ serves the whole batch. (The empty batch is vacuous.)
+
+**Theorem** (`finset_pos_min_and_max`). Given profile–anchor data $P$ and a finite batch of finite-mass valuations $\nu_i$, there exist $r_{\min}>0$ and $M_{\max}\ge 0$ such that for every profile $S\in R$ and every $i$, either $\nu_i(A_S)=0$ or $\nu_i(A_S)\ge r_{\min}$, and always $\nu_i(A_S)\le M_{\max}$.
+
+*Proof.* Collect the positive cell masses $\nu_i(A_S)$ into a finite set of real numbers; take $r_{\min}$ to be their minimum (or $1$ if the set is empty). Take $M_{\max}$ to be the sum of the total masses $\nu_i(D)$ (an upper bound for every cell mass).
+
+**Theorem** (`TentParams.choose`). Given $\varepsilon\in(0,1/2)$, profile data $P$, and a finite batch of finite-mass valuations $\nu_i$, there exist tent parameters $p$ with $\eta(P,p)\le\varepsilon$ (hence $<1/2$) such that every positive cell mass $\nu_i(A_S)$ satisfies $a_1(p)\le\nu_i(A_S)<K_0(p)$.
+
+*Proof.* From the previous theorem take $r_{\min}$ and $M_{\max}$. Set $b:=\varepsilon/(|R|^2+1)$, $a:=r_{\min}\,e^{-1/b}$, and $K_0:=\max(r_{\min},M_{\max}+1)$. Then $a_1=a\,e^{1/b}=r_{\min}$, the slope bound forces $\eta\le\varepsilon$, every positive cell mass is at least $a_1$, and every cell mass is strictly below $K_0$.
+
+**Theorem** (`component7_batch_reaching`). If $D$ is an FS-domain and $u_i\ll x_i$ in $\mathbf{V}(D)$ for $i<n$, then there exist a finitely separated $f$ on $D$ and tent parameters $p$ with $\eta(P,p)<1/2$ (where $P$ is the profile–anchor data of $f$) such that
+$$
+u_i\;\le\;Q(x_i)\qquad\text{for all $i$,}
+$$
+with $Q=\operatorname{approxOp}(P,p,f\circ f)$.
+
+*Proof.* Interpolate each way-below pair through a simple valuation $\nu_i$ with $u_i\ll\nu_i\le x_i$ (Jones basis). Apply finite-batch scaled pushforward reaching to $(u_i,\nu_i)$ to get $(\varepsilon,f)$. Choose tent parameters for the batch $(\nu_i)$ with $\eta\le\varepsilon$ so that all positive cell masses of the $\nu_i$ lie on the plateau of $w$. Then
+$$
+u_i
+\;\le\;
+(1-\varepsilon)\,(f\circ f)_*\nu_i
+\;\le\;
+(1-\eta)\,(f\circ f)_*\nu_i
+\;\le\;
+Q(\nu_i)
+\;\le\;
+Q(x_i),
+$$
+using the plateau comparison `approxOp.ge_on_plateau` and Scott continuity / monotonicity of $Q$ from Component 6.

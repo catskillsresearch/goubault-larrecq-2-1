@@ -1,43 +1,139 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Approximating operator `Q(μ)` (passs1 Layer 5.2).
+Approximating operator $Q(\mu)$ (passs1 Layer 5.2). With $g=f\circ f$ Scott-continuous,
+$$
+Q(\mu)
+:=
+\sum_{S\in R}
+\Bigl(
+\mathrm{rawTerm}_S(\mu)
++
+\kappa_S(\mu)\,\delta_{h_S}
+\Bigr),
+$$
+i.e.\ the sum of truncated weighted cell pushforwards and buffer Diracs at the anchors.
 
-**Definition** (`approxOp`). Stated and proved in Lean; see the source listing below.
+**Definition** (`approxOp`).
+As above: finite sum over $R$ of $\mathrm{rawTerm}(P,p,g,\mu,S)+\mathrm{ofReal}(\kappa_S)\cdot\delta_{h_S}$.
 
-**Theorem** (`finset_sum_ofReal`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`dirac_apply_nonneg`).
+$\delta_x(U)\ge 0$.
 
-**Lemma** (`dirac_apply_nonneg`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Case split on membership.
 
-**Theorem** (`apply`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`apply`).
+$$
+Q(\mu)(U)
+=
+\sum_{S\in R}
+\bigl(
+\mathrm{rawTerm}_S(\mu)(U)
++\mathrm{ofReal}(\kappa_S(\mu))\,\delta_{h_S}(U)
+\bigr).
+$$
 
-**Theorem** (`ge_sum_rawTerm`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Unfold the finset sum.
 
-**Theorem** (`le_anchorBound`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ge_sum_rawTerm`).
+$\sum_{S\in R}\mathrm{rawTerm}_S(\mu)(U)\le Q(\mu)(U)$.
 
-**Theorem** (`le_capacity`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Drop the nonnegative buffer terms.
 
-**Theorem** (`eq_ofReal_of_finite`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`le_anchorBound`).
+If $\eta<\tfrac12$, then $Q(\mu)\le\tau(\mu)$.
 
-**Theorem** (`ge_on_plateau`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Termwise, $\mathrm{rawTerm}_S\le\mathrm{rawCoeff}_S\,\delta_{h_S}$ and adding $\kappa_S\,\delta_{h_S}$ recovers $c_S\,\delta_{h_S}$.
 
-**Theorem** (`mono_atom_add`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`le_capacity`).
+If $\eta<\tfrac12$, then $Q(\mu)(U)\le\mathrm{ofReal}(1-\eta^2)\cdot\mu(U)$.
 
-**Theorem** (`mono_upward_move`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Compose `le_anchorBound` with `anchorBound.le_capacity`.
 
-**Theorem** (`mono_simple`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`eq_ofReal_of_finite`).
+If $\mu(D)<\infty$ and $\eta<\tfrac12$, then
+$$
+Q(\mu)(U)=\mathrm{ofReal}\bigl((1-\eta)\,\mathrm{approxOpReal}(P,p,g,\mu,U)\bigr).
+$$
 
-**Theorem** (`tendsto_on_finset_sum`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Match each extended term against the corresponding real cell-row (below $K$ via the raw pushforward; at/above $K$ the raw term vanishes and $w=0$), then reassemble the finset sum of `ofReal`s.
 
-**Theorem** (`eval_tendsto`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ge_on_plateau`).
+Assume $\nu(D)<\infty$, every $r_S=\nu(A_S)$ satisfies $r_S<K_0$, and either $r_S=0$ or $r_S\ge a_1$. Then
+$$
+\mathrm{ofReal}(1-\eta)\cdot(g_*\nu)(U)\le Q(\nu)(U).
+$$
 
-**Theorem** (`rawTerm_apply_eq`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Decompose $g_*\nu=\sum_S g_*\nu_S$ by Component~3. On zero cells the contribution vanishes; on plateau cells $w=1$, so each raw term supplies a full $(1-\eta)g_*\nu_S$, and summing beats the left-hand side.
 
-**Theorem** (`rawTerm_tendsto`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`mono_atom_add`).
+If $\mu'=\mu+q\,\delta_y$ with both total masses finite and $\eta<\tfrac12$, then $Q(\mu)\le Q(\mu')$.
 
-**Theorem** (`kappa_term_tendsto`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Pass to the real formula. Profile masses and cell pushforwards rise (`atom_add_updates`); self-taper compensates any drop in $w$, and $F_+$ is monotone, so each cell-row rises.
 
-**Theorem** (`tendsto_along_directed`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`mono_upward_move`).
+If $\mu'+q\,\delta_x=\mu+q\,\delta_y$ with $x\le y$ and finite total masses, then $Q(\mu)\le Q(\mu')$.
 
-**Theorem** (`mono_of_simple_wayBelow`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+If $k(x)=k(y)$, profile masses are unchanged and cell pushforwards rise. If $k(x)\subsetneq k(y)$, invoke `approxOpReal.mono_upward_ssubset`.
 
-**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`mono_simple`).
+On a continuous dcpo, $Q$ is monotone on the finite simple valuations.
+
+*Proof.*
+Connect $\mu\le\nu$ by an elementary transport chain (atom additions and upward moves) and apply the two step-monotonicities.
+
+**Theorem** (`tendsto_on_finset_sum`).
+Finite sums preserve filter limits in a topological additive monoid.
+
+*Proof.*
+Induction on the finset, using continuity of addition.
+
+**Theorem** (`eval_tendsto`).
+Along a directed family, $\nu\mapsto\nu(U)$ tends to $(\mathrm{dSup}\,s)(U)$.
+
+*Proof.*
+Monotone evaluation meets its directed supremum.
+
+**Theorem** (`rawTerm_apply_eq`).
+Expresses $\mathrm{rawTerm}_S(\mu)(U)$ as a continuous function of the cell difference masses (vanishing when $r_S\ge K$).
+
+*Proof.*
+Unpack the definition against the cell valuation.
+
+**Theorem** (`rawTerm_tendsto`).
+$\mathrm{rawTerm}_S(\cdot)(U)$ converges along every directed net in $\mathbf{V}(D)$.
+
+*Proof.*
+If the supremum mass is infinite, $w\to 0$ eventually and the term vanishes; otherwise use continuity of $w$ and of finite differences of evaluations.
+
+**Theorem** (`kappa_term_tendsto`).
+$\mathrm{ofReal}(\kappa_S)\cdot\delta_{h_S}(U)$ converges along every directed net.
+
+*Proof.*
+Continuity of $\psi$ and $F_+$ in the open masses, plus constancy of the Dirac factor.
+
+**Theorem** (`tendsto_along_directed`).
+$Q(\cdot)(U)$ converges along every directed net in $\mathbf{V}(D)$.
+
+*Proof.*
+Sum the raw-term and kappa-term convergences over the finite set $R$.
+
+**Theorem** (`mono_of_simple_wayBelow`).
+If $\sigma$ is simple and $\sigma\ll\mu$, then $Q(\sigma)\le Q(\mu)$.
+
+*Proof.*
+Realize $\mu$ as a directed supremum of simples; eventually $\sigma\le\tau$ for some simple $\tau\ll\mu$, so $Q(\sigma)\le Q(\tau)$ by `mono_simple`, and pass to the directed limit of $Q$.
+
+**Theorem** (`mono`).
+If $D$ is a continuous dcpo and $\eta<\tfrac12$, then $Q$ is monotone on all of $\mathbf{V}(D)$.
+
+*Proof.*
+Write $\mu=\sup\{\sigma\text{ simple}:\sigma\ll\mu\}$. For $\mu\le\nu$, each such $\sigma$ satisfies $Q(\sigma)\le Q(\nu)$ by the previous theorem (since $\sigma\ll\nu$), and the directed limit yields $Q(\mu)\le Q(\nu)$.

@@ -1,1 +1,1 @@
-Capacity and finite separation.
+Capacity $Q(\mu)\le(1-\eta^2)\mu$ and finite separation of $Q$ by ceiling-grid rounding of the anchor coefficients.

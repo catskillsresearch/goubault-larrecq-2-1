@@ -1,1 +1,1 @@
-Alias of `sqFamily.batch_reaching_list` (Component 1.3a).
+Finite-batch square saturation: a nonempty finitely separated batch-reaching family yields an FS-domain via its squares.

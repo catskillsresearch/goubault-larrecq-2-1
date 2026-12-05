@@ -1,3 +1,20 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Theorem** (`cell_self_taper_le`). Stated and proved in Lean; see the source listing below.
+Single-cell self-taper compensation (passs1 `cell_self_taper_le`): when an open mass rises from $r$ to $r'$, any drop in the tent weight $w$ against a cell contribution $m\le r\,d$ is absorbed by the concomitant rise of the self-taper buffer $\psi$.
+
+**Theorem** (`cell_self_taper_le`).
+Let $p$ be tent parameters and let $r,r',m,d\in\mathbb{R}$ satisfy $0\le r\le r'$, $0\le m$, $0\le d$, and $m\le r\,d$. Then
+$$
+w(\mathrm{ofReal}\,r)\,m+\psi(\mathrm{ofReal}\,r)\,d
+\le
+w(\mathrm{ofReal}\,r')\,m+\psi(\mathrm{ofReal}\,r')\,d.
+$$
+
+*Proof.*
+If $w(r)\le w(r')$, both summands are monotone in the obvious way. If instead $w(r)>w(r')$, the Component~4 self-taper inequality supplies
+$$
+r\bigl(w(r)-w(r')\bigr)
+\le
+\psi(r')-\psi(r).
+$$
+Combined with $m\le r\,d$, the excess $(w(r)-w(r'))m$ is dominated by $(\psi(r')-\psi(r))d$, and rearranging yields the claim.

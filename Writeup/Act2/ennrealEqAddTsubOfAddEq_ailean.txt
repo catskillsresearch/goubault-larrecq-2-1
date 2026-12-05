@@ -1,3 +1,8 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Theorem** (`ennreal_eq_add_tsub_of_add_eq`). Stated and proved in Lean; see the source listing below.
+Finite $\overline{\mathbb{R}}_+$ rearrangement used in modularity telescoping (Component 3).
+
+**Theorem** (`ennreal_eq_add_tsub_of_add_eq`). Let $a,b,c,d\in\overline{\mathbb{R}}_+$ satisfy $a+b=c+d$, with $d\le b$ and $d\neq\infty$. Then
+$$c\;=\;a+(b-d).$$
+
+*Proof.* From $d\le b$ one has $(b-d)+d=b$, so $a+(b-d)+d=a+b=c+d$. Cancel the finite summand $d$ on the left.

@@ -1,9 +1,38 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Raw cell pushforward term `(1 - η) w(r_S) g_* μ_S` (passs1 Layer 5.2).
+Raw cell pushforward term $(1-\eta)\,w(r_S)\,g_*\mu_S$ (passs1 Layer 5.2), with $g:=f\circ f$. The term is killed when $r_S=\mu(A_S)\ge K$, so no $\infty-\infty$ arises in cell differences.
 
-**Definition** (`rawTerm`). Stated and proved in Lean; see the source listing below.
+**Definition** (`rawTerm`).
+Assume $g=f\circ f$ is Scott-continuous. Set
+$$
+\mathrm{rawTerm}(P,p,g,\mu,S)
+:=
+\begin{cases}
+\bigl((1-\eta)\,w(r_S)\bigr)\cdot g_*\mu_S
+& \text{if }r_S<\mathrm{ofReal}(K),\\
+0 & \text{otherwise,}
+\end{cases}
+$$
+where $\mu_S$ is the finite cell valuation of Component~3 (available precisely when $r_S<\infty$, which follows from $r_S<K$).
 
-**Theorem** (`le_anchor`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`le_anchor`).
+Assume $\eta<\tfrac12$ and $S\in R$. For every Scott-open $U$,
+$$
+\mathrm{rawTerm}(P,p,g,\mu,S)(U)
+\le
+\mathrm{ofReal}\bigl(\mathrm{rawCoeff}(P,p,\mu,S)\bigr)\cdot\delta_{h_S}(U).
+$$
 
-**Theorem** (`apply_of_lt_K`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+If $r_S\ge K$ both sides vanish. If $r_S<K$, expand the scalar multiple of the pushforward and invoke anchor domination $g_*\mu_S\le\beta_S\,\delta_{h_S}$. The scalar identity $(1-\eta)w(r_S)\beta_S=\mathrm{rawCoeff}$ finishes the comparison (separately on $\{h_S\in U\}$ and its complement).
+
+**Theorem** (`apply_of_lt_K`).
+If $r_S<\mathrm{ofReal}(K)$, then for every Scott-open $U$
+$$
+\mathrm{rawTerm}(\cdots)(U)
+=
+\mathrm{ofReal}\bigl((1-\eta)\,w(r_S)\bigr)\cdot(g_*\mu_S)(U).
+$$
+
+*Proof.*
+Immediate from the defining branch of `rawTerm`.

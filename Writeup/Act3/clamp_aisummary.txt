@@ -1,1 +1,1 @@
-Continuous monotone clamping `ℝ≥0∞ → ℝ` at finite level `C`, with `⊤ ↦ C`.
+Continuous monotone clamp $\overline{\mathbb{R}}_+\to\mathbb{R}$ at a finite level $C$.

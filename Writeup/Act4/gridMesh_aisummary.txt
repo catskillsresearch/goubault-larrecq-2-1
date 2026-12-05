@@ -1,1 +1,1 @@
-Ceiling-grid mesh `η² a / |R|` (Component 5.4).
+Ceiling-grid mesh $\delta=\eta^2 a/|R|$ for finite-separation rounding of anchor coefficients.

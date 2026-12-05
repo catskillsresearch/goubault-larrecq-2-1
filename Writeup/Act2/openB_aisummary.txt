@@ -1,1 +1,1 @@
-`B_S = {x | S ⊂ k x}` as a Scott-open subset of `D`.
+Scott-open strict upper profile set $B_S=\{x:S\subsetneq k(x)\}$.

@@ -1,1 +1,1 @@
-Upper-set profile preimages.
+For upper $W\subseteq R$, the preimage $k^{-1}(W)$ is Scott-open.

@@ -1,3 +1,7 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Theorem** (`upper_preimage_scottOpen`). Stated and proved in Lean; see the source listing below.
+Scott-openness of $k^{-1}(W)$ for upper finsets $W\subseteq R$ (Component 3).
+
+**Theorem** (`upper_preimage_scottOpen`). Let $P$ be profile–anchor data and $W\subseteq R$ an upper finset in $R$. Then there exists a Scott-open $U_W\subseteq D$ with underlying set $k^{-1}(W)$.
+
+*Proof.* Take carrier $k^{-1}(W)$. Upper: if $x\le y$ and $k(x)\in W$, monotonicity of $k$ and upperness of $W$ in $R$ (using $k(y)\in R$) give $k(y)\in W$. Scott: if $\operatorname{dSup}s\in k^{-1}(W)$, then `profile.attains_dSup` (via $k=\operatorname{profile}$) supplies $d\in s$ with the same profile, hence $d\in k^{-1}(W)$.

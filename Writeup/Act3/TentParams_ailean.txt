@@ -1,21 +1,35 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
+Parameters of the two-sided logarithmic tent (Component 4): slope $b>0$, lower cutoff $a>0$, and upper plateau onset $K_0\ge a\,e^{1/b}$.
+
 **Novelty / provenance.** Upper cutoffs $K_0,K$ are part of the extended-$\mathbf{V}$ construction; Xi–Shen–Zhao work with mass $\le 1$.
 
-**Structure** (`TentParams`). Stated and proved in Lean; see the source listing below.
+**Structure** (`TentParams`). A package $(b,a,K_0)$ of reals with $b>0$, $a>0$, and $a\,e^{1/b}\le K_0$.
 
-**Definition** (`a1`). Stated and proved in Lean; see the source listing below.
+**Definition** (`TentParams.a1`). The rising-ramp end-point $a_1:=a\,e^{1/b}$.
 
-**Definition** (`K`). Stated and proved in Lean; see the source listing below.
+**Definition** (`TentParams.K`). The descending-ramp end-point $K:=K_0\,e^{1/b}$.
 
-**Theorem** (`a_lt_a1`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`TentParams.a_lt_a1`). Always $a<a_1$.
 
-**Theorem** (`a1_pos`). Stated and proved in Lean; see the source listing below.
+*Proof.* Equivalent to $1<e^{1/b}$, which holds since $1/b>0$.
 
-**Theorem** (`K0_pos`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`TentParams.a1_pos`). Always $0<a_1$.
 
-**Theorem** (`a_lt_K0`). Stated and proved in Lean; see the source listing below.
+*Proof.* Transitivity $0<a<a_1$.
 
-**Theorem** (`K0_lt_K`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`TentParams.K0_pos`). Always $0<K_0$.
 
-**Theorem** (`K_pos`). Stated and proved in Lean; see the source listing below.
+*Proof.* $a_1\le K_0$ and $a_1>0$.
+
+**Theorem** (`TentParams.a_lt_K0`). Always $a<K_0$.
+
+*Proof.* $a<a_1\le K_0$.
+
+**Theorem** (`TentParams.K0_lt_K`). Always $K_0<K$.
+
+*Proof.* Same exponential comparison as $a<a_1$.
+
+**Theorem** (`TentParams.K_pos`). Always $0<K$.
+
+*Proof.* Transitivity $0<K_0<K$.

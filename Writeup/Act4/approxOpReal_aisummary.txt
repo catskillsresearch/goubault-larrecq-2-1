@@ -1,1 +1,1 @@
-Neutral cells (`V ∉ {S,T}`) in the strict upward-move case.
+Real-valued normalized formula for $Q(\mu)(U)$ and its monotonicity under strict upward moves $kx\subset ky$.

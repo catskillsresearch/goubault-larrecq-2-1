@@ -1,7 +1,24 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Valuation from a grid assignment on profile separators (Component 5.4).
+Valuation assembled from a grid assignment on profile separators (Component 5.4): each profile $S\in R$ contributes a multiple of $\delta_{h_S}$ with coefficient on the finite $\delta$-grid.
 
-**Definition** (`gridVal`). Stated and proved in Lean; see the source listing below.
+**Definition** (`gridVal`).
+Given mesh $\delta\in\mathbb{R}$, height $N\in\mathbb{N}$, and an assignment $g:\{S:S\in R\}\to\mathrm{Fin}(N+1)$,
+$$
+\mathrm{gridVal}(P,\delta,N,g)
+:=
+\sum_{S\in R}
+\bigl((g(S):\mathbb{R})\cdot\delta\bigr)\cdot\delta_{h_S}.
+$$
 
-**Theorem** (`apply_eq_sum_Jplus`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`apply_eq_sum_Jplus`).
+Suppose that whenever $\mu(A_S)\le\mathrm{ofReal}(a)$ one has $(g(S):\mathbb{R})\cdot\delta=0$. Then for every Scott-open $U$,
+$$
+\mathrm{gridVal}(P,\delta,N,g)(U)
+=
+\sum_{\substack{S\in R\\ h_S\in U\\ \mathrm{ofReal}(a)<\mu(A_S)}}
+\mathrm{ofReal}\bigl((g(S):\mathbb{R})\cdot\delta\bigr).
+$$
+
+*Proof.*
+Expand the finite sum of scaled Diracs. On each summand, the Dirac contribution vanishes unless $h_S\in U$; if moreover $\mu(A_S)\le a$, the coefficient hypothesis forces the term to zero. The surviving terms are exactly the displayed filter.

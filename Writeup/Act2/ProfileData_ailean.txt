@@ -1,29 +1,32 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Structure** (`ProfileData`). Stated and proved in Lean; see the source listing below.
+Bundled profile–anchor data for a Scott-continuous endomap (Component 2 interface).
 
-**Theorem** (`B_sub_A`). Stated and proved in Lean; see the source listing below.
+**Structure** (`ProfileData`). For $f:D\to D$ on a dcpo $D$, a `ProfileData` package consists of:
+- a finite separator $M\subseteq D$ with Scott continuity of $f$ and the separation property $\forall x\,\exists m\in M,\;f(x)\le m\le x$;
+- a profile map $k:D\to\mathrm{Finset}\,D$ with $m\in k(x)\iff m\in M\wedge f(x)\not\le m$, monotone in $x$;
+- the realized range $R=\{S:\exists x,\,k(x)=S\}$;
+- Scott-opens $A_S$, $B_S$ with $x\in A_S\iff S\subseteq k(x)$ and $x\in B_S\iff S\subsetneq k(x)$;
+- anchors $h_S$ (for $S\in R$) satisfying cell domination $k(x)=S\Rightarrow f(f(x))\le h_S$ and upper domination $S\subseteq k(y)\Rightarrow h_S\le y$.
 
-**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ProfileData.B_sub_A`). Always $B_S\subseteq A_S$.
 
-**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+*Proof.* Strict inclusion implies ordinary inclusion.
 
-**Theorem** (`k_eq_profile`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ProfileData.k_eq_profile`). The packaged $k$ agrees with `profile M f`.
 
-**Theorem** (`mem_R`). Stated and proved in Lean; see the source listing below.
+*Proof.* Extensionality via `k_def` and `profile.mem_iff`.
 
-**Theorem** (`preimage_insert_union_A`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ProfileData.mem_R`). For every $x$, one has $k(x)\in R$.
 
-**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+*Proof.* Apply `R_def` to the witness $x$.
 
-**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ProfileData.preimage_insert_union_A`). If every $T\in R$ with $S\subsetneq T$ already lies in $W_0$, then
+$$k^{-1}(W_0\cup\{S\})\;=\;k^{-1}(W_0)\;\cup\;A_S.$$
 
-**Theorem** (`preimage_inter_A_eq_B`). Stated and proved in Lean; see the source listing below.
+*Proof.* Same case split as `openA.preimage_insert_union`, using the packaged `A_def` and `mem_R`.
 
-**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ProfileData.preimage_inter_A_eq_B`). Under the same hypothesis and $S\notin W_0$,
+$$k^{-1}(W_0)\cap A_S\;=\;B_S.$$
 
-**Definition** (`S`). Stated and proved in Lean; see the source listing below.
-
-**Definition** (`S`). Stated and proved in Lean; see the source listing below.
-
-**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+*Proof.* Same argument as `openA.preimage_inter_eq_B`.

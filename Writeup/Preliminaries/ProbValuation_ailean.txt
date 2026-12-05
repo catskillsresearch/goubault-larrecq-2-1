@@ -1,19 +1,30 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Image of a directed set of probability valuations under `Subtype.val`.
+Probability continuous valuations (mass $1$ on the whole space) as a dcpo.
 
-**Definition** (`ProbValuation`). Stated and proved in Lean; see the source listing below.
+**Definition** (`ProbValuation`). For a dcpo $D$,
+$$
+\mathbf{V}_1(D)\ :=\ \{\mu\in\mathbf{V}(D)\mid \forall\,U\text{ Scott-open with }U=D,\ \mu(U)=1\}.
+$$
 
-**Instance** (`instPartialOrderProb`). Stated and proved in Lean; see the source listing below.
+**Instance** (`instPartialOrderProb`). The subtype order inherited from $\mathbf{V}(D)$.
 
-**Definition** (`ProbValuation.valImage`). Stated and proved in Lean; see the source listing below.
+**Definition** (`ProbValuation.valImage`). The image of a set $s\subseteq\mathbf{V}_1(D)$ under the forgetful map to $\mathbf{V}(D)$.
 
-**Theorem** (`ProbValuation.valImage_nonempty`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ProbValuation.valImage_nonempty`). Nonemptiness is preserved by the image.
 
-**Theorem** (`ProbValuation.valImage_directed`). Stated and proved in Lean; see the source listing below.
+*Proof.* Images of nonempty sets are nonempty.
 
-**Definition** (`ProbValuation.dSupVal`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`ProbValuation.valImage_directed`). Directedness is preserved by the image.
 
-**Theorem** (`ProbValuation.isLUB_dSupVal`). Stated and proved in Lean; see the source listing below.
+*Proof.* Lift a common upper bound through the subtype.
 
-**Instance** (`instDcpoProb`). Stated and proved in Lean; see the source listing below.
+**Definition** (`ProbValuation.dSupVal`). The directed supremum of a nonempty directed $s\subseteq\mathbf{V}_1(D)$ is the ambient directed supremum of $\mathrm{valImage}(s)$, packaged back into $\mathbf{V}_1(D)$.
+
+*Proof that the package is probabilistic.* On any Scott-open $U$ with carrier $D$, every $\mu\in s$ has $\mu(U)=1$, so the pointwise supremum is constantly $1$.
+
+**Theorem** (`ProbValuation.isLUB_dSupVal`). $\mathrm{dSupVal}\,s$ is a least upper bound of $s$ in $\mathbf{V}_1(D)$.
+
+*Proof.* Reduce to the ambient lub property of $\mathbf{V}(D)$ along the forgetful map.
+
+**Instance** (`instDcpoProb`). $\mathbf{V}_1(D)$ is a dcpo with directed supremum $\mathrm{dSupVal}$.

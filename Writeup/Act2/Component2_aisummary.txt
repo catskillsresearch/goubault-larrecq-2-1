@@ -1,1 +1,1 @@
-Main constructor of Component 2 (wired from Layers 2.1–2.3).
+Component 2 constructor: finitely separated $f$ yields the full profile–anchor package with cell and upper domination.

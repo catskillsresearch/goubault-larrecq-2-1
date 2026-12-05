@@ -1,1 +1,1 @@
-Profiles whose anchor lies in `U` (passs1 Layer 5.3).
+Active profiles $\{S\in R:h_S\in U\}$ and their upward closure, used to telescope capacity bounds for $Q$ and $\tau$.

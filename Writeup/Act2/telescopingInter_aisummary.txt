@@ -1,1 +1,1 @@
-Upper-set telescoping.
+Upper-set telescoping: $\sum_{S\in W}(\mu(A_S\cap V)-\mu(B_S\cap V))=\mu(k^{-1}(W)\cap V)$.

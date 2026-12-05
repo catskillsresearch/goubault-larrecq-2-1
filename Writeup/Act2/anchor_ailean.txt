@@ -1,17 +1,23 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Anchor `h_S := f(x_S)` for each `S ∈ R`.
+Anchor $h_S:=f(x_S)$ with cell and upper domination (Component 2; no least element required).
 
-**Theorem** (`cell_dom_aux`). Stated and proved in Lean; see the source listing below.
+**Definition** (`anchor`). For $S\in R$,
+$$h_S\;:=\;\operatorname{anchor}(M,f,S)\;:=\;f(x_S).$$
 
-**Theorem** (`upper_dom_aux`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`anchor.cell_dom`). Assume $f$ is monotone and $M$ separates $f$ in the sense that for every $x$ there is $m\in M$ with $f(x)\le m\le x$. If $k(x)=S\in R$, then
+$$f(f(x))\;\le\;h_S.$$
 
-**Definition** (`anchor`). Stated and proved in Lean; see the source listing below.
+*Proof.* Choose $m\in M$ with $f(x_S)\le m\le x_S$. Then $m\notin k(x_S)=S=k(x)$, so $f(x)\le m\le x_S$, whence $f(f(x))\le f(x_S)=h_S$ by monotonicity.
 
-**Theorem** (`cell_dom`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`anchor.upper_dom`). Under the same separation hypothesis, if $S\subseteq k(y)$ then $h_S\le y$.
 
-**Theorem** (`upper_dom`). Stated and proved in Lean; see the source listing below.
+*Proof.* Choose $m\in M$ with $f(y)\le m\le y$. Then $m\notin k(y)$, hence $m\notin k(x_S)=S$, so $f(x_S)\le m\le y$.
 
-**Theorem** (`mem_scottOpen_imp_A_sub`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`anchor.mem_scottOpen_imp_A_sub`). If $h_S\in U$ for a Scott-open $U$, then $A_S\subseteq U$.
 
-**Theorem** (`not_mem_scottOpen_imp_C_disjoint`). Stated and proved in Lean; see the source listing below.
+*Proof.* For $y\in A_S$ one has $S\subseteq k(y)$, so $h_S\le y$ by upper domination; upward closure of $U$ places $y$ in $U$.
+
+**Theorem** (`anchor.not_mem_scottOpen_imp_C_disjoint`). If $h_S\notin U$ and $k(x)=S$, then $f(f(x))\notin U$.
+
+*Proof.* Cell domination gives $f(f(x))\le h_S$; if $f(f(x))$ lay in $U$ then so would $h_S$ by upward closure.

@@ -1,15 +1,36 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Definition** (`sqFamily`). Stated and proved in Lean; see the source listing below.
+Given a family $H$ of endomaps on a continuous dcpo, form the family of *squares* and show that finite-batch reaching for $H$ upgrades to a directed FS approximate identity $\{h^2:h\in H\}$.
 
-**Theorem** (`nonempty`). Stated and proved in Lean; see the source listing below.
+**Definition** (`sqFamily`). For $H\subseteq X\to X$, set
+$$
+\operatorname{sqFamily}(H)\;:=\;\{h\circ h:h\in H\}.
+$$
 
-**Theorem** (`fs`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`sqFamily.nonempty`). If $H$ is nonempty then so is $\operatorname{sqFamily}(H)$.
 
-**Theorem** (`batch_reaching_list`). Stated and proved in Lean; see the source listing below.
+*Proof.* The image of a nonempty set under $h\mapsto h\circ h$ is nonempty.
 
-**Theorem** (`dominated_pair`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`sqFamily.fs`). If every $h\in H$ is finitely separated, then every square $h\circ h\in\operatorname{sqFamily}(H)$ is finitely separated.
 
-**Theorem** (`directed`). Stated and proved in Lean; see the source listing below.
+*Proof.* Finite separation is stable under self-composition (`IsFinitelySeparated.comp_self`).
 
-**Theorem** (`isLUB`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`sqFamily.batch_reaching_list`). Suppose $H$ meets every finite *indexed* way-below batch: for all $n$ and all $u_i\ll x_i$ ($i<n$) there is $h\in H$ with $u_i\le h(x_i)$ for all $i$. Then the same holds for finite *lists* of pairs: given $L\subseteq X\times X$ with $a\ll b$ for every $(a,b)\in L$, some $h\in H$ satisfies $a\le h(b)$ for all such pairs.
+
+*Proof.* Write $n=|L|$ and index the list by $\mathrm{Fin}\,n$; apply the indexed batch hypothesis and transport membership along `List.mem_iff_get`.
+
+**Theorem** (`sqFamily.dominated_pair`). Under the same hypotheses, for any $p,q\in H$ there exists $h\in H$ with $p\circ p\le h\circ h$ and $q\circ q\le h\circ h$.
+
+*Proof.* Let $M_p$ (resp. $M_q$) be a finite separator for $p$ (resp. $q$). For each separator point $m$ interpolate $p(m)\ll z_{p,m}\ll m$ and $q(m)\ll z_{q,m}\ll m$ by continuity of the way-below relation. Assemble the finite list of all such interpolation pairs and invoke batch reaching to obtain $h\in H$ meeting every pair. Monotonicity of $h$ and the separator inequalities $p(x)\le m\le x$ then give
+$$
+p(p(x))\le p(m)\le h(z_{p,m})\le h(h(m))\le h(h(x)),
+$$
+and likewise for $q$.
+
+**Theorem** (`sqFamily.directed`). The family $\operatorname{sqFamily}(H)$ is directed in the pointwise order.
+
+*Proof.* Given squares of $p$ and $q$, the previous theorem supplies a common upper bound which is again a square.
+
+**Theorem** (`sqFamily.isLUB`). For every $x\in X$, the pointwise image $\{q(x):q\in\operatorname{sqFamily}(H)\}$ has least upper bound $x$.
+
+*Proof.* Each finitely separated map (hence each square) lies below the identity, so $x$ is an upper bound. Conversely, if $y$ bounds all squares at $x$ and $u\ll x$, interpolate $u\ll z\ll x$, batch-reach with the two pairs $(u,z)$ and $(z,x)$ to get $h\in H$, and conclude $u\le h(z)\le h(h(x))\le y$. Taking the directed supremum of all $u\ll x$ recovers $x\le y$.

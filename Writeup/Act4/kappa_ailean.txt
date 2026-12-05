@@ -1,13 +1,63 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Buffer coefficient `κ_S(μ)` (passs1 Layer 5.2).
+Buffer coefficient $\kappa_S(\mu)$ (passs1 Layer 5.2). Fix profile data $P$ for a finitely separated map $f$, tent parameters $p$, a continuous valuation $\mu$, and a profile $S$. Writing $r_S:=\mu(A_S)$, $\eta:=\eta(P,p)$, and summing over strictly larger profiles $T\supset S$ in the finite range $R$, one sets
+$$
+\kappa_S(\mu)
+:=
+(1-\eta)\Biggl(
+\psi(r_S)
++
+\sum_{\substack{T\in R\\ S\subset T}}
+F_+(r_S,r_T)
+\Biggr).
+$$
+This is the integrated self-taper / ascending-buffer mass later attached as a Dirac at the anchor $h_S$.
 
-**Definition** (`kappa`). Stated and proved in Lean; see the source listing below.
+**Definition** (`kappa`).
+With data as above,
+$$
+\kappa(P,p,\mu,S)
+:=
+(1-\eta(P,p))\Biggl(
+\psi_{\mathrm{Buf}}(p,\mu(A_S))
++
+\sum_{T\in R\cap\{T:S\subset T\}}
+F_+(p,\mu(A_S),\mu(A_T))
+\Biggr)\in\mathbb{R}.
+$$
 
-**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`nonneg`).
+Assume $\eta(P,p)<\tfrac12$. Then $\kappa(P,p,\mu,S)\ge 0$ for every $\mu$ and every $S$.
 
-**Theorem** (`le_linear`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+The factor $1-\eta$ is positive by the half-eta bound. Both $\psi_{\mathrm{Buf}}$ and each $F_+$ are nonnegative by the Component~4 buffer bounds, so the inner sum and the product are nonnegative.
 
-**Theorem** (`le_cap`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`le_linear`).
+Assume $\eta<\tfrac12$ and $S\in R$. Then
+$$
+\mathrm{ofReal}\bigl(\kappa(P,p,\mu,S)\bigr)
+\le
+\mathrm{ofReal}\bigl((1-\eta)\,|R|\,b\bigr)\cdot\mu(A_S)
+$$
+in $\overline{\mathbb{R}}_+$.
 
-**Theorem** (`eq_zero_of_le_a`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Write $r:=\mu(A_S)$ and $J:=\{T\in R:S\subset T\}$. Component~4 supplies
+$\mathrm{ofReal}(\psi(r))\le\mathrm{ofReal}(b)\cdot r$ and likewise for each $F_+$-summand. Summing over $J$ and using $1+|J|\le|R|$ (since $S\notin J$) yields an inner bound $\mathrm{ofReal}(|R|b)\cdot r$. Multiplying by the nonnegative factor $1-\eta$ gives the claim.
+
+**Theorem** (`le_cap`).
+Assume $\eta<\tfrac12$. Then for every $\mu$ and $S$,
+$$
+\kappa(P,p,\mu,S)
+\le
+(1-\eta)\Bigl(b(K-K_0)+|R|\,b(a_1-a)\Bigr).
+$$
+
+*Proof.*
+The self-taper is at most $b(K-K_0)$ and each $F_+$ is at most $b(a_1-a)$, so the $J$-sum is at most $|R|\,b(a_1-a)$. Multiply by $1-\eta$.
+
+**Theorem** (`eq_zero_of_le_a`).
+If $\mu(A_S)\le\mathrm{ofReal}(a)$, then $\kappa(P,p,\mu,S)=0$.
+
+*Proof.*
+Tent vanishing below the floor $a$ forces $\psi_{\mathrm{Buf}}(p,\mu(A_S))=0$ and $F_+(p,\mu(A_S),\mu(A_T))=0$ for every $T$, so the whole expression collapses.

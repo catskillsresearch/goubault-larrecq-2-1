@@ -1,11 +1,46 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Anchor upper bound `τ(μ) = ∑_{S ∈ R} c_S(μ) δ_{h_S}` (passs1 Layer 5.2).
+Anchor upper bound $\tau(\mu)=\sum_{S\in R}c_S(\mu)\,\delta_{h_S}$ (passs1 Layer 5.2). This is the finite simple majorant through which capacity of $Q$ is proved: $Q(\mu)\le\tau(\mu)\le(1-\eta^2)\mu$.
 
-**Definition** (`anchorBound`). Stated and proved in Lean; see the source listing below.
+**Definition** (`anchorBound`).
+$$
+\tau(\mu)
+:=
+\mathrm{anchorBound}(P,p,\mu)
+:=
+\sum_{S\in R}
+c_S(\mu)\,\delta_{h_S},
+$$
+with $c_S=\mathrm{anchorCoeff}(P,p,\mu,S)$.
 
-**Theorem** (`apply`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`apply`).
+For every Scott-open $U$,
+$$
+\tau(\mu)(U)
+=
+\sum_{S\in R}
+\mathrm{ofReal}(c_S(\mu))\cdot\delta_{h_S}(U).
+$$
 
-**Theorem** (`apply_eq_sum_active`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Unfold the finite sum of scaled Diracs.
 
-**Theorem** (`le_capacity`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`apply_eq_sum_active`).
+$$
+\tau(\mu)(U)
+=
+\sum_{S\in\mathrm{activeProfiles}(P,U)}
+\mathrm{ofReal}(c_S(\mu)).
+$$
+
+*Proof.*
+Each Dirac vanishes unless $h_S\in U$; the surviving indices are exactly the active profiles.
+
+**Theorem** (`le_capacity`).
+If $\eta<\tfrac12$, then $\tau(\mu)(U)\le\mathrm{ofReal}(1-\eta^2)\cdot\mu(U)$.
+
+*Proof.*
+Let $J:=\mathrm{activeProfiles}(P,U)$ and take the upward closure $(W,UW)$ from `activeProfiles.upperClosure_props`, so $UW\subseteq U$ and $A_S\subseteq UW$ for $S\in J$. If $\mu(UW)=\infty$ the claim is trivial. Otherwise split $c_S=\mathrm{rawCoeff}+\kappa$:
+- $\sum_{S\in J}\mathrm{rawCoeff}\le(1-\eta)\sum_{S\in W}\beta_S=(1-\eta)\mu(UW)$ by telescoping;
+- $\sum_{S\in J}\kappa\le(1-\eta)\eta\,\mu(UW)$ by the linear $\kappa$-bound and $\eta=n^2 b$.
+Adding gives $(1-\eta^2)\mu(UW)\le(1-\eta^2)\mu(U)$.

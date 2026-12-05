@@ -1,1 +1,1 @@
-Self-taper buffer `ψ(x) = b · min((x - K₀)₊, K - K₀)` (passs1 Layer 4.2).
+Self-taper $\psi(x)=b\min((x-K_0)_+,K-K_0)$ with compensation $\psi(r')-\psi(r)\ge r(w(r)-w(r'))_+$.

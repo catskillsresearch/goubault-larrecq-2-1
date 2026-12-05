@@ -3,9 +3,41 @@
 @import "GoubaultLarrecq21.svg" {code_block=false, caption="Chapter dependencies from the Lean import graph: arrows point from a prerequisite chapter to the chapter that uses it; edges implied by longer paths are omitted. Reverse imports are omitted here so the diagram follows narrative order; they appear in the per-chapter module graphs."}
 
 This note is a Lean 4 [@lean4; @gh-lean4] / Mathlib [@mathlib2020; @gh-mathlib4]
-formalization of answers to Goubault-Larrecq's Problem 2.1 [@GoubaultLarrecqProblems]:
-whether the continuous-valuation functors $\mathbf{V}$, $\mathbf{V}_{\le 1}$ and
-$\mathbf{V}_1$ preserve FS-domains.
+formalization of answers to Goubault-Larrecq's Problem 2.1 [@GoubaultLarrecqProblems].
+
+## Problem statement
+
+Following Goubault-Larrecq [@GoubaultLarrecqProblems], let
+$\overline{\mathbb{R}}_+ = \mathbb{R}_+ \cup \{\infty\}$ with $\infty$ largest. A
+*continuous valuation* on a topological space $X$ is a map
+$\nu : \mathcal{O}X \to \overline{\mathbb{R}}_+$ that is *strict*
+($\nu(\emptyset)=0$), *Scott-continuous* (monotonic, and
+$\nu\bigl(\bigcup_i U_i\bigr)=\sup_i\nu(U_i)$ for every directed family of opens),
+and *modular*
+($\nu(U)+\nu(V)=\nu(U\cup V)+\nu(U\cap V)$).
+
+Write $\mathbf{V}X$ for the dcpo of all continuous valuations on $X$, ordered
+pointwise on opens (the stochastic order). Equipping every dcpo with its Scott
+topology turns $\mathbf{V}$ into an endofunctor on $\mathbf{Dcpo}$, acting on
+morphisms by
+$\mathbf{V}f(\nu)(V)=\nu(f^{-1}(V))$. Restricting to valuations of total mass
+$1$ or at most $1$ yields the probability and subprobability functors
+$\mathbf{V}_1$ and $\mathbf{V}_{\le 1}$.
+
+For higher-order probabilistic semantics one wants a Cartesian-closed full
+subcategory of continuous dcpos closed under these functors. Continuous lattices
+and bc-domains fail for $\mathbf{V}$; continuous dcpos are not Cartesian-closed.
+Two remaining candidates are the categories $\mathbf{FS}$ of FS-domains and
+$\mathbf{RB}$ of RB-domains (retracts of bifinite domains). Jung and Tix already
+asked the natural question, restated by Goubault-Larrecq as:
+
+> **Problem 2.1.** Does $\mathbf{V}$ define an endofunctor on $\mathbf{FS}$?
+> What about $\mathbf{V}_{\le 1}$, $\mathbf{V}_1$?
+
+(The local transcription is `sources/goubault-larrecq_2.1.md`.) This formalization
+answers that question in Lean for both the pointed and unpointed readings of
+$\mathbf{FS}$, treating extended valuations $\mathbf{V}$ alongside
+$\mathbf{V}_{\le 1}$ and $\mathbf{V}_1$.
 
 ## Prior English proofs and what is new
 
@@ -53,10 +85,12 @@ sixth act.
 ## How to read this note
 
 Each act opens with a module-dependency SVG for that chapter, then one subsection per
-Lean file. Where a declaration is tied to Goubault-Larrecq's Problem 2.1 statement or to
-a reference theorem we formalize, a green box quotes that source **exactly**. Novel
-material is marked in the English account. The complete Lean source of each module is
-reproduced with a link to GitHub [@gh-goubault-larrecq-2-1].
+Lean file. For every module we give a mathematical-English account — definitions,
+theorem statements, and proof sketches translated from the Lean source (not
+placeholders). Where a declaration is tied to Goubault-Larrecq's Problem 2.1 statement
+or to a reference theorem we formalize, a green box quotes that source **exactly**.
+Novel material is marked in the English account. The complete Lean source of each
+module is reproduced with a link to GitHub [@gh-goubault-larrecq-2-1].
 
 The library `GoubaultLarrecq21` is sorry-free and declares no Lean `axiom` beyond Lean's
 standard `propext`, `Classical.choice` and `Quot.sound`. Jean Goubault-Larrecq, Xi–Shen–Zhao,

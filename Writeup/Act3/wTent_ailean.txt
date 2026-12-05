@@ -1,17 +1,22 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Lifted tent `w` on `ℝ≥0∞` (passs1 Layer 4.5).
+Lifted two-sided tent $w$ on $\overline{\mathbb{R}}_+$ (Component 4).
 
-**Definition** (`wTent`). Stated and proved in Lean; see the source listing below.
+**Definition** (`wTent`). For tent parameters $p$ and $r\in\overline{\mathbb{R}}_+$,
+$$w(r)\;:=\;w^{\mathbb{R}}\bigl(\operatorname{clamp}(K,r)\bigr).$$
 
-**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`wTent.nonneg` / `le_one`). Always $0\le w(r)\le 1$.
 
-**Theorem** (`le_one`). Stated and proved in Lean; see the source listing below.
+*Proof.* Inherit from `wTentReal`.
 
-**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`wTent.continuous`). The map $w$ is continuous on $\overline{\mathbb{R}}_+$.
 
-**Theorem** (`clamp_eq_toReal_of_le_ofReal_K0`). Stated and proved in Lean; see the source listing below.
+*Proof.* Composition of continuous `clamp` and continuous `wTentReal`.
 
-**Theorem** (`eq_zero_of_ofReal_K_le`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`wTent.eq_zero_of_ofReal_K_le`). If $\operatorname{ofReal}K\le r$, then $w(r)=0$.
 
-**Theorem** (`eq_one_on_plateau`). Stated and proved in Lean; see the source listing below.
+*Proof.* Clamping saturates at $K$, where $w^{\mathbb{R}}=0$ (including the case $r=\infty$).
+
+**Theorem** (`wTent.eq_one_on_plateau`). If $\operatorname{ofReal}a_1\le r\le\operatorname{ofReal}K_0$, then $w(r)=1$.
+
+*Proof.* On this range clamping at $K$ is the identity with the realification of $r$, and `wTentReal` is identically $1$ on $[a_1,K_0]$.

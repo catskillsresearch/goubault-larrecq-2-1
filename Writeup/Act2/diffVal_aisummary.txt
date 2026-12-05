@@ -1,1 +1,1 @@
-Finite-mass difference valuation `μ_{A \\ B}`.
+Difference valuation $\mu_{A\setminus B}(U)=\mu(A\cap U)-\mu(B\cap U)$ for $B\subseteq A$ and $\mu(A)<\infty$.

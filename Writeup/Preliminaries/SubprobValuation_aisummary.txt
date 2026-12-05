@@ -1,1 +1,1 @@
-Subprobability continuous valuations: `μ(U) ≤ 1` for every Scott-open `U`.
+Subprobability valuations V≤1(D): directed-complete lower set of V(D); continuous via the Jones simple way-below basis.

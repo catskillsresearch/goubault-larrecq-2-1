@@ -1,1 +1,1 @@
-Profile–anchor package.
+Bundled profile–anchor package: separator, profile map $k$, opens $A_S,B_S$, and anchors $h_S$.

@@ -1,1 +1,1 @@
-Cell valuation `μ_S := μ_{A_S \\ B_S}` when `μ (A S) < ⊤`.
+Cell valuation $\mu_S=\mu_{A_S\setminus B_S}$ with total mass $\beta_S$ and anchor domination $g_\ast\mu_S\le\beta_S\delta_{h_S}$.

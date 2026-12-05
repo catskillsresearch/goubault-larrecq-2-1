@@ -1,1 +1,1 @@
-Lifted cross-profile buffer `F_+` on `ℝ≥0∞ × ℝ≥0∞` (passs1 Layer 4.5).
+Extended cross-profile buffer $F_+$ on $\overline{\mathbb{R}}_+^2$ with transport compensation and caps.

@@ -1,13 +1,49 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Real-valued pushforward cell mass (passs1 Layer 6.2).
+Real-valued pushforward cell mass (passs1 Layer 6.2): the $\mathbb{R}$-shadow of $(g_*\mu_V)(U)$, used in real-coefficient monotonicity identities for atom additions and upward moves.
 
-**Definition** (`cellPushReal`). Stated and proved in Lean; see the source listing below.
+**Definition** (`cellPushReal`).
+With $g=f\circ f$ Scott-continuous,
+$$
+\mathrm{cellPushReal}(P,g,\mu,V,U)
+:=
+\begin{cases}
+\bigl(g_*\mu_V\bigr)(U).\mathrm{toReal} & \text{if }\mu(A_V)<\infty,\\
+0 & \text{otherwise.}
+\end{cases}
+$$
 
-**Theorem** (`pushforward_eq_ofReal`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`pushforward_eq_ofReal`).
+If $\mu(A_V)<\infty$, then
+$$
+(g_*\mu_V)(U)=\mathrm{ofReal}\bigl(\mathrm{cellPushReal}(P,g,\mu,V,U)\bigr).
+$$
 
-**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+The pushforward is finite (dominated by $\mu(A_V)$), so $\mathrm{ofReal}\circ\mathrm{toReal}$ recovers it.
 
-**Theorem** (`le_mass_mul_ind`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`nonneg`).
+If $\mu(D)<\infty$, then $\mathrm{cellPushReal}\ge 0$.
 
-**Theorem** (`bounds`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+`toReal` of an extended nonnegative is nonnegative; the infinite branch is zero.
+
+**Theorem** (`le_mass_mul_ind`).
+If $\mu(D)<\infty$ and $V\in R$, then
+$$
+\mathrm{cellPushReal}(P,g,\mu,V,U)
+\le
+\mu(A_V).\mathrm{toReal}\cdot\mathrm{indReal}(h_V,U).
+$$
+
+*Proof.*
+Anchor domination gives $g_*\mu_V\le\beta_V\,\delta_{h_V}\le\mu(A_V)\,\delta_{h_V}$. Pass to `toReal`, using the indicator to record membership of $h_V$ in $U$.
+
+**Theorem** (`bounds`).
+Under the same hypotheses,
+$$
+0\le\mathrm{cellPushReal}\le\mu(A_V).\mathrm{toReal}\cdot\mathrm{indReal}(h_V,U).
+$$
+
+*Proof.*
+Conjunction of `nonneg` and `le_mass_mul_ind`.

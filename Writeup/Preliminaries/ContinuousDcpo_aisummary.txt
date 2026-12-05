@@ -1,1 +1,1 @@
-A continuous dcpo (domain).
+Continuous dcpos: every point is the directed supremum of elements way-below it; interpolation for ≪.

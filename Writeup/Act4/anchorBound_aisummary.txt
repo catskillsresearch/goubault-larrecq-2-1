@@ -1,1 +1,1 @@
-Anchor upper bound `τ(μ) = ∑_{S ∈ R} c_S(μ) δ_{h_S}` (passs1 Layer 5.2).
+Capacity majorant $\tau(\mu)=\sum_S c_S(\mu)\,\delta_{h_S}$, evaluating on active profiles and satisfying $\tau(\mu)\le(1-\eta^2)\mu$.

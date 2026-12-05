@@ -1,11 +1,40 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Theorem** (`active_upperClosure_props`). Stated and proved in Lean; see the source listing below.
+Component 5 readout: capacity bound and finite separation for the approximating operator $Q$. Active-profile upward closures, a uniform ceiling grid of mesh $\delta=\eta^2 a/|R|$, and the comparison $Q\le\tau\le(1-\eta^2)\mu$ assemble into a finite separator $\mathcal{M}\subset\mathbf{V}(D)$.
 
-**Theorem** (`roundGrid_spec`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`active_upperClosure_props`).
+Alias of `activeProfiles.upperClosure_props`: for each Scott-open $U$ there is an upward-closed $W\subseteq R$ and Scott-open $UW=k^{-1}(W)\subseteq U$ containing every $A_S$ for $S\in\mathrm{activeProfiles}(P,U)$.
 
-**Theorem** (`component5_finite_separation`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Direct appeal to the active-profiles lemma.
 
-**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`roundGrid_spec`).
+Given $C\ge 0$ and $\delta>0$, there exist $N\in\mathbb{N}$ and an index map $\mathrm{idx}:\mathbb{R}\to\mathrm{Fin}(N+1)$ such that for $0\le c\le C$ one has
+$$
+c\le(\mathrm{idx}\,c)\cdot\delta\le c+\delta,
+$$
+while $c\le 0$ forces $(\mathrm{idx}\,c)\cdot\delta=0$.
 
-**Theorem** (`component5_capacity_and_separation`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Take $N:=\lceil C/\delta\rceil$ and round positive $c$ up by $\lceil c/\delta\rceil$, capped at $N$. The usual ceiling inequalities give the two-sided bound; nonpositive inputs map to $0$.
+
+**Theorem** (`component5_finite_separation`).
+If $\eta<\tfrac12$ and $g=f\circ f$ is Scott-continuous, there is a finite set $\mathcal{M}\subset\mathbf{V}(D)$ such that for every $\mu$ some $\lambda\in\mathcal{M}$ satisfies $Q(\mu)\le\lambda\le\mu$.
+
+*Proof.*
+If $R=\emptyset$, take $\mathcal{M}=\{0\}$. Otherwise round each $c_S(\mu)$ up to the $\delta$-grid of $[0,C_{\max}]$ via `roundGrid_spec`, forming $\lambda=\mathrm{gridVal}(P,\delta,N,g_\mu)$. Then $Q\le\tau\le\lambda$ by the ceiling lower bound. For $\lambda\le\mu$: on any $U$, either no active positive-mass profile meets $U$ (so $\lambda(U)=0$), or some $S_0$ has $\mu(U)\ge r_{S_0}>a$, whence
+$$
+\lambda(U)
+\le
+(1-\eta^2)\mu(U)+|J^+|\delta
+\le
+(1-\eta^2)\mu(U)+\eta^2 a
+\le\mu(U).
+$$
+The finite set of all grid assignments yields $\mathcal{M}$.
+
+**Theorem** (`component5_capacity_and_separation`).
+Conjunction of $Q(\mu)(U)\le\mathrm{ofReal}(1-\eta^2)\cdot\mu(U)$ and the finite-separation statement above.
+
+*Proof.*
+`approxOp.le_capacity` paired with `component5_finite_separation`.

@@ -1,1 +1,1 @@
-Square family of maps.
+Square-saturation family: squares of a finitely separated batch-reaching family form a directed FS approximate identity.

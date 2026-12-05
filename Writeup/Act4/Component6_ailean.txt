@@ -1,5 +1,24 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Theorem** (`component6_scott_continuous`). Stated and proved in Lean; see the source listing below.
+Component 6 readout: the approximating operator $Q=\mathrm{approxOp}(P,p,g)$ is Scott-continuous on $\mathbf{V}(D)$. Monotonicity comes from the simple-valuation transport calculus; directed-suprema preservation comes from termwise convergence of raw and buffer contributions along directed nets.
 
-**Theorem** (`eval_tendsto_of_dSup`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`component6_scott_continuous`).
+Assume $D$ is a continuous dcpo, $\eta(P,p)<\tfrac12$, and $g=f\circ f$ is Scott-continuous. Then
+$$
+Q:=\mathrm{approxOp}(P,p,g):\mathbf{V}(D)\to\mathbf{V}(D)
+$$
+is Scott-continuous.
+
+*Proof.*
+Monotonicity is `approxOp.mono`. For directed-suprema preservation: given a directed family $s$ with supremum $\mu$, the net $Q(\nu)(U)$ for $\nu\in s$ tends to $Q(\mu)(U)$ by `approxOp.tendsto_along_directed`. If $\lambda$ is any upper bound of $\{Q(\nu):\nu\in s\}$, the eventual inequality $Q(\nu)(U)\le\lambda(U)$ and passage to the limit yield $Q(\mu)\le\lambda$. Combined with the pointwise lower bound from monotonicity, $Q(\mu)=\sup_{\nu\in s}Q(\nu)$.
+
+**Theorem** (`eval_tendsto_of_dSup`).
+For a directed nonempty family $s\subseteq\mathbf{V}(D)$ and Scott-open $U$,
+$$
+\nu\mapsto\nu(U)
+\quad\text{tends along }\mathrm{atTop}\text{ to}\quad
+(\mathrm{dSup}\,s)(U).
+$$
+
+*Proof.*
+Evaluation at $U$ is monotone, and $\mathrm{dSup}\,s$ evaluates as the directed supremum of the evaluations, so the standard `tendsto_atTop_isLUB` applies.

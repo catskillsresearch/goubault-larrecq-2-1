@@ -1,1 +1,1 @@
-Rising logarithmic ramp `w_+` on `ℝ` (passs1 Layer 4.2).
+Rising log ramp $w_+$: zero below $a$, $b\log(x/a)$ up to $a_1$, then identically $1$.

@@ -1,17 +1,30 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-The profile map `k(x) = {m ∈ M | ¬ (f x ≤ m)}`.
+Profile map for Component 2 (passs1): given a finite separator $M$ and a Scott-continuous endomap $f$, record at each $x$ the set of separator points that fail to dominate $f(x)$.
 
-**Definition** (`profile`). Stated and proved in Lean; see the source listing below.
+**Definition** (`profile`). For a dcpo $D$, a finite set $M\subseteq D$, and $f:D\to D$,
+$$k(x)\;:=\;\operatorname{profile}(M,f,x)\;:=\;\{m\in M:f(x)\not\le m\}.$$
 
-**Theorem** (`mem_iff`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`profile.mem_iff`). Membership is as in the definition: $m\in k(x)$ if and only if $m\in M$ and $f(x)\not\le m$.
 
-**Theorem** (`not_mem_iff`). Stated and proved in Lean; see the source listing below.
+*Proof.* Unfold the filter defining `profile`.
 
-**Theorem** (`subset_sep`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`profile.not_mem_iff`). If $m\in M$, then $m\notin k(x)$ if and only if $f(x)\le m$.
 
-**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.
+*Proof.* Immediate from `mem_iff`.
 
-**Theorem** (`exists_mem_of_dSup`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`profile.subset_sep`). Always $k(x)\subseteq M$.
 
-**Theorem** (`attains_dSup`). Stated and proved in Lean; see the source listing below.
+*Proof.* Filters of $M$ are subsets of $M$.
+
+**Theorem** (`profile.mono`). If $f$ is monotone, then $x\mapsto k(x)$ is monotone for the inclusion order on finsets.
+
+*Proof.* If $x\le y$ and $m\in k(x)$, then $m\in M$ and $f(x)\not\le m$; monotonicity of $f$ forces $f(y)\not\le m$, so $m\in k(y)$.
+
+**Theorem** (`profile.exists_mem_of_dSup`). Let $f$ be Scott-continuous, $s\subseteq D$ nonempty and directed, and $m\in k(\operatorname{dSup}s)$. Then some $d\in s$ already satisfies $m\in k(d)$.
+
+*Proof.* Write $x^\ast=\operatorname{dSup}s$. If no such $d$ existed, then $f(d)\le m$ for all $d\in s$, so $m$ would be an upper bound of $f(s)$. Scott continuity would force $f(x^\ast)\le m$, contradicting $m\in k(x^\ast)$.
+
+**Theorem** (`profile.attains_dSup`). Under the same hypotheses there exists $d\in s$ with $k(d)=k(\operatorname{dSup}s)$.
+
+*Proof.* For each $m$ in the finite set $S:=k(x^\ast)$ choose a witness $d_m\in s$ with $m\in k(d_m)$ by the previous theorem. Take a directed upper bound $d^\ast\in s$ of the finite set $\{d_m:m\in S\}$. Monotonicity of $k$ gives $S\subseteq k(d^\ast)\subseteq k(x^\ast)=S$.

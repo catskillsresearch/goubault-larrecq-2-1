@@ -1,1 +1,1 @@
-Re-export of the elementary log inequality (proved in `WPlusReal`).
+Re-export of the elementary inequality x log(y/x) ≤ y−x for positive reals.

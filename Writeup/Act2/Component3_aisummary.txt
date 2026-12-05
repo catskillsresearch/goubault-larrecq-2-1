@@ -1,1 +1,1 @@
-Cell valuations and telescoping.
+Component 3 entry: anchor domination $g_\ast\mu_S\le\beta_S\delta_{h_S}$ and Scott-open upper preimages.

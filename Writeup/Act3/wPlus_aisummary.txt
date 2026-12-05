@@ -1,1 +1,1 @@
-Lifted ramp `w_+` on `ℝ≥0∞` (passs1 Layer 4.5).
+Extended rising ramp $w_+$ on $\overline{\mathbb{R}}_+$ via clamping at $a_1$.

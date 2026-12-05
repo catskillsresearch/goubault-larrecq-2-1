@@ -1,55 +1,94 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Support size used as the well-founded measure for Hall→transport.
+Finite simple transport / splitting via Hall's theorem (Component 6.1b). Given simple valuations $\sum_i\alpha_i\delta_{x_i}\le\sum_j\beta_j\delta_{y_j}$ on a continuous dcpo, there is a nonnegative matrix $(t_{ij})$ with row sums $\alpha_i$, column sums $\le\beta_j$, and $t_{ij}>0\Rightarrow x_i\le y_j$. No least element and no mass-$\le 1$ bound are required.
 
-**Definition** (`neighbor`). Stated and proved in Lean; see the source listing below.
+**Definition** (`neighbor`).
+For $I\subseteq\{1,\dots,r\}$,
+$$
+N(I)
+:=
+\{j: \exists\,i\in I,\, x_i\le y_j\}.
+$$
 
-**Definition** (`supply`). Stated and proved in Lean; see the source listing below.
+**Definition** (`supply` / `demand`).
+$\mathrm{supply}(\alpha,I):=\sum_{i\in I}\alpha_i$ and $\mathrm{demand}(\beta,J):=\sum_{j\in J}\beta_j$.
 
-**Definition** (`demand`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`hall_of_majorization`).
+Scott-open majorization $\sum\alpha_i\delta_{x_i}\le\sum\beta_j\delta_{y_j}$ implies the Hall inequalities $\mathrm{supply}(\alpha,I)\le\mathrm{demand}(\beta,N(I))$ for every $I$.
 
-**Theorem** (`hall_of_majorization`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Test against the Scott-open $D\setminus\bigcup_{j\notin N(I)}\downarrow y_j$ (or its continuous-dcpo substitute): every $x_i$ for $i\in I$ lies in, while no $y_j$ outside $N(I)$ does, so the mass comparison specializes to the Hall inequality.
 
-**Definition** (`residual`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`neighbor_mono`).
+$I_1\subseteq I_2\Rightarrow N(I_1)\subseteq N(I_2)$.
 
-**Definition** (`residual`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Immediate from the existential definition.
 
-**Definition** (`posRows`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`mem_neighbor_of_le`).
+If $x_i\le y_j$ then $j\in N(\{i\})$.
 
-**Definition** (`posCols`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Witness $i$.
 
-**Definition** (`transportSupport`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`demand_mono`).
+$J_1\subseteq J_2\Rightarrow\mathrm{demand}(\beta,J_1)\le\mathrm{demand}(\beta,J_2)$.
 
-**Theorem** (`neighbor_mono`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Nonnegative summands.
 
-**Theorem** (`mem_neighbor_of_le`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`hall_after_slack_push`).
+Pushing a positive slack amount along a single admissible edge preserves the Hall inequalities on the residual supplies and demands.
 
-**Theorem** (`demand_mono`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Case analysis on whether the pushed row/column meet a given test set $I$; the residual Hall defect absorbs the pushed mass.
 
-**Theorem** (`hall_after_slack_push`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`splitting_transport_step`).
+From a Hall instance one may extract a single positive edge push and a residual Hall instance of strictly smaller support measure.
 
-**Theorem** (`splitting_transport_step`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Choose a positive-slack admissible edge, push $\min(\alpha_i,\beta_j)$ (or a tight residual), and apply the previous lemma.
 
-**Definition** (`block`). Stated and proved in Lean; see the source listing below.
+**Definition** (`transportSupport`).
+Cardinality of the set of positive $\alpha$-rows union positive $\beta$-columns; the well-founded measure for the inductive construction.
 
-**Definition** (`block`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`hall_of_tight_left` / `hall_of_tight_right`).
+A tight Hall cut $I_0$ with $\mathrm{supply}(I_0)=\mathrm{demand}(N(I_0))$ induces Hall instances on the left block $(I_0,N(I_0))$ and on the complementary right block.
 
-**Definition** (`compl`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Restrict / complement the original Hall inequalities, using tightness to control the cut.
 
-**Definition** (`compl`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`transportSupport_exhaust_lt` / `transportSupport_tight_lt`).
+Exhausting a row or column, or splitting along a nontrivial tight cut, strictly decreases `transportSupport`.
 
-**Theorem** (`hall_of_tight_left`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Cardinality arithmetic on the residual positive supports.
 
-**Theorem** (`hall_of_tight_right`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`transport_of_blocks`).
+Transport matrices on complementary blocks glue to a global transport matrix.
 
-**Theorem** (`transportSupport_exhaust_lt`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Add the block matrices; row/column sums and support constraints assemble.
 
-**Theorem** (`transportSupport_tight_lt`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`transport_of_hall_from_hall`).
+Every Hall instance admits a transport matrix.
 
-**Theorem** (`transport_of_blocks`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Well-founded induction on `transportSupport`: push a slack edge, or split along a tight cut and induct on both blocks.
 
-**Theorem** (`transport_of_hall_from_hall`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`transport_of_hall`).
+Scott-open majorization yields a transport matrix (compose Hall extraction with the previous theorem).
 
-**Theorem** (`transport_of_hall`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+`hall_of_majorization` then `transport_of_hall_from_hall`.
 
-**Theorem** (`splitting_lemma_simple`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`splitting_lemma_simple`).
+If $\sum_i\alpha_i\delta_{x_i}\le\sum_j\beta_j\delta_{y_j}$ on every Scott-open, there exists $t:\{1,\dots,r\}\times\{1,\dots,s\}\to\mathbb{R}_{\ge 0}$ with
+$$
+\sum_j t_{ij}=\alpha_i,\qquad
+\sum_i t_{ij}\le\beta_j,\qquad
+t_{ij}>0\Rightarrow x_i\le y_j.
+$$
+
+*Proof.*
+Alias of `transport_of_hall`.

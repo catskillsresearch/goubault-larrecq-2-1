@@ -1,7 +1,12 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-A continuous dcpo (domain).
+Continuous dcpos (domains) and the interpolation property of $\ll$.
 
-**Class** (`ContinuousDcpo`). Stated and proved in Lean; see the source listing below.
+**Class** (`ContinuousDcpo`). A dcpo $\alpha$ is *continuous* when for every $x\in\alpha$ the set $\Downarrow x:=\{u\mid u\ll x\}$ is nonempty and directed, and
+$$
+\mathrm{dSup}(\Downarrow x)=x.
+$$
 
-**Theorem** (`interpolation`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`WayBelow.interpolation`). On a continuous dcpo, if $u\ll x$ then there exists $z$ with $u\ll z\ll x$.
+
+*Proof.* Let $I:=\{w\mid\exists z,\ w\ll z\wedge z\ll x\}$. Continuity supplies elements of $\Downarrow x$ and of $\Downarrow z$ for $z\ll x$, so $I$ is nonempty. Directedness of $I$ follows by taking directed upper bounds first among the intermediate $z$'s in $\Downarrow x$ and then among the $w$'s in $\Downarrow z$. Every element of $I$ is $\le x$, so $\mathrm{dSup}\,I\le x$. Conversely, for each $v\ll x$ one has $v=\mathrm{dSup}(\Downarrow v)$ and $\Downarrow v\subseteq I$, whence $x=\mathrm{dSup}(\Downarrow x)\le\mathrm{dSup}\,I$. Thus $\mathrm{dSup}\,I=x$. Applying $u\ll x$ to $I$ yields $w\in I$ with $u\le w$; unpacking $w\ll z\ll x$ and using $u\le w\ll z$ gives $u\ll z\ll x$.

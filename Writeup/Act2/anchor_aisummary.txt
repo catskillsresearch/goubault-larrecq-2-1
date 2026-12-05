@@ -1,1 +1,1 @@
-Anchor `h_S := f(x_S)` for each `S ∈ R`.
+Anchor $h_S=f(x_S)$ with cell domination $g(x)\le h_S$ on $C_S$ and upper domination $h_S\le y$ on $A_S$.

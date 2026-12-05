@@ -1,1 +1,1 @@
-Valuation from a grid assignment on profile separators (Component 5.4).
+Simple valuation assembled from a finite grid assignment of Dirac masses at the profile anchors $h_S$.

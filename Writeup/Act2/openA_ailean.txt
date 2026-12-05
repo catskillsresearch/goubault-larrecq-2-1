@@ -1,5 +1,7 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-`A_S = {x | S ⊆ k x}` as a Scott-open subset of `D`.
+Upper profile set $A_S=\{x:S\subseteq k(x)\}$ as a Scott-open (Component 2).
 
-**Definition** (`openA`). Stated and proved in Lean; see the source listing below.
+**Definition** (`openA`). For Scott-continuous $f$ and a finset $S$,
+$$A_S\;:=\;\operatorname{openA}(M,f,S)\;:=\;k^{-1}(\uparrow S)\;=\;\{x\in D:S\subseteq k(x)\},$$
+obtained as `preimageUpperScottOpen` of the principal upper set $\{T:S\subseteq T\}$.

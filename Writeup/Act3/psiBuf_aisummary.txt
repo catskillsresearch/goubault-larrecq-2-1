@@ -1,1 +1,1 @@
-Lifted self-taper buffer `ψ` on `ℝ≥0∞` (passs1 Layer 4.5).
+Extended self-taper $\psi$ on $\overline{\mathbb{R}}_+$, with vanishing of $w$, $\psi$, and $F_+$ below $a$.

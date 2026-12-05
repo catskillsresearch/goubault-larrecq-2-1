@@ -1,15 +1,28 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-`C_S = {x | k x = S}` (the profile cell of `S`).
+Profile cell $C_S=\{x:k(x)=S\}$ and elementary relations among $A_S$, $B_S$, and upper-set preimages (Component 2–3).
 
-**Definition** (`cellC`). Stated and proved in Lean; see the source listing below.
+**Definition** (`cellC`). For a finset $S$,
+$$C_S\;:=\;\operatorname{cellC}(M,f,S)\;:=\;\{x\in D:k(x)=S\}.$$
 
-**Theorem** (`sdiff_B_eq_C`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`openA.sdiff_B_eq_C`). One has $A_S\setminus B_S=C_S$.
 
-**Theorem** (`antitone`). Stated and proved in Lean; see the source listing below.
+*Proof.* Membership in $A_S\setminus B_S$ means $S\subseteq k(x)$ and not $S\subsetneq k(x)$, hence $k(x)=S$. The converse is immediate.
 
-**Theorem** (`subset_B_of_ssubset`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`openA.antitone`). If $S\subseteq T$, then $A_T\subseteq A_S$.
 
-**Theorem** (`preimage_insert_union`). Stated and proved in Lean; see the source listing below.
+*Proof.* $T\subseteq k(x)$ and $S\subseteq T$ force $S\subseteq k(x)$.
 
-**Theorem** (`preimage_inter_eq_B`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`openA.subset_B_of_ssubset`). If $S\subsetneq T$, then $A_T\subseteq B_S$.
+
+*Proof.* $T\subseteq k(x)$ and $S\subsetneq T$ yield $S\subsetneq k(x)$.
+
+**Theorem** (`openA.preimage_insert_union`). Let $W_0$ be a finset of finsets and $S$ a finset such that every realized profile strictly above $S$ already lies in $W_0$. Then
+$$k^{-1}(W_0\cup\{S\})\;=\;k^{-1}(W_0)\;\cup\;A_S.$$
+
+*Proof.* Right-to-left: if $k(x)\in W_0$ we are done; if $x\in A_S$ then either $k(x)=S$ or $S\subsetneq k(x)$, and in the latter case the above hypothesis places $k(x)$ in $W_0$. Left-to-right is immediate from the definitions of $A_S$ and preimage.
+
+**Theorem** (`openA.preimage_inter_eq_B`). Under the same above-hypothesis, and assuming $S\notin W_0$,
+$$k^{-1}(W_0)\;\cap\;A_S\;=\;B_S.$$
+
+*Proof.* If $k(x)\in W_0$ and $S\subseteq k(x)$, then $k(x)\neq S$ (since $S\notin W_0$), so $S\subsetneq k(x)$. Conversely, $S\subsetneq k(x)$ places $k(x)$ in $W_0$ by the above-hypothesis and places $x$ in $A_S$.

@@ -1,1 +1,1 @@
-Erasing minimal upper profiles.
+Erasing a $\subseteq$-minimal profile from an upper finset preserves upperness and decreases cardinality.

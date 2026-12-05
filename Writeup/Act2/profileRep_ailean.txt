@@ -1,7 +1,11 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Chosen representative `x_S ∈ C_S` for each realized profile `S ∈ R`.
+Chosen representative $x_S\in C_S$ for each realized profile (Component 2).
 
-**Definition** (`profileRep`). Stated and proved in Lean; see the source listing below.
+**Definition** (`profileRep`). Given $S\in R=\operatorname{profileRange}(M,f)$, set
+$$x_S\;:=\;\operatorname{profileRep}(M,f,S)$$
+to be an arbitrary point of $D$ with $k(x_S)=S$ (classical choice from `profileRange.mem_iff`).
 
-**Theorem** (`spec`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`profileRep.spec`). For every $S\in R$ one has $k(x_S)=S$.
+
+*Proof.* Specification of the classical choice.

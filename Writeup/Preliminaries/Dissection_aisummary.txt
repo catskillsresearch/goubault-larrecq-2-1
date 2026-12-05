@@ -1,1 +1,1 @@
-Jones dissection: finite pairwise-disjoint crescents `V_{x_i} \ U_i`.
+Jones dissections and telescoping crescent approximations: μ(D,r) simple combinations and domination μ(D,r)≤μ.

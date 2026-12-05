@@ -1,1 +1,1 @@
-Atom-addition updates.
+Under atom addition $\mu'=\mu+q\delta_y$, every profile mass and every real cell pushforward is nondecreasing.

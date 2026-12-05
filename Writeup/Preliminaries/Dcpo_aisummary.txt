@@ -1,1 +1,1 @@
-Core Domain-Theoretic Definitions.
+Unpointed dcpos: nonempty directed sets have least upper bounds; elementary lub inequalities.

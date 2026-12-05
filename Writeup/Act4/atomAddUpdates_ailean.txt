@@ -1,11 +1,18 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Theorem** (`profile_mass_le_atom_add`). Stated and proved in Lean; see the source listing below.
+Profile-mass and cell-pushforward updates under atom addition $\mu'=\mu+q\,\delta_y$ (Component 6). These elementary comparisons feed the self-taper compensation that restores monotonicity of $Q$ along atom-addition steps of the splitting chain.
 
-**Theorem** (`diffVal_le_atom_add`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`atom_add_updates`).
+Let $\mu,\mu'$ be continuous valuations with finite total mass, $q\in\mathbb{R}_{\ge 0}$, and $y\in D$, and assume
+$$
+\forall\,U,\qquad \mu'(U)=\mu(U)+q\cdot\delta_y(U).
+$$
+Then for every Scott-open $U$ and every profile $V$,
+$$
+\mu(A_V)\le\mu'(A_V)
+\qquad\text{and}\qquad
+\mathrm{cellPushReal}(P,g,\mu,V,U)\le\mathrm{cellPushReal}(P,g,\mu',V,U).
+$$
 
-**Theorem** (`cellVal_le_atom_add`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`A_lt_top_of_univ_lt`). Stated and proved in Lean; see the source listing below.
-
-**Theorem** (`atom_add_updates`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+The profile-mass comparison is immediate from nonnegativity of the added Dirac term. For cell pushforwards: finite total mass implies $\mu(A_V)<\infty$; the difference valuation $\mu(A\cap U)-\mu(B\cap U)$ is monotone under atom addition (case analysis on membership of $y$ in $A\cap U$ and $B\cap U$, using $B\subseteq A$); hence $\mu_V\le\mu'_V$ pointwise, and pushforward preserves the inequality. Passing to `toReal` yields the real comparison.

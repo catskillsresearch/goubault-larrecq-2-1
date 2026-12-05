@@ -1,1 +1,1 @@
-A map is Scott-continuous iff it is monotone and preserves directed suprema.
+Scott-continuous maps between dcpos: monotone maps preserving directed suprema; closed under composition.

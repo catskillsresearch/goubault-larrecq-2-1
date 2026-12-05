@@ -1,5 +1,12 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Definition** (`SubprobSet`). Stated and proved in Lean; see the source listing below.
+The set of subprobability continuous valuations.
 
-**Theorem** (`isLowerSet`). Stated and proved in Lean; see the source listing below.
+**Definition** (`SubprobSet`). For a dcpo $D$,
+$$
+\mathrm{SubprobSet}(D)\ :=\ \{\mu\in\mathbf{V}(D)\mid \forall\,U\text{ Scott-open},\ \mu(U)\le 1\}.
+$$
+
+**Theorem** (`SubprobSet.isLowerSet`). $\mathrm{SubprobSet}(D)$ is a lower set in $\mathbf{V}(D)$: if $\mu\le\nu$ and $\nu$ is subprobability, then so is $\mu$.
+
+*Proof.* For any Scott-open $U$, $\mu(U)\le\nu(U)\le 1$.

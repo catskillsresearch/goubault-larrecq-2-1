@@ -1,19 +1,30 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Subprobability continuous valuations: `μ(U) ≤ 1` for every Scott-open `U`.
+Subprobability continuous valuations $\mathbf{V}_{\le 1}(D)$ as a continuous dcpo.
 
-**Definition** (`SubprobValuation`). Stated and proved in Lean; see the source listing below.
+**Definition** (`SubprobValuation`). 
+$$
+\mathbf{V}_{\le 1}(D)\ :=\ \{\mu\in\mathbf{V}(D)\mid \forall\,U\text{ Scott-open},\ \mu(U)\le 1\}.
+$$
 
-**Theorem** (`SubprobValuation.eq_subtype`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`SubprobValuation.eq_subtype`). This coincides with the subtype of elements of $\mathrm{SubprobSet}(D)$.
 
-**Theorem** (`SubprobSet.closed_dSup`). Stated and proved in Lean; see the source listing below.
+*Proof.* By definition (definitional equality).
 
-**Instance** (`instDcpoSubprob`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`SubprobSet.closed_dSup`). Directed suprema of subprobability valuations remain subprobability.
 
-**Theorem** (`wayBelow_of_ambient`). Stated and proved in Lean; see the source listing below.
+*Proof.* The ambient directed supremum evaluates as a pointwise supremum, each of which is $\le 1$.
 
-**Theorem** (`wayBelow_basis`). Stated and proved in Lean; see the source listing below.
+**Instance** (`instDcpoSubprob`). $\mathbf{V}_{\le 1}(D)$ is a dcpo via the lower-set directed-complete construction of `IsFSDomain.dcpo_of_isLowerSet` applied to $\mathrm{SubprobSet}(D)$.
 
-**Definition** (`continuousDcpo_of_wayBelow_basis`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`SubprobValuation.wayBelow_of_ambient`). If $\nu,\mu\in\mathbf{V}_{\le 1}(D)$ and $\nu\ll\mu$ holds in the ambient $\mathbf{V}(D)$, then the same inequality holds in the subtype.
 
-**Instance** (`instContinuousDcpoSubprob`). Stated and proved in Lean; see the source listing below.
+*Proof.* A directed set in the subtype maps to a directed set in $\mathbf{V}(D)$ under forgetful; apply ambient way-below and lift the witness back.
+
+**Theorem** (`SubprobValuation.wayBelow_basis`). (Jones basis for $\mathbf{V}_{\le 1}$) For each $\mu\in\mathbf{V}_{\le 1}(D)$ there is a nonempty directed family of simple subprobability valuations way-below $\mu$ with least upper bound $\mu$.
+
+*Proof.* Start from the simple way-below basis of $\mu$ in $\mathbf{V}(D)$. Each simple $\nu\ll\mu$ automatically has mass $\le 1$ because $\mathrm{SubprobSet}$ is a lower set. Restrict the basis to the subtype; directedness and the lub property descend along the forgetful map, and ambient way-below upgrades to subtype way-below by the previous theorem.
+
+**Definition** (`SubprobValuation.continuousDcpo_of_wayBelow_basis`). From a Jones-style simple way-below basis one packages a `ContinuousDcpo` structure on $\mathbf{V}_{\le 1}(D)$: $\Downarrow\mu$ is nonempty (contains zero), directed (push way-below constraints into the basis and take a directed join there), and has directed supremum $\mu$ (basis elements lie in $\Downarrow\mu$ and already lub to $\mu$).
+
+**Instance** (`instContinuousDcpoSubprob`). $\mathbf{V}_{\le 1}(D)$ is a continuous dcpo whenever $D$ is, via the Jones basis above.

@@ -1,13 +1,27 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Finite-mass difference valuation `μ_{A \\ B}`.
+Finite-mass difference valuation $\mu_{A\setminus B}:U\mapsto\mu(A\cap U)-\mu(B\cap U)$ (Component 3).
 
-**Theorem** (`strict`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`diffVal.strict`). If $U=\emptyset$, then $\mu(A\cap U)-\mu(B\cap U)=0$.
 
-**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.
+*Proof.* Both intersections are empty, so both masses vanish.
 
-**Theorem** (`modular`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`diffVal.mono`). Assume $B\subseteq A$ and $\mu(A)<\infty$. If $U\subseteq V$ are Scott-open, then
+$$\mu(A\cap U)-\mu(B\cap U)\;\le\;\mu(A\cap V)-\mu(B\cap V).$$
 
-**Theorem** (`scott`). Stated and proved in Lean; see the source listing below.
+*Proof.* Apply modularity of $\mu$ to the pair $(A\cap U,\,B\cap V)$. The intersection equals $B\cap U$ (using $B\subseteq A$ and $U\subseteq V$), and the union sits inside $A\cap V$. Rearranging the resulting additive identity in $\overline{\mathbb{R}}_+$ (with all relevant masses finite by $\mu(A)<\infty$) yields the claimed inequality.
 
-**Definition** (`diffVal`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`diffVal.modular`). Under the same hypotheses $B\subseteq A$ and $\mu(A)<\infty$, the difference map $U\mapsto\mu(A\cap U)-\mu(B\cap U)$ is modular: for Scott-opens $U,V$ with union $U\cup V$ and intersection $U\cap V$,
+$$\bigl(\mu(A\cap U)-\mu(B\cap U)\bigr)+\bigl(\mu(A\cap V)-\mu(B\cap V)\bigr)
+=\bigl(\mu(A\cap(U\cup V))-\mu(B\cap(U\cup V))\bigr)+\bigl(\mu(A\cap(U\cap V))-\mu(B\cap(U\cap V))\bigr).$$
+
+*Proof.* Modularity of $\mu$ on the $A$-intersections and on the $B$-intersections, together with the finite rearrangement $(x-p)+(y-q)=(x+y)-(p+q)$ for $p\le x$, $q\le y$ finite, identifies both sides with $(\mu_A(U)+\mu_A(V))-(\mu_B(U)+\mu_B(V))$.
+
+**Theorem** (`diffVal.scott`). Under the same hypotheses, the difference map is Scott-continuous: for a nonempty directed family $(U_i)$ of Scott-opens with union $U^\ast$,
+$$\mu(A\cap U^\ast)-\mu(B\cap U^\ast)\;=\;\sup_i\bigl(\mu(A\cap U_i)-\mu(B\cap U_i)\bigr).$$
+
+*Proof.* Scott continuity of $\mu$ gives $\mu(A\cap U^\ast)=\sup_i\mu(A\cap U_i)$. The inequality $\sup_i(\mu(A\cap U_i)-\mu(B\cap U_i))\le\mu(A\cap U^\ast)-\mu(B\cap U^\ast)$ is monotonicity of the difference; the reverse uses rewriting $\mu(A\cap U_i)=(\mu(A\cap U_i)-\mu(B\cap U_i))+\mu(B\cap U_i)$ and bounding $\mu(B\cap U_i)$ by $\mu(B\cap U^\ast)$.
+
+**Definition** (`diffVal`). Given $B\subseteq A$ and $\mu(A)<\infty$, the continuous valuation
+$$\mu_{A\setminus B}(U)\;:=\;\mu(A\cap U)-\mu(B\cap U)$$
+is assembled from the four properties above.

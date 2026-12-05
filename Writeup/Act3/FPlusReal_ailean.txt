@@ -1,27 +1,44 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Real-domain cross-profile buffer `F_+(R,t) = u·w_+(R) - W_+(u)` with `u = min(min t R) a₁` (passs1 Layer 4.4).
+Cross-profile buffer $F_+$ on $\mathbb{R}\times\mathbb{R}$ (Component 4), realized as $u\,w_+(R)-W_+(u)$ with $u=\min(\min(t,R),a_1)$.
 
-**Definition** (`FPlusReal`). Stated and proved in Lean; see the source listing below.
+**Definition** (`FPlusReal`). For tent parameters $p$ and $R,t\in\mathbb{R}$,
+$$F_+(R,t)\;:=\;u\,w_+(R)-W_+(u),\qquad u:=\min\bigl(\min(t,R),a_1\bigr).$$
+(This agrees with $\int_0^{\min(t,R)}(w_+(R)-w_+(s))\,ds$ on the relevant nonnegative range.)
 
-**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`FPlusReal.continuous`). The map $(R,t)\mapsto F_+(R,t)$ is continuous on $\mathbb{R}\times\mathbb{R}$.
 
-**Theorem** (`mono_right`). Stated and proved in Lean; see the source listing below.
+*Proof.* Continuous operations of $\min$, multiplication, and subtraction of continuous $w_+$ and $W_+$.
 
-**Theorem** (`mono_left`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`FPlusReal.mono_right`). If $0\le R$, $0\le t_1\le t_2$, then $F_+(R,t_1)\le F_+(R,t_2)$.
 
-**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+*Proof.* The truncated heights $u_1\le u_2\le a_1$ and the convexity bracket $W_+(u_2)-W_+(u_1)\le w_+(u_2)(u_2-u_1)$, combined with $w_+(u_2)\le w_+(R)$, rearrange to the claim.
 
-**Theorem** (`le_diag`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`FPlusReal.mono_left`). If $0\le R_1\le R_2$ and $0\le t$, then $F_+(R_1,t)\le F_+(R_2,t)$.
 
-**Theorem** (`diagonal_le_cap`). Stated and proved in Lean; see the source listing below.
+*Proof.* Similar convexity bookkeeping with the increase of $w_+(R)$.
 
-**Theorem** (`le_cap`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`FPlusReal.nonneg`). If $0\le R$ and $0\le t$, then $0\le F_+(R,t)$.
 
-**Theorem** (`diagonal_le_b_mul_R`). Stated and proved in Lean; see the source listing below.
+*Proof.* $F_+(R,0)=0$ and monotonicity in $t$.
 
-**Theorem** (`le_b_mul_R`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`FPlusReal.le_diag`). If $0\le R$ and $0\le t$, then $F_+(R,t)\le F_+(R,R)$.
 
-**Theorem** (`eq_zero_of_le_a`). Stated and proved in Lean; see the source listing below.
+*Proof.* If $t\le R$ use mono-right; if $t>R$ the truncated height depends only on $R$.
 
-**Theorem** (`cross_transport`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`FPlusReal.le_cap`). If $0\le R$ and $0\le t$, then $F_+(R,t)\le b(a_1-a)$.
+
+*Proof.* Reduce to the diagonal via `le_diag`, then evaluate the three regimes $R\le a$, $a<R\le a_1$, and $R>a_1$ by direct cancellation (the plateau case yields exactly $b(a_1-a)$).
+
+**Theorem** (`FPlusReal.le_b_mul_R`). If $0\le R$ and $0\le t$, then $F_+(R,t)\le b R$.
+
+*Proof.* Same diagonal reduction; the exact identity $a b\log(R/a)+\int_a^R b\log(R/s)\,ds=b(R-a)$ underlies the middle regime.
+
+**Theorem** (`FPlusReal.eq_zero_of_le_a`). If $0\le R\le a$ and $0\le t$, then $F_+(R,t)=0$.
+
+*Proof.* Then $w_+(R)=0$ and the truncated height lies at most $a$, so $W_+$ vanishes too.
+
+**Theorem** (`FPlusReal.cross_transport`). If $0\le t$, $0\le q$, and $t+q\le R$, then
+$$F_+(R,t+q)-F_+(R,t)\;\ge\; q\cdot\bigl(w(R)-w(t+q)\bigr)_+.$$
+
+*Proof.* If $t+q>K_0$, then $w$ is nonincreasing on $[K_0,\infty)$, so the positive part vanishes and mono-right gives a nonnegative left-hand side. If $t+q\le K_0$ but $t+q\ge a_1$, then $w(t+q)=1$ and again the positive part vanishes. In the remaining regime $t+q<a_1$, the truncated heights equal $t$ and $t+q$, and the convexity bracket yields a lower bound by $q(w_+(R)-w_+(t+q))$, which dominates $q(w(R)-w(t+q))$ via $w\le w_+$.

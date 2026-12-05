@@ -1,9 +1,18 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Core Domain-Theoretic Definitions.**
+**Core domain-theoretic definitions.** We work throughout with *unpointed* dcpos: a least element is never assumed.
 
-**Class** (`Dcpo`). Stated and proved in Lean; see the source listing below.
+**Class** (`Dcpo`). A type $\alpha$ equipped with a partial order is a *directed-complete partial order* when every nonempty directed subset $s\subseteq\alpha$ admits a least upper bound $\operatorname{dSup}s$. Formally, the class extends `PartialOrder` by an operation
+$$
+\operatorname{dSup}:\forall\,s\subseteq\alpha,\; s\neq\emptyset\;\Rightarrow\;
+\text{$s$ directed}\;\Rightarrow\;\alpha
+$$
+together with the axiom that $\operatorname{dSup}s$ is a least upper bound of $s$.
 
-**Theorem** (`le_dSup`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`Dcpo.le_dSup`). If $a\in s$ for a nonempty directed set $s$, then $a\le\operatorname{dSup}s$.
 
-**Theorem** (`dSup_le`). Stated and proved in Lean; see the source listing below.
+*Proof.* Immediate from the least-upper-bound axiom: every member of $s$ is bounded above by $\operatorname{dSup}s$.
+
+**Theorem** (`Dcpo.dSup_le`). If $u$ is an upper bound of a nonempty directed set $s$, then $\operatorname{dSup}s\le u$.
+
+*Proof.* Likewise: the least-upper-bound property says $\operatorname{dSup}s$ is below every upper bound.

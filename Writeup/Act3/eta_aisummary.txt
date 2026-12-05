@@ -1,1 +1,1 @@
-Damping parameter `η = |R|² · b` (passs1 Layer 5.2).
+Damping $\eta=|R|^2 b$, with positivity of $1-\eta$ and $1-\eta^2$ when $\eta<1/2$.

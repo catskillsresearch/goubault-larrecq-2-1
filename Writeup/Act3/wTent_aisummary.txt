@@ -1,1 +1,1 @@
-Lifted tent `w` on `ℝ≥0∞` (passs1 Layer 4.5).
+Extended two-sided tent $w$ on $\overline{\mathbb{R}}_+$ via clamping at $K$.

@@ -1,1 +1,1 @@
-Every FS-domain is a continuous dcpo.
+FS-domains: directed finitely separated approximate identities; continuous; closed under retracts and directed-complete lower subsets.

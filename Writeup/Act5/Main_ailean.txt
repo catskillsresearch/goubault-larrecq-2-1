@@ -1,79 +1,173 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Main theorems for Goubault-Larrecq Problem 2.1.**
-
-Pointed `V_≤1` / `V_1` were settled informally by Xi–Shen–Zhao (`arXiv:2610.25051`, Oct 2026; local `sources/xi-shen-zhao-2026.pdf`). This development formalizes that case as the `K₀ = 1` / retraction specialization of a single extended construction, and adds: * the unbounded functor `V` (values in `[0, ∞]`: two-sided log tent + `ψ`); * unpointed FS-domains (`V` / `V_≤1` yes; `V_1` no on `{0,1}`); * a machine-checked Lean 4 proof. See `passs1.md` § “Relation to Xi–Shen–Zhao (2026): intersection vs. extensions”.
+Main theorems for Goubault-Larrecq Problem 2.1. The module assembles Components 1, 5, and 7 into the FS statements for $\mathbf{V}$ and $\mathbf{V}_{\le 1}$, constructs the Scott retraction $N:\mathbf{V}_{\le 1}\to\mathbf{V}_1$ on pointed domains, and exhibits the unpointed obstruction on the discrete two-point antichain.
 
 **Novelty / provenance.** Pointed $\mathbf{V}_{\le 1}$ and $\mathbf{V}_1$ were first proved informally by Xi–Shen–Zhao (arXiv:2610.25051, Thm 1.1). This module formalizes those cases as the $K_0=1$ / retraction specializations of extended $Q$, and adds extended $\mathbf{V}$ and unpointed readout. Chen–Kou–Lyu (arXiv:2608.03073) solve a related Jung–Tix form ($\omega\mathbf{FVA}$), not the same theorem.
 
-**Theorem** (`V_isFS`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`V_isFS`).
+If $D$ is an FS-domain, then $\mathbf{V}(D)$ (continuous valuations with the stochastic order) is an FS-domain.
 
-**Theorem** (`V_le_one_isFS`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Let $\mathcal{H}$ be the family of all maps $Q=\mathrm{approxOp}(P_f,p,f\circ f)$ arising from finitely separated $f:D\to D$ and tent parameters $p$ with $\eta(P_f,p)<\tfrac12$. Nonemptiness of $\mathcal{H}$ follows from Component~7 on the empty batch. Each such $Q$ is finitely separated: Scott-continuous by Component~6, and equipped with a finite separator by Component~5. Finite-batch reaching (Component~7) supplies, for any $u_i\ll x_i$ in $\mathbf{V}(D)$, some $Q\in\mathcal{H}$ with $u_i\le Q(x_i)$. Component~1 (square saturation) therefore yields that $\{Q^2:Q\in\mathcal{H}\}$ is a directed FS approximate identity on $\mathbf{V}(D)$.
 
-**Lemma** (`cont_dSup_apply`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`V_le_one_isFS`).
+If $D$ is an FS-domain, then $\mathbf{V}_{\le 1}(D)$ is an FS-domain.
 
-**Lemma** (`iSup_image_eq`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+$\mathbf{V}_{\le 1}(D)$ is a Scott-closed lower set in $\mathbf{V}(D)$ (closed under directed suprema). FS-domains are closed under such sub-dcpos, so the claim follows from `V_isFS`.
 
-**Lemma** (`subprob_coe_dSup`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`cont_dSup_apply`).
+Directed suprema in $\mathbf{V}(D)$ evaluate pointwise: $(\mathrm{dSup}\,S)(U)=\sup_{\mu\in S}\mu(U)$.
 
-**Lemma** (`prob_coe_dSup`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+By the definition of the dcpo structure on continuous valuations.
 
-**Definition** (`probIncl`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`iSup_image_eq`).
+$\sup(f\circ g)(s)=\sup f(g''s)$ for image reindexing.
 
-**Lemma** (`probIncl_coe`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Standard `iSup` reindexing.
 
-**Lemma** (`bot_mem_scottOpen_iff_univ`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`subprob_coe_dSup` / `prob_coe_dSup`).
+Directed suprema of subprobability (resp.\ probability) valuations coerce to the directed supremum of the underlying continuous valuations.
 
-**Definition** (`subprobRetractVal`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+The subtype carriers are Scott-closed; evaluate via `cont_dSup_apply`.
 
-**Lemma** (`subprobRetractVal_apply`). Stated and proved in Lean; see the source listing below.
+**Definition** (`probIncl`).
+The inclusion $i:\mathbf{V}_1(D)\hookrightarrow\mathbf{V}_{\le 1}(D)$, $\mu\mapsto\mu$.
 
-**Lemma** (`dirac_bot_univ`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`probIncl_coe`).
+$(i\mu)_1=\mu_1$.
 
-**Lemma** (`dirac_bot_not_univ`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+By definition.
 
-**Lemma** (`subprobRetractVal_of_univ`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`bot_mem_scottOpen_iff_univ`).
+On a pointed dcpo, a Scott-open contains $\bot$ if and only if it is the whole space.
 
-**Lemma** (`subprobRetractVal_of_not_univ`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Scott-opens are upper sets, and $\bot$ is least.
 
-**Definition** (`subprobRetract`). Stated and proved in Lean; see the source listing below.
+**Definition** (`subprobRetractVal`).
+For pointed $D$ and $\mu\in\mathbf{V}_{\le 1}(D)$,
+$$
+N_0(\mu)
+:=
+\mu+(1-\mu(D))\,\delta_\bot
+$$
+as a continuous valuation.
 
-**Lemma** (`subprobRetract_apply`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`subprobRetractVal_apply`).
+Evaluates $N_0$ by cases on whether $U=D$.
 
-**Lemma** (`probIncl_scott`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Expand the sum of valuations.
 
-**Lemma** (`subprobRetract_scott`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`dirac_bot_univ` / `dirac_bot_not_univ`).
+$\delta_\bot(D)=1$, and $\delta_\bot(U)=0$ whenever $U\neq D$.
 
-**Lemma** (`subprobRetract_probIncl`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+$\bot\in D$ always; $\bot\in U$ forces $U=D$ by the previous lemma.
 
-**Lemma** (`prob_retract_of_subprob`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`subprobRetractVal_of_univ` / `subprobRetractVal_of_not_univ`).
+$N_0(\mu)(D)=1$, and $N_0(\mu)(U)=\mu(U)$ for proper Scott-opens $U$.
 
-**Theorem** (`V_one_isFS_of_pointed`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Combine the Dirac evaluations with $\mu(D)\le 1$.
 
-**Inductive type** (`DiscreteBool`). Stated and proved in Lean; see the source listing below.
+**Definition** (`subprobRetract`).
+The normalization $N:\mathbf{V}_{\le 1}(D)\to\mathbf{V}_1(D)$ with underlying valuation $N_0$.
 
-**Definition** (`le`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`subprobRetract_apply`).
+$N(\mu)$ evaluates as $N_0(\mu)$.
 
-**Theorem** (`le_refl`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+By construction of the subtype.
 
-**Theorem** (`le_trans`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`probIncl_scott`).
+The inclusion $i:\mathbf{V}_1\hookrightarrow\mathbf{V}_{\le 1}$ is Scott-continuous.
 
-**Theorem** (`le_antisymm`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+It is the identity on underlying valuations, hence preserves directed suprema.
 
-**Instance** (`instPartialOrder`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`subprobRetract_scott`).
+$N$ is Scott-continuous.
 
-**Definition** (`dSupVal`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+On proper opens $N$ agrees with the identity; on $D$ one has $N(\mu)(D)=1$ constantly. Directed-suprema preservation follows from pointwise continuity of $\mu\mapsto\mu(D)$ and of addition with $\delta_\bot$.
 
-**Theorem** (`isLUB_dSupVal`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`subprobRetract_probIncl`).
+$N\circ i=\mathrm{id}_{\mathbf{V}_1}$.
 
-**Instance** (`instDcpo`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+For $\mu\in\mathbf{V}_1$ one has $\mu(D)=1$, so the added Dirac term vanishes.
 
-**Definition** (`scott`). Stated and proved in Lean; see the source listing below.
+**Lemma** (`prob_retract_of_subprob`).
+For pointed $D$, $\mathbf{V}_1(D)$ is a Scott retract of $\mathbf{V}_{\le 1}(D)$ via $(i,N)$.
 
-**Definition** (`bernoulli`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+Assemble the previous continuity and retraction identities.
 
-**Lemma** (`bernoulli_zero`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`V_one_isFS_of_pointed`).
+If $D$ is a pointed FS-domain, then $\mathbf{V}_1(D)$ is an FS-domain.
 
-**Lemma** (`not_isFSDomain_of_infinite_antichain`). Stated and proved in Lean; see the source listing below.
+*Proof.*
+FS-domains are closed under Scott-continuous retracts; apply `prob_retract_of_subprob` to `V_le_one_isFS`.
 
-**Theorem** (`V_one_twoPoint_not_FS`). Stated and proved in Lean; see the source listing below.
+**Inductive type** (`DiscreteBool`).
+The two-point set $\{0,1\}$ equipped with the discrete (equality) partial order — an unpointed antichain, as opposed to the pointed chain structure on `Bool`.
+
+**Definition** (`DiscreteBool.le`).
+$a\le b\iff a=b$.
+
+**Theorem** (`DiscreteBool.le_refl` / `le_trans` / `le_antisymm`).
+These make `DiscreteBool` a partial order.
+
+*Proof.*
+Equality is a partial order.
+
+**Definition** (`DiscreteBool.dSupVal`).
+Directed supremum of a nonempty family: any chosen element (all elements of a directed subset of an antichain coincide).
+
+**Theorem** (`DiscreteBool.isLUB_dSupVal`).
+The chosen element is a least upper bound.
+
+*Proof.*
+Directedness on an antichain forces all elements equal.
+
+**Instance** (`DiscreteBool.instDcpo`).
+`DiscreteBool` is a dcpo.
+
+*Proof.*
+Package `dSupVal` with the LUB property.
+
+**Definition** (`DiscreteBool.scott`).
+Every subset of an antichain is Scott-open.
+
+*Proof.*
+Upper-set: equality. Inaccessibility: the directed supremum already lies in the family.
+
+**Definition** (`DiscreteBool.bernoulli`).
+For $t\in[0,1]$, the probability valuation $t\,\delta_0+(1-t)\,\delta_1$.
+
+*Proof of well-definedness.*
+On $D=\{0,1\}$ the total mass is $t+(1-t)=1$.
+
+**Lemma** (`DiscreteBool.bernoulli_zero`).
+$(t\delta_0+(1-t)\delta_1)(\{0\})=t$.
+
+*Proof.*
+Evaluate the two Diracs on the singleton Scott-open $\{0\}$.
+
+**Lemma** (`not_isFSDomain_of_infinite_antichain`).
+No infinite antichain dcpo is an FS-domain.
+
+*Proof.*
+Any finitely separated self-map on an antichain has separator equal to the whole space (the only interpolant between $f(x)$ and $x$ is $x$ itself). An infinite space cannot admit a finite separator.
+
+**Theorem** (`V_one_twoPoint_not_FS`).
+$\mathbf{V}_1(\mathrm{DiscreteBool})$ is not an FS-domain.
+
+*Proof.*
+Modularity on the complementary singletons $\{0\}$ and $\{1\}$ forces $\mu(\{0\})+\mu(\{1\})=1$ for every probability valuation $\mu$. Combined with the stochastic order, any inequality $\mu\le\nu$ implies equality on both singletons and hence $\mu=\nu$: thus $\mathbf{V}_1(\mathrm{DiscreteBool})$ is an antichain. The Bernoulli family $n\mapsto\bigl(\tfrac1{n+1}\bigr)\delta_0+\bigl(1-\tfrac1{n+1}\bigr)\delta_1$ is infinite and injective, so the antichain is infinite. Apply the previous lemma.

@@ -1,21 +1,35 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Continuous monotone clamping `ℝ≥0∞ → ℝ` at finite level `C`, with `⊤ ↦ C`.
+Continuous monotone clamping $\overline{\mathbb{R}}_+\to\mathbb{R}$ used to lift real tent functions to extended nonnegative reals.
 
-**Definition** (`clamp`). Stated and proved in Lean; see the source listing below.
+**Definition** (`clamp`). For $C\in\mathbb{R}$ and $r\in\overline{\mathbb{R}}_+$,
+$$\operatorname{clamp}(C,r)\;:=\;\bigl(\min(r,\,C)\bigr)_{\mathbb{R}},$$
+interpreting $\infty\mapsto C$ (more precisely: $\operatorname{toReal}(\min(r,\operatorname{ofReal}C))$).
 
-**Theorem** (`min_ofReal_ne_top`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`clamp.nonneg`). Always $0\le\operatorname{clamp}(C,r)$.
 
-**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+*Proof.* Nonnegativity of $\operatorname{toReal}$ on $\overline{\mathbb{R}}_+$.
 
-**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`clamp.mono`). For fixed $C$, the map $r\mapsto\operatorname{clamp}(C,r)$ is monotone.
 
-**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+*Proof.* $\min(-,C)$ is monotone and $\operatorname{toReal}$ preserves order away from $\infty$.
 
-**Theorem** (`clamp_eq_of_ofReal_le`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`clamp.continuous`). For fixed $C$, clamping is continuous on $\overline{\mathbb{R}}_+$.
 
-**Theorem** (`ofReal`). Stated and proved in Lean; see the source listing below.
+*Proof.* Continuity of $\min(-,C)$ composed with continuity of $\operatorname{toReal}$ on a neighbourhood of the (always finite) value $\min(r,C)$.
 
-**Theorem** (`le_of_le_ofReal`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`clamp.clamp_eq_of_ofReal_le`). If $0\le C$ and $\operatorname{ofReal}C\le r$, then $\operatorname{clamp}(C,r)=C$.
 
-**Theorem** (`ofReal_le`). Stated and proved in Lean; see the source listing below.
+*Proof.* The minimum equals $\operatorname{ofReal}C$, whose realification is $C$.
+
+**Theorem** (`clamp.ofReal`). If $0\le C$ and $0\le x$, then $\operatorname{clamp}(C,\operatorname{ofReal}x)=\min(x,C)$.
+
+*Proof.* Case analysis on $x\le C$ versus $C\le x$.
+
+**Theorem** (`clamp.le_of_le_ofReal`). If $0\le x$ and $r\le\operatorname{ofReal}x$, then $\operatorname{clamp}(C,r)\le x$.
+
+*Proof.* $\min(r,C)\le r\le\operatorname{ofReal}x$, and $\operatorname{toReal}$ is monotone on finite elements.
+
+**Theorem** (`clamp.ofReal_le`). Always $\operatorname{ofReal}(\operatorname{clamp}(C,r))\le r$.
+
+*Proof.* $\operatorname{ofReal}(\operatorname{toReal}(\min(r,C)))=\min(r,C)\le r$ when the minimum is finite.

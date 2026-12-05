@@ -1,1 +1,1 @@
-Self-taper cell compensation.
+Single-cell self-taper compensation: a drop in $w$ against mass $m\le r\,d$ is absorbed by the rise in $\psi$.

@@ -1,1 +1,1 @@
-Support size used as the well-founded measure for Hall→transport.
+Hall–max-flow splitting for finite simple valuations: a transport matrix realizing $\sum\alpha_i\delta_{x_i}\le\sum\beta_j\delta_{y_j}$ with support only on comparable pairs $x_i\le y_j$.

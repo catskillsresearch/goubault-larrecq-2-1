@@ -1,3 +1,7 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Theorem** (`finset_exists_minimal_subset`). Stated and proved in Lean; see the source listing below.
+Existence of a $\subseteq$-minimal element in a nonempty finite family of finsets (Component 3).
+
+**Theorem** (`finset_exists_minimal_subset`). Let $W$ be a nonempty finite set of finsets. Then there exists $S\in W$ such that whenever $T\in W$ and $T\subseteq S$, one has $T=S$.
+
+*Proof.* Among cards of members of $W$, take a minimizer $S$. If $T\subseteq S$ with $T\in W$, then $\lvert T\rvert\le\lvert S\rvert$ and minimality of $\lvert S\rvert$ force $\lvert T\rvert=\lvert S\rvert$, hence $T=S$.

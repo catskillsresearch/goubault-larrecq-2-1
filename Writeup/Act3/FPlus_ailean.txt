@@ -1,13 +1,25 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Lifted cross-profile buffer `F_+` on `ℝ≥0∞ × ℝ≥0∞` (passs1 Layer 4.5).
+Lifted cross-profile buffer $F_+$ on $\overline{\mathbb{R}}_+\times\overline{\mathbb{R}}_+$ (Component 4).
 
-**Definition** (`FPlus`). Stated and proved in Lean; see the source listing below.
+**Definition** (`FPlus`). For tent parameters $p$ and $R,t\in\overline{\mathbb{R}}_+$,
+$$F_+(R,t)\;:=\;F_+^{\mathbb{R}}\bigl(\operatorname{clamp}(a_1,R),\,\operatorname{clamp}(a_1,t)\bigr).$$
 
-**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`FPlus.mono`). If $R_1\le R_2$ and $t_1\le t_2$ in $\overline{\mathbb{R}}_+$, then $F_+(R_1,t_1)\le F_+(R_2,t_2)$.
 
-**Theorem** (`bound`). Stated and proved in Lean; see the source listing below.
+*Proof.* Clamping is monotone; compose with left- and right-monotonicity of `FPlusReal`.
 
-**Theorem** (`cross_transport_comp`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`FPlus.bound`). For all $R,t\in\overline{\mathbb{R}}_+$,
+$$0\le F_+(R,t)\;\le\; b(a_1-a)\qquad\text{and}\qquad \operatorname{ofReal}(F_+(R,t))\;\le\;(\operatorname{ofReal}b)\cdot R.$$
 
-**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+*Proof.* Nonnegativity and the uniform cap from `FPlusReal`; the linear bound uses `FPlusReal.le_b_mul_R` together with $\operatorname{ofReal}(\operatorname{clamp}(a_1,R))\le R$.
+
+**Theorem** (`FPlus.cross_transport_comp`). If $0\le t$, $0\le q$, and $t+q\le R$ as reals, then
+$$F_+(\operatorname{ofReal}R,\,\operatorname{ofReal}(t+q))-F_+(\operatorname{ofReal}R,\,\operatorname{ofReal}t)
+\;\ge\; q\cdot\bigl(w(\operatorname{ofReal}R)-w(\operatorname{ofReal}(t+q))\bigr)_+.$$
+
+*Proof.* Reduce clamps to $\min(-,a_1)$ and $\min(-,K)$ via `clamp.ofReal`, unwind the plateau identities $F_+^{\mathbb{R}}(\min(R,a_1),\min(s,a_1))=F_+^{\mathbb{R}}(R,s)$ and $w^{\mathbb{R}}(\min(x,K))=w^{\mathbb{R}}(x)$, and apply `FPlusReal.cross_transport`.
+
+**Theorem** (`FPlus.continuous`). The map $(R,t)\mapsto F_+(R,t)$ is continuous on $\overline{\mathbb{R}}_+\times\overline{\mathbb{R}}_+$.
+
+*Proof.* Composition of continuous clamping in each coordinate with continuous `FPlusReal`.

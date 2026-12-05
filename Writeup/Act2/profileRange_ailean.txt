@@ -1,7 +1,11 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-The finite poset of realized profiles `R = k(D) ⊆ M.powerset`.
+Finite poset of realized profiles $R=k(D)$ (Component 2).
 
-**Definition** (`profileRange`). Stated and proved in Lean; see the source listing below.
+**Definition** (`profileRange`). For a dcpo $D$, finite $M\subseteq D$, and $f:D\to D$,
+$$R\;:=\;\operatorname{profileRange}(M,f)\;:=\;\{S\subseteq M:\exists\,x\in D,\;k(x)=S\},$$
+as a finset of finsets (filtering $M.\mathrm{powerset}$).
 
-**Theorem** (`mem_iff`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`profileRange.mem_iff`). One has $S\in R$ if and only if there exists $x\in D$ with $k(x)=S$.
+
+*Proof.* Unfold the filter; the subset-of-$M$ side follows from `profile.subset_sep`.

@@ -1,1 +1,1 @@
-Buffer coefficient `κ_S(μ)` (passs1 Layer 5.2).
+Buffer coefficient $\kappa_S(\mu)=(1-\eta)\bigl(\psi(r_S)+\sum_{S\subset T}F_+(r_S,r_T)\bigr)$ with nonnegativity, linear and uniform caps, and vanishing below the floor $a$.

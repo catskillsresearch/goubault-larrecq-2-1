@@ -1,7 +1,18 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Uniform upper bound `C_max` on anchor coefficients (passs1 Layer 5.2).
+Uniform upper bound $C_{\max}$ on all anchor coefficients (passs1 Layer 5.2), used later to build a finite rounding grid for finite separation of $Q$.
 
-**Definition** (`coeffMax`). Stated and proved in Lean; see the source listing below.
+**Definition** (`coeffMax`).
+$$
+C_{\max}
+:=
+\mathrm{coeffMax}(P,p)
+:=
+(1-\eta)\Bigl(K+b(K-K_0)+|R|\,b(a_1-a)\Bigr).
+$$
 
-**Theorem** (`anchorCoeff_le`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`anchorCoeff_le`).
+If $\eta<\tfrac12$, then $c_S(\mu)\le C_{\max}$ for every $\mu$ and every $S$.
+
+*Proof.*
+Add the Component~5 caps `rawCoeff.le_cap` ($\le(1-\eta)K$) and `kappa.le_cap` ($\le(1-\eta)(b(K-K_0)+|R|b(a_1-a))$).

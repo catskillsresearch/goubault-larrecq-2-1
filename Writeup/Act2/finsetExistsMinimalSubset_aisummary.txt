@@ -1,1 +1,1 @@
-Minimal finset elements.
+Every nonempty finite family of finsets has a $\subseteq$-minimal member.

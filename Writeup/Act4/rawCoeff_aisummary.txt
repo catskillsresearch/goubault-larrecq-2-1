@@ -1,1 +1,1 @@
-Raw anchor mass coefficient `(1 - η) w(r_S) β_S` (passs1 Layer 5.2).
+Raw anchor mass coefficient $(1-\eta)w(r_S)\beta_S$, truncated to zero when $r_S\ge K$, with nonnegativity, $\beta$- and $K$-caps, and vanishing below $a$.

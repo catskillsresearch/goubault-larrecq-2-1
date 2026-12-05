@@ -1,13 +1,31 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Pushforward of a continuous valuation along a Scott-continuous map.
+Pushforward of continuous valuations along Scott-continuous maps.
 
-**Definition** (`pushforward`). Stated and proved in Lean; see the source listing below.
+**Definition** (`pushforward`). Let $g:D\to E$ be Scott-continuous and $\mu\in\mathbf{V}(D)$. The *pushforward* $g_*\mu\in\mathbf{V}(E)$ is
+$$
+(g_*\mu)(U)\ :=\ \mu(g^{-1}(U))
+$$
+for Scott-open $U\subseteq E$ (preimage taken in the Scott topology). Strictness, monotonicity, modularity, and Scott continuity are inherited from $\mu$ via the corresponding properties of Scott-open preimages.
 
-**Theorem** (`le_apply_of_forall_le`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`pushforward.le_apply_of_forall_le`). If $\nu\le\rho$ pointwise on Scott-opens of $D$, then $g_*\nu\le g_*\rho$ on Scott-opens of $E$.
 
-**Theorem** (`apply_eq_of_forall_eq`). Stated and proved in Lean; see the source listing below.
+*Proof.* Evaluate the inequality on $g^{-1}(U)$.
 
-**Theorem** (`add`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`pushforward.apply_eq_of_forall_eq`). Pointwise equality of valuations lifts to pushforwards.
 
-**Theorem** (`scott`). Stated and proved in Lean; see the source listing below.
+*Proof.* Likewise evaluate on preimages.
+
+**Theorem** (`pushforward.add`). Pushforward distributes over pointwise addition:
+$$
+g_*(\nu+\rho)=g_*\nu+g_*\rho.
+$$
+
+*Proof.* Immediate from the definitions ($(g_*(\nu+\rho))(U)=\nu(g^{-1}U)+\rho(g^{-1}U)$).
+
+**Theorem** (`pushforward.scott`). The map $U\mapsto (g_*\mu)(U)$ is Scott-continuous in the open argument: for a nonempty directed family of Scott-opens with union $U_\top$,
+$$
+(g_*\mu)(U_\top)=\sup_i(g_*\mu)(U_i).
+$$
+
+*Proof.* This is the Scott axiom of the continuous valuation $g_*\mu$.

@@ -1,1 +1,1 @@
-Upward-move updates.
+Profile-mass and cell-pushforward updates under an upward move $\mu'+q\delta_x=\mu+q\delta_y$, in the equal-profile and strict-ascent cases.

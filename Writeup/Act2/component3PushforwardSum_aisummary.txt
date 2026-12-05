@@ -1,1 +1,1 @@
-Pushforward cell splitting.
+Finite-mass pushforward splits over cells: $\sum_{S\in R}g_\ast\mu_S=g_\ast\mu$.

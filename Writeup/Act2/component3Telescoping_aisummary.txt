@@ -1,1 +1,1 @@
-Cell-mass telescoping.
+Telescoping identity $\sum_{S\in W}(\mu(A_S)-\mu(B_S))=\mu(k^{-1}(W))$ for upper $W\subseteq R$.

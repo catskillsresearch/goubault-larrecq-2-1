@@ -1,25 +1,45 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Self-taper buffer `ψ(x) = b · min((x - K₀)₊, K - K₀)` (passs1 Layer 4.2).
+Self-taper buffer $\psi$ on $\mathbb{R}$ (Component 4), compensating the descending limb of the tent.
 
 **Novelty / provenance.** Self-taper $\psi$ is novel relative to the mass-$\le 1$ development.
 
-**Definition** (`psiReal`). Stated and proved in Lean; see the source listing below.
+**Definition** (`psiReal`). For tent parameters $p$ and $x\in\mathbb{R}$,
+$$\psi(x)\;:=\;b\cdot\min\bigl((x-K_0)_+,\,K-K_0\bigr).$$
 
-**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`psiReal.nonneg`). Always $0\le\psi(x)$.
 
-**Theorem** (`eq_zero_of_le_K0`). Stated and proved in Lean; see the source listing below.
+*Proof.* Both $b>0$ and the truncated positive part are nonnegative.
 
-**Theorem** (`eq_cap_of_K_le`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`psiReal.eq_zero_of_le_K0`). If $x\le K_0$ then $\psi(x)=0$.
 
-**Theorem** (`eq_of_Icc`). Stated and proved in Lean; see the source listing below.
+*Proof.* The positive part $(x-K_0)_+$ vanishes.
 
-**Theorem** (`le_cap`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`psiReal.eq_cap_of_K_le`). If $K\le x$ then $\psi(x)=b(K-K_0)$.
 
-**Theorem** (`le_b_mul`). Stated and proved in Lean; see the source listing below.
+*Proof.* The minimum saturates at $K-K_0$.
 
-**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`psiReal.eq_of_Icc`). If $K_0\le x\le K$ then $\psi(x)=b(x-K_0)$.
 
-**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+*Proof.* The positive part equals $x-K_0$ and does not yet hit the cap.
 
-**Theorem** (`self_taper`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`psiReal.le_cap`). Always $\psi(x)\le b(K-K_0)$.
+
+*Proof.* The inner minimum is at most $K-K_0$.
+
+**Theorem** (`psiReal.le_b_mul`). If $0\le x$ then $\psi(x)\le b x$.
+
+*Proof.* Case analysis on $x\le K_0$, $K_0\le x\le K$, and $x\ge K$.
+
+**Theorem** (`psiReal.mono`). The map $\psi$ is monotone on $\mathbb{R}$.
+
+*Proof.* The maps $x\mapsto(x-K_0)_+$ and $\min(-,K-K_0)$ are monotone.
+
+**Theorem** (`psiReal.continuous`). The map $\psi$ is continuous on $\mathbb{R}$.
+
+*Proof.* Continuity of $\max$, $\min$, and scaling.
+
+**Theorem** (`psiReal.self_taper`). If $0\le r\le r'$, then
+$$\psi(r')-\psi(r)\;\ge\; r\cdot\bigl(w(r)-w(r')\bigr)_+.$$
+
+*Proof.* If $w$ does not drop, the right-hand side vanishes and monotonicity of $\psi$ finishes. If $w$ drops, necessarily $r<K$ and $K_0<r'$. Setting $s_1:=\max(r,K_0)$ and $s_2:=\min(r',K)$, one has $\psi(r')-\psi(r)=b(s_2-s_1)$ and $w(r)-w(r')\le b\log(s_2/s_1)$. The elementary inequality $s_1\log(s_2/s_1)\le s_2-s_1$ then yields $r\cdot(w(r)-w(r'))\le b(s_2-s_1)$.

@@ -1,3 +1,8 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-**Theorem** (`component3_telescoping`). Stated and proved in Lean; see the source listing below.
+Absolute telescoping $\sum_{S\in W}\beta_S=\mu(k^{-1}(W))$ (Component 3).
+
+**Theorem** (`component3_telescoping`). Let $W\subseteq R$ be upper in $R$, let $U_W$ be the Scott-open with carrier $k^{-1}(W)$, and assume $\mu(U_W)<\infty$. Then
+$$\sum_{S\in W}\bigl(\mu(A_S)-\mu(B_S)\bigr)\;=\;\mu(U_W).$$
+
+*Proof.* Specialize `telescoping_inter` at $V=D$ and rewrite intersections with $D$ as the sets themselves.

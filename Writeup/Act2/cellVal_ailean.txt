@@ -1,11 +1,20 @@
 The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
 
-Cell valuation `μ_S := μ_{A_S \\ B_S}` when `μ (A S) < ⊤`.
+Cell valuation $\mu_S:=\mu_{A_S\setminus B_S}$ and anchor domination for pushforwards (Component 3).
 
-**Definition** (`cellVal`). Stated and proved in Lean; see the source listing below.
+**Definition** (`cellVal`). Given profile data $P$ and $\mu(A_S)<\infty$,
+$$\mu_S\;:=\;\operatorname{cellVal}(P,\mu,S)\;:=\;\mu_{A_S\setminus B_S},$$
+i.e.\ $\mu_S(U)=\mu(A_S\cap U)-\mu(B_S\cap U)$.
 
-**Theorem** (`univ`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`cellVal.univ`). The total mass is $\mu_S(D)=\mu(A_S)-\mu(B_S)$.
 
-**Theorem** (`le_A`). Stated and proved in Lean; see the source listing below.
+*Proof.* Specialize the difference formula at $U=D$ and use $A_S\cap D=A_S$, $B_S\cap D=B_S$.
 
-**Theorem** (`anchor_dom`). Stated and proved in Lean; see the source listing below.
+**Theorem** (`cellVal.le_A`). For every Scott-open $U$, one has $\mu_S(U)\le\mu(A_S)$.
+
+*Proof.* $\mu(A_S\cap U)-\mu(B_S\cap U)\le\mu(A_S\cap U)\le\mu(A_S)$.
+
+**Theorem** (`anchor_dom`). Let $g:=f\circ f$ be Scott-continuous, $S\in R$, and $\mu(A_S)<\infty$. Then for every Scott-open $U$,
+$$g_\ast\mu_S(U)\;\le\;\bigl(\mu(A_S)-\mu(B_S)\bigr)\,\delta_{h_S}(U).$$
+
+*Proof.* If $h_S\in U$, the right-hand side is the total mass $\beta_S=\mu_S(D)$, and $g_\ast\mu_S(U)\le\mu_S(D)$. If $h_S\notin U$, cell domination forces $C_S\cap g^{-1}(U)=\emptyset$, whence $A_S\cap g^{-1}(U)=B_S\cap g^{-1}(U)$ and the difference vanishes.

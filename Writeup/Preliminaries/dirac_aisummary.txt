@@ -1,1 +1,1 @@
-Dirac valuation `δ_x`.
+Dirac valuations δ_x: order iff ≤, directed images, and Jones 4.11 relating (1−ε)δ_a ≪ δ_b to a ≪ b.
