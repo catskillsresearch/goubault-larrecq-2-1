@@ -236,11 +236,14 @@ MODULE_TITLES = {
 
 ALIGNMENT: dict[str, str] = {
     "Main": (
-        "Pointed $\\mathbf{V}_{\\le 1}$ and $\\mathbf{V}_1$ were first proved "
-        "informally by Xi–Shen–Zhao (arXiv:2610.25051, Thm 1.1). This module "
-        "formalizes those cases as the $K_0=1$ / retraction specializations of "
-        "extended $Q$, and adds extended $\\mathbf{V}$ and unpointed readout. "
-        "Chen–Kou–Lyu (arXiv:2608.03073) solve a related Jung–Tix form "
+        "Xi–Shen–Zhao (arXiv:2610.25051, Thm 1.1) prove the pointed cases of "
+        "$\\mathbf{V}_{\\le 1}$ and $\\mathbf{V}_1$ informally; whether theirs "
+        "is the first informal proof is unknown. This module recovers those "
+        "pointed cases as the $K_0=1$ / Scott-retraction specializations of "
+        "extended $Q$ (adapting their square-saturation argument) and includes "
+        "extended $\\mathbf{V}$ and unpointed readout relative to that preprint. "
+        "Whether a prior formalization of this combined material exists is "
+        "unknown. Chen–Kou–Lyu (arXiv:2608.03073) solve a related Jung–Tix form "
         "($\\omega\\mathbf{FVA}$), not the same theorem."
     ),
     "Component1": (

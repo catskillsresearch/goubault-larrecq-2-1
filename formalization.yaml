@@ -47,19 +47,35 @@ status:
       sorry_count: 0
       axioms: ["propext", "Classical.choice", "Quot.sound"]
       comparator_config: comparator.json
-      literature_dependencies: []
+      literature_dependencies:
+        - statement: >-
+            Finite-batch square saturation for finitely separated maps
+            (Xi–Shen–Zhao Lemma 2.3); adapted in the extended-V reaching /
+            Component 1 architecture.
+          source: XiShenZhao2026
     - declaration: GoubaultLarrecq21.V_le_one_isFS
       file: GoubaultLarrecq21/Main.lean
       sorry_count: 0
       axioms: ["propext", "Classical.choice", "Quot.sound"]
       comparator_config: comparator.json
+      literature_dependencies:
+        - statement: >-
+            Pointed case of Xi–Shen–Zhao Theorem 1.1: if D is a pointed
+            FS-domain then V_≤1(D) is an FS-domain (recovered here as the
+            K₀=1 / lower-set specialization of V_isFS; unpointed case also
+            treated).
+          source: XiShenZhao2026
     - declaration: GoubaultLarrecq21.V_one_isFS_of_pointed
       file: GoubaultLarrecq21/Main.lean
       sorry_count: 0
       axioms: ["propext", "Classical.choice", "Quot.sound"]
       comparator_config: comparator.json
       literature_dependencies:
-        - XiShenZhao2026
+        - statement: >-
+            Pointed case of Xi–Shen–Zhao Theorem 1.1: if D is a pointed
+            FS-domain then V_1(D) is an FS-domain, via their Scott retraction
+            N from V_≤1.
+          source: XiShenZhao2026
     - declaration: GoubaultLarrecq21.V_one_twoPoint_not_FS
       file: GoubaultLarrecq21/Main.lean
       sorry_count: 0
@@ -83,17 +99,21 @@ sources:
     author_endorsement: not-contacted
     note: >-
       Problem 2.1. Local copy sources/goubault-larrecq_2.1.md.
-  - title: Probabilistic Powerdomains of Pointed FS-Domains are FS-Domains
+  - id: XiShenZhao2026
+    title: Probabilistic Powerdomains of Pointed FS-Domains are FS-Domains
     authors: [Xiaoyong Xi, Chong Shen, Dongsheng Zhao]
     type: paper
     year: 2026
     arxiv: '2610.25051'
     version: v1
-    relationship: background
+    relationship: adapts
     author_endorsement: not-contacted
     note: >-
-      Informal prior for pointed V_≤1 and V_1 (Theorem 1.1). Local copy
-      sources/xi-shen-zhao-2026.pdf.
+      Theorem 1.1 is the direct informal prior for the pointed cases of
+      V_le_one_isFS and V_one_isFS_of_pointed. The extended-V proof (V_isFS)
+      adapts their finite-batch square-saturation argument (Lemma 2.3) and
+      recovers their pointed V_≤1 / V_1 results as K₀=1 / Scott-retraction
+      specializations. Local copy sources/xi-shen-zhao-2026.pdf.
   - title: >-
       Finite-valuation approximable structures: a solution to the Jung–Tix
       problem of probabilistic powerdomains

@@ -1,6 +1,6 @@
 Main theorems for Goubault-Larrecq Problem 2.1. The module assembles Components 1, 5, and 7 into the FS statements for $\mathbf{V}$ and $\mathbf{V}_{\le 1}$, constructs the Scott retraction $N:\mathbf{V}_{\le 1}\to\mathbf{V}_1$ on pointed domains, and exhibits the unpointed obstruction on the discrete two-point antichain.
 
-**Novelty / provenance.** Pointed $\mathbf{V}_{\le 1}$ and $\mathbf{V}_1$ were first proved informally by Xi–Shen–Zhao (arXiv:2610.25051, Thm 1.1). This module formalizes those cases as the $K_0=1$ / retraction specializations of extended $Q$, and adds extended $\mathbf{V}$ and unpointed readout. Chen–Kou–Lyu (arXiv:2608.03073) solve a related Jung–Tix form ($\omega\mathbf{FVA}$), not the same theorem.
+**Novelty / provenance.** Xi–Shen–Zhao (arXiv:2610.25051, Thm 1.1) prove the pointed cases of $\mathbf{V}_{\le 1}$ and $\mathbf{V}_1$ informally; whether theirs is the first informal proof is unknown. This module recovers those pointed cases as the $K_0=1$ / Scott-retraction specializations of extended $Q$ (adapting their square-saturation argument for the extended-$\mathbf{V}$ readout) and includes extended $\mathbf{V}$ and unpointed readout relative to that preprint. Whether a prior formalization of this combined material exists is unknown. Chen–Kou–Lyu (arXiv:2608.03073) solve a related Jung–Tix form ($\omega\mathbf{FVA}$), not the same theorem.
 
 **Theorem** (`V_isFS`).
 If $D$ is an FS-domain, then $\mathbf{V}(D)$ (continuous valuations with the stochastic order) is an FS-domain.

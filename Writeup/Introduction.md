@@ -60,17 +60,20 @@ argument [@ChenKouLyuFVA, Lemma 4.4].
 
 **This development** formalizes pointed $\mathbf{V}_{\le 1}$ / $\mathbf{V}_1$ as the
 $K_0=1$ / Scott-retraction specializations of a *single* extended approximating operator
-$Q$ on $\mathbf{V}(D)$ (values in $[0,\infty]$), and adds:
+$Q$ on $\mathbf{V}(D)$ (values in $[0,\infty]$), adapting Xi–Shen–Zhao's square-saturation
+argument in the extended-$\mathbf{V}$ architecture. Relative to that preprint (not a
+priority or uniqueness claim), the Lean account also treats:
 
 * extended $\mathbf{V}$ (two-sided logarithmic tent and self-taper buffer $\psi$);
 * unpointed FS-domains ($\mathbf{V}$ and $\mathbf{V}_{\le 1}$ still FS; $\mathbf{V}_1$ fails
   on the discrete two-point antichain);
-* a sorry-free Lean 4 proof.
+* a sorry-free Lean 4 proof of the compared Main theorems.
 
-Where a claim already has an English proof, we cite that proof as prior and still describe
-our Lean route when it differs. We do not claim priority for Xi–Shen–Zhao's pointed
-theorems. Chen–Kou–Lyu's $\omega\mathbf{FVA}$ result is cited as related Jung–Tix work,
-not as our Main theorem.
+Where a claim already has an English proof in a cited source, we cite that proof as prior
+and still describe our Lean route when it differs. Whether Xi–Shen–Zhao were first to prove
+the pointed theorems informally, or whether a prior formalization of this combined material
+exists, is unknown to us. Chen–Kou–Lyu's $\omega\mathbf{FVA}$ result is cited as related
+Jung–Tix work, not as our Main theorem.
 
 ## Five-act blueprint
 
