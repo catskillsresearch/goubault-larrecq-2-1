@@ -290,7 +290,9 @@ ContValuation -hard-> anchor::anchor.upper_dom
 ContValuation -hard-> anchor::cell_dom_aux
 ContValuation -hard-> anchor::upper_dom_aux
 ContValuation -hard-> anchorBound
+ContValuation -hard-> anchorBound::anchorBound.apply
 ContValuation -hard-> anchorCoeff
+ContValuation -hard-> anchorCoeff::anchorCoeff.nonneg
 ContValuation -hard-> approxOp
 ContValuation -hard-> approxOp::approxOp.apply
 ContValuation -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -347,6 +349,7 @@ ContValuation -hard-> eta::eta.pos_of_nonempty
 ContValuation -hard-> gridMesh
 ContValuation -hard-> gridVal
 ContValuation -hard-> kappa
+ContValuation -hard-> kappa::kappa.nonneg
 ContValuation -hard-> openA
 ContValuation -hard-> openB
 ContValuation -hard-> openB::openB.subset_A
@@ -383,6 +386,7 @@ ContValuation -hard-> psiBuf::psiBuf.self_taper_comp
 ContValuation -hard-> pushforward
 ContValuation -hard-> pushforward::pushforward.scott
 ContValuation -hard-> rawCoeff
+ContValuation -hard-> rawCoeff::rawCoeff.nonneg
 ContValuation -hard-> rawTerm
 ContValuation -hard-> sqFamily
 ContValuation -hard-> sqFamily::sqFamily.directed
@@ -413,6 +417,7 @@ ContValuation::ContValuation.finsetSum_apply -uses-> IsSimpleValuation::IsSimple
 ContValuation::ContValuation.finsetSum_apply -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests
 ContValuation::ContValuation.finsetSum_apply -uses-> IsSimpleValuation::IsSimpleValuation.finsetDirac_apply
 ContValuation::ContValuation.finsetSum_apply -uses-> IsSimpleValuation::IsSimpleValuation.isSimple_finsetSum
+ContValuation::ContValuation.finsetSum_apply -uses-> anchorBound::anchorBound.apply
 ContValuation::ContValuation.finsetSum_apply -uses-> approxOp::approxOp.apply
 ContValuation::ContValuation.finsetSum_exists -hard-> ContValuation
 ContValuation::ContValuation.finsetSum_exists -uses-> ContValuation::ContValuation.finsetSum_apply
@@ -548,7 +553,9 @@ ContinuousDcpo -hard-> anchor::anchor.upper_dom
 ContinuousDcpo -hard-> anchor::cell_dom_aux
 ContinuousDcpo -hard-> anchor::upper_dom_aux
 ContinuousDcpo -hard-> anchorBound
+ContinuousDcpo -hard-> anchorBound::anchorBound.apply
 ContinuousDcpo -hard-> anchorCoeff
+ContinuousDcpo -hard-> anchorCoeff::anchorCoeff.nonneg
 ContinuousDcpo -hard-> approxOp
 ContinuousDcpo -hard-> approxOp::approxOp.apply
 ContinuousDcpo -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -598,6 +605,7 @@ ContinuousDcpo -hard-> eta::eta.pos_of_nonempty
 ContinuousDcpo -hard-> gridMesh
 ContinuousDcpo -hard-> gridVal
 ContinuousDcpo -hard-> kappa
+ContinuousDcpo -hard-> kappa::kappa.nonneg
 ContinuousDcpo -hard-> openA
 ContinuousDcpo -hard-> openB
 ContinuousDcpo -hard-> openB::openB.subset_A
@@ -620,6 +628,7 @@ ContinuousDcpo -hard-> psiBuf::psiBuf.continuous
 ContinuousDcpo -hard-> psiBuf::psiBuf.mono
 ContinuousDcpo -hard-> psiBuf::psiBuf.self_taper_comp
 ContinuousDcpo -hard-> rawCoeff
+ContinuousDcpo -hard-> rawCoeff::rawCoeff.nonneg
 ContinuousDcpo -hard-> rawTerm
 ContinuousDcpo -hard-> sqFamily
 ContinuousDcpo -hard-> sqFamily::sqFamily.directed
@@ -761,7 +770,9 @@ Dcpo -hard-> anchor::anchor.upper_dom
 Dcpo -hard-> anchor::cell_dom_aux
 Dcpo -hard-> anchor::upper_dom_aux
 Dcpo -hard-> anchorBound
+Dcpo -hard-> anchorBound::anchorBound.apply
 Dcpo -hard-> anchorCoeff
+Dcpo -hard-> anchorCoeff::anchorCoeff.nonneg
 Dcpo -hard-> approxOp
 Dcpo -hard-> approxOp::approxOp.apply
 Dcpo -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -819,6 +830,7 @@ Dcpo -hard-> gridMesh
 Dcpo -hard-> gridVal
 Dcpo -hard-> indReal
 Dcpo -hard-> kappa
+Dcpo -hard-> kappa::kappa.nonneg
 Dcpo -hard-> openA
 Dcpo -hard-> openB
 Dcpo -hard-> openB::openB.subset_A
@@ -855,6 +867,7 @@ Dcpo -hard-> psiBuf::psiBuf.self_taper_comp
 Dcpo -hard-> pushforward
 Dcpo -hard-> pushforward::pushforward.scott
 Dcpo -hard-> rawCoeff
+Dcpo -hard-> rawCoeff::rawCoeff.nonneg
 Dcpo -hard-> rawTerm
 Dcpo -hard-> sqFamily
 Dcpo -hard-> sqFamily::sqFamily.directed
@@ -956,7 +969,9 @@ DirectedHelpers -hard-> anchor::anchor.upper_dom
 DirectedHelpers -hard-> anchor::cell_dom_aux
 DirectedHelpers -hard-> anchor::upper_dom_aux
 DirectedHelpers -hard-> anchorBound
+DirectedHelpers -hard-> anchorBound::anchorBound.apply
 DirectedHelpers -hard-> anchorCoeff
+DirectedHelpers -hard-> anchorCoeff::anchorCoeff.nonneg
 DirectedHelpers -hard-> approxOp
 DirectedHelpers -hard-> approxOp::approxOp.apply
 DirectedHelpers -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -998,6 +1013,7 @@ DirectedHelpers -hard-> eta::eta.pos_of_nonempty
 DirectedHelpers -hard-> gridMesh
 DirectedHelpers -hard-> gridVal
 DirectedHelpers -hard-> kappa
+DirectedHelpers -hard-> kappa::kappa.nonneg
 DirectedHelpers -hard-> openA
 DirectedHelpers -hard-> openB
 DirectedHelpers -hard-> openB::openB.subset_A
@@ -1020,6 +1036,7 @@ DirectedHelpers -hard-> psiBuf::psiBuf.continuous
 DirectedHelpers -hard-> psiBuf::psiBuf.mono
 DirectedHelpers -hard-> psiBuf::psiBuf.self_taper_comp
 DirectedHelpers -hard-> rawCoeff
+DirectedHelpers -hard-> rawCoeff::rawCoeff.nonneg
 DirectedHelpers -hard-> rawTerm
 DirectedHelpers -hard-> sqFamily
 DirectedHelpers -hard-> sqFamily::sqFamily.directed
@@ -1182,7 +1199,9 @@ FPlus -hard-> Misc
 FPlus -hard-> Misc::mul_log_div_le_sub
 FPlus -hard-> activeProfiles
 FPlus -hard-> anchorBound
+FPlus -hard-> anchorBound::anchorBound.apply
 FPlus -hard-> anchorCoeff
+FPlus -hard-> anchorCoeff::anchorCoeff.nonneg
 FPlus -hard-> approxOp
 FPlus -hard-> approxOp::approxOp.apply
 FPlus -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -1207,6 +1226,7 @@ FPlus -hard-> eta::eta.pos_of_nonempty
 FPlus -hard-> gridMesh
 FPlus -hard-> gridVal
 FPlus -hard-> kappa
+FPlus -hard-> kappa::kappa.nonneg
 FPlus -hard-> psiBuf
 FPlus -hard-> psiBuf::TentParams.zero_le_a_vanishes
 FPlus -hard-> psiBuf::psiBuf.bound
@@ -1214,6 +1234,7 @@ FPlus -hard-> psiBuf::psiBuf.continuous
 FPlus -hard-> psiBuf::psiBuf.mono
 FPlus -hard-> psiBuf::psiBuf.self_taper_comp
 FPlus -hard-> rawCoeff
+FPlus -hard-> rawCoeff::rawCoeff.nonneg
 FPlus -hard-> rawTerm
 FPlus -hard-> sqFamily
 FPlus -hard-> sqFamily::sqFamily.directed
@@ -1222,6 +1243,7 @@ FPlus -hard-> sqFamily::sqFamily.fs
 FPlus -hard-> sqFamily::sqFamily.isLUB
 FPlus -hard-> sqFamily::sqFamily.nonempty
 FPlus::FPlus.bound -hard-> FPlus
+FPlus::FPlus.bound -uses-> kappa::kappa.nonneg
 FPlus::FPlus.bound -uses-> psiBuf::psiBuf.bound
 FPlus::FPlus.continuous -hard-> FPlus
 FPlus::FPlus.continuous -uses-> psiBuf::psiBuf.continuous
@@ -1280,7 +1302,9 @@ FPlusReal -hard-> Misc
 FPlusReal -hard-> Misc::mul_log_div_le_sub
 FPlusReal -hard-> activeProfiles
 FPlusReal -hard-> anchorBound
+FPlusReal -hard-> anchorBound::anchorBound.apply
 FPlusReal -hard-> anchorCoeff
+FPlusReal -hard-> anchorCoeff::anchorCoeff.nonneg
 FPlusReal -hard-> approxOp
 FPlusReal -hard-> approxOp::approxOp.apply
 FPlusReal -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -1304,6 +1328,7 @@ FPlusReal -hard-> eta::eta.pos_of_nonempty
 FPlusReal -hard-> gridMesh
 FPlusReal -hard-> gridVal
 FPlusReal -hard-> kappa
+FPlusReal -hard-> kappa::kappa.nonneg
 FPlusReal -hard-> psiBuf
 FPlusReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
 FPlusReal -hard-> psiBuf::psiBuf.bound
@@ -1311,6 +1336,7 @@ FPlusReal -hard-> psiBuf::psiBuf.continuous
 FPlusReal -hard-> psiBuf::psiBuf.mono
 FPlusReal -hard-> psiBuf::psiBuf.self_taper_comp
 FPlusReal -hard-> rawCoeff
+FPlusReal -hard-> rawCoeff::rawCoeff.nonneg
 FPlusReal -hard-> rawTerm
 FPlusReal -hard-> sqFamily
 FPlusReal -hard-> sqFamily::sqFamily.directed
@@ -1345,7 +1371,10 @@ FPlusReal::FPlusReal.mono_right -uses-> FPlusReal::FPlusReal.le_diag
 FPlusReal::FPlusReal.mono_right -uses-> FPlusReal::FPlusReal.nonneg
 FPlusReal::FPlusReal.nonneg -uses-> FPlus::FPlus.bound
 FPlusReal::FPlusReal.nonneg -hard-> FPlusReal
+FPlusReal::FPlusReal.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 FPlusReal::FPlusReal.nonneg -uses-> eta::eta.nonneg
+FPlusReal::FPlusReal.nonneg -uses-> kappa::kappa.nonneg
+FPlusReal::FPlusReal.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 IsFSDomain -hard-> Component1
 IsFSDomain -hard-> Component1::batch_reaching_list
 IsFSDomain -hard-> Component1::component1_square_saturation
@@ -1415,7 +1444,9 @@ IsFSDomain -hard-> anchor::anchor.upper_dom
 IsFSDomain -hard-> anchor::cell_dom_aux
 IsFSDomain -hard-> anchor::upper_dom_aux
 IsFSDomain -hard-> anchorBound
+IsFSDomain -hard-> anchorBound::anchorBound.apply
 IsFSDomain -hard-> anchorCoeff
+IsFSDomain -hard-> anchorCoeff::anchorCoeff.nonneg
 IsFSDomain -hard-> approxOp
 IsFSDomain -hard-> approxOp::approxOp.apply
 IsFSDomain -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -1457,6 +1488,7 @@ IsFSDomain -hard-> eta::eta.pos_of_nonempty
 IsFSDomain -hard-> gridMesh
 IsFSDomain -hard-> gridVal
 IsFSDomain -hard-> kappa
+IsFSDomain -hard-> kappa::kappa.nonneg
 IsFSDomain -hard-> openA
 IsFSDomain -hard-> openB
 IsFSDomain -hard-> openB::openB.subset_A
@@ -1479,6 +1511,7 @@ IsFSDomain -hard-> psiBuf::psiBuf.continuous
 IsFSDomain -hard-> psiBuf::psiBuf.mono
 IsFSDomain -hard-> psiBuf::psiBuf.self_taper_comp
 IsFSDomain -hard-> rawCoeff
+IsFSDomain -hard-> rawCoeff::rawCoeff.nonneg
 IsFSDomain -hard-> rawTerm
 IsFSDomain -hard-> sqFamily
 IsFSDomain -hard-> sqFamily::sqFamily.directed
@@ -1559,7 +1592,9 @@ IsFinitelySeparated -hard-> anchor::anchor.upper_dom
 IsFinitelySeparated -hard-> anchor::cell_dom_aux
 IsFinitelySeparated -hard-> anchor::upper_dom_aux
 IsFinitelySeparated -hard-> anchorBound
+IsFinitelySeparated -hard-> anchorBound::anchorBound.apply
 IsFinitelySeparated -hard-> anchorCoeff
+IsFinitelySeparated -hard-> anchorCoeff::anchorCoeff.nonneg
 IsFinitelySeparated -hard-> approxOp
 IsFinitelySeparated -hard-> approxOp::approxOp.apply
 IsFinitelySeparated -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -1601,6 +1636,7 @@ IsFinitelySeparated -hard-> eta::eta.pos_of_nonempty
 IsFinitelySeparated -hard-> gridMesh
 IsFinitelySeparated -hard-> gridVal
 IsFinitelySeparated -hard-> kappa
+IsFinitelySeparated -hard-> kappa::kappa.nonneg
 IsFinitelySeparated -hard-> openA
 IsFinitelySeparated -hard-> openB
 IsFinitelySeparated -hard-> openB::openB.subset_A
@@ -1623,6 +1659,7 @@ IsFinitelySeparated -hard-> psiBuf::psiBuf.continuous
 IsFinitelySeparated -hard-> psiBuf::psiBuf.mono
 IsFinitelySeparated -hard-> psiBuf::psiBuf.self_taper_comp
 IsFinitelySeparated -hard-> rawCoeff
+IsFinitelySeparated -hard-> rawCoeff::rawCoeff.nonneg
 IsFinitelySeparated -hard-> rawTerm
 IsFinitelySeparated -hard-> sqFamily
 IsFinitelySeparated -hard-> sqFamily::sqFamily.directed
@@ -1702,7 +1739,9 @@ IsSimpleValuation -hard-> anchor::anchor.upper_dom
 IsSimpleValuation -hard-> anchor::cell_dom_aux
 IsSimpleValuation -hard-> anchor::upper_dom_aux
 IsSimpleValuation -hard-> anchorBound
+IsSimpleValuation -hard-> anchorBound::anchorBound.apply
 IsSimpleValuation -hard-> anchorCoeff
+IsSimpleValuation -hard-> anchorCoeff::anchorCoeff.nonneg
 IsSimpleValuation -hard-> approxOp
 IsSimpleValuation -hard-> approxOp::approxOp.apply
 IsSimpleValuation -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -1744,6 +1783,7 @@ IsSimpleValuation -hard-> eta::eta.pos_of_nonempty
 IsSimpleValuation -hard-> gridMesh
 IsSimpleValuation -hard-> gridVal
 IsSimpleValuation -hard-> kappa
+IsSimpleValuation -hard-> kappa::kappa.nonneg
 IsSimpleValuation -hard-> openA
 IsSimpleValuation -hard-> openB
 IsSimpleValuation -hard-> openB::openB.subset_A
@@ -1766,6 +1806,7 @@ IsSimpleValuation -hard-> psiBuf::psiBuf.continuous
 IsSimpleValuation -hard-> psiBuf::psiBuf.mono
 IsSimpleValuation -hard-> psiBuf::psiBuf.self_taper_comp
 IsSimpleValuation -hard-> rawCoeff
+IsSimpleValuation -hard-> rawCoeff::rawCoeff.nonneg
 IsSimpleValuation -hard-> rawTerm
 IsSimpleValuation -hard-> sqFamily
 IsSimpleValuation -hard-> sqFamily::sqFamily.directed
@@ -1946,7 +1987,9 @@ ProbValuation -hard-> anchor::anchor.upper_dom
 ProbValuation -hard-> anchor::cell_dom_aux
 ProbValuation -hard-> anchor::upper_dom_aux
 ProbValuation -hard-> anchorBound
+ProbValuation -hard-> anchorBound::anchorBound.apply
 ProbValuation -hard-> anchorCoeff
+ProbValuation -hard-> anchorCoeff::anchorCoeff.nonneg
 ProbValuation -hard-> approxOp
 ProbValuation -hard-> approxOp::approxOp.apply
 ProbValuation -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -1988,6 +2031,7 @@ ProbValuation -hard-> eta::eta.pos_of_nonempty
 ProbValuation -hard-> gridMesh
 ProbValuation -hard-> gridVal
 ProbValuation -hard-> kappa
+ProbValuation -hard-> kappa::kappa.nonneg
 ProbValuation -hard-> openA
 ProbValuation -hard-> openB
 ProbValuation -hard-> openB::openB.subset_A
@@ -2010,6 +2054,7 @@ ProbValuation -hard-> psiBuf::psiBuf.continuous
 ProbValuation -hard-> psiBuf::psiBuf.mono
 ProbValuation -hard-> psiBuf::psiBuf.self_taper_comp
 ProbValuation -hard-> rawCoeff
+ProbValuation -hard-> rawCoeff::rawCoeff.nonneg
 ProbValuation -hard-> rawTerm
 ProbValuation -hard-> sqFamily
 ProbValuation -hard-> sqFamily::sqFamily.directed
@@ -2070,7 +2115,9 @@ ProfileData -hard-> TentParams::TentParams.a_lt_K0
 ProfileData -hard-> TentParams::TentParams.a_lt_a1
 ProfileData -hard-> activeProfiles
 ProfileData -hard-> anchorBound
+ProfileData -hard-> anchorBound::anchorBound.apply
 ProfileData -hard-> anchorCoeff
+ProfileData -hard-> anchorCoeff::anchorCoeff.nonneg
 ProfileData -hard-> approxOp
 ProfileData -hard-> approxOp::approxOp.apply
 ProfileData -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -2108,6 +2155,7 @@ ProfileData -hard-> eta::eta.pos_of_nonempty
 ProfileData -hard-> gridMesh
 ProfileData -hard-> gridVal
 ProfileData -hard-> kappa
+ProfileData -hard-> kappa::kappa.nonneg
 ProfileData -hard-> psiBuf
 ProfileData -hard-> psiBuf::TentParams.zero_le_a_vanishes
 ProfileData -hard-> psiBuf::psiBuf.bound
@@ -2115,6 +2163,7 @@ ProfileData -hard-> psiBuf::psiBuf.continuous
 ProfileData -hard-> psiBuf::psiBuf.mono
 ProfileData -hard-> psiBuf::psiBuf.self_taper_comp
 ProfileData -hard-> rawCoeff
+ProfileData -hard-> rawCoeff::rawCoeff.nonneg
 ProfileData -hard-> rawTerm
 ProfileData -hard-> sqFamily
 ProfileData -hard-> sqFamily::sqFamily.directed
@@ -2124,6 +2173,7 @@ ProfileData -hard-> sqFamily::sqFamily.isLUB
 ProfileData -hard-> sqFamily::sqFamily.nonempty
 ProfileData::ProfileData.B_sub_A -hard-> ProfileData
 ProfileData::ProfileData.B_sub_A -uses-> cellVal
+ProfileData::ProfileData.B_sub_A -uses-> rawCoeff::rawCoeff.nonneg
 ScottContinuous -hard-> Component1
 ScottContinuous -hard-> Component1::batch_reaching_list
 ScottContinuous -hard-> Component1::component1_square_saturation
@@ -2205,7 +2255,9 @@ ScottContinuous -hard-> anchor::anchor.upper_dom
 ScottContinuous -hard-> anchor::cell_dom_aux
 ScottContinuous -hard-> anchor::upper_dom_aux
 ScottContinuous -hard-> anchorBound
+ScottContinuous -hard-> anchorBound::anchorBound.apply
 ScottContinuous -hard-> anchorCoeff
+ScottContinuous -hard-> anchorCoeff::anchorCoeff.nonneg
 ScottContinuous -hard-> approxOp
 ScottContinuous -hard-> approxOp::approxOp.apply
 ScottContinuous -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -2249,6 +2301,7 @@ ScottContinuous -hard-> eta::eta.pos_of_nonempty
 ScottContinuous -hard-> gridMesh
 ScottContinuous -hard-> gridVal
 ScottContinuous -hard-> kappa
+ScottContinuous -hard-> kappa::kappa.nonneg
 ScottContinuous -hard-> openA
 ScottContinuous -hard-> openB
 ScottContinuous -hard-> openB::openB.subset_A
@@ -2273,6 +2326,7 @@ ScottContinuous -hard-> psiBuf::psiBuf.self_taper_comp
 ScottContinuous -hard-> pushforward
 ScottContinuous -hard-> pushforward::pushforward.scott
 ScottContinuous -hard-> rawCoeff
+ScottContinuous -hard-> rawCoeff::rawCoeff.nonneg
 ScottContinuous -hard-> rawTerm
 ScottContinuous -hard-> sqFamily
 ScottContinuous -hard-> sqFamily::sqFamily.directed
@@ -2408,7 +2462,9 @@ ScottOpen -hard-> anchor::anchor.upper_dom
 ScottOpen -hard-> anchor::cell_dom_aux
 ScottOpen -hard-> anchor::upper_dom_aux
 ScottOpen -hard-> anchorBound
+ScottOpen -hard-> anchorBound::anchorBound.apply
 ScottOpen -hard-> anchorCoeff
+ScottOpen -hard-> anchorCoeff::anchorCoeff.nonneg
 ScottOpen -hard-> approxOp
 ScottOpen -hard-> approxOp::approxOp.apply
 ScottOpen -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -2466,6 +2522,7 @@ ScottOpen -hard-> gridMesh
 ScottOpen -hard-> gridVal
 ScottOpen -hard-> indReal
 ScottOpen -hard-> kappa
+ScottOpen -hard-> kappa::kappa.nonneg
 ScottOpen -hard-> openA
 ScottOpen -hard-> openB
 ScottOpen -hard-> openB::openB.subset_A
@@ -2502,6 +2559,7 @@ ScottOpen -hard-> psiBuf::psiBuf.self_taper_comp
 ScottOpen -hard-> pushforward
 ScottOpen -hard-> pushforward::pushforward.scott
 ScottOpen -hard-> rawCoeff
+ScottOpen -hard-> rawCoeff::rawCoeff.nonneg
 ScottOpen -hard-> rawTerm
 ScottOpen -hard-> sqFamily
 ScottOpen -hard-> sqFamily::sqFamily.directed
@@ -2619,7 +2677,9 @@ SubprobSet -hard-> anchor::anchor.upper_dom
 SubprobSet -hard-> anchor::cell_dom_aux
 SubprobSet -hard-> anchor::upper_dom_aux
 SubprobSet -hard-> anchorBound
+SubprobSet -hard-> anchorBound::anchorBound.apply
 SubprobSet -hard-> anchorCoeff
+SubprobSet -hard-> anchorCoeff::anchorCoeff.nonneg
 SubprobSet -hard-> approxOp
 SubprobSet -hard-> approxOp::approxOp.apply
 SubprobSet -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -2661,6 +2721,7 @@ SubprobSet -hard-> eta::eta.pos_of_nonempty
 SubprobSet -hard-> gridMesh
 SubprobSet -hard-> gridVal
 SubprobSet -hard-> kappa
+SubprobSet -hard-> kappa::kappa.nonneg
 SubprobSet -hard-> openA
 SubprobSet -hard-> openB
 SubprobSet -hard-> openB::openB.subset_A
@@ -2683,6 +2744,7 @@ SubprobSet -hard-> psiBuf::psiBuf.continuous
 SubprobSet -hard-> psiBuf::psiBuf.mono
 SubprobSet -hard-> psiBuf::psiBuf.self_taper_comp
 SubprobSet -hard-> rawCoeff
+SubprobSet -hard-> rawCoeff::rawCoeff.nonneg
 SubprobSet -hard-> rawTerm
 SubprobSet -hard-> sqFamily
 SubprobSet -hard-> sqFamily::sqFamily.directed
@@ -2754,7 +2816,9 @@ SubprobValuation -hard-> anchor::anchor.upper_dom
 SubprobValuation -hard-> anchor::cell_dom_aux
 SubprobValuation -hard-> anchor::upper_dom_aux
 SubprobValuation -hard-> anchorBound
+SubprobValuation -hard-> anchorBound::anchorBound.apply
 SubprobValuation -hard-> anchorCoeff
+SubprobValuation -hard-> anchorCoeff::anchorCoeff.nonneg
 SubprobValuation -hard-> approxOp
 SubprobValuation -hard-> approxOp::approxOp.apply
 SubprobValuation -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -2796,6 +2860,7 @@ SubprobValuation -hard-> eta::eta.pos_of_nonempty
 SubprobValuation -hard-> gridMesh
 SubprobValuation -hard-> gridVal
 SubprobValuation -hard-> kappa
+SubprobValuation -hard-> kappa::kappa.nonneg
 SubprobValuation -hard-> openA
 SubprobValuation -hard-> openB
 SubprobValuation -hard-> openB::openB.subset_A
@@ -2818,6 +2883,7 @@ SubprobValuation -hard-> psiBuf::psiBuf.continuous
 SubprobValuation -hard-> psiBuf::psiBuf.mono
 SubprobValuation -hard-> psiBuf::psiBuf.self_taper_comp
 SubprobValuation -hard-> rawCoeff
+SubprobValuation -hard-> rawCoeff::rawCoeff.nonneg
 SubprobValuation -hard-> rawTerm
 SubprobValuation -hard-> sqFamily
 SubprobValuation -hard-> sqFamily::sqFamily.directed
@@ -2903,7 +2969,9 @@ TentParams -hard-> WPlusReal::WPlusReal.eq_zero_of_le_a
 TentParams -hard-> WPlusReal::WPlusReal.mul_log_div_le_sub
 TentParams -hard-> activeProfiles
 TentParams -hard-> anchorBound
+TentParams -hard-> anchorBound::anchorBound.apply
 TentParams -hard-> anchorCoeff
+TentParams -hard-> anchorCoeff::anchorCoeff.nonneg
 TentParams -hard-> approxOp
 TentParams -hard-> approxOp::approxOp.apply
 TentParams -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -2937,6 +3005,7 @@ TentParams -hard-> eta::eta.pos_of_nonempty
 TentParams -hard-> gridMesh
 TentParams -hard-> gridVal
 TentParams -hard-> kappa
+TentParams -hard-> kappa::kappa.nonneg
 TentParams -hard-> psiBuf
 TentParams -hard-> psiBuf::TentParams.zero_le_a_vanishes
 TentParams -hard-> psiBuf::psiBuf.bound
@@ -2954,6 +3023,7 @@ TentParams -hard-> psiReal::psiReal.mono
 TentParams -hard-> psiReal::psiReal.nonneg
 TentParams -hard-> psiReal::psiReal.self_taper
 TentParams -hard-> rawCoeff
+TentParams -hard-> rawCoeff::rawCoeff.nonneg
 TentParams -hard-> rawTerm
 TentParams -hard-> sqFamily
 TentParams -hard-> sqFamily::sqFamily.directed
@@ -3087,7 +3157,9 @@ WPlusReal -hard-> Misc
 WPlusReal -hard-> Misc::mul_log_div_le_sub
 WPlusReal -hard-> activeProfiles
 WPlusReal -hard-> anchorBound
+WPlusReal -hard-> anchorBound::anchorBound.apply
 WPlusReal -hard-> anchorCoeff
+WPlusReal -hard-> anchorCoeff::anchorCoeff.nonneg
 WPlusReal -hard-> approxOp
 WPlusReal -hard-> approxOp::approxOp.apply
 WPlusReal -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -3111,6 +3183,7 @@ WPlusReal -hard-> eta::eta.pos_of_nonempty
 WPlusReal -hard-> gridMesh
 WPlusReal -hard-> gridVal
 WPlusReal -hard-> kappa
+WPlusReal -hard-> kappa::kappa.nonneg
 WPlusReal -hard-> psiBuf
 WPlusReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
 WPlusReal -hard-> psiBuf::psiBuf.bound
@@ -3128,6 +3201,7 @@ WPlusReal -hard-> psiReal::psiReal.mono
 WPlusReal -hard-> psiReal::psiReal.nonneg
 WPlusReal -hard-> psiReal::psiReal.self_taper
 WPlusReal -hard-> rawCoeff
+WPlusReal -hard-> rawCoeff::rawCoeff.nonneg
 WPlusReal -hard-> rawTerm
 WPlusReal -hard-> sqFamily
 WPlusReal -hard-> sqFamily::sqFamily.directed
@@ -3279,7 +3353,9 @@ WayBelow -hard-> anchor::anchor.upper_dom
 WayBelow -hard-> anchor::cell_dom_aux
 WayBelow -hard-> anchor::upper_dom_aux
 WayBelow -hard-> anchorBound
+WayBelow -hard-> anchorBound::anchorBound.apply
 WayBelow -hard-> anchorCoeff
+WayBelow -hard-> anchorCoeff::anchorCoeff.nonneg
 WayBelow -hard-> approxOp
 WayBelow -hard-> approxOp::approxOp.apply
 WayBelow -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -3329,6 +3405,7 @@ WayBelow -hard-> eta::eta.pos_of_nonempty
 WayBelow -hard-> gridMesh
 WayBelow -hard-> gridVal
 WayBelow -hard-> kappa
+WayBelow -hard-> kappa::kappa.nonneg
 WayBelow -hard-> openA
 WayBelow -hard-> openB
 WayBelow -hard-> openB::openB.subset_A
@@ -3351,6 +3428,7 @@ WayBelow -hard-> psiBuf::psiBuf.continuous
 WayBelow -hard-> psiBuf::psiBuf.mono
 WayBelow -hard-> psiBuf::psiBuf.self_taper_comp
 WayBelow -hard-> rawCoeff
+WayBelow -hard-> rawCoeff::rawCoeff.nonneg
 WayBelow -hard-> rawTerm
 WayBelow -hard-> sqFamily
 WayBelow -hard-> sqFamily::sqFamily.directed
@@ -3503,7 +3581,9 @@ anchor -hard-> TentParams::TentParams.a_lt_K0
 anchor -hard-> TentParams::TentParams.a_lt_a1
 anchor -hard-> activeProfiles
 anchor -hard-> anchorBound
+anchor -hard-> anchorBound::anchorBound.apply
 anchor -hard-> anchorCoeff
+anchor -hard-> anchorCoeff::anchorCoeff.nonneg
 anchor -hard-> approxOp
 anchor -hard-> approxOp::approxOp.apply
 anchor -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -3539,6 +3619,7 @@ anchor -hard-> eta::eta.pos_of_nonempty
 anchor -hard-> gridMesh
 anchor -hard-> gridVal
 anchor -hard-> kappa
+anchor -hard-> kappa::kappa.nonneg
 anchor -hard-> psiBuf
 anchor -hard-> psiBuf::TentParams.zero_le_a_vanishes
 anchor -hard-> psiBuf::psiBuf.bound
@@ -3546,6 +3627,7 @@ anchor -hard-> psiBuf::psiBuf.continuous
 anchor -hard-> psiBuf::psiBuf.mono
 anchor -hard-> psiBuf::psiBuf.self_taper_comp
 anchor -hard-> rawCoeff
+anchor -hard-> rawCoeff::rawCoeff.nonneg
 anchor -hard-> rawTerm
 anchor -hard-> sqFamily
 anchor -hard-> sqFamily::sqFamily.directed
@@ -3637,6 +3719,8 @@ anchorBound -hard-> sqFamily::sqFamily.dominated_pair
 anchorBound -hard-> sqFamily::sqFamily.fs
 anchorBound -hard-> sqFamily::sqFamily.isLUB
 anchorBound -hard-> sqFamily::sqFamily.nonempty
+anchorBound::anchorBound.apply -hard-> anchorBound
+anchorBound::anchorBound.apply -uses-> approxOp::approxOp.apply
 anchorCoeff -hard-> Component1
 anchorCoeff -hard-> Component1::batch_reaching_list
 anchorCoeff -hard-> Component1::component1_square_saturation
@@ -3683,6 +3767,7 @@ anchorCoeff -hard-> Misc
 anchorCoeff -hard-> Misc::mul_log_div_le_sub
 anchorCoeff -hard-> activeProfiles
 anchorCoeff -hard-> anchorBound
+anchorCoeff -hard-> anchorBound::anchorBound.apply
 anchorCoeff -hard-> approxOp
 anchorCoeff -hard-> approxOp::approxOp.apply
 anchorCoeff -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -3706,6 +3791,7 @@ anchorCoeff -hard-> sqFamily::sqFamily.dominated_pair
 anchorCoeff -hard-> sqFamily::sqFamily.fs
 anchorCoeff -hard-> sqFamily::sqFamily.isLUB
 anchorCoeff -hard-> sqFamily::sqFamily.nonempty
+anchorCoeff::anchorCoeff.nonneg -hard-> anchorCoeff
 approxOp -hard-> Component1
 approxOp -hard-> Component1::batch_reaching_list
 approxOp -hard-> Component1::component1_square_saturation
@@ -3900,7 +3986,9 @@ cellC -hard-> anchor::anchor.upper_dom
 cellC -hard-> anchor::cell_dom_aux
 cellC -hard-> anchor::upper_dom_aux
 cellC -hard-> anchorBound
+cellC -hard-> anchorBound::anchorBound.apply
 cellC -hard-> anchorCoeff
+cellC -hard-> anchorCoeff::anchorCoeff.nonneg
 cellC -hard-> approxOp
 cellC -hard-> approxOp::approxOp.apply
 cellC -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -3936,6 +4024,7 @@ cellC -hard-> eta::eta.pos_of_nonempty
 cellC -hard-> gridMesh
 cellC -hard-> gridVal
 cellC -hard-> kappa
+cellC -hard-> kappa::kappa.nonneg
 cellC -hard-> profileRep
 cellC -hard-> profileRep::profileRep.spec
 cellC -hard-> psiBuf
@@ -3945,6 +4034,7 @@ cellC -hard-> psiBuf::psiBuf.continuous
 cellC -hard-> psiBuf::psiBuf.mono
 cellC -hard-> psiBuf::psiBuf.self_taper_comp
 cellC -hard-> rawCoeff
+cellC -hard-> rawCoeff::rawCoeff.nonneg
 cellC -hard-> rawTerm
 cellC -hard-> sqFamily
 cellC -hard-> sqFamily::sqFamily.directed
@@ -4061,7 +4151,9 @@ cellVal -hard-> TentParams::TentParams.a_lt_K0
 cellVal -hard-> TentParams::TentParams.a_lt_a1
 cellVal -hard-> activeProfiles
 cellVal -hard-> anchorBound
+cellVal -hard-> anchorBound::anchorBound.apply
 cellVal -hard-> anchorCoeff
+cellVal -hard-> anchorCoeff::anchorCoeff.nonneg
 cellVal -hard-> approxOp
 cellVal -hard-> approxOp::approxOp.apply
 cellVal -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -4095,6 +4187,7 @@ cellVal -hard-> eta::eta.pos_of_nonempty
 cellVal -hard-> gridMesh
 cellVal -hard-> gridVal
 cellVal -hard-> kappa
+cellVal -hard-> kappa::kappa.nonneg
 cellVal -hard-> psiBuf
 cellVal -hard-> psiBuf::TentParams.zero_le_a_vanishes
 cellVal -hard-> psiBuf::psiBuf.bound
@@ -4102,6 +4195,7 @@ cellVal -hard-> psiBuf::psiBuf.continuous
 cellVal -hard-> psiBuf::psiBuf.mono
 cellVal -hard-> psiBuf::psiBuf.self_taper_comp
 cellVal -hard-> rawCoeff
+cellVal -hard-> rawCoeff::rawCoeff.nonneg
 cellVal -hard-> rawTerm
 cellVal -hard-> sqFamily
 cellVal -hard-> sqFamily::sqFamily.directed
@@ -4162,7 +4256,9 @@ clamp -hard-> Misc
 clamp -hard-> Misc::mul_log_div_le_sub
 clamp -hard-> activeProfiles
 clamp -hard-> anchorBound
+clamp -hard-> anchorBound::anchorBound.apply
 clamp -hard-> anchorCoeff
+clamp -hard-> anchorCoeff::anchorCoeff.nonneg
 clamp -hard-> approxOp
 clamp -hard-> approxOp::approxOp.apply
 clamp -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -4186,6 +4282,7 @@ clamp -hard-> eta::eta.pos_of_nonempty
 clamp -hard-> gridMesh
 clamp -hard-> gridVal
 clamp -hard-> kappa
+clamp -hard-> kappa::kappa.nonneg
 clamp -hard-> psiBuf
 clamp -hard-> psiBuf::TentParams.zero_le_a_vanishes
 clamp -hard-> psiBuf::psiBuf.bound
@@ -4193,6 +4290,7 @@ clamp -hard-> psiBuf::psiBuf.continuous
 clamp -hard-> psiBuf::psiBuf.mono
 clamp -hard-> psiBuf::psiBuf.self_taper_comp
 clamp -hard-> rawCoeff
+clamp -hard-> rawCoeff::rawCoeff.nonneg
 clamp -hard-> rawTerm
 clamp -hard-> sqFamily
 clamp -hard-> sqFamily::sqFamily.directed
@@ -4230,10 +4328,13 @@ clamp::clamp.mono -hard-> clamp
 clamp::clamp.mono -uses-> psiBuf::psiBuf.mono
 clamp::clamp.nonneg -uses-> FPlus::FPlus.bound
 clamp::clamp.nonneg -uses-> FPlus::FPlus.mono
+clamp::clamp.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 clamp::clamp.nonneg -hard-> clamp
 clamp::clamp.nonneg -uses-> eta::eta.nonneg
+clamp::clamp.nonneg -uses-> kappa::kappa.nonneg
 clamp::clamp.nonneg -uses-> psiBuf::TentParams.zero_le_a_vanishes
 clamp::clamp.nonneg -uses-> psiBuf::psiBuf.bound
+clamp::clamp.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 clamp::clamp.nonneg -uses-> wPlus::wPlus.nonneg
 clamp::clamp.nonneg -uses-> wTent::wTent.nonneg
 clamp::clamp.ofReal -uses-> FPlus::FPlus.cross_transport_comp
@@ -4288,6 +4389,7 @@ coeffMax -hard-> Misc
 coeffMax -hard-> Misc::mul_log_div_le_sub
 coeffMax -hard-> activeProfiles
 coeffMax -hard-> anchorBound
+coeffMax -hard-> anchorBound::anchorBound.apply
 coeffMax -hard-> approxOp
 coeffMax -hard-> approxOp::approxOp.apply
 coeffMax -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -4372,7 +4474,9 @@ diffVal -hard-> anchor::anchor.upper_dom
 diffVal -hard-> anchor::cell_dom_aux
 diffVal -hard-> anchor::upper_dom_aux
 diffVal -hard-> anchorBound
+diffVal -hard-> anchorBound::anchorBound.apply
 diffVal -hard-> anchorCoeff
+diffVal -hard-> anchorCoeff::anchorCoeff.nonneg
 diffVal -hard-> approxOp
 diffVal -hard-> approxOp::approxOp.apply
 diffVal -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -4414,6 +4518,7 @@ diffVal -hard-> eta::eta.pos_of_nonempty
 diffVal -hard-> gridMesh
 diffVal -hard-> gridVal
 diffVal -hard-> kappa
+diffVal -hard-> kappa::kappa.nonneg
 diffVal -hard-> openA
 diffVal -hard-> openB
 diffVal -hard-> openB::openB.subset_A
@@ -4436,6 +4541,7 @@ diffVal -hard-> psiBuf::psiBuf.continuous
 diffVal -hard-> psiBuf::psiBuf.mono
 diffVal -hard-> psiBuf::psiBuf.self_taper_comp
 diffVal -hard-> rawCoeff
+diffVal -hard-> rawCoeff::rawCoeff.nonneg
 diffVal -hard-> rawTerm
 diffVal -hard-> sqFamily
 diffVal -hard-> sqFamily::sqFamily.directed
@@ -4568,7 +4674,9 @@ dirac -hard-> anchor::anchor.upper_dom
 dirac -hard-> anchor::cell_dom_aux
 dirac -hard-> anchor::upper_dom_aux
 dirac -hard-> anchorBound
+dirac -hard-> anchorBound::anchorBound.apply
 dirac -hard-> anchorCoeff
+dirac -hard-> anchorCoeff::anchorCoeff.nonneg
 dirac -hard-> approxOp
 dirac -hard-> approxOp::approxOp.apply
 dirac -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -4610,6 +4718,7 @@ dirac -hard-> eta::eta.pos_of_nonempty
 dirac -hard-> gridMesh
 dirac -hard-> gridVal
 dirac -hard-> kappa
+dirac -hard-> kappa::kappa.nonneg
 dirac -hard-> openA
 dirac -hard-> openB
 dirac -hard-> openB::openB.subset_A
@@ -4632,6 +4741,7 @@ dirac -hard-> psiBuf::psiBuf.continuous
 dirac -hard-> psiBuf::psiBuf.mono
 dirac -hard-> psiBuf::psiBuf.self_taper_comp
 dirac -hard-> rawCoeff
+dirac -hard-> rawCoeff::rawCoeff.nonneg
 dirac -hard-> rawTerm
 dirac -hard-> sqFamily
 dirac -hard-> sqFamily::sqFamily.directed
@@ -4642,6 +4752,7 @@ dirac -hard-> sqFamily::sqFamily.nonempty
 dirac::dirac.apply -uses-> IsSimpleValuation::IsSimpleValuation.toValuation_isSimple
 dirac::dirac.apply -uses-> IsSimpleValuation::IsSimpleValuation.total_lt_top
 dirac::dirac.apply -uses-> IsSimpleValuation::IsSimpleValuation.wayBelow_basis
+dirac::dirac.apply -uses-> anchorBound::anchorBound.apply
 dirac::dirac.apply -uses-> approxOp::approxOp.apply
 dirac::dirac.apply -hard-> dirac
 dirac::dirac.apply -uses-> dirac::dirac.le_dSup_image
@@ -4703,7 +4814,9 @@ eta -hard-> Misc
 eta -hard-> Misc::mul_log_div_le_sub
 eta -hard-> activeProfiles
 eta -hard-> anchorBound
+eta -hard-> anchorBound::anchorBound.apply
 eta -hard-> anchorCoeff
+eta -hard-> anchorCoeff::anchorCoeff.nonneg
 eta -hard-> approxOp
 eta -hard-> approxOp::approxOp.apply
 eta -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -4722,7 +4835,9 @@ eta -hard-> coeffMax
 eta -hard-> gridMesh
 eta -hard-> gridVal
 eta -hard-> kappa
+eta -hard-> kappa::kappa.nonneg
 eta -hard-> rawCoeff
+eta -hard-> rawCoeff::rawCoeff.nonneg
 eta -hard-> rawTerm
 eta -hard-> sqFamily
 eta -hard-> sqFamily::sqFamily.directed
@@ -4730,9 +4845,14 @@ eta -hard-> sqFamily::sqFamily.dominated_pair
 eta -hard-> sqFamily::sqFamily.fs
 eta -hard-> sqFamily::sqFamily.isLUB
 eta -hard-> sqFamily::sqFamily.nonempty
+eta::eta.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 eta::eta.nonneg -hard-> eta
 eta::eta.nonneg -uses-> eta::eta.one_sub_sq_pos
+eta::eta.nonneg -uses-> kappa::kappa.nonneg
+eta::eta.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 eta::eta.one_sub_pos -hard-> eta
+eta::eta.one_sub_pos -uses-> kappa::kappa.nonneg
+eta::eta.one_sub_pos -uses-> rawCoeff::rawCoeff.nonneg
 eta::eta.one_sub_sq_pos -hard-> eta
 eta::eta.pos_of_nonempty -hard-> eta
 gridMesh -hard-> Component1
@@ -4933,7 +5053,9 @@ kappa -hard-> Misc
 kappa -hard-> Misc::mul_log_div_le_sub
 kappa -hard-> activeProfiles
 kappa -hard-> anchorBound
+kappa -hard-> anchorBound::anchorBound.apply
 kappa -hard-> anchorCoeff
+kappa -hard-> anchorCoeff::anchorCoeff.nonneg
 kappa -hard-> approxOp
 kappa -hard-> approxOp::approxOp.apply
 kappa -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -4952,6 +5074,7 @@ kappa -hard-> coeffMax
 kappa -hard-> gridMesh
 kappa -hard-> gridVal
 kappa -hard-> rawCoeff
+kappa -hard-> rawCoeff::rawCoeff.nonneg
 kappa -hard-> rawTerm
 kappa -hard-> sqFamily
 kappa -hard-> sqFamily::sqFamily.directed
@@ -4959,6 +5082,9 @@ kappa -hard-> sqFamily::sqFamily.dominated_pair
 kappa -hard-> sqFamily::sqFamily.fs
 kappa -hard-> sqFamily::sqFamily.isLUB
 kappa -hard-> sqFamily::sqFamily.nonempty
+kappa::kappa.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
+kappa::kappa.nonneg -hard-> kappa
+kappa::kappa.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 openA -hard-> Component1
 openA -hard-> Component1::batch_reaching_list
 openA -hard-> Component1::component1_square_saturation
@@ -5021,7 +5147,9 @@ openA -hard-> anchor::anchor.upper_dom
 openA -hard-> anchor::cell_dom_aux
 openA -hard-> anchor::upper_dom_aux
 openA -hard-> anchorBound
+openA -hard-> anchorBound::anchorBound.apply
 openA -hard-> anchorCoeff
+openA -hard-> anchorCoeff::anchorCoeff.nonneg
 openA -hard-> approxOp
 openA -hard-> approxOp::approxOp.apply
 openA -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -5063,6 +5191,7 @@ openA -hard-> eta::eta.pos_of_nonempty
 openA -hard-> gridMesh
 openA -hard-> gridVal
 openA -hard-> kappa
+openA -hard-> kappa::kappa.nonneg
 openA -hard-> openB
 openA -hard-> openB::openB.subset_A
 openA -hard-> profileRep
@@ -5074,6 +5203,7 @@ openA -hard-> psiBuf::psiBuf.continuous
 openA -hard-> psiBuf::psiBuf.mono
 openA -hard-> psiBuf::psiBuf.self_taper_comp
 openA -hard-> rawCoeff
+openA -hard-> rawCoeff::rawCoeff.nonneg
 openA -hard-> rawTerm
 openA -hard-> sqFamily
 openA -hard-> sqFamily::sqFamily.directed
@@ -5143,7 +5273,9 @@ openB -hard-> anchor::anchor.upper_dom
 openB -hard-> anchor::cell_dom_aux
 openB -hard-> anchor::upper_dom_aux
 openB -hard-> anchorBound
+openB -hard-> anchorBound::anchorBound.apply
 openB -hard-> anchorCoeff
+openB -hard-> anchorCoeff::anchorCoeff.nonneg
 openB -hard-> approxOp
 openB -hard-> approxOp::approxOp.apply
 openB -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -5185,6 +5317,7 @@ openB -hard-> eta::eta.pos_of_nonempty
 openB -hard-> gridMesh
 openB -hard-> gridVal
 openB -hard-> kappa
+openB -hard-> kappa::kappa.nonneg
 openB -hard-> profileRep
 openB -hard-> profileRep::profileRep.spec
 openB -hard-> psiBuf
@@ -5194,6 +5327,7 @@ openB -hard-> psiBuf::psiBuf.continuous
 openB -hard-> psiBuf::psiBuf.mono
 openB -hard-> psiBuf::psiBuf.self_taper_comp
 openB -hard-> rawCoeff
+openB -hard-> rawCoeff::rawCoeff.nonneg
 openB -hard-> rawTerm
 openB -hard-> sqFamily
 openB -hard-> sqFamily::sqFamily.directed
@@ -5347,7 +5481,9 @@ preimageUpperScottOpen -hard-> anchor::anchor.upper_dom
 preimageUpperScottOpen -hard-> anchor::cell_dom_aux
 preimageUpperScottOpen -hard-> anchor::upper_dom_aux
 preimageUpperScottOpen -hard-> anchorBound
+preimageUpperScottOpen -hard-> anchorBound::anchorBound.apply
 preimageUpperScottOpen -hard-> anchorCoeff
+preimageUpperScottOpen -hard-> anchorCoeff::anchorCoeff.nonneg
 preimageUpperScottOpen -hard-> approxOp
 preimageUpperScottOpen -hard-> approxOp::approxOp.apply
 preimageUpperScottOpen -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -5389,6 +5525,7 @@ preimageUpperScottOpen -hard-> eta::eta.pos_of_nonempty
 preimageUpperScottOpen -hard-> gridMesh
 preimageUpperScottOpen -hard-> gridVal
 preimageUpperScottOpen -hard-> kappa
+preimageUpperScottOpen -hard-> kappa::kappa.nonneg
 preimageUpperScottOpen -hard-> openA
 preimageUpperScottOpen -hard-> openB
 preimageUpperScottOpen -hard-> openB::openB.subset_A
@@ -5401,6 +5538,7 @@ preimageUpperScottOpen -hard-> psiBuf::psiBuf.continuous
 preimageUpperScottOpen -hard-> psiBuf::psiBuf.mono
 preimageUpperScottOpen -hard-> psiBuf::psiBuf.self_taper_comp
 preimageUpperScottOpen -hard-> rawCoeff
+preimageUpperScottOpen -hard-> rawCoeff::rawCoeff.nonneg
 preimageUpperScottOpen -hard-> rawTerm
 preimageUpperScottOpen -hard-> sqFamily
 preimageUpperScottOpen -hard-> sqFamily::sqFamily.directed
@@ -5470,7 +5608,9 @@ profile -hard-> anchor::anchor.upper_dom
 profile -hard-> anchor::cell_dom_aux
 profile -hard-> anchor::upper_dom_aux
 profile -hard-> anchorBound
+profile -hard-> anchorBound::anchorBound.apply
 profile -hard-> anchorCoeff
+profile -hard-> anchorCoeff::anchorCoeff.nonneg
 profile -hard-> approxOp
 profile -hard-> approxOp::approxOp.apply
 profile -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -5512,6 +5652,7 @@ profile -hard-> eta::eta.pos_of_nonempty
 profile -hard-> gridMesh
 profile -hard-> gridVal
 profile -hard-> kappa
+profile -hard-> kappa::kappa.nonneg
 profile -hard-> openA
 profile -hard-> openB
 profile -hard-> openB::openB.subset_A
@@ -5527,6 +5668,7 @@ profile -hard-> psiBuf::psiBuf.continuous
 profile -hard-> psiBuf::psiBuf.mono
 profile -hard-> psiBuf::psiBuf.self_taper_comp
 profile -hard-> rawCoeff
+profile -hard-> rawCoeff::rawCoeff.nonneg
 profile -hard-> rawTerm
 profile -hard-> sqFamily
 profile -hard-> sqFamily::sqFamily.directed
@@ -5625,7 +5767,9 @@ profileRange -hard-> anchor::anchor.upper_dom
 profileRange -hard-> anchor::cell_dom_aux
 profileRange -hard-> anchor::upper_dom_aux
 profileRange -hard-> anchorBound
+profileRange -hard-> anchorBound::anchorBound.apply
 profileRange -hard-> anchorCoeff
+profileRange -hard-> anchorCoeff::anchorCoeff.nonneg
 profileRange -hard-> approxOp
 profileRange -hard-> approxOp::approxOp.apply
 profileRange -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -5667,6 +5811,7 @@ profileRange -hard-> eta::eta.pos_of_nonempty
 profileRange -hard-> gridMesh
 profileRange -hard-> gridVal
 profileRange -hard-> kappa
+profileRange -hard-> kappa::kappa.nonneg
 profileRange -hard-> openA
 profileRange -hard-> openB
 profileRange -hard-> openB::openB.subset_A
@@ -5680,6 +5825,7 @@ profileRange -hard-> psiBuf::psiBuf.continuous
 profileRange -hard-> psiBuf::psiBuf.mono
 profileRange -hard-> psiBuf::psiBuf.self_taper_comp
 profileRange -hard-> rawCoeff
+profileRange -hard-> rawCoeff::rawCoeff.nonneg
 profileRange -hard-> rawTerm
 profileRange -hard-> sqFamily
 profileRange -hard-> sqFamily::sqFamily.directed
@@ -5755,7 +5901,9 @@ profileRep -hard-> anchor::anchor.upper_dom
 profileRep -hard-> anchor::cell_dom_aux
 profileRep -hard-> anchor::upper_dom_aux
 profileRep -hard-> anchorBound
+profileRep -hard-> anchorBound::anchorBound.apply
 profileRep -hard-> anchorCoeff
+profileRep -hard-> anchorCoeff::anchorCoeff.nonneg
 profileRep -hard-> approxOp
 profileRep -hard-> approxOp::approxOp.apply
 profileRep -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -5791,6 +5939,7 @@ profileRep -hard-> eta::eta.pos_of_nonempty
 profileRep -hard-> gridMesh
 profileRep -hard-> gridVal
 profileRep -hard-> kappa
+profileRep -hard-> kappa::kappa.nonneg
 profileRep -hard-> psiBuf
 profileRep -hard-> psiBuf::TentParams.zero_le_a_vanishes
 profileRep -hard-> psiBuf::psiBuf.bound
@@ -5798,6 +5947,7 @@ profileRep -hard-> psiBuf::psiBuf.continuous
 profileRep -hard-> psiBuf::psiBuf.mono
 profileRep -hard-> psiBuf::psiBuf.self_taper_comp
 profileRep -hard-> rawCoeff
+profileRep -hard-> rawCoeff::rawCoeff.nonneg
 profileRep -hard-> rawTerm
 profileRep -hard-> sqFamily
 profileRep -hard-> sqFamily::sqFamily.directed
@@ -5854,7 +6004,9 @@ psiBuf -hard-> Misc
 psiBuf -hard-> Misc::mul_log_div_le_sub
 psiBuf -hard-> activeProfiles
 psiBuf -hard-> anchorBound
+psiBuf -hard-> anchorBound::anchorBound.apply
 psiBuf -hard-> anchorCoeff
+psiBuf -hard-> anchorCoeff::anchorCoeff.nonneg
 psiBuf -hard-> approxOp
 psiBuf -hard-> approxOp::approxOp.apply
 psiBuf -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -5879,7 +6031,9 @@ psiBuf -hard-> eta::eta.pos_of_nonempty
 psiBuf -hard-> gridMesh
 psiBuf -hard-> gridVal
 psiBuf -hard-> kappa
+psiBuf -hard-> kappa::kappa.nonneg
 psiBuf -hard-> rawCoeff
+psiBuf -hard-> rawCoeff::rawCoeff.nonneg
 psiBuf -hard-> rawTerm
 psiBuf -hard-> sqFamily
 psiBuf -hard-> sqFamily::sqFamily.directed
@@ -5888,6 +6042,7 @@ psiBuf -hard-> sqFamily::sqFamily.fs
 psiBuf -hard-> sqFamily::sqFamily.isLUB
 psiBuf -hard-> sqFamily::sqFamily.nonempty
 psiBuf::TentParams.zero_le_a_vanishes -hard-> psiBuf
+psiBuf::psiBuf.bound -uses-> kappa::kappa.nonneg
 psiBuf::psiBuf.bound -hard-> psiBuf
 psiBuf::psiBuf.continuous -hard-> psiBuf
 psiBuf::psiBuf.mono -uses-> approxOp::approxOp.mono
@@ -5939,7 +6094,9 @@ psiReal -hard-> Misc
 psiReal -hard-> Misc::mul_log_div_le_sub
 psiReal -hard-> activeProfiles
 psiReal -hard-> anchorBound
+psiReal -hard-> anchorBound::anchorBound.apply
 psiReal -hard-> anchorCoeff
+psiReal -hard-> anchorCoeff::anchorCoeff.nonneg
 psiReal -hard-> approxOp
 psiReal -hard-> approxOp::approxOp.apply
 psiReal -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -5963,6 +6120,7 @@ psiReal -hard-> eta::eta.pos_of_nonempty
 psiReal -hard-> gridMesh
 psiReal -hard-> gridVal
 psiReal -hard-> kappa
+psiReal -hard-> kappa::kappa.nonneg
 psiReal -hard-> psiBuf
 psiReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
 psiReal -hard-> psiBuf::psiBuf.bound
@@ -5970,6 +6128,7 @@ psiReal -hard-> psiBuf::psiBuf.continuous
 psiReal -hard-> psiBuf::psiBuf.mono
 psiReal -hard-> psiBuf::psiBuf.self_taper_comp
 psiReal -hard-> rawCoeff
+psiReal -hard-> rawCoeff::rawCoeff.nonneg
 psiReal -hard-> rawTerm
 psiReal -hard-> sqFamily
 psiReal -hard-> sqFamily::sqFamily.directed
@@ -5998,9 +6157,12 @@ psiReal::psiReal.mono -uses-> approxOp::approxOp.mono
 psiReal::psiReal.mono -uses-> psiBuf::psiBuf.mono
 psiReal::psiReal.mono -hard-> psiReal
 psiReal::psiReal.mono -uses-> psiReal::psiReal.self_taper
+psiReal::psiReal.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 psiReal::psiReal.nonneg -uses-> eta::eta.nonneg
+psiReal::psiReal.nonneg -uses-> kappa::kappa.nonneg
 psiReal::psiReal.nonneg -uses-> psiBuf::psiBuf.bound
 psiReal::psiReal.nonneg -hard-> psiReal
+psiReal::psiReal.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 psiReal::psiReal.self_taper -uses-> psiBuf::psiBuf.self_taper_comp
 psiReal::psiReal.self_taper -hard-> psiReal
 pushforward -hard-> Component1
@@ -6065,7 +6227,9 @@ pushforward -hard-> anchor::anchor.upper_dom
 pushforward -hard-> anchor::cell_dom_aux
 pushforward -hard-> anchor::upper_dom_aux
 pushforward -hard-> anchorBound
+pushforward -hard-> anchorBound::anchorBound.apply
 pushforward -hard-> anchorCoeff
+pushforward -hard-> anchorCoeff::anchorCoeff.nonneg
 pushforward -hard-> approxOp
 pushforward -hard-> approxOp::approxOp.apply
 pushforward -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -6108,6 +6272,7 @@ pushforward -hard-> eta::eta.pos_of_nonempty
 pushforward -hard-> gridMesh
 pushforward -hard-> gridVal
 pushforward -hard-> kappa
+pushforward -hard-> kappa::kappa.nonneg
 pushforward -hard-> openA
 pushforward -hard-> openB
 pushforward -hard-> openB::openB.subset_A
@@ -6130,6 +6295,7 @@ pushforward -hard-> psiBuf::psiBuf.continuous
 pushforward -hard-> psiBuf::psiBuf.mono
 pushforward -hard-> psiBuf::psiBuf.self_taper_comp
 pushforward -hard-> rawCoeff
+pushforward -hard-> rawCoeff::rawCoeff.nonneg
 pushforward -hard-> rawTerm
 pushforward -hard-> sqFamily
 pushforward -hard-> sqFamily::sqFamily.directed
@@ -6184,8 +6350,8 @@ rawCoeff -hard-> Main::prob_retract_of_subprob
 rawCoeff -hard-> Misc
 rawCoeff -hard-> Misc::mul_log_div_le_sub
 rawCoeff -hard-> activeProfiles
-rawCoeff -hard-> anchorBound
 rawCoeff -hard-> anchorCoeff
+rawCoeff -hard-> anchorCoeff::anchorCoeff.nonneg
 rawCoeff -hard-> approxOp
 rawCoeff -hard-> approxOp::approxOp.apply
 rawCoeff -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -6209,6 +6375,8 @@ rawCoeff -hard-> sqFamily::sqFamily.dominated_pair
 rawCoeff -hard-> sqFamily::sqFamily.fs
 rawCoeff -hard-> sqFamily::sqFamily.isLUB
 rawCoeff -hard-> sqFamily::sqFamily.nonempty
+rawCoeff::rawCoeff.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
+rawCoeff::rawCoeff.nonneg -hard-> rawCoeff
 rawTerm -hard-> Component1
 rawTerm -hard-> Component1::batch_reaching_list
 rawTerm -hard-> Component1::component1_square_saturation
@@ -6255,6 +6423,7 @@ rawTerm -hard-> Misc
 rawTerm -hard-> Misc::mul_log_div_le_sub
 rawTerm -hard-> activeProfiles
 rawTerm -hard-> anchorCoeff
+rawTerm -hard-> anchorCoeff::anchorCoeff.nonneg
 rawTerm -hard-> approxOp
 rawTerm -hard-> approxOp::approxOp.apply
 rawTerm -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -6273,6 +6442,7 @@ rawTerm -hard-> coeffMax
 rawTerm -hard-> gridMesh
 rawTerm -hard-> gridVal
 rawTerm -hard-> rawCoeff
+rawTerm -hard-> rawCoeff::rawCoeff.nonneg
 rawTerm -hard-> sqFamily
 rawTerm -hard-> sqFamily::sqFamily.directed
 rawTerm -hard-> sqFamily::sqFamily.dominated_pair
@@ -6378,7 +6548,9 @@ wPlus -hard-> Misc
 wPlus -hard-> Misc::mul_log_div_le_sub
 wPlus -hard-> activeProfiles
 wPlus -hard-> anchorBound
+wPlus -hard-> anchorBound::anchorBound.apply
 wPlus -hard-> anchorCoeff
+wPlus -hard-> anchorCoeff::anchorCoeff.nonneg
 wPlus -hard-> approxOp
 wPlus -hard-> approxOp::approxOp.apply
 wPlus -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -6402,6 +6574,7 @@ wPlus -hard-> eta::eta.pos_of_nonempty
 wPlus -hard-> gridMesh
 wPlus -hard-> gridVal
 wPlus -hard-> kappa
+wPlus -hard-> kappa::kappa.nonneg
 wPlus -hard-> psiBuf
 wPlus -hard-> psiBuf::TentParams.zero_le_a_vanishes
 wPlus -hard-> psiBuf::psiBuf.bound
@@ -6409,6 +6582,7 @@ wPlus -hard-> psiBuf::psiBuf.continuous
 wPlus -hard-> psiBuf::psiBuf.mono
 wPlus -hard-> psiBuf::psiBuf.self_taper_comp
 wPlus -hard-> rawCoeff
+wPlus -hard-> rawCoeff::rawCoeff.nonneg
 wPlus -hard-> rawTerm
 wPlus -hard-> sqFamily
 wPlus -hard-> sqFamily::sqFamily.directed
@@ -6420,7 +6594,10 @@ wPlus::wPlus.continuous -uses-> psiBuf::psiBuf.continuous
 wPlus::wPlus.continuous -hard-> wPlus
 wPlus::wPlus.eq_one_on_plateau -hard-> wPlus
 wPlus::wPlus.le_one -hard-> wPlus
+wPlus::wPlus.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 wPlus::wPlus.nonneg -uses-> eta::eta.nonneg
+wPlus::wPlus.nonneg -uses-> kappa::kappa.nonneg
+wPlus::wPlus.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 wPlus::wPlus.nonneg -hard-> wPlus
 wPlusReal -hard-> Component1
 wPlusReal -hard-> Component1::batch_reaching_list
@@ -6490,7 +6667,9 @@ wPlusReal -hard-> WPlusReal::WPlusReal.eq_zero_of_le_a
 wPlusReal -hard-> WPlusReal::WPlusReal.mul_log_div_le_sub
 wPlusReal -hard-> activeProfiles
 wPlusReal -hard-> anchorBound
+wPlusReal -hard-> anchorBound::anchorBound.apply
 wPlusReal -hard-> anchorCoeff
+wPlusReal -hard-> anchorCoeff::anchorCoeff.nonneg
 wPlusReal -hard-> approxOp
 wPlusReal -hard-> approxOp::approxOp.apply
 wPlusReal -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -6514,6 +6693,7 @@ wPlusReal -hard-> eta::eta.pos_of_nonempty
 wPlusReal -hard-> gridMesh
 wPlusReal -hard-> gridVal
 wPlusReal -hard-> kappa
+wPlusReal -hard-> kappa::kappa.nonneg
 wPlusReal -hard-> psiBuf
 wPlusReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
 wPlusReal -hard-> psiBuf::psiBuf.bound
@@ -6521,6 +6701,7 @@ wPlusReal -hard-> psiBuf::psiBuf.continuous
 wPlusReal -hard-> psiBuf::psiBuf.mono
 wPlusReal -hard-> psiBuf::psiBuf.self_taper_comp
 wPlusReal -hard-> rawCoeff
+wPlusReal -hard-> rawCoeff::rawCoeff.nonneg
 wPlusReal -hard-> rawTerm
 wPlusReal -hard-> sqFamily
 wPlusReal -hard-> sqFamily::sqFamily.directed
@@ -6610,8 +6791,11 @@ wPlusReal::wPlusReal.mono -uses-> psiReal::psiReal.mono
 wPlusReal::wPlusReal.mono -hard-> wPlusReal
 wPlusReal::wPlusReal.mono -uses-> wTentReal::wTentReal.mono_on_Iic_K0
 wPlusReal::wPlusReal.nonneg -uses-> FPlusReal::FPlusReal.nonneg
+wPlusReal::wPlusReal.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 wPlusReal::wPlusReal.nonneg -uses-> eta::eta.nonneg
+wPlusReal::wPlusReal.nonneg -uses-> kappa::kappa.nonneg
 wPlusReal::wPlusReal.nonneg -uses-> psiReal::psiReal.nonneg
+wPlusReal::wPlusReal.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 wPlusReal::wPlusReal.nonneg -uses-> wPlus::wPlus.nonneg
 wPlusReal::wPlusReal.nonneg -hard-> wPlusReal
 wPlusReal::wPlusReal.nonneg -uses-> wPlusReal::wPlusReal.mono
@@ -6669,7 +6853,9 @@ wTent -hard-> Misc
 wTent -hard-> Misc::mul_log_div_le_sub
 wTent -hard-> activeProfiles
 wTent -hard-> anchorBound
+wTent -hard-> anchorBound::anchorBound.apply
 wTent -hard-> anchorCoeff
+wTent -hard-> anchorCoeff::anchorCoeff.nonneg
 wTent -hard-> approxOp
 wTent -hard-> approxOp::approxOp.apply
 wTent -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -6694,6 +6880,7 @@ wTent -hard-> eta::eta.pos_of_nonempty
 wTent -hard-> gridMesh
 wTent -hard-> gridVal
 wTent -hard-> kappa
+wTent -hard-> kappa::kappa.nonneg
 wTent -hard-> psiBuf
 wTent -hard-> psiBuf::TentParams.zero_le_a_vanishes
 wTent -hard-> psiBuf::psiBuf.bound
@@ -6701,6 +6888,7 @@ wTent -hard-> psiBuf::psiBuf.continuous
 wTent -hard-> psiBuf::psiBuf.mono
 wTent -hard-> psiBuf::psiBuf.self_taper_comp
 wTent -hard-> rawCoeff
+wTent -hard-> rawCoeff::rawCoeff.nonneg
 wTent -hard-> rawTerm
 wTent -hard-> sqFamily
 wTent -hard-> sqFamily::sqFamily.directed
@@ -6715,7 +6903,10 @@ wTent::wTent.continuous -uses-> psiBuf::psiBuf.continuous
 wTent::wTent.continuous -hard-> wTent
 wTent::wTent.eq_one_on_plateau -hard-> wTent
 wTent::wTent.le_one -hard-> wTent
+wTent::wTent.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 wTent::wTent.nonneg -uses-> eta::eta.nonneg
+wTent::wTent.nonneg -uses-> kappa::kappa.nonneg
+wTent::wTent.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 wTent::wTent.nonneg -hard-> wTent
 wTentReal -hard-> Component1
 wTentReal -hard-> Component1::batch_reaching_list
@@ -6780,7 +6971,9 @@ wTentReal -hard-> Misc
 wTentReal -hard-> Misc::mul_log_div_le_sub
 wTentReal -hard-> activeProfiles
 wTentReal -hard-> anchorBound
+wTentReal -hard-> anchorBound::anchorBound.apply
 wTentReal -hard-> anchorCoeff
+wTentReal -hard-> anchorCoeff::anchorCoeff.nonneg
 wTentReal -hard-> approxOp
 wTentReal -hard-> approxOp::approxOp.apply
 wTentReal -hard-> approxOp::approxOp.dirac_apply_nonneg
@@ -6804,6 +6997,7 @@ wTentReal -hard-> eta::eta.pos_of_nonempty
 wTentReal -hard-> gridMesh
 wTentReal -hard-> gridVal
 wTentReal -hard-> kappa
+wTentReal -hard-> kappa::kappa.nonneg
 wTentReal -hard-> psiBuf
 wTentReal -hard-> psiBuf::TentParams.zero_le_a_vanishes
 wTentReal -hard-> psiBuf::psiBuf.bound
@@ -6821,6 +7015,7 @@ wTentReal -hard-> psiReal::psiReal.mono
 wTentReal -hard-> psiReal::psiReal.nonneg
 wTentReal -hard-> psiReal::psiReal.self_taper
 wTentReal -hard-> rawCoeff
+wTentReal -hard-> rawCoeff::rawCoeff.nonneg
 wTentReal -hard-> rawTerm
 wTentReal -hard-> sqFamily
 wTentReal -hard-> sqFamily::sqFamily.directed
@@ -6880,9 +7075,12 @@ wTentReal::wTentReal.le_wPlus -hard-> wTentReal
 wTentReal::wTentReal.mono_on_Iic_K0 -uses-> psiReal::psiReal.self_taper
 wTentReal::wTentReal.mono_on_Iic_K0 -hard-> wTentReal
 wTentReal::wTentReal.nonneg -uses-> FPlusReal::FPlusReal.nonneg
+wTentReal::wTentReal.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
 wTentReal::wTentReal.nonneg -uses-> eta::eta.nonneg
+wTentReal::wTentReal.nonneg -uses-> kappa::kappa.nonneg
 wTentReal::wTentReal.nonneg -uses-> psiReal::psiReal.nonneg
 wTentReal::wTentReal.nonneg -uses-> psiReal::psiReal.self_taper
+wTentReal::wTentReal.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 wTentReal::wTentReal.nonneg -uses-> wTent::wTent.nonneg
 wTentReal::wTentReal.nonneg -hard-> wTentReal
 wTentReal::wTentReal.nonneg -uses-> wTentReal::wTentReal.antitone_on_Ici_K0

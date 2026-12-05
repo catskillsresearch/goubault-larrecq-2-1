@@ -97,7 +97,14 @@ theorem ge_sum_rawTerm {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
 /-- **Subgoal** (approxOp): `Q(μ) ≤ τ(μ)` (passs1 `approxOp_le_anchorBound`). -/
 theorem le_anchorBound {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
     (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D) :
-    approxOp P p hg μ ≤ anchorBound P p μ := sorry
+    approxOp P p hg μ ≤ anchorBound P p μ := by
+  intro U
+  simp only [approxOp, anchorBound, ContValuation.finsetSum_apply]
+  refine Finset.sum_le_sum fun S _ => ?_
+  change rawTerm P p hg μ S.1 U + ENNReal.ofReal (kappa P p μ S.1) * dirac (P.h S.1 S.2) U ≤
+    ENNReal.ofReal (rawCoeff P p μ S.1 + kappa P p μ S.1) * dirac (P.h S.1 S.2) U
+  rw [ENNReal.ofReal_add (rawCoeff.nonneg P p hEta μ S.1) (kappa.nonneg P p hEta μ S.1), add_mul]
+  exact add_le_add_left (rawTerm.le_anchor P p hEta hg μ S.1 S.2 U) _
 
 /-- **Subgoal** (approxOp): capacity bound (passs1 `approxOp_le_capacity`). -/
 theorem le_capacity {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)

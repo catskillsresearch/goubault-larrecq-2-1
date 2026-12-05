@@ -647,7 +647,22 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "anchorBound::anchorBound.apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "anchorCoeff::anchorCoeff.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "approxOp::approxOp.apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "approxOp::approxOp.dirac_apply_nonneg": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -862,6 +877,11 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "kappa::kappa.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "openB::openB.subset_A": [
    "propext",
    "Classical.choice",
@@ -1034,6 +1054,17 @@
   ],
   "pushforward::pushforward.scott": [
    "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "rawCoeff::rawCoeff.nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "rawTerm::rawTerm.le_anchor": [
+   "propext",
+   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1215,5 +1246,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T05:54:55Z"
+ "generated": "2026-12-05T05:57:37Z"
 }

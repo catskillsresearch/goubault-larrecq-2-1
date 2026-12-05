@@ -43,6 +43,7 @@ public import GoubaultLarrecq21.wTent
 public import GoubaultLarrecq21.FPlus
 public import GoubaultLarrecq21.psiBuf
 public import GoubaultLarrecq21.eta
+public import GoubaultLarrecq21.rawCoeff
 public import GoubaultLarrecq21.kappa
 
 @[expose] public section
@@ -63,6 +64,12 @@ noncomputable def rawTerm {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     ContValuation.zero
 
 namespace rawTerm
+
+/-- **Subgoal** (rawTerm): dominated by anchor mass at `h_S` (passs1 `rawTerm_le_anchor`). -/
+theorem le_anchor {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D)
+    (S : Finset D) (hS : S ∈ P.R) (U : ScottOpen D) :
+    rawTerm P p hg μ S U ≤ ENNReal.ofReal (rawCoeff P p μ S) * dirac (P.h S hS) U := sorry
 
 end rawTerm
 
