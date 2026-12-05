@@ -33,7 +33,71 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
+/-- `C_S = {x | k x = S}` (the profile cell of `S`). -/
 def cellC {D : Type*} [Dcpo D] (M : Finset D) (f : D → D) (S : Finset D) : Set D :=
   {x | profile M f x = S}
+
+namespace openA
+
+private theorem mem_A_iff {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
+    (hf : ScottContinuous f) (S : Finset D) (x : D) :
+    x ∈ (openA M f hf S : Set D) ↔ S ⊆ profile M f x := by
+  change x ∈ (openA M f hf S).carrier ↔ _
+  simp [openA, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage]
+
+private theorem mem_B_iff {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
+    (hf : ScottContinuous f) (S : Finset D) (x : D) :
+    x ∈ (openB M f hf S : Set D) ↔ S ⊂ profile M f x := by
+  change x ∈ (openB M f hf S).carrier ↔ _
+  simp [openB, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage]
+
+/-- **Subgoal** (openA): `A_S \ B_S = C_S`. -/
+theorem sdiff_B_eq_C {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
+    (hf : ScottContinuous f) (S : Finset D) :
+    (openA M f hf S : Set D) \ (openB M f hf S : Set D) = cellC M f S := by
+  ext x
+  simp only [cellC, Set.mem_ofPred_eq, Set.mem_sdiff, mem_A_iff, mem_B_iff]
+  constructor
+  · rintro ⟨hle, hnot⟩
+    exact (hle.eq_of_not_ssubset hnot).symm
+  · intro h
+    rw [h]
+    refine ⟨Finset.Subset.refl S, ?_⟩
+    intro hlt
+    exact hlt.ne rfl
+
+/-- **Subgoal** (openA): larger profiles give smaller `A` sets. -/
+theorem antitone {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
+    (hf : ScottContinuous f) {S T : Finset D} (hST : S ⊆ T) :
+    (openA M f hf T : Set D) ⊆ (openA M f hf S : Set D) := by
+  intro x hx
+  rw [mem_A_iff] at hx ⊢
+  exact hST.trans hx
+
+/-- **Subgoal** (openA): strict profile growth swaps `A`/`B` inclusion. -/
+theorem subset_B_of_ssubset {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
+    (hf : ScottContinuous f) {S T : Finset D} (hST : S ⊂ T) :
+    (openA M f hf T : Set D) ⊆ (openB M f hf S : Set D) := by
+  intro x hx
+  rw [mem_A_iff] at hx
+  rw [mem_B_iff]
+  exact hST.trans_le hx
+
+/-- **Subgoal** (openA): upper-set insertion adds exactly `A_S`. -/
+theorem preimage_insert_union {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
+    (hf : ScottContinuous f) (W₀ : Finset (Finset D)) (S : Finset D)
+    (hAbove : ∀ T ∈ profileRange M f, S ⊂ T → T ∈ W₀) :
+    (profile M f ⁻¹' ((W₀ ∪ {S}) : Set (Finset D))) =
+      (profile M f ⁻¹' (W₀ : Set (Finset D))) ∪ (openA M f hf S : Set D) := sorry
+
+/-- **Subgoal** (openA): overlap of preimage and new `A_S` is `B_S`. -/
+theorem preimage_inter_eq_B {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
+    (hf : ScottContinuous f) (W₀ : Finset (Finset D)) (S : Finset D)
+    (hS_not_mem : S ∉ W₀)
+    (hAbove : ∀ T ∈ profileRange M f, S ⊂ T → T ∈ W₀) :
+    (profile M f ⁻¹' (W₀ : Set (Finset D))) ∩ (openA M f hf S : Set D) =
+      (openB M f hf S : Set D) := sorry
+
+end openA
 
 end GoubaultLarrecq21

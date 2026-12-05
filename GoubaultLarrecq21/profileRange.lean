@@ -29,14 +29,26 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
+/-- The finite poset of realized profiles `R = k(D) ⊆ M.powerset`. -/
 noncomputable def profileRange {D : Type*} [Dcpo D] (M : Finset D) (f : D → D) :
-    Finset (Finset D) :=
-  sorry
+    Finset (Finset D) := by
+  classical
+  exact M.powerset.filter (fun S => ∃ x : D, profile M f x = S)
 
 namespace profileRange
 
+/-- **Subgoal** (profileRange): membership characterization of realized profiles. -/
 theorem mem_iff {D : Type*} [Dcpo D] (M : Finset D) (f : D → D) (S : Finset D) :
-    S ∈ profileRange M f ↔ ∃ x : D, profile M f x = S := sorry
+    S ∈ profileRange M f ↔ ∃ x : D, profile M f x = S := by
+  classical
+  simp only [profileRange, Finset.mem_filter, Finset.mem_powerset]
+  constructor
+  · rintro ⟨_, ⟨x, hx⟩⟩
+    exact ⟨x, hx⟩
+  · rintro ⟨x, hx⟩
+    refine ⟨?_, ⟨x, hx⟩⟩
+    rw [← hx]
+    exact profile.subset_sep M f x
 
 end profileRange
 

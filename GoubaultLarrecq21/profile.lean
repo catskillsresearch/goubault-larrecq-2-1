@@ -61,14 +61,52 @@ theorem mono {D : Type*} [Dcpo D] (M : Finset D) (f : D → D) (hmono : Monotone
   rw [mem_iff] at hm ⊢
   exact ⟨hm.1, fun hfy => hm.2 ((hmono hxy).trans hfy)⟩
 
+/-- **Subgoal** (profile): membership at `dSup` comes from some element of the directed set. -/
 theorem exists_mem_of_dSup {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
     (hf : ScottContinuous f) {s : Set D} (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s)
     {m : D} (hm : m ∈ profile M f (Dcpo.dSup s hne hdir)) :
-    ∃ d ∈ s, m ∈ profile M f d := sorry
+    ∃ d ∈ s, m ∈ profile M f d := by
+  rcases (mem_iff M f _ m).mp hm with ⟨hmM, hnot⟩
+  by_contra hall
+  push Not at hall
+  have hle : ∀ d ∈ s, f d ≤ m := fun d hd =>
+    (not_mem_iff M f hmM d).mp (hall d hd)
+  have hfub : ∀ y ∈ f '' s, y ≤ m := by
+    rintro y ⟨d, hd, rfl⟩
+    exact hle d hd
+  exact hnot ((hf.2 s hne hdir).2 hfub)
 
+/-- **Subgoal** (profile): `profile M f` attains its value at `dSup s` on some `d ∈ s`. -/
 theorem attains_dSup {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
     (hf : ScottContinuous f) {s : Set D} (hne : s.Nonempty) (hdir : DirectedOn (· ≤ ·) s) :
-    ∃ d ∈ s, profile M f d = profile M f (Dcpo.dSup s hne hdir) := sorry
+    ∃ d ∈ s, profile M f d = profile M f (Dcpo.dSup s hne hdir) := by
+  classical
+  set xSup := Dcpo.dSup s hne hdir
+  set S := profile M f xSup
+  have hchoose : ∀ m ∈ S, ∃ d ∈ s, m ∈ profile M f d := by
+    intro m hm
+    dsimp [S, xSup] at hm
+    exact exists_mem_of_dSup M f hf (hm := hm)
+  let dOf (m : D) (hm : m ∈ S) : D := Classical.choose (hchoose m hm)
+  have hdOf (m : D) (hm : m ∈ S) : dOf m hm ∈ s ∧ m ∈ profile M f (dOf m hm) :=
+    Classical.choose_spec (hchoose m hm)
+  let Dfin := S.attach.image fun p => dOf p.1 p.2
+  have hDfin_s : ∀ d ∈ Dfin, d ∈ s := by
+    intro d hd
+    obtain ⟨p, _, rfl⟩ := Finset.mem_image.mp hd
+    exact (hdOf p.1 p.2).1
+  obtain ⟨dStar, hdStar, hub⟩ := directedOn_finset_ub hne hdir Dfin hDfin_s
+  refine ⟨dStar, hdStar, ?_⟩
+  ext m
+  constructor
+  · intro hm
+    have hxSup : dStar ≤ xSup := Dcpo.le_dSup s hne hdir hdStar
+    exact mono M f hf.1 hxSup hm
+  · intro hm
+    have hmem : m ∈ profile M f (dOf m hm) := (hdOf m hm).2
+    have hd_le : dOf m hm ≤ dStar :=
+      hub (dOf m hm) (Finset.mem_image.mpr ⟨⟨m, hm⟩, Finset.mem_attach S _, rfl⟩)
+    exact mono M f hf.1 hd_le hmem
 
 end profile
 

@@ -32,15 +32,23 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
+/-- `B_S = {x | S ⊂ k x}` as a Scott-open subset of `D`. -/
 noncomputable def openB {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
     (hf : ScottContinuous f) (S : Finset D) : ScottOpen D :=
-  sorry
+  preimageUpperScottOpen M f hf {T : Finset D | S ⊂ T}
+    (fun _ _ hab hSa => lt_of_lt_of_le hSa hab)
 
 namespace openB
 
+/-- **Subgoal** (openB): strict cells sit inside the corresponding `A` set. -/
 theorem subset_A {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
     (hf : ScottContinuous f) (S : Finset D) :
-    (openB M f hf S).carrier ⊆ (openA M f hf S).carrier := sorry
+    (openB M f hf S : Set D) ⊆ (openA M f hf S : Set D) := by
+  intro x hx
+  change x ∈ (openB M f hf S).carrier at hx
+  change x ∈ (openA M f hf S).carrier
+  dsimp [openB, openA, preimageUpperScottOpen, ScottOpen.carrier] at hx ⊢
+  simpa [Set.mem_preimage] using le_of_lt (by simpa [Set.mem_preimage] using hx)
 
 end openB
 

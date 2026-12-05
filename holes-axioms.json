@@ -652,6 +652,33 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "cellC::openA.antitone": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellC::openA.preimage_insert_union": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellC::openA.preimage_inter_eq_B": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellC::openA.sdiff_B_eq_C": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "cellC::openA.subset_B_of_ssubset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "cellVal::cellVal.le_A": [
    "propext",
    "sorryAx",
@@ -755,34 +782,9 @@
    "Classical.choice",
    "Quot.sound"
   ],
-  "openA::openA.antitone": [
-   "propext",
-   "sorryAx",
-   "Quot.sound"
-  ],
-  "openA::openA.preimage_insert_union": [
-   "propext",
-   "sorryAx",
-   "Quot.sound"
-  ],
-  "openA::openA.preimage_inter_eq_B": [
-   "propext",
-   "sorryAx",
-   "Quot.sound"
-  ],
-  "openA::openA.sdiff_B_eq_C": [
-   "propext",
-   "sorryAx",
-   "Quot.sound"
-  ],
-  "openA::openA.subset_B_of_ssubset": [
-   "propext",
-   "sorryAx",
-   "Quot.sound"
-  ],
   "openB::openB.subset_A": [
    "propext",
-   "sorryAx",
+   "Classical.choice",
    "Quot.sound"
   ],
   "openDiff::openDiff.add_split": [
@@ -842,13 +844,11 @@
   ],
   "profile::profile.attains_dSup": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "profile::profile.exists_mem_of_dSup": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -859,7 +859,6 @@
   ],
   "profile::profile.mono": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -875,7 +874,6 @@
   ],
   "profileRange::profileRange.mem_iff": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1009,5 +1007,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T04:35:00Z"
+ "generated": "2026-12-05T04:39:05Z"
 }

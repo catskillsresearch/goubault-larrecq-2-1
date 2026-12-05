@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T04:35:01Z",
+ "updated": "2026-12-05T04:39:07Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 130,
+ "sorryCount": 118,
  "counts": {
-  "open": 3,
-  "blocked": 137,
-  "provisional": 7,
-  "done": 124
+  "open": 2,
+  "blocked": 126,
+  "provisional": 6,
+  "done": 139
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 42,
-  "provisional": 2,
-  "done": 18
+  "blocked": 38,
+  "provisional": 1,
+  "done": 23
  },
  "subgoalCounts": {
-  "open": 3,
-  "blocked": 95,
+  "open": 2,
+  "blocked": 88,
   "provisional": 5,
-  "done": 106
+  "done": 116
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -98,6 +98,8 @@
   "approxOp::approxOp.mono_simple",
   "approxOp::approxOp.mono_upward_move",
   "approxOp::approxOp.tendsto_along_directed",
+  "cellC::openA.mem_A_iff",
+  "cellC::openA.mem_B_iff",
   "cellVal::cellVal.le_A",
   "cellVal::cellVal.univ",
   "clamp::clamp.continuous",
@@ -106,16 +108,6 @@
   "eta::eta.one_sub_pos",
   "eta::eta.one_sub_sq_pos",
   "eta::eta.pos_of_nonempty",
-  "openA::openA.antitone",
-  "openA::openA.preimage_insert_union",
-  "openA::openA.preimage_inter_eq_B",
-  "openA::openA.sdiff_B_eq_C",
-  "openA::openA.subset_B_of_ssubset",
-  "openB::openB.subset_A",
-  "profile::profile.attains_dSup",
-  "profile::profile.exists_mem_of_dSup",
-  "profile::profile.mono",
-  "profileRange::profileRange.mem_iff",
   "profileRep::profileRep.spec",
   "psiBuf::TentParams.zero_le_a_vanishes",
   "psiBuf::psiBuf.bound",
@@ -259,11 +251,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -379,11 +366,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -520,11 +502,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -649,11 +626,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -771,11 +743,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -909,11 +876,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -1047,11 +1009,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -1203,11 +1160,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -1330,11 +1282,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -1470,11 +1417,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -1613,11 +1555,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -1755,11 +1692,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -1897,11 +1829,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -2037,11 +1964,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -2177,11 +2099,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -2324,11 +2241,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -2450,11 +2362,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -2595,11 +2502,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -2744,11 +2646,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -2889,11 +2786,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -3053,11 +2945,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -3181,11 +3068,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -3328,11 +3210,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -3472,11 +3349,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -3621,11 +3493,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -3767,11 +3634,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -3911,11 +3773,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -4057,11 +3914,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -4201,11 +4053,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -4345,11 +4192,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -4499,11 +4341,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -4632,11 +4469,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -4782,11 +4614,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -4930,11 +4757,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -5076,11 +4898,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -5222,11 +5039,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -6522,11 +6334,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlus",
@@ -6609,11 +6416,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlus",
@@ -6723,11 +6525,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "psiReal::psiReal.continuous",
@@ -6831,11 +6628,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlus",
@@ -6936,12 +6728,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profile::profile.mono",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlus",
@@ -7030,11 +6816,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "wPlusReal",
     "wTentReal"
@@ -7115,11 +6896,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous",
@@ -8672,11 +8448,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -8807,11 +8578,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -8958,11 +8724,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -9109,11 +8870,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -9257,11 +9013,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -9408,11 +9159,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -9540,11 +9286,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -9658,11 +9399,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -9768,11 +9504,6 @@
     "anchor::anchor.cell_dom",
     "anchor::anchor.upper_dom",
     "cellC",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · No sorry; not yet in VERIFIED (build + review, then add)."
@@ -10455,11 +10186,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "2 sorry: a_lt_a1, K0_lt_K"
@@ -10524,11 +10250,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "sorry: TentParams.K0_lt_K — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -10607,11 +10328,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K0_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
@@ -10674,11 +10390,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.K_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
@@ -10741,11 +10452,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a1_pos — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
@@ -10808,11 +10514,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: TentParams.a_lt_K0 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound"
@@ -10877,11 +10578,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "sorry: TentParams.a_lt_a1 — subgoal of log-tent parameters (Component 4) (in TentParams) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -10963,11 +10659,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "wPlusReal",
     "wTentReal"
@@ -11044,11 +10735,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous",
@@ -11259,11 +10945,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -11334,11 +11015,6 @@
     "anchor::anchor.not_mem_scottOpen_imp_C_disjoint",
     "anchor::anchor.upper_dom",
     "cellC",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "5 sorry: anchor, cell_dom, upper_dom, mem_scottOpen_imp_A_sub, not_mem_scottOpen_imp_C_disjoint"
@@ -11397,11 +11073,6 @@
    ],
    "blockers": [
     "cellC",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "sorry: anchor.cell_dom — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -11477,11 +11148,6 @@
    ],
    "blockers": [
     "cellC",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "sorry: anchor.mem_scottOpen_imp_A_sub — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
@@ -11557,11 +11223,6 @@
    ],
    "blockers": [
     "cellC",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "sorry: anchor.not_mem_scottOpen_imp_C_disjoint — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
@@ -11638,11 +11299,6 @@
    ],
    "blockers": [
     "cellC",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "sorry: anchor.upper_dom — subgoal of anchor (in anchor) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -11744,11 +11400,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -11834,11 +11485,6 @@
     "clamp",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -11965,11 +11611,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -12069,11 +11710,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -12190,11 +11826,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -12311,11 +11942,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -12433,11 +12059,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -12554,11 +12175,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -12676,11 +12292,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -12803,12 +12414,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profile::profile.mono",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiBuf::psiBuf.mono",
@@ -12926,11 +12531,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -13047,11 +12647,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -13168,11 +12763,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -13289,11 +12879,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -13410,11 +12995,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -13532,11 +13112,6 @@
     "gridMesh",
     "gridVal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -13556,15 +13131,125 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": null,
    "file": "GoubaultLarrecq21/cellC.lean",
-   "sorryCount": 0,
-   "holes": [],
+   "sorryCount": 2,
+   "holes": [
+    "preimage_insert_union",
+    "preimage_inter_eq_B"
+   ],
    "declKinds": {
-    "def": 1
+    "def": 1,
+    "theorem": 7
    },
    "paperGoal": false,
    "verified": false,
    "kind": "goal",
-   "status": "provisional",
+   "status": "blocked",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "WayBelow",
+    "cellC::openA.antitone",
+    "cellC::openA.mem_A_iff",
+    "cellC::openA.mem_B_iff",
+    "cellC::openA.preimage_insert_union",
+    "cellC::openA.preimage_inter_eq_B",
+    "cellC::openA.sdiff_B_eq_C",
+    "cellC::openA.subset_B_of_ssubset",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "pushforward"
+   ],
+   "blockers": [
+    "cellC::openA.preimage_insert_union",
+    "cellC::openA.preimage_inter_eq_B"
+   ],
+   "detail": "2 sorry: preimage_insert_union, preimage_inter_eq_B"
+  },
+  {
+   "id": "cellC::openA.antitone",
+   "label": "antitone",
+   "kind": "subgoal",
+   "section": "Profile",
+   "sectionTitle": "Profile–anchor decomposition",
+   "paper": "subgoal of openA",
+   "parentGoal": "cellC",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/cellC.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (openA): larger profiles give smaller `A` sets.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "WayBelow",
+    "cellC::openA.mem_A_iff",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: openA.antitone — subgoal of openA (in cellC) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "cellC::openA.mem_A_iff",
+   "label": "mem_A_iff",
+   "kind": "subgoal",
+   "section": "Profile",
+   "sectionTitle": "Profile–anchor decomposition",
+   "paper": "subgoal of cellC",
+   "parentGoal": "cellC",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/cellC.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -13588,14 +13273,295 @@
     "profileRange",
     "pushforward"
    ],
-   "blockers": [
+   "blockers": [],
+   "detail": "proved: openA.mem_A_iff — subgoal of cellC (in cellC) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "cellC::openA.mem_B_iff",
+   "label": "mem_B_iff",
+   "kind": "subgoal",
+   "section": "Profile",
+   "sectionTitle": "Profile–anchor decomposition",
+   "paper": "subgoal of cellC",
+   "parentGoal": "cellC",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/cellC.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "WayBelow",
+    "diffVal",
+    "dirac",
     "openA",
     "openB",
     "preimageUpperScottOpen",
     "profile",
-    "profileRange"
+    "profileRange",
+    "pushforward"
    ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · No sorry; not yet in VERIFIED (build + review, then add)."
+   "blockers": [],
+   "detail": "proved: openA.mem_B_iff — subgoal of cellC (in cellC) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "cellC::openA.preimage_insert_union",
+   "label": "preimage_insert_union",
+   "kind": "subgoal",
+   "section": "Profile",
+   "sectionTitle": "Profile–anchor decomposition",
+   "paper": "subgoal of openA",
+   "parentGoal": "cellC",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/cellC.lean",
+   "sorryCount": 1,
+   "holes": [
+    "openA.preimage_insert_union"
+   ],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (openA): upper-set insertion adds exactly `A_S`.",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "open",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "WayBelow",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "sorry: openA.preimage_insert_union — subgoal of openA (in cellC) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
+   "difficulty": {
+    "score": 31.7,
+    "tier": "T2",
+    "tierName": "easy",
+    "reason": "121 tokens; 1 binders; cites 0",
+    "features": {
+     "tokens": 121,
+     "binders": 1,
+     "uses": 0,
+     "deep": 0,
+     "heavy": [],
+     "cite": false,
+     "assembly": false,
+     "light": false
+    }
+   }
+  },
+  {
+   "id": "cellC::openA.preimage_inter_eq_B",
+   "label": "preimage_inter_eq_B",
+   "kind": "subgoal",
+   "section": "Profile",
+   "sectionTitle": "Profile–anchor decomposition",
+   "paper": "subgoal of openA",
+   "parentGoal": "cellC",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/cellC.lean",
+   "sorryCount": 1,
+   "holes": [
+    "openA.preimage_inter_eq_B"
+   ],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (openA): overlap of preimage and new `A_S` is `B_S`.",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "open",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "WayBelow",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "sorry: openA.preimage_inter_eq_B — subgoal of openA (in cellC) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
+   "difficulty": {
+    "score": 30.7,
+    "tier": "T2",
+    "tierName": "easy",
+    "reason": "115 tokens; 1 binders; cites 0",
+    "features": {
+     "tokens": 115,
+     "binders": 1,
+     "uses": 0,
+     "deep": 0,
+     "heavy": [],
+     "cite": false,
+     "assembly": false,
+     "light": false
+    }
+   }
+  },
+  {
+   "id": "cellC::openA.sdiff_B_eq_C",
+   "label": "sdiff_B_eq_C",
+   "kind": "subgoal",
+   "section": "Profile",
+   "sectionTitle": "Profile–anchor decomposition",
+   "paper": "subgoal of openA",
+   "parentGoal": "cellC",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/cellC.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (openA): `A_S \\ B_S = C_S`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "WayBelow",
+    "cellC::openA.mem_A_iff",
+    "cellC::openA.mem_B_iff",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: openA.sdiff_B_eq_C — subgoal of openA (in cellC) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "cellC::openA.subset_B_of_ssubset",
+   "label": "subset_B_of_ssubset",
+   "kind": "subgoal",
+   "section": "Profile",
+   "sectionTitle": "Profile–anchor decomposition",
+   "paper": "subgoal of openA",
+   "parentGoal": "cellC",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/cellC.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (openA): strict profile growth swaps `A`/`B` inclusion.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "WayBelow",
+    "cellC::openA.mem_A_iff",
+    "cellC::openA.mem_B_iff",
+    "diffVal",
+    "dirac",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: openA.subset_B_of_ssubset — subgoal of openA (in cellC) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "cellPushReal",
@@ -13686,11 +13652,6 @@
     "gridMesh",
     "gridVal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -13759,11 +13720,6 @@
     "cellC",
     "cellVal::cellVal.le_A",
     "cellVal::cellVal.univ",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "3 sorry: cellVal, univ, le_A"
@@ -13826,11 +13782,6 @@
     "ProfileData",
     "anchor",
     "cellC",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "sorry: cellVal.le_A — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -13909,11 +13860,6 @@
     "ProfileData",
     "anchor",
     "cellC",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "sorry: cellVal.univ — subgoal of cellVal (in cellVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -13994,11 +13940,6 @@
     "cellVal",
     "clamp::clamp.continuous",
     "clamp::clamp.ofReal_le",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "3 sorry: clamp, continuous, ofReal_le"
@@ -14065,11 +14006,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "sorry: clamp.continuous — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -14152,11 +14088,6 @@
     "anchor",
     "cellC",
     "cellVal",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "sorry: clamp.ofReal_le — subgoal of clamp (in clamp) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -14252,11 +14183,6 @@
     "clamp",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -14792,11 +14718,6 @@
     "eta::eta.one_sub_pos",
     "eta::eta.one_sub_sq_pos",
     "eta::eta.pos_of_nonempty",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -14885,11 +14806,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -14994,11 +14910,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -15101,11 +15012,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -15208,11 +15114,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -15322,11 +15223,6 @@
     "coeffMax",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -15424,11 +15320,6 @@
     "eta",
     "gridMesh",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -15532,11 +15423,6 @@
     "gridMesh",
     "gridVal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -15618,11 +15504,6 @@
     "cellVal",
     "clamp",
     "eta",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -15640,87 +15521,15 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": null,
    "file": "GoubaultLarrecq21/openA.lean",
-   "sorryCount": 6,
-   "holes": [
-    "openA",
-    "sdiff_B_eq_C",
-    "antitone",
-    "subset_B_of_ssubset",
-    "preimage_insert_union",
-    "preimage_inter_eq_B"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
-    "def": 1,
-    "theorem": 5
+    "def": 1
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "diffVal",
-    "dirac",
-    "openA::openA.antitone",
-    "openA::openA.preimage_insert_union",
-    "openA::openA.preimage_inter_eq_B",
-    "openA::openA.sdiff_B_eq_C",
-    "openA::openA.subset_B_of_ssubset",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
-   ],
-   "blockers": [
-    "openA::openA.antitone",
-    "openA::openA.preimage_insert_union",
-    "openA::openA.preimage_inter_eq_B",
-    "openA::openA.sdiff_B_eq_C",
-    "openA::openA.subset_B_of_ssubset",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange"
-   ],
-   "detail": "6 sorry: openA, sdiff_B_eq_C, antitone, subset_B_of_ssubset, preimage_insert_union, preimage_inter_eq_B"
-  },
-  {
-   "id": "openA::openA.antitone",
-   "label": "antitone",
-   "kind": "subgoal",
-   "section": "Profile",
-   "sectionTitle": "Profile–anchor decomposition",
-   "paper": "subgoal of openA",
-   "parentGoal": "openA",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/openA.lean",
-   "sorryCount": 1,
-   "holes": [
-    "openA.antitone"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Quot.sound"
-   ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -15742,308 +15551,8 @@
     "profileRange",
     "pushforward"
    ],
-   "blockers": [
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange"
-   ],
-   "detail": "sorry: openA.antitone — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
-   "difficulty": {
-    "score": 15.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "33 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 33,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
-  },
-  {
-   "id": "openA::openA.preimage_insert_union",
-   "label": "preimage_insert_union",
-   "kind": "subgoal",
-   "section": "Profile",
-   "sectionTitle": "Profile–anchor decomposition",
-   "paper": "subgoal of openA",
-   "parentGoal": "openA",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/openA.lean",
-   "sorryCount": 1,
-   "holes": [
-    "openA.preimage_insert_union"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Quot.sound"
-   ],
-   "status": "blocked",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "diffVal",
-    "dirac",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
-   ],
-   "blockers": [
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange"
-   ],
-   "detail": "sorry: openA.preimage_insert_union — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
-   "difficulty": {
-    "score": 15.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "33 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 33,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
-  },
-  {
-   "id": "openA::openA.preimage_inter_eq_B",
-   "label": "preimage_inter_eq_B",
-   "kind": "subgoal",
-   "section": "Profile",
-   "sectionTitle": "Profile–anchor decomposition",
-   "paper": "subgoal of openA",
-   "parentGoal": "openA",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/openA.lean",
-   "sorryCount": 1,
-   "holes": [
-    "openA.preimage_inter_eq_B"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Quot.sound"
-   ],
-   "status": "blocked",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "diffVal",
-    "dirac",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
-   ],
-   "blockers": [
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange"
-   ],
-   "detail": "sorry: openA.preimage_inter_eq_B — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
-   "difficulty": {
-    "score": 15.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "33 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 33,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
-  },
-  {
-   "id": "openA::openA.sdiff_B_eq_C",
-   "label": "sdiff_B_eq_C",
-   "kind": "subgoal",
-   "section": "Profile",
-   "sectionTitle": "Profile–anchor decomposition",
-   "paper": "subgoal of openA",
-   "parentGoal": "openA",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/openA.lean",
-   "sorryCount": 1,
-   "holes": [
-    "openA.sdiff_B_eq_C"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Quot.sound"
-   ],
-   "status": "blocked",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "diffVal",
-    "dirac",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
-   ],
-   "blockers": [
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange"
-   ],
-   "detail": "sorry: openA.sdiff_B_eq_C — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
-   "difficulty": {
-    "score": 16.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "39 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 39,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
-  },
-  {
-   "id": "openA::openA.subset_B_of_ssubset",
-   "label": "subset_B_of_ssubset",
-   "kind": "subgoal",
-   "section": "Profile",
-   "sectionTitle": "Profile–anchor decomposition",
-   "paper": "subgoal of openA",
-   "parentGoal": "openA",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/openA.lean",
-   "sorryCount": 1,
-   "holes": [
-    "openA.subset_B_of_ssubset"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "axioms": [
-    "propext",
-    "sorryAx",
-    "Quot.sound"
-   ],
-   "status": "blocked",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "diffVal",
-    "dirac",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
-   ],
-   "blockers": [
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange"
-   ],
-   "detail": "sorry: openA.subset_B_of_ssubset — subgoal of openA (in openA) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
-   "difficulty": {
-    "score": 15.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "33 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 33,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "openB",
@@ -16052,19 +15561,16 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": null,
    "file": "GoubaultLarrecq21/openB.lean",
-   "sorryCount": 2,
-   "holes": [
-    "openB",
-    "subset_A"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
     "theorem": 1
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16088,14 +15594,8 @@
     "profileRange",
     "pushforward"
    ],
-   "blockers": [
-    "openA",
-    "openB::openB.subset_A",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange"
-   ],
-   "detail": "2 sorry: openB, subset_A"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "openB::openB.subset_A",
@@ -16105,24 +15605,22 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": "subgoal of openB",
    "parentGoal": "openB",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/openB.lean",
-   "sorryCount": 1,
-   "holes": [
-    "openB.subset_A"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (openB): strict cells sit inside the corresponding `A` set.",
    "axioms": [
     "propext",
-    "sorryAx",
+    "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16145,29 +15643,8 @@
     "profileRange",
     "pushforward"
    ],
-   "blockers": [
-    "openA",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange"
-   ],
-   "detail": "sorry: openB.subset_A — subgoal of openB (in openB) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
-   "difficulty": {
-    "score": 19.5,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "57 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 57,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: openB.subset_A — subgoal of openB (in openB) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "openDiff",
@@ -16577,17 +16054,15 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": null,
    "file": "GoubaultLarrecq21/preimageUpperScottOpen.lean",
-   "sorryCount": 1,
-   "holes": [
-    "preimageUpperScottOpen"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16603,16 +16078,17 @@
     "SubprobValuation",
     "WayBelow",
     "diffVal",
+    "diffVal::diffVal.scott",
     "dirac",
     "profile",
+    "profile::profile.attains_dSup",
+    "profile::profile.mono",
     "profileRange",
-    "pushforward"
+    "pushforward",
+    "pushforward::pushforward.scott"
    ],
-   "blockers": [
-    "profile",
-    "profileRange"
-   ],
-   "detail": "1 sorry: preimageUpperScottOpen"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "profile",
@@ -16621,20 +16097,16 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": null,
    "file": "GoubaultLarrecq21/profile.lean",
-   "sorryCount": 3,
-   "holes": [
-    "mono",
-    "exists_mem_of_dSup",
-    "attains_dSup"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
     "theorem": 6
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16659,12 +16131,8 @@
     "profile::profile.subset_sep",
     "pushforward"
    ],
-   "blockers": [
-    "profile::profile.attains_dSup",
-    "profile::profile.exists_mem_of_dSup",
-    "profile::profile.mono"
-   ],
-   "detail": "3 sorry: mono, exists_mem_of_dSup, attains_dSup"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "profile::profile.attains_dSup",
@@ -16674,30 +16142,29 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": "subgoal of profile",
    "parentGoal": "profile",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/profile.lean",
-   "sorryCount": 1,
-   "holes": [
-    "profile.attains_dSup"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (profile): `profile M f` attains its value at `dSup s` on some `d ∈ s`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
+    "Dcpo::Dcpo.le_dSup",
     "DirectedHelpers",
+    "DirectedHelpers::directedOn_finset_ub",
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
@@ -16709,29 +16176,12 @@
     "WayBelow",
     "diffVal",
     "dirac",
+    "profile::profile.exists_mem_of_dSup",
+    "profile::profile.mono",
     "pushforward"
    ],
    "blockers": [],
-   "detail": "sorry: profile.attains_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 53.7,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "73 tokens; 1 binders; cites 0; heavy: profile, dSup",
-    "features": {
-     "tokens": 73,
-     "binders": 1,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "profile",
-      "dSup"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: profile.attains_dSup — subgoal of profile (in profile) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "profile::profile.exists_mem_of_dSup",
@@ -16741,25 +16191,22 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": "subgoal of profile",
    "parentGoal": "profile",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/profile.lean",
-   "sorryCount": 1,
-   "holes": [
-    "profile.exists_mem_of_dSup"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (profile): membership at `dSup` comes from some element of the directed set.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16776,29 +16223,12 @@
     "WayBelow",
     "diffVal",
     "dirac",
+    "profile::profile.mem_iff",
+    "profile::profile.not_mem_iff",
     "pushforward"
    ],
    "blockers": [],
-   "detail": "sorry: profile.exists_mem_of_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 55.7,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "85 tokens; 1 binders; cites 0; heavy: profile, dSup",
-    "features": {
-     "tokens": 85,
-     "binders": 1,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "profile",
-      "dSup"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: profile.exists_mem_of_dSup — subgoal of profile (in profile) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "profile::profile.mem_iff",
@@ -16853,25 +16283,22 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": "subgoal of profile",
    "parentGoal": "profile",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/profile.lean",
-   "sorryCount": 1,
-   "holes": [
-    "profile.mono"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (profile): `profile M f` is monotone in `x` when `f` is monotone.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -16889,28 +16316,11 @@
     "diffVal",
     "diffVal::diffVal.mono",
     "dirac",
+    "profile::profile.mem_iff",
     "pushforward"
    ],
    "blockers": [],
-   "detail": "sorry: profile.mono — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 50.3,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "38 tokens; 0 binders; cites 1; heavy: profile",
-    "features": {
-     "tokens": 38,
-     "binders": 0,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [
-      "profile"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: profile.mono — subgoal of profile (in profile) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "profile::profile.not_mem_iff",
@@ -17011,19 +16421,16 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": null,
    "file": "GoubaultLarrecq21/profileRange.lean",
-   "sorryCount": 2,
-   "holes": [
-    "profileRange",
-    "mem_iff"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "def": 1,
     "theorem": 1
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -17044,11 +16451,8 @@
     "profileRange::profileRange.mem_iff",
     "pushforward"
    ],
-   "blockers": [
-    "profile",
-    "profileRange::profileRange.mem_iff"
-   ],
-   "detail": "2 sorry: profileRange, mem_iff"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "profileRange::profileRange.mem_iff",
@@ -17058,25 +16462,22 @@
    "sectionTitle": "Profile–anchor decomposition",
    "paper": "subgoal of profileRange",
    "parentGoal": "profileRange",
-   "tagged": false,
+   "tagged": true,
    "file": "GoubaultLarrecq21/profileRange.lean",
-   "sorryCount": 1,
-   "holes": [
-    "profileRange.mem_iff"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "",
+   "doc": "**Subgoal** (profileRange): membership characterization of realized profiles.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -17095,30 +16496,11 @@
     "dirac",
     "profile",
     "profile::profile.mem_iff",
+    "profile::profile.subset_sep",
     "pushforward"
    ],
-   "blockers": [
-    "profile"
-   ],
-   "detail": "sorry: profileRange.mem_iff — subgoal of profileRange (in profileRange) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 53.7,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "49 tokens; 1 binders; cites 1; heavy: profile",
-    "features": {
-     "tokens": 49,
-     "binders": 1,
-     "uses": 1,
-     "deep": 0,
-     "heavy": [
-      "profile"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [],
+   "detail": "proved: profileRange.mem_iff — subgoal of profileRange (in profileRange) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "profileRep",
@@ -17167,11 +16549,6 @@
    ],
    "blockers": [
     "cellC",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep::profileRep.spec"
    ],
    "detail": "2 sorry: profileRep, spec"
@@ -17228,12 +16605,7 @@
     "pushforward"
    ],
    "blockers": [
-    "cellC",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange"
+    "cellC"
    ],
    "detail": "sorry: profileRep.spec — subgoal of profileRep (in profileRep) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
@@ -17332,11 +16704,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf::TentParams.zero_le_a_vanishes",
     "psiBuf::psiBuf.bound",
@@ -17426,11 +16793,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlus",
@@ -17533,11 +16895,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlus",
@@ -17651,11 +17008,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "psiReal::psiReal.continuous",
@@ -17765,12 +17117,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profile::profile.mono",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlus",
@@ -17871,11 +17217,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlus",
@@ -17965,11 +17306,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal::psiReal.continuous",
     "wPlusReal",
@@ -18055,11 +17391,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous",
@@ -18216,11 +17547,6 @@
     "clamp",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -18303,11 +17629,6 @@
     "clamp",
     "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -18420,11 +17741,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -18543,11 +17859,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -18677,11 +17988,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -18814,11 +18120,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -18951,11 +18252,6 @@
     "gridVal",
     "indReal",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiBuf",
     "psiReal",
@@ -19133,11 +18429,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlus::wPlus.continuous",
@@ -19229,11 +18520,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "psiReal::psiReal.continuous",
@@ -19331,11 +18617,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlusReal",
@@ -19432,11 +18713,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlusReal",
@@ -19531,11 +18807,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlusReal",
@@ -19617,11 +18888,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "wPlusReal::wPlusReal.continuous"
    ],
@@ -19693,11 +18959,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep"
    ],
    "detail": "sorry: wPlusReal.continuous — subgoal of wPlusReal (in wPlusReal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -19790,11 +19051,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlus",
@@ -19889,11 +19145,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "psiReal::psiReal.continuous",
@@ -19995,11 +19246,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlus",
@@ -20100,11 +19346,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlus",
@@ -20203,11 +19444,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "psiReal",
     "wPlus",
@@ -20292,11 +19528,6 @@
     "cellC",
     "cellVal",
     "clamp",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "wPlusReal",
     "wTentReal::wTentReal.continuous"
@@ -20371,11 +19602,6 @@
     "cellVal",
     "clamp",
     "clamp::clamp.continuous",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
     "profileRep",
     "wPlusReal",
     "wPlusReal::wPlusReal.continuous"
@@ -21967,6 +21193,41 @@
   },
   {
    "from": "ContValuation",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -22118,31 +21379,6 @@
   {
    "from": "ContValuation",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -23332,6 +22568,41 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -23458,31 +22729,6 @@
   {
    "from": "ContinuousDcpo",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -24487,6 +23733,41 @@
   },
   {
    "from": "Dcpo",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -24638,31 +23919,6 @@
   {
    "from": "Dcpo",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -25033,6 +24289,11 @@
   {
    "from": "Dcpo::Dcpo.le_dSup",
    "to": "dirac::dirac.le_dSup_image",
+   "kind": "uses"
+  },
+  {
+   "from": "Dcpo::Dcpo.le_dSup",
+   "to": "profile::profile.attains_dSup",
    "kind": "uses"
   },
   {
@@ -25532,6 +24793,41 @@
   },
   {
    "from": "DirectedHelpers",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -25618,31 +24914,6 @@
   {
    "from": "DirectedHelpers",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -25878,6 +25149,11 @@
   {
    "from": "DirectedHelpers::directedOn_finset_ub",
    "to": "ScottOpen",
+   "kind": "uses"
+  },
+  {
+   "from": "DirectedHelpers::directedOn_finset_ub",
+   "to": "profile::profile.attains_dSup",
    "kind": "uses"
   },
   {
@@ -27877,6 +27153,41 @@
   },
   {
    "from": "IsFSDomain",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -27963,31 +27274,6 @@
   {
    "from": "IsFSDomain",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -28687,6 +27973,41 @@
   },
   {
    "from": "IsFinitelySeparated",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -28773,31 +28094,6 @@
   {
    "from": "IsFinitelySeparated",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -29492,6 +28788,41 @@
   },
   {
    "from": "IsSimpleValuation",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -29578,31 +28909,6 @@
   {
    "from": "IsSimpleValuation",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -30802,6 +30108,41 @@
   },
   {
    "from": "ProbValuation",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -30888,31 +30229,6 @@
   {
    "from": "ProbValuation",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -32272,6 +31588,41 @@
   },
   {
    "from": "ScottContinuous",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -32358,31 +31709,6 @@
   {
    "from": "ScottContinuous",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -33367,6 +32693,41 @@
   },
   {
    "from": "ScottOpen",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -33518,31 +32879,6 @@
   {
    "from": "ScottOpen",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -34497,6 +33833,41 @@
   },
   {
    "from": "SubprobSet",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -34583,31 +33954,6 @@
   {
    "from": "SubprobSet",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -35262,6 +34608,41 @@
   },
   {
    "from": "SubprobValuation",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -35348,31 +34729,6 @@
   {
    "from": "SubprobValuation",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -37467,6 +36823,41 @@
   },
   {
    "from": "WayBelow",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -37593,31 +36984,6 @@
   {
    "from": "WayBelow",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -40851,6 +40217,66 @@
    "kind": "hard"
   },
   {
+   "from": "cellC::openA.antitone",
+   "to": "cellC",
+   "kind": "subgoal"
+  },
+  {
+   "from": "cellC::openA.mem_A_iff",
+   "to": "cellC",
+   "kind": "subgoal"
+  },
+  {
+   "from": "cellC::openA.mem_A_iff",
+   "to": "cellC::openA.antitone",
+   "kind": "uses"
+  },
+  {
+   "from": "cellC::openA.mem_A_iff",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "uses"
+  },
+  {
+   "from": "cellC::openA.mem_A_iff",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "uses"
+  },
+  {
+   "from": "cellC::openA.mem_B_iff",
+   "to": "cellC",
+   "kind": "subgoal"
+  },
+  {
+   "from": "cellC::openA.mem_B_iff",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "uses"
+  },
+  {
+   "from": "cellC::openA.mem_B_iff",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "uses"
+  },
+  {
+   "from": "cellC::openA.preimage_insert_union",
+   "to": "cellC",
+   "kind": "subgoal"
+  },
+  {
+   "from": "cellC::openA.preimage_inter_eq_B",
+   "to": "cellC",
+   "kind": "subgoal"
+  },
+  {
+   "from": "cellC::openA.sdiff_B_eq_C",
+   "to": "cellC",
+   "kind": "subgoal"
+  },
+  {
+   "from": "cellC::openA.subset_B_of_ssubset",
+   "to": "cellC",
+   "kind": "subgoal"
+  },
+  {
    "from": "cellPushReal",
    "to": "Component1",
    "kind": "hard"
@@ -43102,6 +42528,41 @@
   },
   {
    "from": "diffVal",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -43188,31 +42649,6 @@
   {
    "from": "diffVal",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -43474,6 +42910,11 @@
    "from": "diffVal::diffVal.scott",
    "to": "diffVal",
    "kind": "subgoal"
+  },
+  {
+   "from": "diffVal::diffVal.scott",
+   "to": "preimageUpperScottOpen",
+   "kind": "uses"
   },
   {
    "from": "diffVal::diffVal.strict",
@@ -44152,6 +43593,41 @@
   },
   {
    "from": "dirac",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -44238,31 +43714,6 @@
   {
    "from": "dirac",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -46547,6 +45998,41 @@
   },
   {
    "from": "openA",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -46799,31 +46285,6 @@
    "from": "openA",
    "to": "wTentReal::wTentReal.continuous",
    "kind": "hard"
-  },
-  {
-   "from": "openA::openA.antitone",
-   "to": "openA",
-   "kind": "subgoal"
-  },
-  {
-   "from": "openA::openA.preimage_insert_union",
-   "to": "openA",
-   "kind": "subgoal"
-  },
-  {
-   "from": "openA::openA.preimage_inter_eq_B",
-   "to": "openA",
-   "kind": "subgoal"
-  },
-  {
-   "from": "openA::openA.sdiff_B_eq_C",
-   "to": "openA",
-   "kind": "subgoal"
-  },
-  {
-   "from": "openA::openA.subset_B_of_ssubset",
-   "to": "openA",
-   "kind": "subgoal"
   },
   {
    "from": "openB",
@@ -47243,6 +46704,41 @@
   {
    "from": "openB",
    "to": "cellC",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "cellC::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -48327,6 +47823,41 @@
   },
   {
    "from": "preimageUpperScottOpen",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -48413,31 +47944,6 @@
   {
    "from": "preimageUpperScottOpen",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -49032,6 +48538,41 @@
   },
   {
    "from": "profile",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -49118,31 +48659,6 @@
   {
    "from": "profile",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -49332,6 +48848,11 @@
   },
   {
    "from": "profile::profile.attains_dSup",
+   "to": "preimageUpperScottOpen",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.attains_dSup",
    "to": "profile",
    "kind": "subgoal"
   },
@@ -49341,9 +48862,24 @@
    "kind": "subgoal"
   },
   {
+   "from": "profile::profile.exists_mem_of_dSup",
+   "to": "profile::profile.attains_dSup",
+   "kind": "uses"
+  },
+  {
    "from": "profile::profile.mem_iff",
    "to": "profile",
    "kind": "subgoal"
+  },
+  {
+   "from": "profile::profile.mem_iff",
+   "to": "profile::profile.exists_mem_of_dSup",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.mem_iff",
+   "to": "profile::profile.mono",
+   "kind": "uses"
   },
   {
    "from": "profile::profile.mem_iff",
@@ -49372,8 +48908,18 @@
   },
   {
    "from": "profile::profile.mono",
+   "to": "preimageUpperScottOpen",
+   "kind": "uses"
+  },
+  {
+   "from": "profile::profile.mono",
    "to": "profile",
    "kind": "subgoal"
+  },
+  {
+   "from": "profile::profile.mono",
+   "to": "profile::profile.attains_dSup",
+   "kind": "uses"
   },
   {
    "from": "profile::profile.mono",
@@ -49386,9 +48932,19 @@
    "kind": "subgoal"
   },
   {
+   "from": "profile::profile.not_mem_iff",
+   "to": "profile::profile.exists_mem_of_dSup",
+   "kind": "uses"
+  },
+  {
    "from": "profile::profile.subset_sep",
    "to": "profile",
    "kind": "subgoal"
+  },
+  {
+   "from": "profile::profile.subset_sep",
+   "to": "profileRange::profileRange.mem_iff",
+   "kind": "uses"
   },
   {
    "from": "profileRange",
@@ -49812,6 +49368,41 @@
   },
   {
    "from": "profileRange",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -49898,31 +49489,6 @@
   {
    "from": "profileRange",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -52142,6 +51708,41 @@
   },
   {
    "from": "pushforward",
+   "to": "cellC::openA.antitone",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "cellC::openA.mem_A_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "cellC::openA.mem_B_iff",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "cellC::openA.preimage_insert_union",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "cellC::openA.preimage_inter_eq_B",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "cellC::openA.sdiff_B_eq_C",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "cellC::openA.subset_B_of_ssubset",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
    "to": "cellPushReal",
    "kind": "hard"
   },
@@ -52228,31 +51829,6 @@
   {
    "from": "pushforward",
    "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "openA::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "openA::openA.preimage_insert_union",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "openA::openA.preimage_inter_eq_B",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "openA::openA.sdiff_B_eq_C",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "openA::openA.subset_B_of_ssubset",
    "kind": "hard"
   },
   {
@@ -52474,6 +52050,11 @@
    "from": "pushforward",
    "to": "wTentReal::wTentReal.continuous",
    "kind": "hard"
+  },
+  {
+   "from": "pushforward::pushforward.scott",
+   "to": "preimageUpperScottOpen",
+   "kind": "uses"
   },
   {
    "from": "pushforward::pushforward.scott",
@@ -56504,19 +56085,7 @@
   },
   {
    "from": "ProbValuation",
-   "to": "profile::profile.attains_dSup"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "profile::profile.exists_mem_of_dSup"
-  },
-  {
-   "from": "ProbValuation",
    "to": "profile::profile.mem_iff"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "profile::profile.mono"
   },
   {
    "from": "ProfileData",
@@ -56624,19 +56193,7 @@
   },
   {
    "from": "SubprobValuation",
-   "to": "profile::profile.attains_dSup"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "profile::profile.exists_mem_of_dSup"
-  },
-  {
-   "from": "SubprobValuation",
    "to": "profile::profile.mem_iff"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "profile::profile.mono"
   },
   {
    "from": "SubprobValuation::SubprobSet.closed_dSup",
@@ -56811,6 +56368,46 @@
    "to": "profileRep::profileRep.spec"
   },
   {
+   "from": "cellC::openA.antitone",
+   "to": "cellC"
+  },
+  {
+   "from": "cellC::openA.mem_A_iff",
+   "to": "cellC::openA.antitone"
+  },
+  {
+   "from": "cellC::openA.mem_A_iff",
+   "to": "cellC::openA.sdiff_B_eq_C"
+  },
+  {
+   "from": "cellC::openA.mem_A_iff",
+   "to": "cellC::openA.subset_B_of_ssubset"
+  },
+  {
+   "from": "cellC::openA.mem_B_iff",
+   "to": "cellC::openA.sdiff_B_eq_C"
+  },
+  {
+   "from": "cellC::openA.mem_B_iff",
+   "to": "cellC::openA.subset_B_of_ssubset"
+  },
+  {
+   "from": "cellC::openA.preimage_insert_union",
+   "to": "cellC"
+  },
+  {
+   "from": "cellC::openA.preimage_inter_eq_B",
+   "to": "cellC"
+  },
+  {
+   "from": "cellC::openA.sdiff_B_eq_C",
+   "to": "cellC"
+  },
+  {
+   "from": "cellC::openA.subset_B_of_ssubset",
+   "to": "cellC"
+  },
+  {
    "from": "cellPushReal",
    "to": "indReal"
   },
@@ -56908,19 +56505,7 @@
   },
   {
    "from": "diffVal",
-   "to": "profile::profile.attains_dSup"
-  },
-  {
-   "from": "diffVal",
-   "to": "profile::profile.exists_mem_of_dSup"
-  },
-  {
-   "from": "diffVal",
    "to": "profile::profile.mem_iff"
-  },
-  {
-   "from": "diffVal",
-   "to": "profile::profile.mono"
   },
   {
    "from": "diffVal::diffVal.modular",
@@ -57075,28 +56660,20 @@
    "to": "openB::openB.subset_A"
   },
   {
-   "from": "openA::openA.antitone",
-   "to": "openA"
-  },
-  {
-   "from": "openA::openA.preimage_insert_union",
-   "to": "openA"
-  },
-  {
-   "from": "openA::openA.preimage_inter_eq_B",
-   "to": "openA"
-  },
-  {
-   "from": "openA::openA.sdiff_B_eq_C",
-   "to": "openA"
-  },
-  {
-   "from": "openA::openA.subset_B_of_ssubset",
-   "to": "openA"
+   "from": "openB",
+   "to": "cellC::openA.mem_A_iff"
   },
   {
    "from": "openB",
-   "to": "cellC"
+   "to": "cellC::openA.mem_B_iff"
+  },
+  {
+   "from": "openB",
+   "to": "cellC::openA.preimage_insert_union"
+  },
+  {
+   "from": "openB",
+   "to": "cellC::openA.preimage_inter_eq_B"
   },
   {
    "from": "openB::openB.subset_A",
@@ -57204,23 +56781,7 @@
   },
   {
    "from": "preimageUpperScottOpen",
-   "to": "openA::openA.antitone"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "openA::openA.preimage_insert_union"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "openA::openA.preimage_inter_eq_B"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "openA::openA.sdiff_B_eq_C"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "openA::openA.subset_B_of_ssubset"
+   "to": "openA"
   },
   {
    "from": "profile",
@@ -57232,7 +56793,11 @@
   },
   {
    "from": "profile::profile.exists_mem_of_dSup",
-   "to": "profile"
+   "to": "profile::profile.attains_dSup"
+  },
+  {
+   "from": "profile::profile.mem_iff",
+   "to": "profile::profile.mono"
   },
   {
    "from": "profile::profile.mem_iff",
@@ -57244,11 +56809,11 @@
   },
   {
    "from": "profile::profile.mono",
-   "to": "profile"
+   "to": "profile::profile.attains_dSup"
   },
   {
    "from": "profile::profile.not_mem_iff",
-   "to": "profile"
+   "to": "profile::profile.exists_mem_of_dSup"
   },
   {
    "from": "profile::profile.subset_sep",
@@ -57340,19 +56905,7 @@
   },
   {
    "from": "pushforward",
-   "to": "profile::profile.attains_dSup"
-  },
-  {
-   "from": "pushforward",
-   "to": "profile::profile.exists_mem_of_dSup"
-  },
-  {
-   "from": "pushforward",
    "to": "profile::profile.mem_iff"
-  },
-  {
-   "from": "pushforward",
-   "to": "profile::profile.mono"
   },
   {
    "from": "pushforward::pushforward.scott",
@@ -57474,15 +57027,15 @@
  "difficultyCounts": {
   "open": {
    "T1": 0,
-   "T2": 0,
-   "T3": 2,
-   "T4": 1,
+   "T2": 2,
+   "T3": 0,
+   "T4": 0,
    "T5": 0
   },
   "blocked": {
-   "T1": 51,
+   "T1": 45,
    "T2": 9,
-   "T3": 27,
+   "T3": 26,
    "T4": 8,
    "T5": 0
   }

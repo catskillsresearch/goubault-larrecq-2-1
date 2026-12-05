@@ -88,6 +88,11 @@ VERIFIED: set[str] = {
     "IsSimpleValuation",
     "SubprobValuation",
     "diffVal",
+    "profile",
+    "profileRange",
+    "preimageUpperScottOpen",
+    "openA",
+    "openB",
 }
 
 # Paper labels for modules that carry a numbered result or definition.
