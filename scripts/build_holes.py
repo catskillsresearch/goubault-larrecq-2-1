@@ -112,6 +112,7 @@ VERIFIED: set[str] = {
     "psiBuf",
     "eta",
     "kappa",
+    "rawTerm",
 }
 
 # Paper labels for modules that carry a numbered result or definition.

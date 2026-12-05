@@ -51,9 +51,19 @@ open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
 
-noncomputable def rawTerm {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) : True := sorry
+/-- Raw cell pushforward term `(1 - η) w(r_S) g_* μ_S` (passs1 Layer 5.2). -/
+noncomputable def rawTerm {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (hg : ScottContinuous (f ∘ f)) (μ : ContValuation D) (S : Finset D) : ContValuation D := by
+  classical
+  exact if hfin : μ (P.A S) < ENNReal.ofReal p.K then
+    ContValuation.smul
+      (ENNReal.ofReal ((1 - eta P p) * wTent p (μ (P.A S))))
+      (pushforward (f ∘ f) hg (cellVal P μ S (lt_trans hfin ENNReal.ofReal_lt_top)))
+  else
+    ContValuation.zero
+
 namespace rawTerm
--- associated lemmas postponed
+
 end rawTerm
 
 end GoubaultLarrecq21
