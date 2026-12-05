@@ -4,9 +4,6 @@ Released under Apache 2.0 license as described in the file LICENSE.
 -/
 module
 
-public import Mathlib
-public import GoubaultLarrecq21.TentParams
-public import GoubaultLarrecq21.wTent
 public import GoubaultLarrecq21.psiBuf
 
 @[expose] public section

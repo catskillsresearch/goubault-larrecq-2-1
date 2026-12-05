@@ -4,11 +4,6 @@ Released under Apache 2.0 license as described in the file LICENSE.
 -/
 module
 
-public import Mathlib
-public import GoubaultLarrecq21.ContinuousDcpo
-public import GoubaultLarrecq21.ScottOpen
-public import GoubaultLarrecq21.ContValuation
-public import GoubaultLarrecq21.dirac
 public import GoubaultLarrecq21.IsSimpleValuation
 public import GoubaultLarrecq21.splittingLemmaSimple
 

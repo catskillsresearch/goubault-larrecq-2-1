@@ -4,11 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 -/
 module
 
-public import Mathlib
-public import GoubaultLarrecq21.Dcpo
-public import GoubaultLarrecq21.ScottOpen
 public import GoubaultLarrecq21.ProfileData
-public import GoubaultLarrecq21.profile
 
 @[expose] public section
 

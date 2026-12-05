@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:48:31Z",
+ "updated": "2026-12-05T14:55:44Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
  "sorryCount": 0,
  "counts": {
@@ -198,60 +198,9 @@
    "status": "done",
    "deps": [
     "Component1::component1_square_saturation",
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
     "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
     "sqFamily",
-    "sqFamily::sqFamily.batch_reaching_list",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "sqFamily::sqFamily.batch_reaching_list"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -307,68 +256,18 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "Component1",
     "Component2::cell_dom_aux",
     "Component2::upper_dom_aux",
     "Component2::upper_union_A_subset_of_anchors_mem",
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
     "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "Misc",
-    "ProbValuation",
     "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
     "anchor",
     "anchor::anchor.cell_dom",
     "anchor::anchor.upper_dom",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
     "openB",
-    "preimageUpperScottOpen",
-    "profile",
     "profile::profile.mem_iff",
     "profile::profile.mono",
-    "profileRange",
-    "profileRange::profileRange.mem_iff",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "profileRange::profileRange.mem_iff"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -482,65 +381,10 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "Component1",
-    "Component2",
     "Component3::ScottOpen.upper_preimage",
     "Component3::component3_anchor_dom",
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
     "cellVal",
-    "clamp",
-    "coeffMax",
-    "component3PushforwardSum",
-    "component3Telescoping",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "upperPreimageScottOpen"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -622,75 +466,23 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "Component1",
-    "Component2",
-    "Component3",
     "Component5::active_upperClosure_props",
     "Component5::component5_capacity_and_separation",
     "Component5::component5_finite_separation",
     "Component5::roundGrid_spec",
-    "ContValuation",
     "ContValuation::ContValuation.finsetSum_apply",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
     "anchorBound::anchorBound.apply",
     "anchorBound::anchorBound.le_capacity",
-    "anchorCoeff",
     "anchorCoeff::anchorCoeff.nonneg",
     "approxOp",
     "approxOp::approxOp.apply",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
     "coeffMax",
     "coeffMax::coeffMax.anchorCoeff_le",
-    "diffVal",
-    "dirac",
     "dirac::dirac.apply",
     "dirac::dirac.apply_eq",
-    "eta",
     "eta::eta.one_sub_sq_pos",
     "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "gridVal"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -839,70 +631,9 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "Component1",
-    "Component2",
-    "Component3",
-    "Component5",
     "Component6::component6_scott_continuous",
     "Component6::eval_tendsto_of_dSup",
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "atomAddUpdates",
-    "cellC",
-    "cellPushReal",
-    "cellSelfTaperLe",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "component6ElementaryTransport",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "splittingLemmaSimple",
-    "sqFamily",
-    "upwardMoveUpdates",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "approxOp"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -984,69 +715,15 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "Component1",
     "Component2",
-    "Component3",
-    "Component5",
     "Component6",
     "Component7::TentParams.choose",
     "Component7::component7_batch_reaching",
     "Component7::fin_batch_fs_pushforward_reach",
     "Component7::finset_pos_min_and_max",
     "Component7::single_fs_pushforward_reach",
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
     "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "Misc",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "approxOp"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -1145,8 +822,7 @@
     "Component7::TentParams.choose",
     "Component7::single_fs_pushforward_reach",
     "DirectedHelpers::directedOn_finset_ub",
-    "ScottContinuous::ScottContinuous.comp",
-    "sqFamily::sqFamily.fs"
+    "ScottContinuous::ScottContinuous.comp"
    ],
    "blockers": [],
    "detail": "proved: fin_batch_fs_pushforward_reach — subgoal of Component 7.1b (in Component7) · axioms: propext, Classical.choice, Quot.sound"
@@ -1233,7 +909,6 @@
     "ContValuation::ContValuation.congr_carrier",
     "ContValuation::ContValuation.finsetSum_apply",
     "ContValuation::ContValuation.finsetSum_exists",
-    "Dcpo",
     "ScottOpen",
     "WayBelow::WayBelow.le",
     "WayBelow::WayBelow.le_trans"
@@ -1346,7 +1021,6 @@
    "status": "done",
    "deps": [
     "ContinuousDcpo::WayBelow.interpolation",
-    "Dcpo",
     "WayBelow"
    ],
    "blockers": [],
@@ -1471,7 +1145,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "Dcpo",
     "DirectedHelpers::directedOn_finset_ub",
     "DirectedHelpers::directed_finset_cover_cofinal",
     "DirectedHelpers::directed_subtype_atTop_neBot"
@@ -1584,8 +1257,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
     "Dissection::Dissection.crescent_subset_of_mem",
     "Dissection::Dissection.exists_finsetApprox_gt_on_open",
     "Dissection::Dissection.exists_telescoping_openDiff_gt",
@@ -1608,7 +1279,6 @@
     "Dissection::Dissection.toValuation_le_telescoping",
     "Dissection::Dissection.union_eq_crescent_wayBelow",
     "Dissection::Dissection.wayBelow_subset_of_mem",
-    "ScottOpen",
     "ScottOpen::ScottOpen.finsetUnion_carrier",
     "dirac",
     "openDiff"
@@ -2327,10 +1997,7 @@
     "FPlus::FPlus.cross_transport_comp",
     "FPlus::FPlus.mono",
     "FPlusReal",
-    "TentParams",
-    "clamp",
-    "wTent",
-    "wTentReal"
+    "wTent"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -2466,8 +2133,6 @@
     "FPlusReal::FPlusReal.mono_right",
     "clamp::clamp.mono",
     "clamp::clamp.nonneg",
-    "diffVal::diffVal.mono",
-    "profile::profile.mono",
     "wPlusReal::wPlusReal.mono"
    ],
    "blockers": [],
@@ -2502,9 +2167,7 @@
     "FPlusReal::FPlusReal.mono_left",
     "FPlusReal::FPlusReal.mono_right",
     "FPlusReal::FPlusReal.nonneg",
-    "TentParams",
     "WPlusReal",
-    "wPlusReal",
     "wTentReal"
    ],
    "blockers": [],
@@ -2569,7 +2232,6 @@
    "deps": [
     "FPlusReal::FPlusReal.mono_right",
     "WPlusReal::WPlusReal.convex_upper",
-    "WayBelow::WayBelow.le_trans",
     "wPlusReal::wPlusReal.eq_one_of_ge_a1",
     "wPlusReal::wPlusReal.le_one",
     "wTentReal::wTentReal.antitone_on_Ici_K0",
@@ -2664,7 +2326,6 @@
    "status": "done",
    "deps": [
     "WPlusReal::WPlusReal.eq_zero_of_le_a",
-    "WayBelow::WayBelow.le_trans",
     "wPlusReal::wPlusReal.eq_zero_of_le_a",
     "wTentReal::wTentReal.eq_zero_of_le_a"
    ],
@@ -2789,7 +2450,6 @@
    "status": "done",
    "deps": [
     "WPlusReal::WPlusReal.convex_upper",
-    "openDiff::openDiff.mono_left",
     "wPlusReal::wPlusReal.mono"
    ],
    "blockers": [],
@@ -2878,7 +2538,6 @@
    "status": "done",
    "deps": [
     "ContinuousDcpo",
-    "Dcpo",
     "Dcpo::Dcpo.dSup_le",
     "Dcpo::Dcpo.le_dSup",
     "IsFSDomain::IsFSDomain.closed_under_retract",
@@ -2886,8 +2545,6 @@
     "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet",
     "IsFinitelySeparated",
     "IsFinitelySeparated::IsFinitelySeparated.wayBelow",
-    "ScottContinuous",
-    "WayBelow",
     "WayBelow::WayBelow.le"
    ],
    "blockers": [],
@@ -3000,7 +2657,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "Dcpo",
     "DirectedHelpers",
     "IsFinitelySeparated::IsFinitelySeparated.comp_self",
     "IsFinitelySeparated::IsFinitelySeparated.le_id",
@@ -3119,9 +2775,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
     "Dissection",
     "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
     "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
@@ -3148,11 +2801,7 @@
     "IsSimpleValuation::IsSimpleValuation.toValuation_isSimple",
     "IsSimpleValuation::IsSimpleValuation.total_lt_top",
     "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
-    "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests",
-    "ScottOpen",
-    "WayBelow",
-    "dirac",
-    "openDiff"
+    "IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -4044,20 +3693,8 @@
    "status": "done",
    "deps": [
     "Component1",
-    "Component2",
-    "Component3",
     "Component5",
-    "Component6",
     "Component7",
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
     "Main::DiscreteBool.bernoulli",
     "Main::DiscreteBool.bernoulli_zero",
     "Main::DiscreteBool.scott",
@@ -4085,50 +3722,8 @@
     "Main::subprobRetract_probIncl",
     "Main::subprobRetract_scott",
     "Main::subprob_coe_dSup",
-    "Misc",
     "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "SubprobValuation"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -5005,59 +4600,8 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
     "Misc::mul_log_div_le_sub",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "activeProfiles",
-    "anchor",
-    "anchorBound",
-    "anchorCoeff",
-    "approxOp",
-    "approxOpReal",
-    "cellC",
-    "cellPushReal",
-    "cellVal",
-    "clamp",
-    "coeffMax",
-    "diffVal",
-    "dirac",
-    "eta",
-    "gridMesh",
-    "gridVal",
-    "indReal",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "sqFamily",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "WPlusReal"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -5111,10 +4655,8 @@
    "status": "done",
    "deps": [
     "ContValuation",
-    "Dcpo",
     "Dcpo::Dcpo.dSup_le",
-    "Dcpo::Dcpo.le_dSup",
-    "ScottOpen"
+    "Dcpo::Dcpo.le_dSup"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -5137,37 +4679,13 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
     "ProfileData::ProfileData.B_sub_A",
     "ProfileData::ProfileData.k_eq_profile",
     "ProfileData::ProfileData.mem_R",
     "ProfileData::ProfileData.preimage_insert_union_A",
     "ProfileData::ProfileData.preimage_inter_A_eq_B",
-    "ScottContinuous",
     "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "anchor",
-    "anchor::anchor.cell_dom",
-    "anchor::anchor.upper_dom",
-    "cellC",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward"
+    "profile"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -5386,7 +4904,6 @@
    "deps": [
     "ContinuousDcpo",
     "ContinuousDcpo::WayBelow.interpolation",
-    "Dcpo",
     "DirectedHelpers",
     "DirectedHelpers::directedOn_finset_ub",
     "ScottContinuous",
@@ -5398,7 +4915,6 @@
     "ScottOpen::ScottOpen.preimage_scott",
     "ScottOpen::ScottOpen.union_scott",
     "ScottOpen::ScottOpen.wayBelow_mem",
-    "WayBelow",
     "WayBelow::WayBelow.trans_le"
    ],
    "blockers": [],
@@ -5635,15 +5151,7 @@
    "status": "done",
    "deps": [
     "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet::SubprobSet.isLowerSet",
-    "WayBelow"
+    "SubprobSet::SubprobSet.isLowerSet"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -5695,21 +5203,16 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
     "Dcpo::Dcpo.dSup_le",
     "Dcpo::Dcpo.le_dSup",
     "IsFSDomain",
     "IsSimpleValuation",
     "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
-    "ScottOpen",
     "SubprobSet",
     "SubprobValuation::SubprobSet.closed_dSup",
     "SubprobValuation::SubprobValuation.eq_subtype",
     "SubprobValuation::SubprobValuation.wayBelow_basis",
     "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
-    "WayBelow",
     "WayBelow::WayBelow.le"
    ],
    "blockers": [],
@@ -5853,38 +5356,12 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams::TentParams.K0_lt_K",
     "TentParams::TentParams.K0_pos",
     "TentParams::TentParams.K_pos",
     "TentParams::TentParams.a1_pos",
     "TentParams::TentParams.a_lt_K0",
-    "TentParams::TentParams.a_lt_a1",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward"
+    "TentParams::TentParams.a_lt_a1"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -6078,7 +5555,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "TentParams",
     "WPlusReal::WPlusReal.WPlusReal_at_a1",
     "WPlusReal::WPlusReal.W_minus_w_mul",
     "WPlusReal::WPlusReal.antiderivOn",
@@ -6463,12 +5939,9 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "Dcpo",
     "ProfileData",
-    "ScottOpen",
     "activeProfiles::activeProfiles.mem_iff",
-    "activeProfiles::activeProfiles.upperClosure_props",
-    "profile"
+    "activeProfiles::activeProfiles.upperClosure_props"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -6498,8 +5971,7 @@
    ],
    "status": "done",
    "deps": [
-    "profile::profile.mem_iff",
-    "profileRange::profileRange.mem_iff"
+    "profile::profile.mem_iff"
    ],
    "blockers": [],
    "detail": "proved: activeProfiles.mem_iff — subgoal of activeProfiles (in activeProfiles) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
@@ -6531,9 +6003,7 @@
    "deps": [
     "ProfileData::ProfileData.k_eq_profile",
     "activeProfiles::activeProfiles.mem_iff",
-    "diffVal::diffVal.scott",
-    "profile::profile.attains_dSup",
-    "pushforward::pushforward.scott"
+    "profile::profile.attains_dSup"
    ],
    "blockers": [],
    "detail": "proved: activeProfiles.upperClosure_props — subgoal of activeProfiles (in activeProfiles) · axioms: propext, Classical.choice, Quot.sound"
@@ -6556,35 +6026,14 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
     "anchor::anchor.cell_dom",
     "anchor::anchor.mem_scottOpen_imp_A_sub",
     "anchor::anchor.not_mem_scottOpen_imp_C_disjoint",
     "anchor::anchor.upper_dom",
     "anchor::cell_dom_aux",
     "anchor::upper_dom_aux",
-    "cellC",
-    "diffVal",
-    "dirac",
     "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward"
+    "profileRep"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -6789,52 +6238,13 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
     "activeProfiles",
-    "anchor",
     "anchorBound::anchorBound.apply",
     "anchorBound::anchorBound.apply_eq_sum_active",
     "anchorBound::anchorBound.le_capacity",
     "anchorCoeff",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "coeffMax",
     "component3Telescoping",
-    "diffVal",
-    "dirac",
-    "eta",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "dirac"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -6959,49 +6369,10 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
     "anchorCoeff::anchorCoeff.eq_zero_of_le_a",
     "anchorCoeff::anchorCoeff.nonneg",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "eta",
     "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "rawCoeff"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -7072,7 +6443,6 @@
     "kappa::kappa.nonneg",
     "psiReal::psiReal.nonneg",
     "rawCoeff::rawCoeff.nonneg",
-    "wPlus::wPlus.nonneg",
     "wPlusReal::wPlusReal.nonneg",
     "wTent::wTent.nonneg",
     "wTentReal::wTentReal.nonneg"
@@ -7099,27 +6469,8 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
     "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
     "anchorBound",
-    "anchorCoeff",
     "approxOp::approxOp.apply",
     "approxOp::approxOp.dirac_apply_nonneg",
     "approxOp::approxOp.eq_ofReal_of_finite",
@@ -7141,33 +6492,9 @@
     "approxOp::approxOp.tendsto_on_finset_sum",
     "approxOpReal",
     "atomAddUpdates",
-    "cellC",
-    "cellSelfTaperLe",
-    "cellVal",
-    "clamp",
-    "coeffMax",
     "component3PushforwardSum",
     "component6ElementaryTransport",
-    "diffVal",
-    "dirac",
-    "eta",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "upwardMoveUpdates",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "rawTerm"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -7809,15 +7136,8 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "Dcpo",
-    "FPlus",
     "FPlus::FPlus.cross_transport_comp",
     "FPlus::FPlus.mono",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "TentParams",
     "approxOpReal::approxOpReal.indReal_ffx_le_hS",
     "approxOpReal::approxOpReal.indReal_le_of_le",
     "approxOpReal::approxOpReal.mono_upward_ssubset",
@@ -7830,11 +7150,9 @@
     "cellPushReal::cellPushReal.bounds",
     "cellSelfTaperLe",
     "cellSelfTaperLe::cell_self_taper_le",
-    "indReal",
     "indReal::indReal.nonneg",
     "psiBuf",
     "upwardMoveUpdates",
-    "wTent",
     "wTent::wTent.nonneg"
    ],
    "blockers": [],
@@ -8065,21 +7383,12 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "Dcpo",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
     "atomAddUpdates::A_lt_top_of_univ_lt",
     "atomAddUpdates::atom_add_updates",
     "atomAddUpdates::cellVal_le_atom_add",
     "atomAddUpdates::diffVal_le_atom_add",
     "atomAddUpdates::profile_mass_le_atom_add",
-    "cellPushReal",
-    "cellVal",
-    "diffVal",
-    "dirac",
-    "pushforward"
+    "cellPushReal"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -8233,32 +7542,13 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
     "cellC::openA.antitone",
     "cellC::openA.preimage_insert_union",
     "cellC::openA.preimage_inter_eq_B",
     "cellC::openA.sdiff_B_eq_C",
     "cellC::openA.subset_B_of_ssubset",
-    "diffVal",
-    "dirac",
-    "openA",
     "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
+    "profileRange"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -8425,19 +7715,12 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "Dcpo",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
     "cellPushReal::cellPushReal.bounds",
     "cellPushReal::cellPushReal.le_mass_mul_ind",
     "cellPushReal::cellPushReal.nonneg",
     "cellPushReal::cellPushReal.pushforward_eq_ofReal",
     "cellVal",
-    "dirac",
-    "indReal",
-    "pushforward"
+    "indReal"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -8581,10 +7864,8 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "TentParams",
     "cellSelfTaperLe::cell_self_taper_le",
-    "psiBuf",
-    "wTent"
+    "psiBuf"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -8638,34 +7919,13 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
     "ProfileData",
     "ProfileData::ProfileData.B_sub_A",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "anchor",
-    "cellC",
     "cellVal::anchor_dom",
     "cellVal::cellVal.le_A",
     "cellVal::cellVal.univ",
     "diffVal",
     "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
     "pushforward"
    ],
    "blockers": [],
@@ -8778,24 +8038,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
     "clamp::clamp.clamp_eq_of_ofReal_le",
     "clamp::clamp.continuous",
     "clamp::clamp.le_of_le_ofReal",
@@ -8803,16 +8045,7 @@
     "clamp::clamp.mono",
     "clamp::clamp.nonneg",
     "clamp::clamp.ofReal",
-    "clamp::clamp.ofReal_le",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "pushforward"
+    "clamp::clamp.ofReal_le"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -8951,9 +8184,7 @@
    ],
    "status": "done",
    "deps": [
-    "clamp::clamp.min_ofReal_ne_top",
-    "diffVal::diffVal.mono",
-    "profile::profile.mono"
+    "clamp::clamp.min_ofReal_ne_top"
    ],
    "blockers": [],
    "detail": "proved: clamp.mono — subgoal of clamp (in clamp) · axioms: propext, Classical.choice, Quot.sound"
@@ -9062,49 +8293,8 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
     "anchorCoeff",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "coeffMax::coeffMax.anchorCoeff_le",
-    "diffVal",
-    "dirac",
-    "eta",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "rawCoeff",
-    "rawTerm",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "coeffMax::coeffMax.anchorCoeff_le"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -9157,13 +8347,8 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "Dcpo",
-    "ProfileData",
-    "ScottOpen",
     "cellVal",
     "component3PushforwardSum::component3_pushforward_sum",
-    "pushforward",
     "telescopingInter"
    ],
    "blockers": [],
@@ -9218,9 +8403,7 @@
    "status": "done",
    "deps": [
     "ContValuation",
-    "Dcpo",
     "ProfileData",
-    "ScottOpen",
     "component3Telescoping::component3_telescoping",
     "telescopingInter"
    ],
@@ -9275,10 +8458,7 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
     "IsSimpleValuation",
-    "ScottOpen",
     "component6ElementaryTransport::component6ElementaryTransport.castAdd_ne_natAdd",
     "component6ElementaryTransport::component6ElementaryTransport.edge_index_eq",
     "component6ElementaryTransport::component6ElementaryTransport.edge_lt_final",
@@ -9299,7 +8479,6 @@
     "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_atom",
     "component6ElementaryTransport::component6ElementaryTransport.weightAfter_succ_edge",
     "component6ElementaryTransport::component6_elementary_transport",
-    "dirac",
     "splittingLemmaSimple"
    ],
    "blockers": [],
@@ -9929,8 +9108,6 @@
    "status": "done",
    "deps": [
     "ContValuation",
-    "Dcpo",
-    "ScottOpen",
     "diffVal::diffVal.modular",
     "diffVal::diffVal.mono",
     "diffVal::diffVal.scott",
@@ -10074,10 +9251,6 @@
    "status": "done",
    "deps": [
     "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "ScottOpen",
-    "WayBelow",
     "dirac::dirac.apply",
     "dirac::dirac.apply_eq",
     "dirac::dirac.directed_image",
@@ -10399,47 +9572,12 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
     "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
     "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
     "eta::eta.nonneg",
     "eta::eta.one_sub_pos",
     "eta::eta.one_sub_sq_pos",
-    "eta::eta.pos_of_nonempty",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "eta::eta.pos_of_nonempty"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -10468,15 +9606,7 @@
     "Quot.sound"
    ],
    "status": "done",
-   "deps": [
-    "FPlusReal::FPlusReal.nonneg",
-    "clamp::clamp.nonneg",
-    "psiReal::psiReal.nonneg",
-    "wPlus::wPlus.nonneg",
-    "wPlusReal::wPlusReal.nonneg",
-    "wTent::wTent.nonneg",
-    "wTentReal::wTentReal.nonneg"
-   ],
+   "deps": [],
    "blockers": [],
    "detail": "proved: eta.nonneg — subgoal of eta (in eta) · axioms: propext, Classical.choice, Quot.sound"
   },
@@ -10634,9 +9764,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "Dcpo",
-    "ProfileData",
-    "TentParams",
     "eta",
     "gridMesh::gridMesh.pos"
    ],
@@ -10691,12 +9818,8 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "Dcpo",
     "ProfileData",
-    "ScottOpen",
     "dirac",
-    "gridMesh",
     "gridVal::gridVal.apply_eq_sum_Jplus"
    ],
    "blockers": [],
@@ -10750,8 +9873,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "Dcpo",
-    "ScottOpen",
     "dirac",
     "indReal::indReal.dirac_apply_eq",
     "indReal::indReal.nonneg"
@@ -10834,47 +9955,12 @@
    "status": "done",
    "deps": [
     "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
     "eta",
     "kappa::kappa.eq_zero_of_le_a",
     "kappa::kappa.le_cap",
     "kappa::kappa.le_linear",
     "kappa::kappa.nonneg",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "psiBuf"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -11011,7 +10097,6 @@
     "eta::eta.one_sub_pos",
     "psiBuf::psiBuf.bound",
     "psiReal::psiReal.nonneg",
-    "wPlus::wPlus.nonneg",
     "wPlusReal::wPlusReal.nonneg",
     "wTent::wTent.nonneg",
     "wTentReal::wTentReal.nonneg"
@@ -11036,25 +10121,7 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "diffVal",
-    "dirac",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
+    "preimageUpperScottOpen"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -11077,27 +10144,8 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "diffVal",
-    "dirac",
     "openA",
-    "openB::openB.subset_A",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
+    "openB::openB.subset_A"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -11149,8 +10197,6 @@
    "status": "done",
    "deps": [
     "ContValuation",
-    "Dcpo",
-    "ScottOpen",
     "openDiff::openDiff.add_split",
     "openDiff::openDiff.boolean_atoms_sum",
     "openDiff::openDiff.boolean_atoms_sum_finset",
@@ -11511,28 +10557,10 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
     "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "diffVal",
-    "diffVal::diffVal.scott",
-    "dirac",
     "profile",
     "profile::profile.attains_dSup",
-    "profile::profile.mono",
-    "profileRange",
-    "pushforward",
-    "pushforward::pushforward.scott"
+    "profile::profile.mono"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -11555,28 +10583,14 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
     "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
     "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "diffVal",
-    "dirac",
     "profile::profile.attains_dSup",
     "profile::profile.exists_mem_of_dSup",
     "profile::profile.mem_iff",
     "profile::profile.mono",
     "profile::profile.not_mem_iff",
-    "profile::profile.subset_sep",
-    "pushforward"
+    "profile::profile.subset_sep"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -11698,7 +10712,6 @@
    ],
    "status": "done",
    "deps": [
-    "diffVal::diffVal.mono",
     "profile::profile.mem_iff"
    ],
    "blockers": [],
@@ -11782,24 +10795,8 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "diffVal",
-    "dirac",
     "profile",
-    "profileRange::profileRange.mem_iff",
-    "pushforward"
+    "profileRange::profileRange.mem_iff"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -11853,30 +10850,9 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "cellC",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
     "profileRange",
     "profileRange::profileRange.mem_iff",
-    "profileRep::profileRep.spec",
-    "pushforward"
+    "profileRep::profileRep.spec"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -11929,47 +10905,13 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
     "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
-    "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
     "psiBuf::TentParams.zero_le_a_vanishes",
     "psiBuf::psiBuf.bound",
     "psiBuf::psiBuf.continuous",
     "psiBuf::psiBuf.mono",
     "psiBuf::psiBuf.self_taper_comp",
-    "psiReal",
-    "pushforward",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "psiReal"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -12074,7 +11016,6 @@
     "WPlusReal::WPlusReal.continuous",
     "clamp::clamp.continuous",
     "psiReal::psiReal.continuous",
-    "wPlus::wPlus.continuous",
     "wPlusReal::wPlusReal.continuous",
     "wTent::wTent.continuous",
     "wTentReal::wTentReal.continuous"
@@ -12109,8 +11050,6 @@
    "deps": [
     "FPlus::FPlus.mono",
     "clamp::clamp.mono",
-    "diffVal::diffVal.mono",
-    "profile::profile.mono",
     "psiReal::psiReal.mono",
     "wPlusReal::wPlusReal.mono"
    ],
@@ -12168,7 +11107,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "TentParams",
     "WPlusReal",
     "psiReal::psiReal.continuous",
     "psiReal::psiReal.eq_cap_of_K_le",
@@ -12391,8 +11329,6 @@
    ],
    "status": "done",
    "deps": [
-    "diffVal::diffVal.mono",
-    "profile::profile.mono",
     "wPlusReal::wPlusReal.mono"
    ],
    "blockers": [],
@@ -12492,9 +11428,6 @@
    "status": "done",
    "deps": [
     "ContValuation",
-    "Dcpo",
-    "ScottContinuous",
-    "ScottOpen",
     "pushforward::pushforward.add",
     "pushforward::pushforward.apply_eq_of_forall_eq",
     "pushforward::pushforward.le_apply_of_forall_le",
@@ -12634,11 +11567,6 @@
    "status": "done",
    "deps": [
     "ContValuation",
-    "Dcpo",
-    "FPlus",
-    "ProfileData",
-    "ScottOpen",
-    "TentParams",
     "eta",
     "psiBuf",
     "rawCoeff::rawCoeff.eq_zero_of_le_a",
@@ -12780,7 +11708,6 @@
     "eta::eta.nonneg",
     "eta::eta.one_sub_pos",
     "psiReal::psiReal.nonneg",
-    "wPlus::wPlus.nonneg",
     "wPlusReal::wPlusReal.nonneg",
     "wTent::wTent.nonneg",
     "wTentReal::wTentReal.nonneg"
@@ -12806,48 +11733,10 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "FPlus",
-    "FPlusReal",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "TentParams",
-    "WPlusReal",
-    "WayBelow",
-    "anchor",
-    "cellC",
     "cellVal",
-    "clamp",
-    "diffVal",
-    "dirac",
-    "eta",
-    "kappa",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "profileRep",
-    "psiBuf",
-    "psiReal",
-    "pushforward",
     "rawCoeff",
     "rawTerm::rawTerm.apply_of_lt_K",
-    "rawTerm::rawTerm.le_anchor",
-    "wPlus",
-    "wPlusReal",
-    "wTent",
-    "wTentReal"
+    "rawTerm::rawTerm.le_anchor"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
@@ -12932,9 +11821,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContinuousDcpo",
-    "Dcpo",
-    "ScottOpen",
     "dirac",
     "splittingLemmaSimple::splittingLemmaSimple.demand_mono",
     "splittingLemmaSimple::splittingLemmaSimple.hall_after_slack_push",
@@ -13393,9 +12279,7 @@
    "status": "done",
    "deps": [
     "ContinuousDcpo",
-    "Dcpo",
     "IsFinitelySeparated",
-    "WayBelow",
     "sqFamily::sqFamily.batch_reaching_list",
     "sqFamily::sqFamily.directed",
     "sqFamily::sqFamily.dominated_pair",
@@ -13597,9 +12481,7 @@
    "status": "done",
    "deps": [
     "ContValuation",
-    "Dcpo",
     "ProfileData",
-    "ScottOpen",
     "ennrealEqAddTsubOfAddEq",
     "finsetExistsMinimalSubset",
     "telescopingInter::telescoping_inter",
@@ -13662,7 +12544,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "Dcpo",
     "ProfileData",
     "upperEraseMinimalProps::upper_erase_minimal_props"
    ],
@@ -13714,10 +12595,7 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "Dcpo",
     "ProfileData",
-    "ScottOpen",
-    "profile",
     "upperPreimageScottOpen::upper_preimage_scottOpen"
    ],
    "blockers": [],
@@ -13750,9 +12628,7 @@
    "deps": [
     "ProfileData::ProfileData.k_eq_profile",
     "ProfileData::ProfileData.mem_R",
-    "diffVal::diffVal.scott",
-    "profile::profile.attains_dSup",
-    "pushforward::pushforward.scott"
+    "profile::profile.attains_dSup"
    ],
    "blockers": [],
    "detail": "proved: upper_preimage_scottOpen — subgoal of Component 3 (in upperPreimageScottOpen) · axioms: propext, Classical.choice, Quot.sound"
@@ -13774,20 +12650,7 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "ContValuation",
-    "Dcpo",
-    "ProfileData",
-    "ScottContinuous",
-    "ScottOpen",
-    "anchor",
     "cellPushReal",
-    "cellVal",
-    "diffVal",
-    "dirac",
-    "ennrealEqAddTsubOfAddEq",
-    "indReal",
-    "profileRep",
-    "pushforward",
     "upwardMoveUpdates::A_lt_top_of_univ_lt",
     "upwardMoveUpdates::A_sub_A_of_subset",
     "upwardMoveUpdates::ENNReal_add_cancel_sandwich",
@@ -15081,7 +13944,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "TentParams",
     "clamp",
     "wPlus::wPlus.continuous",
     "wPlus::wPlus.eq_one_on_plateau",
@@ -15535,8 +14397,6 @@
    ],
    "status": "done",
    "deps": [
-    "diffVal::diffVal.mono",
-    "profile::profile.mono",
     "wPlusReal::wPlusReal.eq_log_of_mem_Ioo",
     "wPlusReal::wPlusReal.eq_one_of_gt_a1",
     "wPlusReal::wPlusReal.eq_zero_of_le_a",
@@ -15592,7 +14452,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "TentParams",
     "clamp",
     "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
     "wTent::wTent.continuous",
@@ -15804,7 +14663,6 @@
    "kind": "goal",
    "status": "done",
    "deps": [
-    "TentParams",
     "wPlusReal",
     "wTentReal::wTentReal.a1_le_K0",
     "wTentReal::wTentReal.antitone_on_Ici_K0",
@@ -16283,31 +15141,6 @@
  "edges": [
   {
    "from": "Component1",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "Component1",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "Component1",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "Component1",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "Component1",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "Component1",
    "to": "Main",
    "kind": "hard"
   },
@@ -16323,27 +15156,7 @@
   },
   {
    "from": "Component2",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "Component2",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "Component2",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "Component2",
    "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "Component2",
-   "to": "Main",
    "kind": "hard"
   },
   {
@@ -16362,26 +15175,6 @@
    "kind": "subgoal"
   },
   {
-   "from": "Component3",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "Component3",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "Component3",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "Component3",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
    "from": "Component3::ScottOpen.upper_preimage",
    "to": "Component3",
    "kind": "subgoal"
@@ -16390,16 +15183,6 @@
    "from": "Component3::component3_anchor_dom",
    "to": "Component3",
    "kind": "subgoal"
-  },
-  {
-   "from": "Component5",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "Component5",
-   "to": "Component7",
-   "kind": "hard"
   },
   {
    "from": "Component5",
@@ -16444,11 +15227,6 @@
   {
    "from": "Component6",
    "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "Component6",
-   "to": "Main",
    "kind": "hard"
   },
   {
@@ -16533,62 +15311,7 @@
   },
   {
    "from": "ContValuation",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "Dissection",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "IsSimpleValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "ProbValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "ProfileData",
    "kind": "hard"
   },
   {
@@ -16598,82 +15321,7 @@
   },
   {
    "from": "ContValuation",
-   "to": "SubprobValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "approxOpReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "atomAddUpdates",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "cellPushReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "component3PushforwardSum",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "component3Telescoping",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "component6ElementaryTransport",
    "kind": "hard"
   },
   {
@@ -16688,57 +15336,12 @@
   },
   {
    "from": "ContValuation",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "kappa",
    "kind": "hard"
   },
   {
    "from": "ContValuation",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "openDiff",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "psiBuf",
    "kind": "hard"
   },
   {
@@ -16753,17 +15356,7 @@
   },
   {
    "from": "ContValuation",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "telescopingInter",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "upwardMoveUpdates",
    "kind": "hard"
   },
   {
@@ -16933,187 +15526,12 @@
   },
   {
    "from": "ContinuousDcpo",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "Dissection",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
    "to": "IsFSDomain",
    "kind": "hard"
   },
   {
    "from": "ContinuousDcpo",
-   "to": "IsSimpleValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
    "to": "ScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "SubprobSet",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "SubprobValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "component6ElementaryTransport",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "dirac",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "splittingLemmaSimple",
    "kind": "hard"
   },
   {
@@ -17158,302 +15576,12 @@
   },
   {
    "from": "Dcpo",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "ContValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "ContinuousDcpo",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "DirectedHelpers",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "IsFSDomain",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "IsFinitelySeparated",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "IsSimpleValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "ProbValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
    "to": "ScottContinuous",
    "kind": "hard"
   },
   {
    "from": "Dcpo",
-   "to": "ScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "SubprobSet",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "SubprobValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
    "to": "WayBelow",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "activeProfiles",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "approxOpReal",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "atomAddUpdates",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "cellPushReal",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "component3PushforwardSum",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "component3Telescoping",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "dirac",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "indReal",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "openDiff",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "pushforward",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "splittingLemmaSimple",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "sqFamily",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "telescopingInter",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "upperEraseMinimalProps",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "upperPreimageScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "upwardMoveUpdates",
    "kind": "hard"
   },
   {
@@ -17568,52 +15696,7 @@
   },
   {
    "from": "DirectedHelpers",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
    "to": "IsFinitelySeparated",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "ProfileData",
    "kind": "hard"
   },
   {
@@ -17623,102 +15706,7 @@
   },
   {
    "from": "DirectedHelpers",
-   "to": "SubprobSet",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
    "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -18163,92 +16151,7 @@
   },
   {
    "from": "FPlus",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "approxOpReal",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
    "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlus",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -18338,87 +16241,7 @@
   },
   {
    "from": "FPlusReal",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
    "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "FPlusReal",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -18588,11 +16411,6 @@
   },
   {
    "from": "FPlusReal::FPlusReal.nonneg",
-   "to": "eta::eta.nonneg",
-   "kind": "uses"
-  },
-  {
-   "from": "FPlusReal::FPlusReal.nonneg",
    "to": "kappa::kappa.nonneg",
    "kind": "uses"
   },
@@ -18608,147 +16426,12 @@
   },
   {
    "from": "IsFSDomain",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
    "to": "Component7",
    "kind": "hard"
   },
   {
    "from": "IsFSDomain",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "SubprobSet",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
    "to": "SubprobValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -18788,152 +16471,12 @@
   },
   {
    "from": "IsFinitelySeparated",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
    "to": "Component2",
    "kind": "hard"
   },
   {
    "from": "IsFinitelySeparated",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
    "to": "IsFSDomain",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "SubprobSet",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -18988,72 +16531,7 @@
   },
   {
    "from": "IsSimpleValuation",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
    "to": "SubprobValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "anchorCoeff",
    "kind": "hard"
   },
   {
@@ -19063,77 +16541,7 @@
   },
   {
    "from": "IsSimpleValuation",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
    "to": "component6ElementaryTransport",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -19847,228 +17255,18 @@
    "kind": "uses"
   },
   {
-   "from": "Misc",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "Misc",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "Misc",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "Misc",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "Misc",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "Misc",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "Misc",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
    "from": "Misc::mul_log_div_le_sub",
    "to": "Misc",
    "kind": "subgoal"
   },
   {
    "from": "ProbValuation",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
    "to": "Main",
    "kind": "hard"
   },
   {
    "from": "ProfileData",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "TentParams",
+   "to": "Component2",
    "kind": "hard"
   },
   {
@@ -20078,52 +17276,7 @@
   },
   {
    "from": "ProfileData",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "approxOpReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "atomAddUpdates",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "cellPushReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
    "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "component3PushforwardSum",
    "kind": "hard"
   },
   {
@@ -20138,32 +17291,7 @@
   },
   {
    "from": "ProfileData",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
    "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -20179,11 +17307,6 @@
   {
    "from": "ProfileData",
    "to": "upperPreimageScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "ProfileData",
-   "to": "upwardMoveUpdates",
    "kind": "hard"
   },
   {
@@ -20298,57 +17421,7 @@
   },
   {
    "from": "ScottContinuous",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "IsFSDomain",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
    "to": "IsFinitelySeparated",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "ProfileData",
    "kind": "hard"
   },
   {
@@ -20358,127 +17431,7 @@
   },
   {
    "from": "ScottContinuous",
-   "to": "SubprobSet",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "approxOpReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "atomAddUpdates",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "cellPushReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
    "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "pushforward",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "upwardMoveUpdates",
    "kind": "hard"
   },
   {
@@ -20518,62 +17471,7 @@
   },
   {
    "from": "ScottOpen",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
    "to": "ContValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "Dissection",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "IsSimpleValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "ProbValuation",
    "kind": "hard"
   },
   {
@@ -20583,197 +17481,7 @@
   },
   {
    "from": "ScottOpen",
-   "to": "SubprobSet",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "SubprobValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "activeProfiles",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "approxOpReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "atomAddUpdates",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "cellPushReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "component3PushforwardSum",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "component3Telescoping",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "component6ElementaryTransport",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "diffVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "dirac",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "gridVal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "indReal",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "openDiff",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
    "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "pushforward",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "splittingLemmaSimple",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "telescopingInter",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "upperPreimageScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "upwardMoveUpdates",
    "kind": "hard"
   },
   {
@@ -20998,147 +17706,7 @@
   },
   {
    "from": "SubprobSet",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
    "to": "SubprobValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -21158,142 +17726,7 @@
   },
   {
    "from": "SubprobValuation",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
    "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -21338,147 +17771,12 @@
   },
   {
    "from": "TentParams",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "WPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "approxOpReal",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "cellSelfTaperLe",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
    "to": "eta",
    "kind": "hard"
   },
   {
    "from": "TentParams",
-   "to": "gridMesh",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "wPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
    "to": "wPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "wTent",
-   "kind": "hard"
-  },
-  {
-   "from": "TentParams",
-   "to": "wTentReal",
    "kind": "hard"
   },
   {
@@ -21628,42 +17926,7 @@
   },
   {
    "from": "WPlusReal",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
    "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "Main",
    "kind": "hard"
   },
   {
@@ -21673,47 +17936,7 @@
   },
   {
    "from": "WPlusReal",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
    "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "WPlusReal",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -21878,187 +18101,12 @@
   },
   {
    "from": "WayBelow",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
    "to": "ContinuousDcpo",
    "kind": "hard"
   },
   {
    "from": "WayBelow",
-   "to": "IsFSDomain",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
    "to": "IsFinitelySeparated",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "IsSimpleValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "ScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "SubprobSet",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "SubprobValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "dirac",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "sqFamily",
    "kind": "hard"
   },
   {
@@ -22198,16 +18246,6 @@
   },
   {
    "from": "WayBelow::WayBelow.le_trans",
-   "to": "FPlusReal::FPlusReal.cross_transport",
-   "kind": "uses"
-  },
-  {
-   "from": "WayBelow::WayBelow.le_trans",
-   "to": "FPlusReal::FPlusReal.eq_zero_of_le_a",
-   "kind": "uses"
-  },
-  {
-   "from": "WayBelow::WayBelow.le_trans",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests",
    "kind": "uses"
   },
@@ -22293,46 +18331,6 @@
   },
   {
    "from": "activeProfiles",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "activeProfiles",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -22363,117 +18361,12 @@
   },
   {
    "from": "anchor",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
    "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "anchor",
-   "to": "upwardMoveUpdates",
    "kind": "hard"
   },
   {
    "from": "anchor::anchor.cell_dom",
    "to": "Component2",
-   "kind": "uses"
-  },
-  {
-   "from": "anchor::anchor.cell_dom",
-   "to": "ProfileData",
    "kind": "uses"
   },
   {
@@ -22504,11 +18397,6 @@
   {
    "from": "anchor::anchor.upper_dom",
    "to": "Component2",
-   "kind": "uses"
-  },
-  {
-   "from": "anchor::anchor.upper_dom",
-   "to": "ProfileData",
    "kind": "uses"
   },
   {
@@ -22550,46 +18438,6 @@
    "from": "anchor::upper_dom_aux",
    "to": "anchor::anchor.upper_dom",
    "kind": "uses"
-  },
-  {
-   "from": "anchorBound",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorBound",
-   "to": "Misc",
-   "kind": "hard"
   },
   {
    "from": "anchorBound",
@@ -22663,52 +18511,7 @@
   },
   {
    "from": "anchorCoeff",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
    "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "anchorCoeff",
-   "to": "approxOp",
    "kind": "hard"
   },
   {
@@ -22743,21 +18546,6 @@
   },
   {
    "from": "approxOp",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
    "to": "Component5",
    "kind": "hard"
   },
@@ -22769,16 +18557,6 @@
   {
    "from": "approxOp",
    "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOp",
-   "to": "Misc",
    "kind": "hard"
   },
   {
@@ -23038,46 +18816,6 @@
   },
   {
    "from": "approxOpReal",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "approxOpReal",
    "to": "approxOp",
    "kind": "hard"
   },
@@ -23148,11 +18886,6 @@
   },
   {
    "from": "atomAddUpdates",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "atomAddUpdates",
    "to": "approxOp",
    "kind": "hard"
   },
@@ -23207,116 +18940,6 @@
    "kind": "uses"
   },
   {
-   "from": "cellC",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "cellC",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
    "from": "cellC::openA.antitone",
    "to": "cellC",
    "kind": "subgoal"
@@ -23340,46 +18963,6 @@
    "from": "cellC::openA.subset_B_of_ssubset",
    "to": "cellC",
    "kind": "subgoal"
-  },
-  {
-   "from": "cellPushReal",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "cellPushReal",
-   "to": "Misc",
-   "kind": "hard"
   },
   {
    "from": "cellPushReal",
@@ -23450,16 +19033,6 @@
    "from": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
    "to": "cellPushReal",
    "kind": "subgoal"
-  },
-  {
-   "from": "cellSelfTaperLe",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "cellSelfTaperLe",
-   "to": "approxOp",
-   "kind": "hard"
   },
   {
    "from": "cellSelfTaperLe",
@@ -23488,67 +19061,7 @@
   },
   {
    "from": "cellVal",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
    "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "atomAddUpdates",
    "kind": "hard"
   },
   {
@@ -23558,42 +19071,12 @@
   },
   {
    "from": "cellVal",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
    "to": "component3PushforwardSum",
    "kind": "hard"
   },
   {
    "from": "cellVal",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
    "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "cellVal",
-   "to": "upwardMoveUpdates",
    "kind": "hard"
   },
   {
@@ -23660,91 +19143,6 @@
    "from": "cellVal::cellVal.univ",
    "to": "cellVal::anchor_dom",
    "kind": "uses"
-  },
-  {
-   "from": "clamp",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "clamp",
-   "to": "rawTerm",
-   "kind": "hard"
   },
   {
    "from": "clamp",
@@ -23863,11 +19261,6 @@
   },
   {
    "from": "clamp::clamp.nonneg",
-   "to": "eta::eta.nonneg",
-   "kind": "uses"
-  },
-  {
-   "from": "clamp::clamp.nonneg",
    "to": "kappa::kappa.nonneg",
    "kind": "uses"
   },
@@ -23928,52 +19321,7 @@
   },
   {
    "from": "coeffMax",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
    "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "coeffMax",
-   "to": "approxOp",
    "kind": "hard"
   },
   {
@@ -23993,11 +19341,6 @@
   },
   {
    "from": "component3PushforwardSum",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "component3PushforwardSum",
    "to": "approxOp",
    "kind": "hard"
   },
@@ -24013,11 +19356,6 @@
   },
   {
    "from": "component3Telescoping",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "component3Telescoping",
    "to": "anchorBound",
    "kind": "hard"
   },
@@ -24030,11 +19368,6 @@
    "from": "component3Telescoping::component3_telescoping",
    "to": "component3Telescoping",
    "kind": "subgoal"
-  },
-  {
-   "from": "component6ElementaryTransport",
-   "to": "Component6",
-   "kind": "hard"
   },
   {
    "from": "component6ElementaryTransport",
@@ -24303,152 +19636,7 @@
   },
   {
    "from": "diffVal",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "atomAddUpdates",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
    "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "upwardMoveUpdates",
    "kind": "hard"
   },
   {
@@ -24458,17 +19646,7 @@
   },
   {
    "from": "diffVal::diffVal.mono",
-   "to": "FPlus::FPlus.mono",
-   "kind": "uses"
-  },
-  {
-   "from": "diffVal::diffVal.mono",
    "to": "approxOp::approxOp.mono",
-   "kind": "uses"
-  },
-  {
-   "from": "diffVal::diffVal.mono",
-   "to": "clamp::clamp.mono",
    "kind": "uses"
   },
   {
@@ -24482,49 +19660,14 @@
    "kind": "uses"
   },
   {
-   "from": "diffVal::diffVal.mono",
-   "to": "profile::profile.mono",
-   "kind": "uses"
-  },
-  {
-   "from": "diffVal::diffVal.mono",
-   "to": "psiBuf::psiBuf.mono",
-   "kind": "uses"
-  },
-  {
-   "from": "diffVal::diffVal.mono",
-   "to": "psiReal::psiReal.mono",
-   "kind": "uses"
-  },
-  {
-   "from": "diffVal::diffVal.mono",
-   "to": "wPlusReal::wPlusReal.mono",
-   "kind": "uses"
-  },
-  {
    "from": "diffVal::diffVal.scott",
    "to": "Main::DiscreteBool.scott",
    "kind": "uses"
   },
   {
    "from": "diffVal::diffVal.scott",
-   "to": "activeProfiles::activeProfiles.upperClosure_props",
-   "kind": "uses"
-  },
-  {
-   "from": "diffVal::diffVal.scott",
    "to": "diffVal",
    "kind": "subgoal"
-  },
-  {
-   "from": "diffVal::diffVal.scott",
-   "to": "preimageUpperScottOpen",
-   "kind": "uses"
-  },
-  {
-   "from": "diffVal::diffVal.scott",
-   "to": "upperPreimageScottOpen::upper_preimage_scottOpen",
-   "kind": "uses"
   },
   {
    "from": "diffVal::diffVal.strict",
@@ -24533,67 +19676,7 @@
   },
   {
    "from": "dirac",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
    "to": "Dissection",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "IsSimpleValuation",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "anchor",
    "kind": "hard"
   },
   {
@@ -24603,52 +19686,7 @@
   },
   {
    "from": "dirac",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "atomAddUpdates",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "cellPushReal",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
    "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "component6ElementaryTransport",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "eta",
    "kind": "hard"
   },
   {
@@ -24663,57 +19701,7 @@
   },
   {
    "from": "dirac",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
    "to": "splittingLemmaSimple",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "upwardMoveUpdates",
    "kind": "hard"
   },
   {
@@ -24902,11 +19890,6 @@
    "kind": "hard"
   },
   {
-   "from": "ennrealEqAddTsubOfAddEq",
-   "to": "upwardMoveUpdates",
-   "kind": "hard"
-  },
-  {
    "from": "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq",
    "to": "ennrealEqAddTsubOfAddEq",
    "kind": "subgoal"
@@ -24915,66 +19898,6 @@
    "from": "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq",
    "to": "telescopingInter::telescoping_inter",
    "kind": "uses"
-  },
-  {
-   "from": "eta",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "coeffMax",
-   "kind": "hard"
   },
   {
    "from": "eta",
@@ -24989,11 +19912,6 @@
   {
    "from": "eta",
    "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "eta",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -25133,47 +20051,7 @@
   },
   {
    "from": "gridMesh",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
    "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "gridMesh",
-   "to": "gridVal",
    "kind": "hard"
   },
   {
@@ -25188,42 +20066,7 @@
   },
   {
    "from": "gridVal",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal",
    "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "gridVal",
-   "to": "Misc",
    "kind": "hard"
   },
   {
@@ -25238,57 +20081,7 @@
   },
   {
    "from": "indReal",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "approxOpReal",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
    "to": "cellPushReal",
-   "kind": "hard"
-  },
-  {
-   "from": "indReal",
-   "to": "upwardMoveUpdates",
    "kind": "hard"
   },
   {
@@ -25333,67 +20126,7 @@
   },
   {
    "from": "kappa",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
    "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "kappa",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -25448,102 +20181,7 @@
   },
   {
    "from": "openA",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
    "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "kappa",
    "kind": "hard"
   },
   {
@@ -25552,133 +20190,13 @@
    "kind": "hard"
   },
   {
-   "from": "openA",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
    "from": "openB",
    "to": "Component2",
    "kind": "hard"
   },
   {
    "from": "openB",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
    "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -25689,11 +20207,6 @@
   {
    "from": "openDiff",
    "to": "Dissection",
-   "kind": "hard"
-  },
-  {
-   "from": "openDiff",
-   "to": "IsSimpleValuation",
    "kind": "hard"
   },
   {
@@ -25813,11 +20326,6 @@
   },
   {
    "from": "openDiff::openDiff.mono_left",
-   "to": "FPlusReal::FPlusReal.mono_left",
-   "kind": "uses"
-  },
-  {
-   "from": "openDiff::openDiff.mono_left",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent",
    "kind": "uses"
   },
@@ -25863,242 +20371,12 @@
   },
   {
    "from": "preimageUpperScottOpen",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "activeProfiles",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
    "to": "openA",
    "kind": "hard"
   },
   {
    "from": "profile",
-   "to": "openB",
+   "to": "ProfileData",
    "kind": "hard"
   },
   {
@@ -26109,26 +20387,6 @@
   {
    "from": "profile",
    "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "upperPreimageScottOpen",
    "kind": "hard"
   },
   {
@@ -26213,17 +20471,7 @@
   },
   {
    "from": "profile::profile.mono",
-   "to": "FPlus::FPlus.mono",
-   "kind": "uses"
-  },
-  {
-   "from": "profile::profile.mono",
    "to": "approxOp::approxOp.mono",
-   "kind": "uses"
-  },
-  {
-   "from": "profile::profile.mono",
-   "to": "clamp::clamp.mono",
    "kind": "uses"
   },
   {
@@ -26239,21 +20487,6 @@
   {
    "from": "profile::profile.mono",
    "to": "profile::profile.attains_dSup",
-   "kind": "uses"
-  },
-  {
-   "from": "profile::profile.mono",
-   "to": "psiBuf::psiBuf.mono",
-   "kind": "uses"
-  },
-  {
-   "from": "profile::profile.mono",
-   "to": "psiReal::psiReal.mono",
-   "kind": "uses"
-  },
-  {
-   "from": "profile::profile.mono",
-   "to": "wPlusReal::wPlusReal.mono",
    "kind": "uses"
   },
   {
@@ -26298,117 +20531,7 @@
   },
   {
    "from": "profileRange",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
    "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "preimageUpperScottOpen",
    "kind": "hard"
   },
   {
@@ -26417,23 +20540,8 @@
    "kind": "hard"
   },
   {
-   "from": "profileRange",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
    "from": "profileRange::profileRange.mem_iff",
    "to": "Component2",
-   "kind": "uses"
-  },
-  {
-   "from": "profileRange::profileRange.mem_iff",
-   "to": "activeProfiles::activeProfiles.mem_iff",
    "kind": "uses"
   },
   {
@@ -26463,112 +20571,7 @@
   },
   {
    "from": "profileRep",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
    "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRep",
-   "to": "upwardMoveUpdates",
    "kind": "hard"
   },
   {
@@ -26588,61 +20591,6 @@
   },
   {
    "from": "psiBuf",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
    "to": "approxOpReal",
    "kind": "hard"
   },
@@ -26653,27 +20601,12 @@
   },
   {
    "from": "psiBuf",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
    "to": "kappa",
    "kind": "hard"
   },
   {
    "from": "psiBuf",
    "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "psiBuf",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -26753,82 +20686,7 @@
   },
   {
    "from": "psiReal",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
    "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "psiReal",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -26953,11 +20811,6 @@
   },
   {
    "from": "psiReal::psiReal.nonneg",
-   "to": "eta::eta.nonneg",
-   "kind": "uses"
-  },
-  {
-   "from": "psiReal::psiReal.nonneg",
    "to": "kappa::kappa.nonneg",
    "kind": "uses"
   },
@@ -26988,162 +20841,7 @@
   },
   {
    "from": "pushforward",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "ProfileData",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "TentParams",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "anchor",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "atomAddUpdates",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "cellC",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "cellPushReal",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
    "to": "cellVal",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "clamp",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "component3PushforwardSum",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "openA",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "openB",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "preimageUpperScottOpen",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "profile",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "profileRange",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "profileRep",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "upwardMoveUpdates",
    "kind": "hard"
   },
   {
@@ -27183,77 +20881,12 @@
   },
   {
    "from": "pushforward::pushforward.scott",
-   "to": "activeProfiles::activeProfiles.upperClosure_props",
-   "kind": "uses"
-  },
-  {
-   "from": "pushforward::pushforward.scott",
-   "to": "preimageUpperScottOpen",
-   "kind": "uses"
-  },
-  {
-   "from": "pushforward::pushforward.scott",
    "to": "pushforward",
    "kind": "subgoal"
   },
   {
-   "from": "pushforward::pushforward.scott",
-   "to": "upperPreimageScottOpen::upper_preimage_scottOpen",
-   "kind": "uses"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
    "from": "rawCoeff",
    "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "rawCoeff",
-   "to": "coeffMax",
    "kind": "hard"
   },
   {
@@ -27313,57 +20946,7 @@
   },
   {
    "from": "rawTerm",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
    "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "rawTerm",
-   "to": "coeffMax",
    "kind": "hard"
   },
   {
@@ -27395,11 +20978,6 @@
    "from": "rawTerm::rawTerm.le_anchor",
    "to": "rawTerm",
    "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple",
-   "to": "Component6",
-   "kind": "hard"
   },
   {
    "from": "splittingLemmaSimple",
@@ -27567,41 +21145,6 @@
    "kind": "hard"
   },
   {
-   "from": "sqFamily",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "sqFamily",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "sqFamily",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "sqFamily",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "sqFamily",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "sqFamily",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "sqFamily",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
    "from": "sqFamily::sqFamily.batch_reaching_list",
    "to": "Component1",
    "kind": "uses"
@@ -27644,11 +21187,6 @@
   {
    "from": "sqFamily::sqFamily.fs",
    "to": "Component1::component1_square_saturation",
-   "kind": "uses"
-  },
-  {
-   "from": "sqFamily::sqFamily.fs",
-   "to": "Component7::fin_batch_fs_pushforward_reach",
    "kind": "uses"
   },
   {
@@ -27723,6 +21261,11 @@
   },
   {
    "from": "upperPreimageScottOpen",
+   "to": "Component3",
+   "kind": "hard"
+  },
+  {
+   "from": "upperPreimageScottOpen",
    "to": "telescopingInter",
    "kind": "hard"
   },
@@ -27740,16 +21283,6 @@
    "from": "upperPreimageScottOpen::upper_preimage_scottOpen",
    "to": "upperPreimageScottOpen",
    "kind": "subgoal"
-  },
-  {
-   "from": "upwardMoveUpdates",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "upwardMoveUpdates",
-   "to": "approxOp",
-   "kind": "hard"
   },
   {
    "from": "upwardMoveUpdates",
@@ -28367,91 +21900,6 @@
    "kind": "uses"
   },
   {
-   "from": "wPlus",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus",
-   "to": "rawTerm",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlus::wPlus.continuous",
-   "to": "psiBuf::psiBuf.continuous",
-   "kind": "uses"
-  },
-  {
    "from": "wPlus::wPlus.continuous",
    "to": "wPlus",
    "kind": "subgoal"
@@ -28468,117 +21916,12 @@
   },
   {
    "from": "wPlus::wPlus.nonneg",
-   "to": "anchorCoeff::anchorCoeff.nonneg",
-   "kind": "uses"
-  },
-  {
-   "from": "wPlus::wPlus.nonneg",
-   "to": "eta::eta.nonneg",
-   "kind": "uses"
-  },
-  {
-   "from": "wPlus::wPlus.nonneg",
-   "to": "kappa::kappa.nonneg",
-   "kind": "uses"
-  },
-  {
-   "from": "wPlus::wPlus.nonneg",
-   "to": "rawCoeff::rawCoeff.nonneg",
-   "kind": "uses"
-  },
-  {
-   "from": "wPlus::wPlus.nonneg",
    "to": "wPlus",
    "kind": "subgoal"
   },
   {
    "from": "wPlusReal",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "FPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
    "to": "WPlusReal",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "wPlusReal",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -28918,11 +22261,6 @@
   },
   {
    "from": "wPlusReal::wPlusReal.nonneg",
-   "to": "eta::eta.nonneg",
-   "kind": "uses"
-  },
-  {
-   "from": "wPlusReal::wPlusReal.nonneg",
    "to": "kappa::kappa.nonneg",
    "kind": "uses"
   },
@@ -28968,102 +22306,12 @@
   },
   {
    "from": "wTent",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
    "to": "FPlus",
    "kind": "hard"
   },
   {
    "from": "wTent",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "approxOpReal",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "cellSelfTaperLe",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
    "to": "rawCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "wTent",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -29173,11 +22421,6 @@
   },
   {
    "from": "wTent::wTent.nonneg",
-   "to": "eta::eta.nonneg",
-   "kind": "uses"
-  },
-  {
-   "from": "wTent::wTent.nonneg",
    "to": "kappa::kappa.nonneg",
    "kind": "uses"
   },
@@ -29198,97 +22441,12 @@
   },
   {
    "from": "wTentReal",
-   "to": "Component1",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "Component2",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "Component3",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "Component5",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "Component6",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "Component7",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "FPlus",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
    "to": "FPlusReal",
    "kind": "hard"
   },
   {
    "from": "wTentReal",
-   "to": "Main",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "Misc",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "anchorBound",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "anchorCoeff",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "approxOp",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "coeffMax",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "eta",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "kappa",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "psiBuf",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
    "to": "psiReal",
-   "kind": "hard"
-  },
-  {
-   "from": "wTentReal",
-   "to": "rawTerm",
    "kind": "hard"
   },
   {
@@ -29553,11 +22711,6 @@
   },
   {
    "from": "wTentReal::wTentReal.nonneg",
-   "to": "eta::eta.nonneg",
-   "kind": "uses"
-  },
-  {
-   "from": "wTentReal::wTentReal.nonneg",
    "to": "kappa::kappa.nonneg",
    "kind": "uses"
   },
@@ -29605,7 +22758,7 @@
  "drawEdges": [
   {
    "from": "Component1",
-   "to": "Component2"
+   "to": "Main"
   },
   {
    "from": "Component1::component1_square_saturation",
@@ -29617,7 +22770,7 @@
   },
   {
    "from": "Component2",
-   "to": "Component3"
+   "to": "Component7"
   },
   {
    "from": "Component2::cell_dom_aux",
@@ -29632,10 +22785,6 @@
    "to": "Component2"
   },
   {
-   "from": "Component3",
-   "to": "Component5"
-  },
-  {
    "from": "Component3::ScottOpen.upper_preimage",
    "to": "Component3"
   },
@@ -29645,7 +22794,7 @@
   },
   {
    "from": "Component5",
-   "to": "Component6"
+   "to": "Main"
   },
   {
    "from": "Component5::active_upperClosure_props",
@@ -29729,11 +22878,23 @@
   },
   {
    "from": "ContValuation",
+   "to": "kappa"
+  },
+  {
+   "from": "ContValuation",
    "to": "openDiff"
   },
   {
    "from": "ContValuation",
    "to": "pushforward"
+  },
+  {
+   "from": "ContValuation",
+   "to": "rawCoeff"
+  },
+  {
+   "from": "ContValuation",
+   "to": "telescopingInter"
   },
   {
    "from": "ContValuation::ContValuation.congr_carrier",
@@ -29849,10 +23010,6 @@
   },
   {
    "from": "Dcpo",
-   "to": "DirectedHelpers"
-  },
-  {
-   "from": "Dcpo",
    "to": "ScottContinuous"
   },
   {
@@ -29910,6 +23067,10 @@
   {
    "from": "DirectedHelpers",
    "to": "ScottOpen"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "profile"
   },
   {
    "from": "DirectedHelpers::directedOn_finset_ub",
@@ -30233,11 +23394,19 @@
   },
   {
    "from": "FPlusReal::FPlusReal.nonneg",
-   "to": "eta::eta.nonneg"
+   "to": "rawCoeff::rawCoeff.nonneg"
   },
   {
    "from": "IsFSDomain",
-   "to": "SubprobSet"
+   "to": "Component1"
+  },
+  {
+   "from": "IsFSDomain",
+   "to": "Component7"
+  },
+  {
+   "from": "IsFSDomain",
+   "to": "SubprobValuation"
   },
   {
    "from": "IsFSDomain::IsFSDomain.closed_under_retract",
@@ -30262,6 +23431,10 @@
   {
    "from": "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet",
    "to": "Main::V_le_one_isFS"
+  },
+  {
+   "from": "IsFinitelySeparated",
+   "to": "Component2"
   },
   {
    "from": "IsFinitelySeparated",
@@ -30592,16 +23765,16 @@
    "to": "Main::subprobRetract_scott"
   },
   {
-   "from": "Misc",
-   "to": "Component1"
-  },
-  {
    "from": "Misc::mul_log_div_le_sub",
    "to": "Misc"
   },
   {
    "from": "ProbValuation",
-   "to": "profile"
+   "to": "Main"
+  },
+  {
+   "from": "ProfileData",
+   "to": "Component2"
   },
   {
    "from": "ProfileData",
@@ -30610,6 +23783,14 @@
   {
    "from": "ProfileData",
    "to": "cellVal"
+  },
+  {
+   "from": "ProfileData",
+   "to": "eta"
+  },
+  {
+   "from": "ProfileData",
+   "to": "gridVal"
   },
   {
    "from": "ProfileData",
@@ -30708,6 +23889,10 @@
    "to": "ScottOpen"
   },
   {
+   "from": "ScottContinuous",
+   "to": "profile"
+  },
+  {
    "from": "ScottContinuous::ScottContinuous.comp",
    "to": "Component7::single_fs_pushforward_reach"
   },
@@ -30726,6 +23911,14 @@
   {
    "from": "ScottOpen",
    "to": "ContValuation"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "ProfileData"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "preimageUpperScottOpen"
   },
   {
    "from": "ScottOpen::ScottOpen.compl_finset_Iic",
@@ -30857,7 +24050,7 @@
   },
   {
    "from": "SubprobValuation",
-   "to": "profile"
+   "to": "Main"
   },
   {
    "from": "SubprobValuation::SubprobSet.closed_dSup",
@@ -30889,7 +24082,7 @@
   },
   {
    "from": "TentParams",
-   "to": "clamp"
+   "to": "eta"
   },
   {
    "from": "TentParams",
@@ -30982,6 +24175,10 @@
   {
    "from": "WPlusReal",
    "to": "FPlusReal"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "Misc"
   },
   {
    "from": "WPlusReal",
@@ -31121,14 +24318,6 @@
   },
   {
    "from": "WayBelow::WayBelow.le_trans",
-   "to": "FPlusReal::FPlusReal.cross_transport"
-  },
-  {
-   "from": "WayBelow::WayBelow.le_trans",
-   "to": "FPlusReal::FPlusReal.eq_zero_of_le_a"
-  },
-  {
-   "from": "WayBelow::WayBelow.le_trans",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests"
   },
   {
@@ -31185,7 +24374,7 @@
   },
   {
    "from": "anchor",
-   "to": "ProfileData"
+   "to": "Component2"
   },
   {
    "from": "anchor::anchor.cell_dom",
@@ -31249,6 +24438,10 @@
   },
   {
    "from": "anchorCoeff",
+   "to": "anchorBound"
+  },
+  {
+   "from": "anchorCoeff",
    "to": "coeffMax"
   },
   {
@@ -31269,7 +24462,11 @@
   },
   {
    "from": "approxOp",
-   "to": "Misc"
+   "to": "Component5"
+  },
+  {
+   "from": "approxOp",
+   "to": "Component6"
   },
   {
    "from": "approxOp::approxOp.apply",
@@ -31456,10 +24653,6 @@
    "to": "atomAddUpdates::atom_add_updates"
   },
   {
-   "from": "cellC",
-   "to": "profileRep"
-  },
-  {
    "from": "cellC::openA.antitone",
    "to": "cellC"
   },
@@ -31537,7 +24730,7 @@
   },
   {
    "from": "cellVal",
-   "to": "TentParams"
+   "to": "Component3"
   },
   {
    "from": "cellVal",
@@ -31546,6 +24739,10 @@
   {
    "from": "cellVal",
    "to": "component3PushforwardSum"
+  },
+  {
+   "from": "cellVal",
+   "to": "rawTerm"
   },
   {
    "from": "cellVal::anchor_dom",
@@ -31697,7 +24894,7 @@
   },
   {
    "from": "coeffMax",
-   "to": "anchorBound"
+   "to": "Component5"
   },
   {
    "from": "coeffMax::coeffMax.anchorCoeff_le",
@@ -31857,7 +25054,7 @@
   },
   {
    "from": "diffVal",
-   "to": "profile"
+   "to": "cellVal"
   },
   {
    "from": "diffVal::diffVal.modular",
@@ -31865,11 +25062,11 @@
   },
   {
    "from": "diffVal::diffVal.mono",
-   "to": "diffVal::diffVal.scott"
+   "to": "approxOp::approxOp.mono"
   },
   {
    "from": "diffVal::diffVal.mono",
-   "to": "profile::profile.mono"
+   "to": "diffVal::diffVal.scott"
   },
   {
    "from": "diffVal::diffVal.scott",
@@ -31877,15 +25074,7 @@
   },
   {
    "from": "diffVal::diffVal.scott",
-   "to": "activeProfiles::activeProfiles.upperClosure_props"
-  },
-  {
-   "from": "diffVal::diffVal.scott",
    "to": "diffVal"
-  },
-  {
-   "from": "diffVal::diffVal.scott",
-   "to": "upperPreimageScottOpen::upper_preimage_scottOpen"
   },
   {
    "from": "diffVal::diffVal.strict",
@@ -31894,6 +25083,18 @@
   {
    "from": "dirac",
    "to": "Dissection"
+  },
+  {
+   "from": "dirac",
+   "to": "anchorBound"
+  },
+  {
+   "from": "dirac",
+   "to": "cellVal"
+  },
+  {
+   "from": "dirac",
+   "to": "gridVal"
   },
   {
    "from": "dirac",
@@ -31986,10 +25187,6 @@
   {
    "from": "ennrealEqAddTsubOfAddEq",
    "to": "telescopingInter"
-  },
-  {
-   "from": "ennrealEqAddTsubOfAddEq",
-   "to": "upwardMoveUpdates"
   },
   {
    "from": "ennrealEqAddTsubOfAddEq::ennreal_eq_add_tsub_of_add_eq",
@@ -32089,7 +25286,7 @@
   },
   {
    "from": "gridMesh",
-   "to": "gridVal"
+   "to": "Component5"
   },
   {
    "from": "gridMesh::gridMesh.pos",
@@ -32101,7 +25298,7 @@
   },
   {
    "from": "gridVal",
-   "to": "Misc"
+   "to": "Component5"
   },
   {
    "from": "gridVal::gridVal.apply_eq_sum_Jplus",
@@ -32133,7 +25330,7 @@
   },
   {
    "from": "kappa",
-   "to": "rawTerm"
+   "to": "anchorCoeff"
   },
   {
    "from": "kappa::kappa.eq_zero_of_le_a",
@@ -32177,7 +25374,15 @@
   },
   {
    "from": "openA",
+   "to": "anchor"
+  },
+  {
+   "from": "openA",
    "to": "openB"
+  },
+  {
+   "from": "openB",
+   "to": "Component2"
   },
   {
    "from": "openB",
@@ -32257,10 +25462,6 @@
   },
   {
    "from": "openDiff::openDiff.mono_left",
-   "to": "FPlusReal::FPlusReal.mono_left"
-  },
-  {
-   "from": "openDiff::openDiff.mono_left",
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent"
   },
   {
@@ -32293,6 +25494,14 @@
   },
   {
    "from": "profile",
+   "to": "ProfileData"
+  },
+  {
+   "from": "profile",
+   "to": "preimageUpperScottOpen"
+  },
+  {
+   "from": "profile",
    "to": "profileRange"
   },
   {
@@ -32317,6 +25526,10 @@
   },
   {
    "from": "profile::profile.mem_iff",
+   "to": "activeProfiles::activeProfiles.mem_iff"
+  },
+  {
+   "from": "profile::profile.mem_iff",
    "to": "profile::profile.mono"
   },
   {
@@ -32329,15 +25542,11 @@
   },
   {
    "from": "profile::profile.mono",
-   "to": "clamp::clamp.mono"
+   "to": "approxOp::approxOp.mono"
   },
   {
    "from": "profile::profile.mono",
    "to": "profile::profile.attains_dSup"
-  },
-  {
-   "from": "profile::profile.mono",
-   "to": "wPlusReal::wPlusReal.mono"
   },
   {
    "from": "profile::profile.not_mem_iff",
@@ -32361,11 +25570,11 @@
   },
   {
    "from": "profileRange",
-   "to": "preimageUpperScottOpen"
+   "to": "cellC"
   },
   {
-   "from": "profileRange::profileRange.mem_iff",
-   "to": "activeProfiles::activeProfiles.mem_iff"
+   "from": "profileRange",
+   "to": "profileRep"
   },
   {
    "from": "profileRange::profileRange.mem_iff",
@@ -32405,7 +25614,11 @@
   },
   {
    "from": "psiBuf",
-   "to": "eta"
+   "to": "kappa"
+  },
+  {
+   "from": "psiBuf",
+   "to": "rawCoeff"
   },
   {
    "from": "psiBuf::TentParams.zero_le_a_vanishes",
@@ -32533,15 +25746,15 @@
   },
   {
    "from": "psiReal::psiReal.nonneg",
-   "to": "eta::eta.nonneg"
-  },
-  {
-   "from": "psiReal::psiReal.nonneg",
    "to": "psiBuf::psiBuf.bound"
   },
   {
    "from": "psiReal::psiReal.nonneg",
    "to": "psiReal"
+  },
+  {
+   "from": "psiReal::psiReal.nonneg",
+   "to": "rawCoeff::rawCoeff.nonneg"
   },
   {
    "from": "psiReal::psiReal.self_taper",
@@ -32553,7 +25766,7 @@
   },
   {
    "from": "pushforward",
-   "to": "profile"
+   "to": "cellVal"
   },
   {
    "from": "pushforward::pushforward.add",
@@ -32585,15 +25798,11 @@
   },
   {
    "from": "pushforward::pushforward.scott",
-   "to": "activeProfiles::activeProfiles.upperClosure_props"
-  },
-  {
-   "from": "pushforward::pushforward.scott",
    "to": "pushforward"
   },
   {
-   "from": "pushforward::pushforward.scott",
-   "to": "upperPreimageScottOpen::upper_preimage_scottOpen"
+   "from": "rawCoeff",
+   "to": "anchorCoeff"
   },
   {
    "from": "rawCoeff",
@@ -32641,7 +25850,7 @@
   },
   {
    "from": "rawTerm",
-   "to": "anchorCoeff"
+   "to": "approxOp"
   },
   {
    "from": "rawTerm::rawTerm.apply_of_lt_K",
@@ -32745,7 +25954,7 @@
   },
   {
    "from": "sqFamily",
-   "to": "Misc"
+   "to": "Component1"
   },
   {
    "from": "sqFamily::sqFamily.batch_reaching_list",
@@ -32766,10 +25975,6 @@
   {
    "from": "sqFamily::sqFamily.dominated_pair",
    "to": "sqFamily::sqFamily.directed"
-  },
-  {
-   "from": "sqFamily::sqFamily.fs",
-   "to": "Component7::fin_batch_fs_pushforward_reach"
   },
   {
    "from": "sqFamily::sqFamily.fs",
@@ -32822,6 +26027,10 @@
   {
    "from": "upperEraseMinimalProps::upper_erase_minimal_props",
    "to": "upperEraseMinimalProps"
+  },
+  {
+   "from": "upperPreimageScottOpen",
+   "to": "Component3"
   },
   {
    "from": "upperPreimageScottOpen",
@@ -33160,14 +26369,6 @@
    "to": "upwardMoveUpdates::upward_cellPush_neutral"
   },
   {
-   "from": "wPlus",
-   "to": "psiBuf"
-  },
-  {
-   "from": "wPlus::wPlus.continuous",
-   "to": "psiBuf::psiBuf.continuous"
-  },
-  {
    "from": "wPlus::wPlus.continuous",
    "to": "wPlus"
   },
@@ -33178,10 +26379,6 @@
   {
    "from": "wPlus::wPlus.le_one",
    "to": "wPlus"
-  },
-  {
-   "from": "wPlus::wPlus.nonneg",
-   "to": "eta::eta.nonneg"
   },
   {
    "from": "wPlus::wPlus.nonneg",
@@ -33425,7 +26622,11 @@
   },
   {
    "from": "wTent::wTent.nonneg",
-   "to": "eta::eta.nonneg"
+   "to": "kappa::kappa.nonneg"
+  },
+  {
+   "from": "wTent::wTent.nonneg",
+   "to": "rawCoeff::rawCoeff.nonneg"
   },
   {
    "from": "wTent::wTent.nonneg",
