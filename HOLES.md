@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T13:51:02Z  
-**`sorry` occurrences:** 9 · 10 open · 3 blocked · 461 done + 4 provisional (goals + subgoals) · goals {'open': 1, 'blocked': 3, 'provisional': 4, 'done': 66} · subgoals {'open': 9, 'blocked': 0, 'provisional': 0, 'done': 395} · 3 file(s) with `sorry`.
+**Updated:** 2026-12-05T13:52:34Z  
+**`sorry` occurrences:** 8 · 9 open · 2 blocked · 462 done + 5 provisional (goals + subgoals) · goals {'open': 1, 'blocked': 2, 'provisional': 5, 'done': 66} · subgoals {'open': 8, 'blocked': 0, 'provisional': 0, 'done': 396} · 2 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -44,7 +44,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `Component5::component5_capacity_and_separation` | subgoal of Component 5 | 0 |
 | done | `Component5::component5_finite_separation` | subgoal of Component 5.4 | 0 |
 | done | `Component5::roundGrid_spec` | subgoal of Component 5.4a | 0 |
-| open | `Component6::component6_scott_continuous` | subgoal of component6_scott_continuous | 1 |
+| done | `Component6::component6_scott_continuous` | subgoal of Component 6 | 0 |
 | done | `Component6::eval_tendsto_of_dSup` | subgoal of Component 6: Scott continuity of Q (untagged) | 0 |
 | done | `Component7::TentParams.choose` | subgoal of Component 7.2 | 0 |
 | open | `Component7::component7_batch_reaching` | subgoal of Component 7 | 1 |
@@ -528,7 +528,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc` |
 | provisional | `Component3` | Component 3: cell valuations | 0 | `Component1`, `Component2`, `Misc` |
 | provisional | `Component5` | Component 5: capacity & separation | 0 | `Component1`, `Component2`, `Component3`, `Misc` |
-| blocked | `Component6` | Component 6: Scott continuity of Q | 1 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::component6_scott_continuous`, `Misc` |
+| provisional | `Component6` | Component 6: Scott continuity of Q | 0 | `Component1`, `Component2`, `Component3`, `Component5`, `Misc` |
 | blocked | `Component7` | Component 7: batch reaching | 3 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::single_fs_pushforward_reach`, `Misc` |
 
 ### Main theorems

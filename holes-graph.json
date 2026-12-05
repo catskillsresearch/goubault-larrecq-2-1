@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T13:51:02Z",
+ "updated": "2026-12-05T13:52:34Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 9,
+ "sorryCount": 8,
  "counts": {
-  "open": 10,
-  "blocked": 3,
-  "provisional": 4,
-  "done": 461
+  "open": 9,
+  "blocked": 2,
+  "provisional": 5,
+  "done": 462
  },
  "goalCounts": {
   "open": 1,
-  "blocked": 3,
-  "provisional": 4,
+  "blocked": 2,
+  "provisional": 5,
   "done": 66
  },
  "subgoalCounts": {
-  "open": 9,
+  "open": 8,
   "blocked": 0,
   "provisional": 0,
-  "done": 395
+  "done": 396
  },
  "untagged": [
   "Component1::component1_square_saturation",
@@ -843,17 +843,15 @@
    "sectionTitle": "Proof components 1–7",
    "paper": "Component 6: Scott continuity of Q",
    "file": "GoubaultLarrecq21/Component6.lean",
-   "sorryCount": 1,
-   "holes": [
-    "component6_scott_continuous"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 2
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "provisional",
    "deps": [
     "Component1",
     "Component2",
@@ -925,10 +923,9 @@
     "Component2",
     "Component3",
     "Component5",
-    "Component6::component6_scott_continuous",
     "Misc"
    ],
-   "detail": "1 sorry: component6_scott_continuous"
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
   },
   {
    "id": "Component6::component6_scott_continuous",
@@ -936,48 +933,31 @@
    "kind": "subgoal",
    "section": "Component",
    "sectionTitle": "Proof components 1–7",
-   "paper": "subgoal of component6_scott_continuous",
+   "paper": "subgoal of Component 6",
    "parentGoal": "Component6",
    "tagged": true,
    "file": "GoubaultLarrecq21/Component6.lean",
-   "sorryCount": 1,
-   "holes": [
-    "component6_scott_continuous"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (component6_scott_continuous): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (Component 6): `approxOp` is Scott-continuous (Stage 3).",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "DirectedHelpers::directed_subtype_atTop_neBot",
+    "approxOp::approxOp.mono",
+    "approxOp::approxOp.tendsto_along_directed"
+   ],
    "blockers": [],
-   "detail": "sorry: component6_scott_continuous — subgoal of component6_scott_continuous (in Component6) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 49.5,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "57 tokens; 0 binders; cites 0; heavy: component",
-    "features": {
-     "tokens": 57,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "component"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: component6_scott_continuous — subgoal of Component 6 (in Component6) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Component6::eval_tendsto_of_dSup",
@@ -17167,6 +17147,11 @@
   },
   {
    "from": "DirectedHelpers::directed_subtype_atTop_neBot",
+   "to": "Component6::component6_scott_continuous",
+   "kind": "uses"
+  },
+  {
+   "from": "DirectedHelpers::directed_subtype_atTop_neBot",
    "to": "DirectedHelpers",
    "kind": "subgoal"
   },
@@ -21902,6 +21887,11 @@
   },
   {
    "from": "approxOp::approxOp.mono",
+   "to": "Component6::component6_scott_continuous",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.mono",
    "to": "approxOp",
    "kind": "subgoal"
   },
@@ -21963,6 +21953,11 @@
   {
    "from": "approxOp::approxOp.rawTerm_tendsto",
    "to": "approxOp::approxOp.tendsto_along_directed",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.tendsto_along_directed",
+   "to": "Component6::component6_scott_continuous",
    "kind": "uses"
   },
   {
@@ -30070,6 +30065,10 @@
   },
   {
    "from": "approxOp::approxOp.mono",
+   "to": "Component6::component6_scott_continuous"
+  },
+  {
+   "from": "approxOp::approxOp.mono",
    "to": "approxOp"
   },
   {
@@ -32301,7 +32300,7 @@
   "open": {
    "T1": 4,
    "T2": 0,
-   "T3": 2,
+   "T3": 1,
    "T4": 2,
    "T5": 1
   },

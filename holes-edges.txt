@@ -278,6 +278,7 @@ DirectedHelpers::directedOn_finset_ub -uses-> profile::profile.attains_dSup
 DirectedHelpers::directed_finset_cover_cofinal -hard-> DirectedHelpers
 DirectedHelpers::directed_finset_cover_cofinal -uses-> IsFinitelySeparated::IsFinitelySeparated.wayBelow
 DirectedHelpers::directed_finset_cover_cofinal -uses-> ScottOpen::ScottOpen.compl_finset_Iic
+DirectedHelpers::directed_subtype_atTop_neBot -uses-> Component6::component6_scott_continuous
 DirectedHelpers::directed_subtype_atTop_neBot -hard-> DirectedHelpers
 DirectedHelpers::directed_subtype_atTop_neBot -uses-> approxOp::approxOp.mono
 DirectedHelpers::directed_subtype_atTop_neBot -uses-> approxOp::approxOp.mono_of_simple_wayBelow
@@ -1225,6 +1226,7 @@ approxOp::approxOp.le_anchorBound -hard-> approxOp
 approxOp::approxOp.le_anchorBound -uses-> approxOp::approxOp.le_capacity
 approxOp::approxOp.le_capacity -uses-> Component5::component5_capacity_and_separation
 approxOp::approxOp.le_capacity -hard-> approxOp
+approxOp::approxOp.mono -uses-> Component6::component6_scott_continuous
 approxOp::approxOp.mono -hard-> approxOp
 approxOp::approxOp.mono_atom_add -hard-> approxOp
 approxOp::approxOp.mono_atom_add -uses-> approxOp::approxOp.mono_simple
@@ -1238,6 +1240,7 @@ approxOp::approxOp.rawTerm_apply_eq -hard-> approxOp
 approxOp::approxOp.rawTerm_apply_eq -uses-> approxOp::approxOp.rawTerm_tendsto
 approxOp::approxOp.rawTerm_tendsto -hard-> approxOp
 approxOp::approxOp.rawTerm_tendsto -uses-> approxOp::approxOp.tendsto_along_directed
+approxOp::approxOp.tendsto_along_directed -uses-> Component6::component6_scott_continuous
 approxOp::approxOp.tendsto_along_directed -hard-> approxOp
 approxOp::approxOp.tendsto_along_directed -uses-> approxOp::approxOp.mono
 approxOp::approxOp.tendsto_along_directed -uses-> approxOp::approxOp.mono_of_simple_wayBelow
