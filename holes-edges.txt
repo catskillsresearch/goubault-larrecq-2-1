@@ -663,6 +663,7 @@ ContinuousDcpo -hard-> wTent::wTent.nonneg
 ContinuousDcpo -hard-> wTentReal
 ContinuousDcpo -hard-> wTentReal::wTentReal.continuous
 ContinuousDcpo::WayBelow.interpolation -hard-> ContinuousDcpo
+ContinuousDcpo::WayBelow.interpolation -uses-> IsSimpleValuation::IsSimpleValuation.basis_interpolation
 ContinuousDcpo::WayBelow.interpolation -uses-> IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow
 ContinuousDcpo::WayBelow.interpolation -uses-> ScottOpen
 ContinuousDcpo::WayBelow.interpolation -uses-> dirac::dirac.smul_wayBelow_of_wayBelow
@@ -1959,6 +1960,7 @@ IsSimpleValuation::IsSimpleValuation.toValuation_isSimple -uses-> IsSimpleValuat
 IsSimpleValuation::IsSimpleValuation.total_lt_top -hard-> IsSimpleValuation
 IsSimpleValuation::IsSimpleValuation.total_lt_top -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests
 IsSimpleValuation::IsSimpleValuation.wayBelow_basis -hard-> IsSimpleValuation
+IsSimpleValuation::IsSimpleValuation.wayBelow_basis -uses-> IsSimpleValuation::IsSimpleValuation.basis_interpolation
 IsSimpleValuation::IsSimpleValuation.wayBelow_basis -uses-> IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis
 IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests -hard-> IsSimpleValuation
 IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join
@@ -3528,6 +3530,7 @@ WayBelow::WayBelow.le -uses-> Dissection::Dissection.toValuation_le_openDiff_tel
 WayBelow::WayBelow.le -uses-> Dissection::Dissection.union_eq_crescent_wayBelow
 WayBelow::WayBelow.le -uses-> Dissection::Dissection.wayBelow_subset_of_mem
 WayBelow::WayBelow.le -uses-> IsFSDomain
+WayBelow::WayBelow.le -uses-> IsSimpleValuation::IsSimpleValuation.basis_interpolation
 WayBelow::WayBelow.le -uses-> IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis
 WayBelow::WayBelow.le -uses-> IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point
 WayBelow::WayBelow.le -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_le_gt_on_crescent
@@ -3547,6 +3550,7 @@ WayBelow::WayBelow.le_trans -uses-> IsSimpleValuation::IsSimpleValuation.exists_
 WayBelow::WayBelow.le_trans -uses-> IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow
 WayBelow::WayBelow.le_trans -hard-> WayBelow
 WayBelow::WayBelow.trans_le -uses-> ContinuousDcpo::WayBelow.interpolation
+WayBelow::WayBelow.trans_le -uses-> IsSimpleValuation::IsSimpleValuation.basis_interpolation
 WayBelow::WayBelow.trans_le -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open
 WayBelow::WayBelow.trans_le -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_le
 WayBelow::WayBelow.trans_le -uses-> IsSimpleValuation::IsSimpleValuation.wayBelow_basis

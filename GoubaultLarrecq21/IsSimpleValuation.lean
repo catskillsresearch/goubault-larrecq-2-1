@@ -1740,8 +1740,15 @@ noncomputable instance instContinuousDcpoContValuation (D : Type*) [ContinuousDc
 Needs denseness of ≪ among simples (Jones §4.4); not just domination in the basis. -/
 theorem basis_interpolation {D : Type*} [ContinuousDcpo D]
     {σ μ : ContValuation D} (h : σ ≪ μ) :
-    ∃ ν : ContValuation D, IsSimpleValuation ν ∧ σ ≪ ν ∧ ν ≤ μ :=
-  sorry
+    ∃ ν : ContValuation D, IsSimpleValuation ν ∧ σ ≪ ν ∧ ν ≤ μ := by
+  -- Cor 5.4 denseness: interpolate in the continuous dcpo `V(D)`, then pick a
+  -- simple from the Jones basis between the interpolant and `μ`.
+  obtain ⟨τ, hστ, hτμ⟩ := WayBelow.interpolation (X := ContValuation D) h
+  obtain ⟨s, hsne, hsmem, hdir, hlub⟩ := wayBelow_basis μ
+  have hdSup : Dcpo.dSup s hsne hdir = μ :=
+    IsLUB.unique (Dcpo.isLUB_dSup s hsne hdir) hlub
+  obtain ⟨ν, hνs, hτν⟩ := hτμ s hsne hdir hdSup.symm.le
+  exact ⟨ν, (hsmem ν hνs).1, WayBelow.trans_le hστ hτν, WayBelow.le (hsmem ν hνs).2⟩
 
 end IsSimpleValuation
 

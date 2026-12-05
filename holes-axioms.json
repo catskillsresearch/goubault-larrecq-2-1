@@ -304,7 +304,6 @@
   ],
   "IsSimpleValuation::IsSimpleValuation.basis_interpolation": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1012,5 +1011,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T04:30:02Z"
+ "generated": "2026-12-05T04:30:31Z"
 }
