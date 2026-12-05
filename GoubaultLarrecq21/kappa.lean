@@ -60,6 +60,17 @@ noncomputable def kappa {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (
 
 namespace kappa
 
+/-- **Subgoal** (kappa): nonnegativity when `η < 1/2` (passs1 `kappa_nonneg`). -/
+theorem nonneg {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
+    (hEta : eta P p < 1 / 2) (μ : ContValuation D) (S : Finset D) : 0 ≤ kappa P p μ S := by
+  classical
+  dsimp [kappa]
+  have hpos : 0 < 1 - eta P p := eta.one_sub_pos P p hEta
+  have hψ : 0 ≤ psiBuf p (μ (P.A S)) := (psiBuf.bound p (μ (P.A S))).1
+  have hF : 0 ≤ ∑ T ∈ P.R.filter (fun T => S ⊂ T), FPlus p (μ (P.A S)) (μ (P.A T)) :=
+    Finset.sum_nonneg fun T _ => (FPlus.bound p _ _).1
+  exact mul_nonneg hpos.le (add_nonneg hψ hF)
+
 end kappa
 
 end GoubaultLarrecq21
