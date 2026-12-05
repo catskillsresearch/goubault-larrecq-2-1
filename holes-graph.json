@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T12:04:46Z",
+ "updated": "2026-12-05T12:06:31Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
  "sorryCount": 29,
  "counts": {
   "open": 29,
   "blocked": 14,
-  "provisional": 60,
-  "done": 356
+  "provisional": 58,
+  "done": 357
  },
  "goalCounts": {
   "open": 0,
@@ -17,8 +17,8 @@
  "subgoalCounts": {
   "open": 29,
   "blocked": 0,
-  "provisional": 7,
-  "done": 349
+  "provisional": 5,
+  "done": 350
  },
  "untagged": [
   "Component1::component1_square_saturation",
@@ -99,7 +99,7 @@
   "splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single",
   "splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset",
   "splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset",
-  "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go",
+  "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted",
   "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
   "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
   "sqFamily::sqFamily.nonempty",
@@ -13161,11 +13161,11 @@
    "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
    "sorryCount": 1,
    "holes": [
-    "residual_majorization_xi_notin_yi_in"
+    "transport_of_hall"
    ],
    "declKinds": {
     "def": 8,
-    "theorem": 20
+    "theorem": 19
    },
    "paperGoal": false,
    "verified": false,
@@ -13193,12 +13193,11 @@
     "splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single",
     "splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset",
     "splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset",
-    "splittingLemmaSimple::splittingLemmaSimple.residual_majorization",
-    "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in",
+    "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted",
     "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
-    "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go",
     "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
-    "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt"
+    "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
+    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
    ],
    "blockers": [
     "ContValuation",
@@ -13206,12 +13205,10 @@
     "IsSimpleValuation",
     "ScottOpen",
     "dirac",
-    "splittingLemmaSimple::splittingLemmaSimple.residual_majorization",
-    "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in",
     "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
-    "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go"
+    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
    ],
-   "detail": "1 sorry: residual_majorization_xi_notin_yi_in"
+   "detail": "1 sorry: transport_of_hall"
   },
   {
    "id": "splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset",
@@ -13567,14 +13564,14 @@
    "detail": "proved: splittingLemmaSimple.posRows_residual_subset — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization",
-   "label": "residual_majorization",
+   "id": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted",
+   "label": "residual_majorization_xi_notin_yi_in_demoted",
    "kind": "subgoal",
    "section": "splittingLemmaSimple",
    "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of Component 6.1b",
+   "paper": "subgoal of splittingLemmaSimple",
    "parentGoal": "splittingLemmaSimple",
-   "tagged": true,
+   "tagged": false,
    "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
    "sorryCount": 0,
    "holes": [],
@@ -13583,67 +13580,11 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (Component 6.1b): subtracting a matched edge preserves majorization.",
-   "status": "provisional",
-   "deps": [
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub",
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-    "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in"
-   ],
-   "blockers": [
-    "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: splittingLemmaSimple.residual_majorization — subgoal of Component 6.1b (in splittingLemmaSimple)"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in",
-   "label": "residual_majorization_xi_notin_yi_in",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of Component 6.1b",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": true,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 1,
-   "holes": [
-    "splittingLemmaSimple.residual_majorization_xi_notin_yi_in"
-   ],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "**Subgoal** (Component 6.1b): residual majorization when `xᵢ ∉ U` and `yⱼ ∈ U`.",
-   "status": "open",
-   "deps": [
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_union_Ici",
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-    "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_union_Ici"
-   ],
+   "doc": "**Demoted** (Component 6.1b): residual majorization when `xᵢ ∉ U` and `yⱼ ∈ U` is **false**. Counterexample (V-shaped dcpo: `a < b`, `a < c`, `b` incomparable to `c`): `α = 2δ_a + δ_b`, `β = δ_b + 2δ_c`, `U = ↑b`, match `a → b` with `δ = 1`. Majorization holds on all Scott opens, but residual α-mass on `U` is `1` while residual β-mass on `U` is `0`. Do not restore without a corrected hypothesis; build the transport matrix from `hall_of_majorization` instead of residual recursion.",
+   "status": "done",
+   "deps": [],
    "blockers": [],
-   "detail": "sorry: splittingLemmaSimple.residual_majorization_xi_notin_yi_in — subgoal of Component 6.1b (in splittingLemmaSimple)",
-   "difficulty": {
-    "score": 56.0,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "0 tokens; 0 binders; cites 4; heavy: component",
-    "features": {
-     "tokens": 0,
-     "binders": 0,
-     "uses": 4,
-     "deep": 0,
-     "heavy": [
-      "component"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
@@ -13671,42 +13612,12 @@
    ],
    "status": "provisional",
    "deps": [
-    "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go"
+    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
    ],
    "blockers": [
-    "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go"
+    "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
    ],
    "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: splittingLemmaSimple.splitting_lemma_simple — subgoal of Component 6.1b (in splittingLemmaSimple) · axioms: propext, sorryAx, Classical.choice, Quot.sound"
-  },
-  {
-   "id": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go",
-   "label": "splitting_lemma_simple_go",
-   "kind": "subgoal",
-   "section": "splittingLemmaSimple",
-   "sectionTitle": "splittingLemmaSimple",
-   "paper": "subgoal of splittingLemmaSimple",
-   "parentGoal": "splittingLemmaSimple",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "provisional",
-   "deps": [
-    "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor",
-    "splittingLemmaSimple::splittingLemmaSimple.residual_majorization",
-    "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
-    "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt"
-   ],
-   "blockers": [
-    "splittingLemmaSimple::splittingLemmaSimple.residual_majorization"
-   ],
-   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: splittingLemmaSimple.splitting_lemma_simple_go — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
@@ -13758,6 +13669,51 @@
    ],
    "blockers": [],
    "detail": "proved: splittingLemmaSimple.transportMeasure_residual_lt — subgoal of splittingLemmaSimple (in splittingLemmaSimple) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
+   "label": "transport_of_hall",
+   "kind": "subgoal",
+   "section": "splittingLemmaSimple",
+   "sectionTitle": "splittingLemmaSimple",
+   "paper": "subgoal of Component 6.1b",
+   "parentGoal": "splittingLemmaSimple",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/splittingLemmaSimple.lean",
+   "sorryCount": 1,
+   "holes": [
+    "splittingLemmaSimple.transport_of_hall"
+   ],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Component 6.1b): transport matrix from Hall supply–demand (replaces residual recursion).",
+   "status": "open",
+   "deps": [
+    "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization"
+   ],
+   "blockers": [],
+   "detail": "sorry: splittingLemmaSimple.transport_of_hall — subgoal of Component 6.1b (in splittingLemmaSimple)",
+   "difficulty": {
+    "score": 44.0,
+    "tier": "T3",
+    "tierName": "medium",
+    "reason": "0 tokens; 0 binders; cites 1; heavy: component",
+    "features": {
+     "tokens": 0,
+     "binders": 0,
+     "uses": 1,
+     "deep": 0,
+     "heavy": [
+      "component"
+     ],
+     "cite": false,
+     "assembly": false,
+     "light": false
+    }
+   }
   },
   {
    "id": "sqFamily",
@@ -27630,24 +27586,9 @@
    "kind": "subgoal"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization",
-   "kind": "uses"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in",
-   "kind": "uses"
-  },
-  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization",
-   "kind": "uses"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_union_Ici",
@@ -27655,44 +27596,19 @@
    "kind": "subgoal"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_union_Ici",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in",
-   "kind": "uses"
-  },
-  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization",
-   "kind": "uses"
-  },
-  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization",
-   "kind": "uses"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in",
-   "kind": "uses"
-  },
-  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_union_Ici",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_union_Ici",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in",
-   "kind": "uses"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le",
@@ -27705,11 +27621,6 @@
    "kind": "subgoal"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go",
-   "kind": "uses"
-  },
-  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
@@ -27717,6 +27628,11 @@
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
    "to": "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor",
+   "kind": "uses"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
    "kind": "uses"
   },
   {
@@ -27750,24 +27666,9 @@
    "kind": "uses"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization",
+   "from": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go",
-   "kind": "uses"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization",
-   "kind": "uses"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
@@ -27775,33 +27676,23 @@
    "kind": "subgoal"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go",
+   "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
    "to": "splittingLemmaSimple",
    "kind": "subgoal"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go",
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
+   "to": "splittingLemmaSimple",
+   "kind": "subgoal"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
    "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
-   "kind": "uses"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go",
-   "kind": "uses"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
-   "to": "splittingLemmaSimple",
-   "kind": "subgoal"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go",
    "kind": "uses"
   },
   {
@@ -32457,27 +32348,27 @@
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in"
+   "to": "splittingLemmaSimple"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization"
+   "to": "splittingLemmaSimple"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_union_Ici",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in"
+   "to": "splittingLemmaSimple"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization"
+   "to": "splittingLemmaSimple"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in"
+   "to": "splittingLemmaSimple"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_union_Ici",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in"
+   "to": "splittingLemmaSimple"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le",
@@ -32485,11 +32376,15 @@
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go"
+   "to": "splittingLemmaSimple"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
    "to": "splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_singleton_le",
@@ -32508,28 +32403,24 @@
    "to": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go"
-  },
-  {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization"
+   "from": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted",
+   "to": "splittingLemmaSimple"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple",
    "to": "splittingLemmaSimple"
   },
   {
-   "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple"
-  },
-  {
    "from": "splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go"
+   "to": "splittingLemmaSimple"
   },
   {
    "from": "splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt",
-   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go"
+   "to": "splittingLemmaSimple"
+  },
+  {
+   "from": "splittingLemmaSimple::splittingLemmaSimple.transport_of_hall",
+   "to": "splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple"
   },
   {
    "from": "sqFamily",
@@ -33372,8 +33263,8 @@
   "open": {
    "T1": 15,
    "T2": 0,
-   "T3": 5,
-   "T4": 8,
+   "T3": 6,
+   "T4": 7,
    "T5": 1
   },
   "blocked": {

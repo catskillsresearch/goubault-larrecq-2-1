@@ -275,53 +275,27 @@ private theorem diracSum_residualβ_union_Ici {β : Fin s → NNReal} {i : Fin r
     fun _ hx => Or.inl hx
   exact diracSum_mono_of_subset (f := fun j' => ((residualβ β j δ) j' : ℝ≥0∞)) (g := y) (hUV := hUV)
 
-/-- **Subgoal** (Component 6.1b): residual majorization when `xᵢ ∉ U` and `yⱼ ∈ U`. -/
-private theorem residual_majorization_xi_notin_yi_in {α : Fin r → NNReal} {β : Fin s → NNReal}
-    {i : Fin r} {j : Fin s} {δ : NNReal} (hδα : δ ≤ α i) (hδβ : δ ≤ β j) (hxij : x i ≤ y j)
-    (hle : ∀ U : ScottOpen D,
-      ∑ i' : Fin r, (α i' : ℝ≥0∞) * dirac (x i') U ≤
-        ∑ j' : Fin s, (β j' : ℝ≥0∞) * dirac (y j') U)
-    {U : ScottOpen D} (hxi : x i ∉ U) (hyj : y j ∈ U) :
-    ∑ i' : Fin r, ((residualα α i δ) i' : ℝ≥0∞) * dirac (x i') U ≤
-      ∑ j' : Fin s, ((residualβ β j δ) j' : ℝ≥0∞) * dirac (y j') U := by
-  let V := ScottOpen.union U (ScottOpen.Ici (x i))
-  have hαU :
-      ∑ i' : Fin r, ((residualα α i δ) i' : ℝ≥0∞) * dirac (x i') U =
-        ∑ i' : Fin r, (α i' : ℝ≥0∞) * dirac (x i') U :=
-    diracSum_residualα_eq (α := α) (i := i) (δ := δ) (U := U) (hxi := hxi)
-  have hβU :
-      ∑ j' : Fin s, ((residualβ β j δ) j' : ℝ≥0∞) * dirac (y j') U =
-        (∑ j' : Fin s, (β j' : ℝ≥0∞) * dirac (y j') U) - (δ : ℝ≥0∞) :=
-    diracSum_residualβ_sub (β := β) (j := j) (δ := δ) (hδβ := hδβ) (U := U) (hyj := hyj)
-  -- Cite helpers so the holes board records hard edges into this open tip.
-  have := @diracSum_residualα_union_Ici D _ r x α i δ hδα U hxi
-  have := @diracSum_residualβ_union_Ici D _ r s x y β i j δ hδβ hxij U hyj
-  rw [hαU, hβU]
-  sorry
+/-- **Demoted** (Component 6.1b): residual majorization when `xᵢ ∉ U` and `yⱼ ∈ U` is **false**.
 
-/-- **Subgoal** (Component 6.1b): subtracting a matched edge preserves majorization. -/
-private theorem residual_majorization {α : Fin r → NNReal} {β : Fin s → NNReal}
-    {i : Fin r} {j : Fin s} {δ : NNReal} (hδα : δ ≤ α i) (hδβ : δ ≤ β j)
-    (hxij : x i ≤ y j)
+Counterexample (V-shaped dcpo: `a < b`, `a < c`, `b` incomparable to `c`):
+`α = 2δ_a + δ_b`, `β = δ_b + 2δ_c`, `U = ↑b`, match `a → b` with `δ = 1`.
+Majorization holds on all Scott opens, but residual α-mass on `U` is `1` while residual
+β-mass on `U` is `0`. Do not restore without a corrected hypothesis; build the transport
+matrix from `hall_of_majorization` instead of residual recursion. -/
+private theorem residual_majorization_xi_notin_yi_in_demoted : True := trivial
+
+/-- **Subgoal** (Component 6.1b): transport matrix from Hall supply–demand (replaces residual recursion). -/
+private theorem transport_of_hall {α : Fin r → NNReal} {β : Fin s → NNReal}
     (hle : ∀ U : ScottOpen D,
       ∑ i' : Fin r, (α i' : ℝ≥0∞) * dirac (x i') U ≤
         ∑ j' : Fin s, (β j' : ℝ≥0∞) * dirac (y j') U) :
-    ∀ U : ScottOpen D,
-      ∑ i' : Fin r, ((residualα α i δ) i' : ℝ≥0∞) * dirac (x i') U ≤
-        ∑ j' : Fin s, ((residualβ β j δ) j' : ℝ≥0∞) * dirac (y j') U := by
-  intro U
-  by_cases hxi : x i ∈ U
-  · by_cases hyj : y j ∈ U
-    · have hα := diracSum_residualα_sub (hδα := hδα) (U := U) (hxi := hxi)
-      have hβ := diracSum_residualβ_sub (hδβ := hδβ) (U := U) (hyj := hyj)
-      rw [hα, hβ]
-      exact tsub_le_tsub (hle U) le_rfl
-    · exact absurd (U.isUpper hxij hxi) hyj
-  · by_cases hyj : y j ∈ U
-    · exact residual_majorization_xi_notin_yi_in (hδα := hδα) (hδβ := hδβ) (hxij := hxij) (hle := hle)
-        (hxi := hxi) (hyj := hyj)
-    · rw [diracSum_residualα_eq (U := U) (hxi := hxi), diracSum_residualβ_eq (U := U) (hyj := hyj)]
-      exact hle U
+    ∃ t : Fin r → Fin s → NNReal,
+      (∀ i, ∑ j, t i j = α i) ∧
+      (∀ j, ∑ i, t i j ≤ β j) ∧
+      (∀ i j, 0 < t i j → x i ≤ y j) := by
+  -- Hall supply–demand holds for every `I` via the Scott opens `D \ ⋃_{j∉N(I)} ↓y_j`.
+  have := fun I => hall_of_majorization (x := x) (y := y) (α := α) (β := β) hle I
+  sorry
 
 private theorem posRows_residual_subset {α : Fin r → NNReal} {i : Fin r} {δ : NNReal} :
     posRows (residualα α i δ) ⊆ posRows α := by
@@ -471,51 +445,6 @@ private theorem splitting_transport_step {α : Fin r → NNReal} {β : Fin s →
         exact not_lt.mpr (by simpa [this]) hδpos
       simpa [hi', hj'] using hxij
 
-private theorem splitting_lemma_simple_go {α : Fin r → NNReal} {β : Fin s → NNReal}
-    (hle : ∀ U : ScottOpen D,
-      ∑ i' : Fin r, (α i' : ℝ≥0∞) * dirac (x i') U ≤
-        ∑ j' : Fin s, (β j' : ℝ≥0∞) * dirac (y j') U) :
-    ∃ t : Fin r → Fin s → NNReal,
-      (∀ i, ∑ j, t i j = α i) ∧
-      (∀ j, ∑ i, t i j ≤ β j) ∧
-      (∀ i j, 0 < t i j → x i ≤ y j) := by
-  classical
-  refine Nat.strongRecOn (transportMeasure α β)
-    (motive := fun m =>
-      ∀ (α' : Fin r → NNReal) (β' : Fin s → NNReal),
-        transportMeasure α' β' = m →
-          (∀ U : ScottOpen D,
-            ∑ i' : Fin r, (α' i' : ℝ≥0∞) * dirac (x i') U ≤
-              ∑ j' : Fin s, (β' j' : ℝ≥0∞) * dirac (y j') U) →
-            ∃ t : Fin r → Fin s → NNReal,
-              (∀ i, ∑ j, t i j = α' i) ∧
-                (∀ j, ∑ i, t i j ≤ β' j) ∧
-                  (∀ i j, 0 < t i j → x i ≤ y j))
-    (fun m ih α' β' hm hle' => by
-      by_cases hα : ∀ i₀, α' i₀ = 0
-      · refine ⟨fun _ _ => 0, ?_, ?_, ?_⟩
-        · intro iRow; simpa [hα iRow] using Finset.sum_const_zero
-        · intro jCol; simpa using Finset.sum_const_zero
-        · intro i j h; simpa using not_lt.mpr bot_le h
-      · obtain ⟨iRec, hi⟩ := not_forall.mp hα
-        have hiPos : 0 < α' iRec := pos_iff_ne_zero.mpr hi
-        obtain ⟨jRec, hxij, hβj⟩ :=
-          @exists_positive_neighbor D _ r s x y α' β' iRec hiPos hle'
-        set δ := min (α' iRec) (β' jRec)
-        have hδα : δ ≤ α' iRec := min_le_left _ _
-        have hδβ : δ ≤ β' jRec := min_le_right _ _
-        set α'' := residualα α' iRec δ
-        set β'' := residualβ β' jRec δ
-        have hres :=
-          @residual_majorization D _ r s x y α' β' iRec jRec δ hδα hδβ hxij hle'
-        have hlt := transportMeasure_residual_lt hiPos hβj rfl
-        have hm' : transportMeasure α'' β'' < m := by simpa [α'', β'', hm] using hlt
-        rcases ih (transportMeasure α'' β'') hm' α'' β'' rfl hres with ⟨t', hrow', hcol', hsupport'⟩
-        refine ⟨fun i' j' => (if i' = iRec ∧ j' = jRec then δ else 0) + t' i' j', ?_⟩
-        simpa using
-          @splitting_transport_step D _ r s x y α' β' iRec jRec δ hxij hδα hδβ t' hrow' hcol' hsupport')
-    α β rfl hle
-
 /-- **Subgoal** (Component 6.1b): finite simple transport / splitting (Hall–max-flow). -/
 theorem splitting_lemma_simple {D : Type*} [ContinuousDcpo D] {r s : ℕ}
     (α : Fin r → NNReal) (x : Fin r → D) (β : Fin s → NNReal) (y : Fin s → D)
@@ -526,7 +455,7 @@ theorem splitting_lemma_simple {D : Type*} [ContinuousDcpo D] {r s : ℕ}
       (∀ j, ∑ i, t i j ≤ β j) ∧
       (∀ i j, 0 < t i j → x i ≤ y j) := by
   classical
-  exact @splitting_lemma_simple_go D _ r s x y α β hle
+  exact @transport_of_hall D _ r s x y α β hle
 
 end splittingLemmaSimple
 

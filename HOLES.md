@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T12:04:46Z  
-**`sorry` occurrences:** 29 · 29 open · 14 blocked · 356 done + 60 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 14, 'provisional': 53, 'done': 7} · subgoals {'open': 29, 'blocked': 0, 'provisional': 7, 'done': 349} · 14 file(s) with `sorry`.
+**Updated:** 2026-12-05T12:06:31Z  
+**`sorry` occurrences:** 29 · 29 open · 14 blocked · 357 done + 58 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 14, 'provisional': 53, 'done': 7} · subgoals {'open': 29, 'blocked': 0, 'provisional': 5, 'done': 350} · 14 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -319,12 +319,11 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single` | subgoal of splittingLemmaSimple (untagged) | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset` | subgoal of splittingLemmaSimple (untagged) | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset` | subgoal of splittingLemmaSimple (untagged) | 0 |
-| provisional | `splittingLemmaSimple::splittingLemmaSimple.residual_majorization` | subgoal of Component 6.1b | 0 |
-| open | `splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in` | subgoal of Component 6.1b | 1 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in_demoted` | subgoal of splittingLemmaSimple (untagged) | 0 |
 | provisional | `splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple` | subgoal of Component 6.1b | 0 |
-| provisional | `splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go` | subgoal of splittingLemmaSimple (untagged) | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step` | subgoal of splittingLemmaSimple (untagged) | 0 |
 | done | `splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| open | `splittingLemmaSimple::splittingLemmaSimple.transport_of_hall` | subgoal of Component 6.1b | 1 |
 | open | `sqFamily::sqFamily.directed` | subgoal of directed | 1 |
 | open | `sqFamily::sqFamily.dominated_pair` | subgoal of dominated_pair | 1 |
 | open | `sqFamily::sqFamily.fs` | subgoal of fs | 1 |
