@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Damping parameter $\eta=n^2 b$ built from the profile range cardinality and the tent slope (Component 4 / Layer 5.2 interface).
 
 **Definition** (`eta`). Given profile data $P$ and tent parameters $p$,

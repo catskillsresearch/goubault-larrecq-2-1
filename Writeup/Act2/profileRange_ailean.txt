@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Finite poset of realized profiles $R=k(D)$ (Component 2).
 
 **Definition** (`profileRange`). For a dcpo $D$, finite $M\subseteq D$, and $f:D\to D$,

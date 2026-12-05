@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Subprobability continuous valuations $\mathbf{V}_{\le 1}(D)$ as a continuous dcpo.
 
 **Definition** (`SubprobValuation`). 

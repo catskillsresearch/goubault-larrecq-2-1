@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Rising logarithmic ramp $w_+$ on $\mathbb{R}$ (Component 4).
 
 **Definition** (`wPlusReal`). For tent parameters $p=(b,a,K_0)$ and $x\in\mathbb{R}$,

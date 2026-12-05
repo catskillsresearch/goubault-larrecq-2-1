@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Raw anchor mass coefficient $(1-\eta)\,w(r_S)\,\beta_S$ (passs1 Layer 5.2). Here $\beta_S:=\mu(A_S)-\mu(B_S)$ is the cell mass, and the coefficient is killed whenever the open mass $r_S=\mu(A_S)$ meets or exceeds the upper cutoff $K$.
 
 **Definition** (`rawCoeff`).

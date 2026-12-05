@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Finite $\overline{\mathbb{R}}_+$ rearrangement used in modularity telescoping (Component 3).
 
 **Theorem** (`ennreal_eq_add_tsub_of_add_eq`). Let $a,b,c,d\in\overline{\mathbb{R}}_+$ satisfy $a+b=c+d$, with $d\le b$ and $d\neq\infty$. Then

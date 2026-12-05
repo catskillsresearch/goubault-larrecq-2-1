@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Finite simple transport / splitting via Hall's theorem (Component 6.1b). Given simple valuations $\sum_i\alpha_i\delta_{x_i}\le\sum_j\beta_j\delta_{y_j}$ on a continuous dcpo, there is a nonnegative matrix $(t_{ij})$ with row sums $\alpha_i$, column sums $\le\beta_j$, and $t_{ij}>0\Rightarrow x_i\le y_j$. No least element and no mass-$\le 1$ bound are required.
 
 **Definition** (`neighbor`).

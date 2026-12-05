@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Profile-mass and cell-pushforward updates under atom addition $\mu'=\mu+q\,\delta_y$ (Component 6). These elementary comparisons feed the self-taper compensation that restores monotonicity of $Q$ along atom-addition steps of the splitting chain.
 
 **Theorem** (`atom_add_updates`).

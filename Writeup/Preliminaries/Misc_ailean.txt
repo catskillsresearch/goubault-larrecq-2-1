@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 A convenience re-export of an elementary real-log inequality proved in `WPlusReal`.
 
 **Theorem** (`mul_log_div_le_sub`). For real numbers $x,y>0$,

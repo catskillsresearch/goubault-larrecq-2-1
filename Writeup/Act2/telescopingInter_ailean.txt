@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Upper-set telescoping for cell differences intersected with a fixed Scott-open (Component 3).
 
 **Theorem** (`telescoping_inter`). Let $P$ be profile–anchor data, $\mu$ a continuous valuation, and $V$ a Scott-open. Let $W\subseteq R$ be upper in $R$, write $U_W$ for the Scott-open with carrier $k^{-1}(W)$, and assume $\mu(U_W\cap V)<\infty$. Then

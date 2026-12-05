@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Elementary transport chains (Component 6.1c). Using a Hall transport matrix, one realizes any inequality $\mu\le\nu$ between finite simple valuations as a finite chain of atom additions $\lambda\mapsto\lambda+q\delta_y$ and upward moves $\lambda\mapsto\lambda-q\delta_x+q\delta_y$ ($x\le y$).
 
 **Definition** (`simpleSum`).

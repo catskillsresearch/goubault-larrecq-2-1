@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Approximating operator $Q(\mu)$ (passs1 Layer 5.2). With $g=f\circ f$ Scott-continuous,
 $$
 Q(\mu)

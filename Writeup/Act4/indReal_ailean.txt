@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Real-valued indicator $1_{x\in U}$ (passs1 Layer 6.2), the $\mathbb{R}$-shadow of a Dirac evaluation used in real-coefficient identities for $Q$.
 
 **Definition** (`indReal`).

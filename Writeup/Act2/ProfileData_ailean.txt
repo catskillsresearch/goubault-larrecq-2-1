@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Bundled profile–anchor data for a Scott-continuous endomap (Component 2 interface).
 
 **Structure** (`ProfileData`). For $f:D\to D$ on a dcpo $D$, a `ProfileData` package consists of:

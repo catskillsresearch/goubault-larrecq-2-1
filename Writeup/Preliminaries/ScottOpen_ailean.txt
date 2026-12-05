@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Scott-open sets on an (unpointed) dcpo, with the lattice and continuous-dcpo operations used later for valuations.
 
 **Structure** (`ScottOpen`). A *Scott-open* of a dcpo $\alpha$ is a subset $U\subseteq\alpha$ that is an upper set and *inaccessible by directed suprema*: whenever $s\subseteq\alpha$ is nonempty and directed with $\operatorname{dSup}s\in U$, some $x\in s$ already lies in $U$.

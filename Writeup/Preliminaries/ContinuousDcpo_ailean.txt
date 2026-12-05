@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Continuous dcpos (domains) and the interpolation property of $\ll$.
 
 **Class** (`ContinuousDcpo`). A dcpo $\alpha$ is *continuous* when for every $x\in\alpha$ the set $\Downarrow x:=\{u\mid u\ll x\}$ is nonempty and directed, and

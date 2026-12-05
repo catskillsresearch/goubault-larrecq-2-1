@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Component 5 readout: capacity bound and finite separation for the approximating operator $Q$. Active-profile upward closures, a uniform ceiling grid of mesh $\delta=\eta^2 a/|R|$, and the comparison $Q\le\tau\le(1-\eta^2)\mu$ assemble into a finite separator $\mathcal{M}\subset\mathbf{V}(D)$.
 
 **Theorem** (`active_upperClosure_props`).

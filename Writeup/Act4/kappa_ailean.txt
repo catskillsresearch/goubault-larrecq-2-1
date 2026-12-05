@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Buffer coefficient $\kappa_S(\mu)$ (passs1 Layer 5.2). Fix profile data $P$ for a finitely separated map $f$, tent parameters $p$, a continuous valuation $\mu$, and a profile $S$. Writing $r_S:=\mu(A_S)$, $\eta:=\eta(P,p)$, and summing over strictly larger profiles $T\supset S$ in the finite range $R$, one sets
 $$
 \kappa_S(\mu)

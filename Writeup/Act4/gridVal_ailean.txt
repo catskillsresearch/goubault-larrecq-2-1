@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Valuation assembled from a grid assignment on profile separators (Component 5.4): each profile $S\in R$ contributes a multiple of $\delta_{h_S}$ with coefficient on the finite $\delta$-grid.
 
 **Definition** (`gridVal`).

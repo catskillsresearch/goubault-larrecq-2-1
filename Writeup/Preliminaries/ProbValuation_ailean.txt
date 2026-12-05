@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Probability continuous valuations (mass $1$ on the whole space) as a dcpo.
 
 **Definition** (`ProbValuation`). For a dcpo $D$,

@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Jones dissections: finite pairwise-disjoint crescents $V_{x_i}\setminus U_i$, the associated simple valuations $\mu(D,r)$, and telescoping approximations of crescent mass.
 
 **Structure** (`Dissection`). On a continuous dcpo $D$, a *dissection* consists of $n\in\mathbb{N}$, points $x:\mathrm{Fin}\,n\to D$, and Scott-opens $U_i$, such that the crescents $V_{x_i}\setminus U_i$ are pairwise disjoint.

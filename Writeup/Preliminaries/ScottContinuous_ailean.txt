@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Scott continuity for maps between (unpointed) dcpos.
 
 **Definition** (`ScottContinuous`). A map $f:\alpha\to\beta$ between dcpos is *Scott-continuous* when it is monotone and preserves directed suprema: for every nonempty directed $s\subseteq\alpha$,

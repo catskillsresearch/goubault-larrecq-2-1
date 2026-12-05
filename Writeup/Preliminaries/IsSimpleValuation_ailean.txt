@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Simple continuous valuations (finite Dirac combinations) and Jones' theorem that they form a way-below basis for $\mathbf{V}(D)$, whence $\mathbf{V}(D)$ is a continuous dcpo.
 
 **Definition** (`IsSimpleValuation`). A continuous valuation $\mu$ is *simple* when there exist $n$, weights $\alpha:\mathrm{Fin}\,n\to\mathbb{R}_{\ge0}$, and points $x:\mathrm{Fin}\,n\to D$ such that for every Scott-open $U$,

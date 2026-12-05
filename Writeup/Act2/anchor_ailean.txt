@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Anchor $h_S:=f(x_S)$ with cell and upper domination (Component 2; no least element required).
 
 **Definition** (`anchor`). For $S\in R$,

@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Lifted rising ramp $w_+$ on $\overline{\mathbb{R}}_+$ (Component 4).
 
 **Definition** (`wPlus`). For tent parameters $p$ and $r\in\overline{\mathbb{R}}_+$,

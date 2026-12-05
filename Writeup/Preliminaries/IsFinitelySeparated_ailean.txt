@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Finitely separated Scott-continuous self-maps (the building blocks of FS-domains).
 
 **Definition** (`IsFinitelySeparated`). A self-map $q:\alpha\to\alpha$ on a dcpo is *finitely separated* (from the identity) when it is Scott-continuous and there exists a finite set $M\subseteq\alpha$ such that for every $x\in\alpha$ some $m\in M$ interpolates

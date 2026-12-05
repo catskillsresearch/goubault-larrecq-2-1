@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Parameters of the two-sided logarithmic tent (Component 4): slope $b>0$, lower cutoff $a>0$, and upper plateau onset $K_0\ge a\,e^{1/b}$.
 
 **Novelty / provenance.** Upper cutoffs $K_0,K$ are part of the extended-$\mathbf{V}$ construction; Xi–Shen–Zhao work with mass $\le 1$.

@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Main constructor of Component 2: from a finitely separated endomap, assemble the full profile–anchor package, and record the domination lemmas.
 
 **Definition** (`component2_profile_anchor`). Given $f:D\to D$ finitely separated, let $M$ be a finite separator for $f$. Define `ProfileData f` by taking $k:=\operatorname{profile}(M,f)$, $R:=\operatorname{profileRange}(M,f)$, $A_S:=\operatorname{openA}(M,f,S)$, $B_S:=\operatorname{openB}(M,f,S)$, and $h_S:=\operatorname{anchor}(M,f,S)$, with the Scott-continuity, separation, cell-domination, and upper-domination fields filled by the corresponding lemmas from those modules.

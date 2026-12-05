@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Two-sided logarithmic tent $w$ on $\mathbb{R}$ (Component 4): rising limb of $w_+$ up to $K_0$, then descending log down to $K$.
 
 **Novelty / provenance.** Descending log limb on $[K_0,K]$ is novel relative to Xi–Shen–Zhao.

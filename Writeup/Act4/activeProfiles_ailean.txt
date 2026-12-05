@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Profiles whose anchor lies in a Scott-open $U$ (passs1 Layer 5.3). Writing $J:=\{S\in R:h_S\in U\}$, one forms the upward closure $W:=\uparrow J\cap R$ and the Scott-open preimage $UW:=k^{-1}(W)\subseteq U$, so that telescoping $\sum_{S\in J}\beta_S\le\mu(UW)\le\mu(U)$ is available for capacity estimates.
 
 **Definition** (`activeProfiles`).

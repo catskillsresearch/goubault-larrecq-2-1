@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 The way-below relation on a dcpo.
 
 **Definition** (`WayBelow`). For elements $u,x$ of a dcpo $\alpha$, write $u\ll x$ when for every nonempty directed $s\subseteq\alpha$ with $x\le\mathrm{dSup}\,s$ there exists $a\in s$ such that $u\le a$. (Infix notation: $u\ll x$.)

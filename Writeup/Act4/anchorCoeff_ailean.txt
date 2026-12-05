@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Total anchor coefficient $c_S(\mu)=\mathrm{rawCoeff}(P,p,\mu,S)+\kappa_S(\mu)$ (passs1 Layer 5.2). This is the real weight placed at the Dirac $\delta_{h_S}$ in the capacity majorant $\tau(\mu)$.
 
 **Definition** (`anchorCoeff`).

@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Alias of `sqFamily.batch_reaching_list` (Component 1.3a), packaged as the closing lemma that turns batch reaching into the FS-domain axiom.
 
 **Novelty / provenance.** Finite-batch square saturation follows Xi–Shen–Zhao Lemma 2.3 (related to Chen–Kou–Lyu Lemma 4.4).

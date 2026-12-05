@@ -28,16 +28,21 @@ For higher-order probabilistic semantics one wants a Cartesian-closed full
 subcategory of continuous dcpos closed under these functors. Continuous lattices
 and bc-domains fail for $\mathbf{V}$; continuous dcpos are not Cartesian-closed.
 Two remaining candidates are the categories $\mathbf{FS}$ of FS-domains and
-$\mathbf{RB}$ of RB-domains (retracts of bifinite domains). Jung and Tix already
-asked the natural question, restated by Goubault-Larrecq as:
+$\mathbf{RB}$ of RB-domains (retracts of bifinite domains).
+
+Jung and Tix [@JungTix1998] posed this as an *open* question in their account of
+the “troublesome probabilistic powerdomain”: they did **not** prove that
+$\mathbf{V}$, $\mathbf{V}_{\le 1}$ or $\mathbf{V}_1$ preserve FS-domains (nor did
+they settle the RB case). Goubault-Larrecq recorded the same open problem as:
 
 > **Problem 2.1.** Does $\mathbf{V}$ define an endofunctor on $\mathbf{FS}$?
 > What about $\mathbf{V}_{\le 1}$, $\mathbf{V}_1$?
 
-(The local transcription is `sources/goubault-larrecq_2.1.md`.) This formalization
-answers that question in Lean for both the pointed and unpointed readings of
-$\mathbf{FS}$, treating extended valuations $\mathbf{V}$ alongside
-$\mathbf{V}_{\le 1}$ and $\mathbf{V}_1$.
+(The local transcription is `sources/goubault-larrecq_2.1.md`.) Partial English
+answers came later (see the next subsection). This formalization settles the
+question in Lean for both the pointed and unpointed readings of $\mathbf{FS}$,
+treating extended valuations $\mathbf{V}$ alongside $\mathbf{V}_{\le 1}$ and
+$\mathbf{V}_1$.
 
 ## Prior English proofs and what is new
 
@@ -85,12 +90,13 @@ sixth act.
 ## How to read this note
 
 Each act opens with a module-dependency SVG for that chapter, then one subsection per
-Lean file. For every module we give a mathematical-English account — definitions,
-theorem statements, and proof sketches translated from the Lean source (not
-placeholders). Where a declaration is tied to Goubault-Larrecq's Problem 2.1 statement
-or to a reference theorem we formalize, a green box quotes that source **exactly**.
-Novel material is marked in the English account. The complete Lean source of each
-module is reproduced with a link to GitHub [@gh-goubault-larrecq-2-1].
+Lean file. The mathematical-English accounts of Lean definitions, theorem statements,
+and proofs in those subsections are AI-generated from the Lean source (and its
+docstrings), not from informal English proof writeups; the human author reviews them.
+Where a declaration is tied to Goubault-Larrecq's Problem 2.1 statement or to a
+reference theorem we formalize, a green box quotes that source **exactly**. Novel
+material is marked in the English account. The complete Lean source of each module is
+reproduced with a link to GitHub [@gh-goubault-larrecq-2-1].
 
 The library `GoubaultLarrecq21` is sorry-free and declares no Lean `axiom` beyond Lean's
 standard `propext`, `Classical.choice` and `Quot.sound`. Jean Goubault-Larrecq, Xi–Shen–Zhao,

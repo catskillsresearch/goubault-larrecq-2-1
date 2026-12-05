@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Cell valuation $\mu_S:=\mu_{A_S\setminus B_S}$ and anchor domination for pushforwards (Component 3).
 
 **Definition** (`cellVal`). Given profile data $P$ and $\mu(A_S)<\infty$,

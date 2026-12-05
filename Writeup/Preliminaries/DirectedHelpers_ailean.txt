@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Three elementary facts about directed sets used throughout the development.
 
 **Theorem** (`directedOn_finset_ub`). Let $X$ be a preorder and $s\subseteq X$ nonempty and directed. If $A\subseteq X$ is finite and $A\subseteq s$, then there exists $d\in s$ with $a\le d$ for every $a\in A$.

@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Raw cell pushforward term $(1-\eta)\,w(r_S)\,g_*\mu_S$ (passs1 Layer 5.2), with $g:=f\circ f$. The term is killed when $r_S=\mu(A_S)\ge K$, so no $\infty-\infty$ arises in cell differences.
 
 **Definition** (`rawTerm`).

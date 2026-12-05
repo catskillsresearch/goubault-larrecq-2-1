@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Self-taper buffer $\psi$ on $\mathbb{R}$ (Component 4), compensating the descending limb of the tent.
 
 **Novelty / provenance.** Self-taper $\psi$ is novel relative to the mass-$\le 1$ development.

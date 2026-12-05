@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Component 7 closes the loop from an FS approximate identity on $D$ to finite-batch reaching for the operators $Q=\operatorname{approxOp}(P,p)$ on $\mathbf{V}(D)$: first reach by a scaled squared pushforward of a finitely separated map, then choose tent parameters so cell masses sit on the plateau of $w$, and finally compare to $Q$.
 
 **Theorem** (`single_fs_pushforward_reach`). Let $F$ be a nonempty directed family of finitely separated endomaps on a continuous dcpo $D$, with pointwise least upper bound $\mathrm{id}$. If $\sigma\ll\nu$ in $\mathbf{V}(D)$, then there exist $\varepsilon\in(0,1/2)$ and $f\in F$ such that for every Scott-open $U$,

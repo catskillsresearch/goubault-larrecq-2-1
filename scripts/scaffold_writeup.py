@@ -215,11 +215,7 @@ def english_of(mod: str, text: str) -> str:
     proved' without giving the statement. Real prose is produced by translating
     the Lean module into definitions, theorem statements, and proof sketches.
     """
-    parts = [
-        "The following is a mathematical-English account of every definition, "
-        "structure, class, theorem and lemma in this Lean module, written from "
-        "the Lean source and its docstrings.\n"
-    ]
+    parts: list[str] = []
     heading, body = module_doc_parts(text)
     if heading:
         parts.append(f"**{heading}.**\n")

@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Main theorems for Goubault-Larrecq Problem 2.1. The module assembles Components 1, 5, and 7 into the FS statements for $\mathbf{V}$ and $\mathbf{V}_{\le 1}$, constructs the Scott retraction $N:\mathbf{V}_{\le 1}\to\mathbf{V}_1$ on pointed domains, and exhibits the unpointed obstruction on the discrete two-point antichain.
 
 **Novelty / provenance.** Pointed $\mathbf{V}_{\le 1}$ and $\mathbf{V}_1$ were first proved informally by Xi–Shen–Zhao (arXiv:2610.25051, Thm 1.1). This module formalizes those cases as the $K_0=1$ / retraction specializations of extended $Q$, and adds extended $\mathbf{V}$ and unpointed readout. Chen–Kou–Lyu (arXiv:2608.03073) solve a related Jung–Tix form ($\omega\mathbf{FVA}$), not the same theorem.

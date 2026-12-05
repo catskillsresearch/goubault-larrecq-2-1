@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Given a family $H$ of endomaps on a continuous dcpo, form the family of *squares* and show that finite-batch reaching for $H$ upgrades to a directed FS approximate identity $\{h^2:h\in H\}$.
 
 **Definition** (`sqFamily`). For $H\subseteq X\to X$, set

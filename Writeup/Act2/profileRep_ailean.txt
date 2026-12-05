@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Chosen representative $x_S\in C_S$ for each realized profile (Component 2).
 
 **Definition** (`profileRep`). Given $S\in R=\operatorname{profileRange}(M,f)$, set

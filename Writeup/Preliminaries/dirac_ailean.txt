@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Dirac continuous valuations and their interaction with $\ll$.
 
 **Definition** (`dirac`). For $x$ in a dcpo $D$, the *Dirac valuation* $\delta_x\in\mathbf{V}(D)$ is

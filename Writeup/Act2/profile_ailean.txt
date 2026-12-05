@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Profile map for Component 2 (passs1): given a finite separator $M$ and a Scott-continuous endomap $f$, record at each $x$ the set of separator points that fail to dominate $f(x)$.
 
 **Definition** (`profile`). For a dcpo $D$, a finite set $M\subseteq D$, and $f:D\to D$,

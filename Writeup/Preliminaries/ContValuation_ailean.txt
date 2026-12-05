@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Continuous valuations on a dcpo (Jones / Jung–Tix $\mathbf{V}(D)$), with the pointwise order and directed-supremum dcpo structure.
 
 **Structure** (`ContValuation`). A *continuous valuation* on a dcpo $D$ is a map $\mu$ from Scott-opens of $D$ to the extended nonnegative reals $[0,\infty]$ such that:

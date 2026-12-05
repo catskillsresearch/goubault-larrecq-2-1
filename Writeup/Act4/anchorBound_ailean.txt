@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Anchor upper bound $\tau(\mu)=\sum_{S\in R}c_S(\mu)\,\delta_{h_S}$ (passs1 Layer 5.2). This is the finite simple majorant through which capacity of $Q$ is proved: $Q(\mu)\le\tau(\mu)\le(1-\eta^2)\mu$.
 
 **Definition** (`anchorBound`).

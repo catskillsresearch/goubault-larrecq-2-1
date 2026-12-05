@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Scott-openness of profile-preimages of upper sets of finsets (Component 2).
 
 **Definition** (`preimageUpperScottOpen`). Let $f:D\to D$ be Scott-continuous and let $W\subseteq\mathrm{Finset}\,D$ be an upper set for inclusion. Define the Scott-open

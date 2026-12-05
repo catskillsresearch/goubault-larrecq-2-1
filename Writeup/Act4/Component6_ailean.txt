@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Component 6 readout: the approximating operator $Q=\mathrm{approxOp}(P,p,g)$ is Scott-continuous on $\mathbf{V}(D)$. Monotonicity comes from the simple-valuation transport calculus; directed-suprema preservation comes from termwise convergence of raw and buffer contributions along directed nets.
 
 **Theorem** (`component6_scott_continuous`).

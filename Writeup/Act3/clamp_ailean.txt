@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Continuous monotone clamping $\overline{\mathbb{R}}_+\to\mathbb{R}$ used to lift real tent functions to extended nonnegative reals.
 
 **Definition** (`clamp`). For $C\in\mathbb{R}$ and $r\in\overline{\mathbb{R}}_+$,

@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Profile-mass and real cell-pushforward updates under an upward move $\mu'+q\,\delta_x=\mu+q\,\delta_y$ with $x\le y$ (Component 6). The equal-profile case $k(x)=k(y)$ leaves all open masses $r_V$ unchanged while cell pushforwards rise; the strict case $k(x)\subsetneq k(y)$ records the precise mass transfer between the source and target cells that $F_+$ later compensates.
 
 (The file contains numerous private membership / difference-valuation lemmas supporting the two public statements below; their content is absorbed into the proof sketches.)

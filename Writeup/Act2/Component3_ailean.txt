@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Component 3 entry points: anchor domination for cell valuations, and Scott-openness of upper profile preimages.
 
 **Theorem** (`component3_anchor_dom`). For $S\in R$ with $\mu(A_S)<\infty$ and $g:=f\circ f$ Scott-continuous,

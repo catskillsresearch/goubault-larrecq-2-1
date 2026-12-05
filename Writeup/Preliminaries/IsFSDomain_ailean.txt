@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 FS-domains (Jung): directed approximate identities by finitely separated Scott-continuous maps.
 
 **Definition** (`IsFSDomain`). A dcpo $\alpha$ is an *FS-domain* when there exists a nonempty directed family $F$ of self-maps $\alpha\to\alpha$ such that every $f\in F$ is finitely separated and, for every $x\in\alpha$,

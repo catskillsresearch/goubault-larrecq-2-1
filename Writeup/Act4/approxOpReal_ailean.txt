@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Real-valued $(1-\eta)^{-1}$-normalized formula for the evaluation $Q(\mu)(U)$ (passs1 Layer 6.2). Working in $\mathbb{R}$ makes the self-taper / $F_+$ compensations for atom additions and upward moves into ordinary inequalities.
 
 **Definition** (`cellRow`).

@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Profile cell $C_S=\{x:k(x)=S\}$ and elementary relations among $A_S$, $B_S$, and upper-set preimages (Component 2–3).
 
 **Definition** (`cellC`). For a finset $S$,

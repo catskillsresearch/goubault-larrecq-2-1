@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Jones crescent mass on Scott-opens (avoiding Pettis integrals): differences of continuous valuations along nested opens, with telescoping and Boolean-atom identities.
 
 **Definition** (`openDiff`). For $\mu\in\mathbf{V}(D)$ and Scott-opens $O,V$,

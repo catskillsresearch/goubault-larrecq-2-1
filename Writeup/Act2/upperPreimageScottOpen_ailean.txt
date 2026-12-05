@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Scott-openness of $k^{-1}(W)$ for upper finsets $W\subseteq R$ (Component 3).
 
 **Theorem** (`upper_preimage_scottOpen`). Let $P$ be profile–anchor data and $W\subseteq R$ an upper finset in $R$. Then there exists a Scott-open $U_W\subseteq D$ with underlying set $k^{-1}(W)$.

@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Ceiling-grid mesh $\delta:=\eta^2 a/|R|$ (Component 5.4). Rounding each nonzero $c_S$ up to the $\delta$-grid of $[0,C_{\max}+\delta]$ produces a finite separator for $Q$.
 
 **Definition** (`gridMesh`).

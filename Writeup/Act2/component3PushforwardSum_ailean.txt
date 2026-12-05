@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Pushforward of a finite valuation splits as a sum of cell pushforwards (Component 3).
 
 **Theorem** (`component3_pushforward_sum`). Assume $\mu(D)<\infty$ and let $g:=f\circ f$ be Scott-continuous. Then for every Scott-open $U$,

@@ -1,5 +1,3 @@
-The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
-
 Uniform upper bound $C_{\max}$ on all anchor coefficients (passs1 Layer 5.2), used later to build a finite rounding grid for finite separation of $Q$.
 
 **Definition** (`coeffMax`).
