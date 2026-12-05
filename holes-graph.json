@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T04:39:07Z",
+ "updated": "2026-12-05T04:39:39Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
  "sorryCount": 118,
  "counts": {
   "open": 2,
   "blocked": 126,
   "provisional": 6,
-  "done": 139
+  "done": 137
  },
  "goalCounts": {
   "open": 0,
@@ -18,7 +18,7 @@
   "open": 2,
   "blocked": 88,
   "provisional": 5,
-  "done": 116
+  "done": 114
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -98,8 +98,6 @@
   "approxOp::approxOp.mono_simple",
   "approxOp::approxOp.mono_upward_move",
   "approxOp::approxOp.tendsto_along_directed",
-  "cellC::openA.mem_A_iff",
-  "cellC::openA.mem_B_iff",
   "cellVal::cellVal.le_A",
   "cellVal::cellVal.univ",
   "clamp::clamp.continuous",
@@ -13138,7 +13136,7 @@
    ],
    "declKinds": {
     "def": 1,
-    "theorem": 7
+    "theorem": 5
    },
    "paperGoal": false,
    "verified": false,
@@ -13159,8 +13157,6 @@
     "SubprobValuation",
     "WayBelow",
     "cellC::openA.antitone",
-    "cellC::openA.mem_A_iff",
-    "cellC::openA.mem_B_iff",
     "cellC::openA.preimage_insert_union",
     "cellC::openA.preimage_inter_eq_B",
     "cellC::openA.sdiff_B_eq_C",
@@ -13218,7 +13214,6 @@
     "SubprobSet",
     "SubprobValuation",
     "WayBelow",
-    "cellC::openA.mem_A_iff",
     "diffVal",
     "dirac",
     "openA",
@@ -13230,96 +13225,6 @@
    ],
    "blockers": [],
    "detail": "proved: openA.antitone — subgoal of openA (in cellC) · axioms: propext, Classical.choice, Quot.sound"
-  },
-  {
-   "id": "cellC::openA.mem_A_iff",
-   "label": "mem_A_iff",
-   "kind": "subgoal",
-   "section": "Profile",
-   "sectionTitle": "Profile–anchor decomposition",
-   "paper": "subgoal of cellC",
-   "parentGoal": "cellC",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/cellC.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
-   ],
-   "blockers": [],
-   "detail": "proved: openA.mem_A_iff — subgoal of cellC (in cellC) [UNTAGGED: add **Subgoal** (…) to its docstring]"
-  },
-  {
-   "id": "cellC::openA.mem_B_iff",
-   "label": "mem_B_iff",
-   "kind": "subgoal",
-   "section": "Profile",
-   "sectionTitle": "Profile–anchor decomposition",
-   "paper": "subgoal of cellC",
-   "parentGoal": "cellC",
-   "tagged": false,
-   "file": "GoubaultLarrecq21/cellC.lean",
-   "sorryCount": 0,
-   "holes": [],
-   "declKinds": {
-    "theorem": 1
-   },
-   "paperGoal": false,
-   "verified": true,
-   "doc": "",
-   "status": "done",
-   "deps": [
-    "ContValuation",
-    "ContinuousDcpo",
-    "Dcpo",
-    "DirectedHelpers",
-    "IsFSDomain",
-    "IsFinitelySeparated",
-    "IsSimpleValuation",
-    "ProbValuation",
-    "ScottContinuous",
-    "ScottOpen",
-    "SubprobSet",
-    "SubprobValuation",
-    "WayBelow",
-    "diffVal",
-    "dirac",
-    "openA",
-    "openB",
-    "preimageUpperScottOpen",
-    "profile",
-    "profileRange",
-    "pushforward"
-   ],
-   "blockers": [],
-   "detail": "proved: openA.mem_B_iff — subgoal of cellC (in cellC) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "cellC::openA.preimage_insert_union",
@@ -13497,8 +13402,6 @@
     "SubprobSet",
     "SubprobValuation",
     "WayBelow",
-    "cellC::openA.mem_A_iff",
-    "cellC::openA.mem_B_iff",
     "diffVal",
     "dirac",
     "openA",
@@ -13549,8 +13452,6 @@
     "SubprobSet",
     "SubprobValuation",
     "WayBelow",
-    "cellC::openA.mem_A_iff",
-    "cellC::openA.mem_B_iff",
     "diffVal",
     "dirac",
     "openA",
@@ -21198,16 +21099,6 @@
   },
   {
    "from": "ContValuation",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
-   "to": "cellC::openA.mem_B_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "ContValuation",
    "to": "cellC::openA.preimage_insert_union",
    "kind": "hard"
   },
@@ -22573,16 +22464,6 @@
   },
   {
    "from": "ContinuousDcpo",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
-   "to": "cellC::openA.mem_B_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "ContinuousDcpo",
    "to": "cellC::openA.preimage_insert_union",
    "kind": "hard"
   },
@@ -23738,16 +23619,6 @@
   },
   {
    "from": "Dcpo",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
-   "to": "cellC::openA.mem_B_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "Dcpo",
    "to": "cellC::openA.preimage_insert_union",
    "kind": "hard"
   },
@@ -24794,16 +24665,6 @@
   {
    "from": "DirectedHelpers",
    "to": "cellC::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "DirectedHelpers",
-   "to": "cellC::openA.mem_B_iff",
    "kind": "hard"
   },
   {
@@ -27158,16 +27019,6 @@
   },
   {
    "from": "IsFSDomain",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
-   "to": "cellC::openA.mem_B_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFSDomain",
    "to": "cellC::openA.preimage_insert_union",
    "kind": "hard"
   },
@@ -27978,16 +27829,6 @@
   },
   {
    "from": "IsFinitelySeparated",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
-   "to": "cellC::openA.mem_B_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "IsFinitelySeparated",
    "to": "cellC::openA.preimage_insert_union",
    "kind": "hard"
   },
@@ -28789,16 +28630,6 @@
   {
    "from": "IsSimpleValuation",
    "to": "cellC::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "IsSimpleValuation",
-   "to": "cellC::openA.mem_B_iff",
    "kind": "hard"
   },
   {
@@ -30109,16 +29940,6 @@
   {
    "from": "ProbValuation",
    "to": "cellC::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "ProbValuation",
-   "to": "cellC::openA.mem_B_iff",
    "kind": "hard"
   },
   {
@@ -31593,16 +31414,6 @@
   },
   {
    "from": "ScottContinuous",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
-   "to": "cellC::openA.mem_B_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottContinuous",
    "to": "cellC::openA.preimage_insert_union",
    "kind": "hard"
   },
@@ -32694,16 +32505,6 @@
   {
    "from": "ScottOpen",
    "to": "cellC::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "ScottOpen",
-   "to": "cellC::openA.mem_B_iff",
    "kind": "hard"
   },
   {
@@ -33838,16 +33639,6 @@
   },
   {
    "from": "SubprobSet",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
-   "to": "cellC::openA.mem_B_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobSet",
    "to": "cellC::openA.preimage_insert_union",
    "kind": "hard"
   },
@@ -34609,16 +34400,6 @@
   {
    "from": "SubprobValuation",
    "to": "cellC::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "SubprobValuation",
-   "to": "cellC::openA.mem_B_iff",
    "kind": "hard"
   },
   {
@@ -36824,16 +36605,6 @@
   {
    "from": "WayBelow",
    "to": "cellC::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "WayBelow",
-   "to": "cellC::openA.mem_B_iff",
    "kind": "hard"
   },
   {
@@ -40222,41 +39993,6 @@
    "kind": "subgoal"
   },
   {
-   "from": "cellC::openA.mem_A_iff",
-   "to": "cellC",
-   "kind": "subgoal"
-  },
-  {
-   "from": "cellC::openA.mem_A_iff",
-   "to": "cellC::openA.antitone",
-   "kind": "uses"
-  },
-  {
-   "from": "cellC::openA.mem_A_iff",
-   "to": "cellC::openA.sdiff_B_eq_C",
-   "kind": "uses"
-  },
-  {
-   "from": "cellC::openA.mem_A_iff",
-   "to": "cellC::openA.subset_B_of_ssubset",
-   "kind": "uses"
-  },
-  {
-   "from": "cellC::openA.mem_B_iff",
-   "to": "cellC",
-   "kind": "subgoal"
-  },
-  {
-   "from": "cellC::openA.mem_B_iff",
-   "to": "cellC::openA.sdiff_B_eq_C",
-   "kind": "uses"
-  },
-  {
-   "from": "cellC::openA.mem_B_iff",
-   "to": "cellC::openA.subset_B_of_ssubset",
-   "kind": "uses"
-  },
-  {
    "from": "cellC::openA.preimage_insert_union",
    "to": "cellC",
    "kind": "subgoal"
@@ -42533,16 +42269,6 @@
   },
   {
    "from": "diffVal",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
-   "to": "cellC::openA.mem_B_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "diffVal",
    "to": "cellC::openA.preimage_insert_union",
    "kind": "hard"
   },
@@ -43594,16 +43320,6 @@
   {
    "from": "dirac",
    "to": "cellC::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "dirac",
-   "to": "cellC::openA.mem_B_iff",
    "kind": "hard"
   },
   {
@@ -46003,16 +45719,6 @@
   },
   {
    "from": "openA",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
-   "to": "cellC::openA.mem_B_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "openA",
    "to": "cellC::openA.preimage_insert_union",
    "kind": "hard"
   },
@@ -46709,16 +46415,6 @@
   {
    "from": "openB",
    "to": "cellC::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "openB",
-   "to": "cellC::openA.mem_B_iff",
    "kind": "hard"
   },
   {
@@ -47828,16 +47524,6 @@
   },
   {
    "from": "preimageUpperScottOpen",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
-   "to": "cellC::openA.mem_B_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "preimageUpperScottOpen",
    "to": "cellC::openA.preimage_insert_union",
    "kind": "hard"
   },
@@ -48539,16 +48225,6 @@
   {
    "from": "profile",
    "to": "cellC::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "profile",
-   "to": "cellC::openA.mem_B_iff",
    "kind": "hard"
   },
   {
@@ -49369,16 +49045,6 @@
   {
    "from": "profileRange",
    "to": "cellC::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "profileRange",
-   "to": "cellC::openA.mem_B_iff",
    "kind": "hard"
   },
   {
@@ -51709,16 +51375,6 @@
   {
    "from": "pushforward",
    "to": "cellC::openA.antitone",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "cellC::openA.mem_A_iff",
-   "kind": "hard"
-  },
-  {
-   "from": "pushforward",
-   "to": "cellC::openA.mem_B_iff",
    "kind": "hard"
   },
   {
@@ -56372,26 +56028,6 @@
    "to": "cellC"
   },
   {
-   "from": "cellC::openA.mem_A_iff",
-   "to": "cellC::openA.antitone"
-  },
-  {
-   "from": "cellC::openA.mem_A_iff",
-   "to": "cellC::openA.sdiff_B_eq_C"
-  },
-  {
-   "from": "cellC::openA.mem_A_iff",
-   "to": "cellC::openA.subset_B_of_ssubset"
-  },
-  {
-   "from": "cellC::openA.mem_B_iff",
-   "to": "cellC::openA.sdiff_B_eq_C"
-  },
-  {
-   "from": "cellC::openA.mem_B_iff",
-   "to": "cellC::openA.subset_B_of_ssubset"
-  },
-  {
    "from": "cellC::openA.preimage_insert_union",
    "to": "cellC"
   },
@@ -56661,11 +56297,7 @@
   },
   {
    "from": "openB",
-   "to": "cellC::openA.mem_A_iff"
-  },
-  {
-   "from": "openB",
-   "to": "cellC::openA.mem_B_iff"
+   "to": "cellC::openA.antitone"
   },
   {
    "from": "openB",
@@ -56674,6 +56306,14 @@
   {
    "from": "openB",
    "to": "cellC::openA.preimage_inter_eq_B"
+  },
+  {
+   "from": "openB",
+   "to": "cellC::openA.sdiff_B_eq_C"
+  },
+  {
+   "from": "openB",
+   "to": "cellC::openA.subset_B_of_ssubset"
   },
   {
    "from": "openB::openB.subset_A",

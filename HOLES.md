@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T04:39:07Z  
-**`sorry` occurrences:** 118 · 2 open · 126 blocked · 139 done + 6 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 38, 'provisional': 1, 'done': 23} · subgoals {'open': 2, 'blocked': 88, 'provisional': 5, 'done': 116} · 38 file(s) with `sorry`.
+**Updated:** 2026-12-05T04:39:39Z  
+**`sorry` occurrences:** 118 · 2 open · 126 blocked · 137 done + 6 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 38, 'provisional': 1, 'done': 23} · subgoals {'open': 2, 'blocked': 88, 'provisional': 5, 'done': 114} · 38 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -176,8 +176,6 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | blocked | `approxOp::approxOp.mono_upward_move` | subgoal of approximating operator Q (Component 5) (untagged) | 1 |
 | blocked | `approxOp::approxOp.tendsto_along_directed` | subgoal of approximating operator Q (Component 5) (untagged) | 1 |
 | done | `cellC::openA.antitone` | subgoal of openA | 0 |
-| done | `cellC::openA.mem_A_iff` | subgoal of cellC (untagged) | 0 |
-| done | `cellC::openA.mem_B_iff` | subgoal of cellC (untagged) | 0 |
 | open | `cellC::openA.preimage_insert_union` | subgoal of openA | 1 |
 | open | `cellC::openA.preimage_inter_eq_B` | subgoal of openA | 1 |
 | done | `cellC::openA.sdiff_B_eq_C` | subgoal of openA | 0 |

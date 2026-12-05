@@ -39,24 +39,19 @@ def cellC {D : Type*} [Dcpo D] (M : Finset D) (f : D → D) (S : Finset D) : Set
 
 namespace openA
 
-private theorem mem_A_iff {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
-    (hf : ScottContinuous f) (S : Finset D) (x : D) :
-    x ∈ (openA M f hf S : Set D) ↔ S ⊆ profile M f x := by
-  change x ∈ (openA M f hf S).carrier ↔ _
-  simp [openA, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage]
-
-private theorem mem_B_iff {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
-    (hf : ScottContinuous f) (S : Finset D) (x : D) :
-    x ∈ (openB M f hf S : Set D) ↔ S ⊂ profile M f x := by
-  change x ∈ (openB M f hf S).carrier ↔ _
-  simp [openB, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage]
-
 /-- **Subgoal** (openA): `A_S \ B_S = C_S`. -/
 theorem sdiff_B_eq_C {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
     (hf : ScottContinuous f) (S : Finset D) :
     (openA M f hf S : Set D) \ (openB M f hf S : Set D) = cellC M f S := by
   ext x
-  simp only [cellC, Set.mem_ofPred_eq, Set.mem_sdiff, mem_A_iff, mem_B_iff]
+  simp only [cellC, Set.mem_ofPred_eq, Set.mem_sdiff]
+  have memA : x ∈ (openA M f hf S : Set D) ↔ S ⊆ profile M f x := by
+    change x ∈ (openA M f hf S).carrier ↔ _
+    simp [openA, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage]
+  have memB : x ∈ (openB M f hf S : Set D) ↔ S ⊂ profile M f x := by
+    change x ∈ (openB M f hf S).carrier ↔ _
+    simp [openB, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage]
+  simp only [memA, memB]
   constructor
   · rintro ⟨hle, hnot⟩
     exact (hle.eq_of_not_ssubset hnot).symm
@@ -71,7 +66,7 @@ theorem antitone {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
     (hf : ScottContinuous f) {S T : Finset D} (hST : S ⊆ T) :
     (openA M f hf T : Set D) ⊆ (openA M f hf S : Set D) := by
   intro x hx
-  rw [mem_A_iff] at hx ⊢
+  dsimp [openA, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage, SetLike.mem_coe] at hx ⊢
   exact hST.trans hx
 
 /-- **Subgoal** (openA): strict profile growth swaps `A`/`B` inclusion. -/
@@ -79,8 +74,8 @@ theorem subset_B_of_ssubset {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
     (hf : ScottContinuous f) {S T : Finset D} (hST : S ⊂ T) :
     (openA M f hf T : Set D) ⊆ (openB M f hf S : Set D) := by
   intro x hx
-  rw [mem_A_iff] at hx
-  rw [mem_B_iff]
+  dsimp [openA, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage, SetLike.mem_coe] at hx
+  dsimp [openB, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage, SetLike.mem_coe]
   exact hST.trans_le hx
 
 /-- **Subgoal** (openA): upper-set insertion adds exactly `A_S`. -/
