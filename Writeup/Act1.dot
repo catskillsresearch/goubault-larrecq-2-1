@@ -1,0 +1,13 @@
+digraph Act1 {
+  graph [rankdir=TD, bgcolor="white", pad="0.15", nodesep="0.22",
+         ranksep="0.40", pack=true, packmode="array_u2", size="8.2,9.5!"];
+  node [shape=box, style="rounded,filled", fillcolor="#ecfdf5",
+        color="#047857", fontname="Helvetica", fontsize=9,
+        fontcolor="#064e3b", margin="0.10,0.06", width=2.2];
+  edge [color="#64748b", arrowsize=0.6];
+
+  "sqFamily" [label="Square family of maps", URL="Act1/sqFamily.md", tooltip="GoubaultLarrecq21/sqFamily.lean"];
+  "Component1" [label="Finite-batch square\nsaturation", URL="Act1/Component1.md", tooltip="GoubaultLarrecq21/Component1.lean"];
+
+  "sqFamily" -> "Component1";
+}

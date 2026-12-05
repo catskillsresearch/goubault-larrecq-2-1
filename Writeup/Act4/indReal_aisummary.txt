@@ -1,0 +1,1 @@
+Real-valued indicator `1_{x ∈ U}` (passs1 Layer 6.2).

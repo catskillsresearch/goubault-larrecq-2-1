@@ -1,0 +1,63 @@
+# Introduction
+
+@import "GoubaultLarrecq21.svg" {code_block=false, caption="Chapter dependencies from the Lean import graph: arrows point from a prerequisite chapter to the chapter that uses it; edges implied by longer paths are omitted. Reverse imports are omitted here so the diagram follows narrative order; they appear in the per-chapter module graphs."}
+
+This note is a Lean 4 [@lean4; @gh-lean4] / Mathlib [@mathlib2020; @gh-mathlib4]
+formalization of answers to Goubault-Larrecq's Problem 2.1 [@GoubaultLarrecqProblems]:
+whether the continuous-valuation functors $\mathbf{V}$, $\mathbf{V}_{\le 1}$ and
+$\mathbf{V}_1$ preserve FS-domains. Palomar registration is TBD.
+
+## Prior English proofs and what is new
+
+**Chen–Kou–Lyu** [@ChenKouLyuFVA] (arXiv:2608.03073) introduce the Cartesian-closed
+class $\omega\mathbf{FVA}$ of finite-valuation approximable domains and prove it is
+closed under $\mathbf{V}_{\le 1}$ and $\mathbf{V}_1$. That answers a *category-existence*
+form of the Jung–Tix problem. It is **not** the same theorem as “for every pointed
+FS-domain $D$, $\mathbf{V}_{\le 1}(D)$ is FS.”
+
+**Xi–Shen–Zhao** [@XiShenZhao2026] (arXiv:2610.25051, October 2026) prove that for every
+*pointed* FS-domain $D$, both $\mathbf{V}_{\le 1}(D)$ and $\mathbf{V}_1(D)$ are FS-domains
+(Theorem 1.1). That is the direct informal prior for those two functors on pointed FS.
+Their square-saturation lemma (Lemma 2.3) is related to Chen–Kou–Lyu's square-refinement
+argument [@ChenKouLyuFVA, Lemma 4.4].
+
+**This development** formalizes pointed $\mathbf{V}_{\le 1}$ / $\mathbf{V}_1$ as the
+$K_0=1$ / Scott-retraction specializations of a *single* extended approximating operator
+$Q$ on $\mathbf{V}(D)$ (values in $[0,\infty]$), and adds:
+
+* extended $\mathbf{V}$ (two-sided logarithmic tent and self-taper buffer $\psi$);
+* unpointed FS-domains ($\mathbf{V}$ and $\mathbf{V}_{\le 1}$ still FS; $\mathbf{V}_1$ fails
+  on the discrete two-point antichain);
+* a sorry-free Lean 4 proof.
+
+Where a claim already has an English proof, we cite that proof as prior and still describe
+our Lean route when it differs. We do not claim priority for Xi–Shen–Zhao's pointed
+theorems. Chen–Kou–Lyu's $\omega\mathbf{FVA}$ result is cited as related Jung–Tix work,
+not as our Main theorem.
+
+## Five-act blueprint
+
+One machine, three specializations: build $Q$ on $\mathbf{V}(D)$, then read off the
+functors.
+
+1. **FS closing lemma** — finite-batch square saturation (Act 1).
+2. **Geometry of a separator** — profiles, anchors, cell valuations (Act 2).
+3. **Weights** — two-sided tent and buffers; $K_0=1$ recovers Xi–Shen–Zhao (Act 3).
+4. **The operator $Q$** — capacity, finite separation, transport, Scott continuity (Act 4).
+5. **Reaching and readout** — batch reaching; $\mathbf{V}$ / $\mathbf{V}_{\le 1}$ /
+   pointed $\mathbf{V}_1$ / unpointed obstruction (Act 5).
+
+Preliminaries (dcpos, valuations, Jones's simple basis) support Acts 1–2; they are not a
+sixth act.
+
+## How to read this note
+
+Each act opens with a module-dependency SVG for that chapter, then one subsection per
+Lean file. Where a declaration is tied to Goubault-Larrecq's Problem 2.1 statement or to
+a reference theorem we formalize, a green box quotes that source **exactly**. Novel
+material is marked in the English account. The complete Lean source of each module is
+reproduced with a link to GitHub [@gh-goubault-larrecq-2-1].
+
+The library `GoubaultLarrecq21` is sorry-free and declares no Lean `axiom` beyond Lean's
+standard `propext`, `Classical.choice` and `Quot.sound`. Jean Goubault-Larrecq, Xi–Shen–Zhao,
+and Chen–Kou–Lyu did not participate in or endorse this formalization.

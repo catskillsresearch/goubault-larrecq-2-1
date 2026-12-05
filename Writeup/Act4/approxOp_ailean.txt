@@ -1,0 +1,43 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Approximating operator `Q(μ)` (passs1 Layer 5.2).
+
+**Definition** (`approxOp`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`finset_sum_ofReal`). Stated and proved in Lean; see the source listing below.
+
+**Lemma** (`dirac_apply_nonneg`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`apply`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`ge_sum_rawTerm`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_anchorBound`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_capacity`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_ofReal_of_finite`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`ge_on_plateau`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono_atom_add`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono_upward_move`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono_simple`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`tendsto_on_finset_sum`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eval_tendsto`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`rawTerm_apply_eq`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`rawTerm_tendsto`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`kappa_term_tendsto`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`tendsto_along_directed`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono_of_simple_wayBelow`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.

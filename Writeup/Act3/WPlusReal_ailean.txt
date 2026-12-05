@@ -1,0 +1,23 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Closed-form antiderivative `W_+(x) = ∫_0^x w_+(s) ds` on `ℝ` (passs1 Layer 4.2).
+
+**Definition** (`WPlusReal`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mul_log_div_le_sub`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_of_mem_frontier_Iic`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`antideriv_at_a1`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`WPlusReal_at_a1`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`antiderivOn`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_zero_of_le_a`). Stated and proved in Lean; see the source listing below.
+
+**Lemma** (`W_minus_w_mul`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`convex_upper`). Stated and proved in Lean; see the source listing below.

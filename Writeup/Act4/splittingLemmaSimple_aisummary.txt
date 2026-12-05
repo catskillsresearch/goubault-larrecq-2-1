@@ -1,0 +1,1 @@
+Support size used as the well-founded measure for Hall→transport.

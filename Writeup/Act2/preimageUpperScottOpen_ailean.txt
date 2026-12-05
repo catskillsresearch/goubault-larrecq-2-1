@@ -1,0 +1,5 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Preimage under the profile map of an upper set of finsets is Scott-open.
+
+**Definition** (`preimageUpperScottOpen`). Stated and proved in Lean; see the source listing below.

@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GoubaultLarrecq21.V_isFS",
+    "GoubaultLarrecq21.V_le_one_isFS",
+    "GoubaultLarrecq21.V_one_isFS_of_pointed",
+    "GoubaultLarrecq21.V_one_twoPoint_not_FS"
+  ],
+  "definition_names": [
+    "GoubaultLarrecq21.SubprobValuation",
+    "GoubaultLarrecq21.ProbValuation",
+    "GoubaultLarrecq21.IsFSDomain",
+    "GoubaultLarrecq21.ScottContinuous"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

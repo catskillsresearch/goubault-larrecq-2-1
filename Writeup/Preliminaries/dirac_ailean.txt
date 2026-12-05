@@ -1,0 +1,21 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Dirac valuation `δ_x`.
+
+**Definition** (`dirac`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`is_valuation`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`apply`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`apply_eq`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_iff`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`directed_image`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_dSup_image`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`wayBelow_of_smul_wayBelow`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`smul_wayBelow_of_wayBelow`). Stated and proved in Lean; see the source listing below.

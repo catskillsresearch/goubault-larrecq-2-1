@@ -1,0 +1,23 @@
+digraph GoubaultLarrecq21 {
+  graph [rankdir=TD, bgcolor="white", pad="0.2", nodesep="0.35",
+         ranksep="0.45", size="8.2,9.5!"];
+  node [shape=box, style="rounded,filled", fillcolor="#dbeafe",
+        color="#1e40af", fontname="Helvetica", fontsize=11,
+        fontcolor="#0f172a", margin="0.14,0.10"];
+  edge [color="#64748b", arrowsize=0.7];
+
+  "Preliminaries" [label="Preliminaries", URL="Preliminaries.md"];
+  "Act1" [label="Act 1: Square saturation", URL="Act1.md"];
+  "Act2" [label="Act 2: Profiles / cells", URL="Act2.md"];
+  "Act3" [label="Act 3: Tent / buffers", URL="Act3.md"];
+  "Act4" [label="Act 4: Operator Q", URL="Act4.md"];
+  "Act5" [label="Act 5: Reaching / readout", URL="Act5.md"];
+
+  "Act1" -> "Act5";
+  "Act2" -> "Act3";
+  "Act2" -> "Act4";
+  "Act3" -> "Act4";
+  "Act4" -> "Act5";
+  "Preliminaries" -> "Act1";
+  "Preliminaries" -> "Act2";
+}

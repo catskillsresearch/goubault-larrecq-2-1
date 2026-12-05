@@ -1,0 +1,1 @@
+Anchor `h_S := f(x_S)` for each `S ∈ R`.

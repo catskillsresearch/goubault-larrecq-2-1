@@ -1,0 +1,13 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Every FS-domain is a continuous dcpo.
+
+**Definition** (`IsFSDomain`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`implies_continuous`). Stated and proved in Lean; see the source listing below.
+
+**Lemma** (`closed_under_retract`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`dcpo_of_isLowerSet`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`subdcpo_of_isLowerSet`). Stated and proved in Lean; see the source listing below.

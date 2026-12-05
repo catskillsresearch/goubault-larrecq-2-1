@@ -1,0 +1,1 @@
+Total anchor coefficient `c_S(μ) = rawCoeff + κ` (passs1 Layer 5.2).

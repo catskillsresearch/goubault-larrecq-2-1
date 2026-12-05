@@ -1,0 +1,37 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Finite union of Scott-opens (Jones dissections / Lemma 5.3).
+
+**Structure** (`ScottOpen`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`empty`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`univ`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`union_scott`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`inter_scott`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`preimage_scott`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`union`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`inter`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`finsetUnion`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`finsetUnion_carrier`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`finsetInter`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`finsetInter_carrier`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`preimage`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`compl_finset_Iic`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`wayBelow`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`wayBelow_mem`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_iUnion_wayBelow`). Stated and proved in Lean; see the source listing below.

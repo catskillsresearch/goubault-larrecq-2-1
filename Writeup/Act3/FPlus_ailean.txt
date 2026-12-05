@@ -1,0 +1,13 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Lifted cross-profile buffer `F_+` on `ℝ≥0∞ × ℝ≥0∞` (passs1 Layer 4.5).
+
+**Definition** (`FPlus`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`bound`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`cross_transport_comp`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.

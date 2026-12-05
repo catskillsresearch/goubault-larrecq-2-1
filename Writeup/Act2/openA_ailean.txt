@@ -1,0 +1,5 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+`A_S = {x | S ⊆ k x}` as a Scott-open subset of `D`.
+
+**Definition** (`openA`). Stated and proved in Lean; see the source listing below.

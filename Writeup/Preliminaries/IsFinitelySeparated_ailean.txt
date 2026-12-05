@@ -1,0 +1,11 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+A Scott-continuous self-map finitely separated from `id`.
+
+**Definition** (`IsFinitelySeparated`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_id`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`comp_self`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`wayBelow`). Stated and proved in Lean; see the source listing below.

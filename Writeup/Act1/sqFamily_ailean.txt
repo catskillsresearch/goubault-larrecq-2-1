@@ -1,0 +1,15 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+**Definition** (`sqFamily`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`nonempty`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`fs`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`batch_reaching_list`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`dominated_pair`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`directed`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`isLUB`). Stated and proved in Lean; see the source listing below.

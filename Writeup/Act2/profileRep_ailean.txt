@@ -1,0 +1,7 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Chosen representative `x_S ∈ C_S` for each realized profile `S ∈ R`.
+
+**Definition** (`profileRep`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`spec`). Stated and proved in Lean; see the source listing below.

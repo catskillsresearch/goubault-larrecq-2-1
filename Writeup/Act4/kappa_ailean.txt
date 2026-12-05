@@ -1,0 +1,13 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Buffer coefficient `κ_S(μ)` (passs1 Layer 5.2).
+
+**Definition** (`kappa`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_linear`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_cap`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_zero_of_le_a`). Stated and proved in Lean; see the source listing below.

@@ -1,0 +1,1 @@
+Two-sided logarithmic tent `w` on `ℝ` (passs1 Layer 4.2).

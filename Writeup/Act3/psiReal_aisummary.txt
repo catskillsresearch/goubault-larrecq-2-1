@@ -1,0 +1,1 @@
+Self-taper buffer `ψ(x) = b · min((x - K₀)₊, K - K₀)` (passs1 Layer 4.2).

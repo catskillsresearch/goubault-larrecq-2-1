@@ -1,0 +1,13 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Real-valued pushforward cell mass (passs1 Layer 6.2).
+
+**Definition** (`cellPushReal`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`pushforward_eq_ofReal`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_mass_mul_ind`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`bounds`). Stated and proved in Lean; see the source listing below.

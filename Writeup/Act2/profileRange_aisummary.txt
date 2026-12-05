@@ -1,0 +1,1 @@
+The finite poset of realized profiles `R = k(D) ⊆ M.powerset`.

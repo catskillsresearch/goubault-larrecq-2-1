@@ -1,0 +1,1 @@
+Raw anchor mass coefficient `(1 - η) w(r_S) β_S` (passs1 Layer 5.2).

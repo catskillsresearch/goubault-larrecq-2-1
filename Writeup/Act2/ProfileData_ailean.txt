@@ -1,0 +1,29 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+**Structure** (`ProfileData`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`B_sub_A`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`k_eq_profile`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mem_R`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`preimage_insert_union_A`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`preimage_inter_A_eq_B`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`S`). Stated and proved in Lean; see the source listing below.

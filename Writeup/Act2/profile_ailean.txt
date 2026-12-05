@@ -1,0 +1,17 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+The profile map `k(x) = {m ∈ M | ¬ (f x ≤ m)}`.
+
+**Definition** (`profile`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mem_iff`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`not_mem_iff`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`subset_sep`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`exists_mem_of_dSup`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`attains_dSup`). Stated and proved in Lean; see the source listing below.

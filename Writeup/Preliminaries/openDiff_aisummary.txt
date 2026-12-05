@@ -1,0 +1,1 @@
+Jones crescent mass on opens, bypassing Pettis: `δ_μ(O, V) := μ(O) - μ(O ∩ V)`.

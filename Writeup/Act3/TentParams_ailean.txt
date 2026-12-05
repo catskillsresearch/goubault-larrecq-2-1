@@ -1,0 +1,21 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+**Novelty / provenance.** Upper cutoffs $K_0,K$ are part of the extended-$\mathbf{V}$ construction; Xi–Shen–Zhao work with mass $\le 1$.
+
+**Structure** (`TentParams`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`a1`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`K`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`a_lt_a1`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`a1_pos`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`K0_pos`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`a_lt_K0`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`K0_lt_K`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`K_pos`). Stated and proved in Lean; see the source listing below.

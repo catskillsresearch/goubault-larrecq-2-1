@@ -1,0 +1,19 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Subprobability continuous valuations: `μ(U) ≤ 1` for every Scott-open `U`.
+
+**Definition** (`SubprobValuation`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`SubprobValuation.eq_subtype`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`SubprobSet.closed_dSup`). Stated and proved in Lean; see the source listing below.
+
+**Instance** (`instDcpoSubprob`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`wayBelow_of_ambient`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`wayBelow_basis`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`continuousDcpo_of_wayBelow_basis`). Stated and proved in Lean; see the source listing below.
+
+**Instance** (`instContinuousDcpoSubprob`). Stated and proved in Lean; see the source listing below.

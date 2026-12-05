@@ -1,0 +1,1 @@
+Cell valuation `μ_S := μ_{A_S \\ B_S}` when `μ (A S) < ⊤`.

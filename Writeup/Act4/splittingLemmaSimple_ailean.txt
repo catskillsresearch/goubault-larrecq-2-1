@@ -1,0 +1,55 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Support size used as the well-founded measure for Hall→transport.
+
+**Definition** (`neighbor`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`supply`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`demand`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`hall_of_majorization`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`residual`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`residual`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`posRows`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`posCols`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`transportSupport`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`neighbor_mono`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mem_neighbor_of_le`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`demand_mono`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`hall_after_slack_push`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`splitting_transport_step`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`block`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`block`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`compl`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`compl`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`hall_of_tight_left`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`hall_of_tight_right`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`transportSupport_exhaust_lt`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`transportSupport_tight_lt`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`transport_of_blocks`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`transport_of_hall_from_hall`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`transport_of_hall`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`splitting_lemma_simple`). Stated and proved in Lean; see the source listing below.

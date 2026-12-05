@@ -1,0 +1,63 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Simple valuations way-below `μ`.
+
+**Definition** (`IsSimpleValuation`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`total_lt_top`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`toValuation_isSimple`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`exists_simple_gt_on_open`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`exists_mem_wayBelow_of_mem_open`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`finsetDirac_apply`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`isSimple_finsetDirac`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`isSimple_add`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`isSimple_finsetSum`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`smul_diracs_wayBelow`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`exists_simple_wayBelow_gt_on_open`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`simpleWayBelow`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mu_finsetUnion_le_sum`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`smul_dirac_wayBelow_of_top`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`finsetDirac_le_of_le_on_wayBelow_unions`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`exists_lt_one_smul_ge`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`exists_simple_wayBelow_le`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`exists_simple_le_gt_on_crescent`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`exists_simple_le_gt_on_opens`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`wayBelow_of_finite_strict_tests`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`exists_wayBelow_top_of_telescopingW_top`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`exists_finite_open_or_top_point`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`exists_simple_le_gt_on_finset`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`exists_simple_passing_tests`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`exists_simple_wayBelow_join`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`wayBelow_basis`). Stated and proved in Lean; see the source listing below.
+
+**Structure** (`on`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`continuousDcpo_of_wayBelow_basis`). Stated and proved in Lean; see the source listing below.
+
+**Instance** (`instContinuousDcpoContValuation`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`basis_interpolation`). Stated and proved in Lean; see the source listing below.

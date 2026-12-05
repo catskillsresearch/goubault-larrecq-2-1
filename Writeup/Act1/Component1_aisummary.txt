@@ -1,0 +1,1 @@
+Alias of `sqFamily.batch_reaching_list` (Component 1.3a).

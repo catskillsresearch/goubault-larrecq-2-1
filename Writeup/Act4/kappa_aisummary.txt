@@ -1,0 +1,1 @@
+Buffer coefficient `κ_S(μ)` (passs1 Layer 5.2).

@@ -1,0 +1,11 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+**Theorem** (`active_upperClosure_props`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`roundGrid_spec`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`component5_finite_separation`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`S`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`component5_capacity_and_separation`). Stated and proved in Lean; see the source listing below.

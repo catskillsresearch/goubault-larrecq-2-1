@@ -1,0 +1,51 @@
+digraph Preliminaries {
+  graph [rankdir=TD, bgcolor="white", pad="0.15", nodesep="0.22",
+         ranksep="0.40", pack=true, packmode="array_u2", size="8.2,9.5!"];
+  node [shape=box, style="rounded,filled", fillcolor="#ecfdf5",
+        color="#047857", fontname="Helvetica", fontsize=9,
+        fontcolor="#064e3b", margin="0.10,0.06", width=2.2];
+  edge [color="#64748b", arrowsize=0.6];
+
+  "Dcpo" [label="Directed-complete partial\norders", URL="Preliminaries/Dcpo.md", tooltip="GoubaultLarrecq21/Dcpo.lean"];
+  "WayBelow" [label="Way-below relation", URL="Preliminaries/WayBelow.md", tooltip="GoubaultLarrecq21/WayBelow.lean"];
+  "ContinuousDcpo" [label="Continuous dcpos", URL="Preliminaries/ContinuousDcpo.md", tooltip="GoubaultLarrecq21/ContinuousDcpo.lean"];
+  "DirectedHelpers" [label="Directed-set finitary lemmas", URL="Preliminaries/DirectedHelpers.md", tooltip="GoubaultLarrecq21/DirectedHelpers.lean"];
+  "ScottContinuous" [label="Scott continuity", URL="Preliminaries/ScottContinuous.md", tooltip="GoubaultLarrecq21/ScottContinuous.lean"];
+  "ScottOpen" [label="Scott-open sets", URL="Preliminaries/ScottOpen.md", tooltip="GoubaultLarrecq21/ScottOpen.lean"];
+  "ContValuation" [label="Continuous valuations", URL="Preliminaries/ContValuation.md", tooltip="GoubaultLarrecq21/ContValuation.lean"];
+  "dirac" [label="Dirac valuations", URL="Preliminaries/dirac.md", tooltip="GoubaultLarrecq21/dirac.lean"];
+  "openDiff" [label="Crescent open differences", URL="Preliminaries/openDiff.md", tooltip="GoubaultLarrecq21/openDiff.lean"];
+  "Dissection" [label="Jones dissections", URL="Preliminaries/Dissection.md", tooltip="GoubaultLarrecq21/Dissection.lean"];
+  "IsFinitelySeparated" [label="Finitely separated maps", URL="Preliminaries/IsFinitelySeparated.md", tooltip="GoubaultLarrecq21/IsFinitelySeparated.lean"];
+  "IsFSDomain" [label="FS-domains", URL="Preliminaries/IsFSDomain.md", tooltip="GoubaultLarrecq21/IsFSDomain.lean"];
+  "IsSimpleValuation" [label="Simple valuations", URL="Preliminaries/IsSimpleValuation.md", tooltip="GoubaultLarrecq21/IsSimpleValuation.lean"];
+  "Misc" [label="Elementary real helpers", URL="Preliminaries/Misc.md", tooltip="GoubaultLarrecq21/Misc.lean"];
+  "ProbValuation" [label="Probability valuations", URL="Preliminaries/ProbValuation.md", tooltip="GoubaultLarrecq21/ProbValuation.lean"];
+  "SubprobSet" [label="Subprobability subset", URL="Preliminaries/SubprobSet.md", tooltip="GoubaultLarrecq21/SubprobSet.lean"];
+  "SubprobValuation" [label="Subprobability valuations", URL="Preliminaries/SubprobValuation.md", tooltip="GoubaultLarrecq21/SubprobValuation.lean"];
+  "pushforward" [label="Pushforward of valuations", URL="Preliminaries/pushforward.md", tooltip="GoubaultLarrecq21/pushforward.lean"];
+
+  "Dcpo" -> "WayBelow";
+  "WayBelow" -> "ContinuousDcpo";
+  "Dcpo" -> "ScottContinuous";
+  "ContinuousDcpo" -> "ScottOpen";
+  "DirectedHelpers" -> "ScottOpen";
+  "ScottContinuous" -> "ScottOpen";
+  "ScottOpen" -> "ContValuation";
+  "ContValuation" -> "dirac";
+  "ContValuation" -> "openDiff";
+  "dirac" -> "Dissection";
+  "openDiff" -> "Dissection";
+  "DirectedHelpers" -> "IsFinitelySeparated";
+  "ScottContinuous" -> "IsFinitelySeparated";
+  "WayBelow" -> "IsFinitelySeparated";
+  "ContinuousDcpo" -> "IsFSDomain";
+  "IsFinitelySeparated" -> "IsFSDomain";
+  "Dissection" -> "IsSimpleValuation";
+  "ContValuation" -> "ProbValuation";
+  "ContValuation" -> "SubprobSet";
+  "IsFSDomain" -> "SubprobValuation";
+  "IsSimpleValuation" -> "SubprobValuation";
+  "SubprobSet" -> "SubprobValuation";
+  "ContValuation" -> "pushforward";
+}

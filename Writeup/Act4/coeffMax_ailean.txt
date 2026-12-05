@@ -1,0 +1,7 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Uniform upper bound `C_max` on anchor coefficients (passs1 Layer 5.2).
+
+**Definition** (`coeffMax`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`anchorCoeff_le`). Stated and proved in Lean; see the source listing below.

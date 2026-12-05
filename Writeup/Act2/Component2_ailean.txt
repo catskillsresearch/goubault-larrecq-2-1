@@ -1,0 +1,11 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Main constructor of Component 2 (wired from Layers 2.1–2.3).
+
+**Definition** (`component2_profile_anchor`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`cell_dom_aux`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`upper_dom_aux`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`upper_union_A_subset_of_anchors_mem`). Stated and proved in Lean; see the source listing below.

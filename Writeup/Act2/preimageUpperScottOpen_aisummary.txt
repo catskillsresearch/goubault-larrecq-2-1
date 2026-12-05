@@ -1,0 +1,1 @@
+Preimage under the profile map of an upper set of finsets is Scott-open.

@@ -1,0 +1,1 @@
+Main constructor of Component 2 (wired from Layers 2.1–2.3).

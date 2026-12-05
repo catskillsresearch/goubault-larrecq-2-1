@@ -1,0 +1,58 @@
+digraph Act2 {
+  graph [rankdir=TD, bgcolor="white", pad="0.15", nodesep="0.22",
+         ranksep="0.40", pack=true, packmode="array_u2", size="8.2,9.5!"];
+  node [shape=box, style="rounded,filled", fillcolor="#ecfdf5",
+        color="#047857", fontname="Helvetica", fontsize=9,
+        fontcolor="#064e3b", margin="0.10,0.06", width=2.2];
+  edge [color="#64748b", arrowsize=0.6];
+
+  "profile" [label="Profile map k", URL="Act2/profile.md", tooltip="GoubaultLarrecq21/profile.lean"];
+  "ProfileData" [label="Profile–anchor package", URL="Act2/ProfileData.md", tooltip="GoubaultLarrecq21/ProfileData.lean"];
+  "preimageUpperScottOpen" [label="Upper-profile preimages", URL="Act2/preimageUpperScottOpen.md", tooltip="GoubaultLarrecq21/preimageUpperScottOpen.lean"];
+  "openA" [label="Upper profile opens A_S", URL="Act2/openA.md", tooltip="GoubaultLarrecq21/openA.lean"];
+  "profileRange" [label="Realized profile poset R", URL="Act2/profileRange.md", tooltip="GoubaultLarrecq21/profileRange.lean"];
+  "profileRep" [label="Profile representatives", URL="Act2/profileRep.md", tooltip="GoubaultLarrecq21/profileRep.lean"];
+  "anchor" [label="Anchors h_S", URL="Act2/anchor.md", tooltip="GoubaultLarrecq21/anchor.lean"];
+  "openB" [label="Strict upper opens B_S", URL="Act2/openB.md", tooltip="GoubaultLarrecq21/openB.lean"];
+  "Component2" [label="Profile–anchor decomposition", URL="Act2/Component2.md", tooltip="GoubaultLarrecq21/Component2.lean"];
+  "diffVal" [label="Open-difference masses", URL="Act2/diffVal.md", tooltip="GoubaultLarrecq21/diffVal.lean"];
+  "cellVal" [label="Cell valuations \\mu_S", URL="Act2/cellVal.md", tooltip="GoubaultLarrecq21/cellVal.lean"];
+  "upperPreimageScottOpen" [label="Upper-set profile preimages", URL="Act2/upperPreimageScottOpen.md", tooltip="GoubaultLarrecq21/upperPreimageScottOpen.lean"];
+  "Component3" [label="Cell valuations and\ntelescoping", URL="Act2/Component3.md", tooltip="GoubaultLarrecq21/Component3.lean"];
+  "cellC" [label="Profile cells C_S", URL="Act2/cellC.md", tooltip="GoubaultLarrecq21/cellC.lean"];
+  "ennrealEqAddTsubOfAddEq" [label="ENNReal modularity rearrange", URL="Act2/ennrealEqAddTsubOfAddEq.md", tooltip="GoubaultLarrecq21/ennrealEqAddTsubOfAddEq.lean"];
+  "finsetExistsMinimalSubset" [label="Minimal finset elements", URL="Act2/finsetExistsMinimalSubset.md", tooltip="GoubaultLarrecq21/finsetExistsMinimalSubset.lean"];
+  "upperEraseMinimalProps" [label="Erasing minimal upper\nprofiles", URL="Act2/upperEraseMinimalProps.md", tooltip="GoubaultLarrecq21/upperEraseMinimalProps.lean"];
+  "telescopingInter" [label="Upper-set telescoping", URL="Act2/telescopingInter.md", tooltip="GoubaultLarrecq21/telescopingInter.lean"];
+  "component3PushforwardSum" [label="Pushforward cell splitting", URL="Act2/component3PushforwardSum.md", tooltip="GoubaultLarrecq21/component3PushforwardSum.lean"];
+  "component3Telescoping" [label="Cell-mass telescoping", URL="Act2/component3Telescoping.md", tooltip="GoubaultLarrecq21/component3Telescoping.lean"];
+
+  "profile" -> "ProfileData";
+  "profile" -> "preimageUpperScottOpen";
+  "preimageUpperScottOpen" -> "openA";
+  "profile" -> "profileRange";
+  "profileRange" -> "profileRep";
+  "openA" -> "anchor";
+  "profileRep" -> "anchor";
+  "openA" -> "openB";
+  "ProfileData" -> "Component2";
+  "anchor" -> "Component2";
+  "openB" -> "Component2";
+  "ProfileData" -> "cellVal";
+  "diffVal" -> "cellVal";
+  "ProfileData" -> "upperPreimageScottOpen";
+  "cellVal" -> "Component3";
+  "upperPreimageScottOpen" -> "Component3";
+  "openB" -> "cellC";
+  "profileRange" -> "cellC";
+  "ProfileData" -> "upperEraseMinimalProps";
+  "ProfileData" -> "telescopingInter";
+  "ennrealEqAddTsubOfAddEq" -> "telescopingInter";
+  "finsetExistsMinimalSubset" -> "telescopingInter";
+  "upperEraseMinimalProps" -> "telescopingInter";
+  "upperPreimageScottOpen" -> "telescopingInter";
+  "cellVal" -> "component3PushforwardSum";
+  "telescopingInter" -> "component3PushforwardSum";
+  "ProfileData" -> "component3Telescoping";
+  "telescopingInter" -> "component3Telescoping";
+}

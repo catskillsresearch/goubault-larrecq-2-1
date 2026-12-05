@@ -1,0 +1,1 @@
+Finite union of Scott-opens (Jones dissections / Lemma 5.3).

@@ -1,0 +1,14 @@
+{
+  "title": "GoubaultLarrecq21 — FS-domains under continuous valuations (Problem 2.1)",
+  "authors": ["Lars Warren Ericson"],
+  "license": "Apache-2.0",
+  "lean_toolchain": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib_only_challenge": true,
+  "vendor": false,
+  "comparator": "comparator.json",
+  "challenge": "Challenge.lean",
+  "solution": "Solution.lean",
+  "formalization_yaml": "formalization.yaml",
+  "palomar_registration": "TBD",
+  "preflight": "bash scripts/palomar_preflight.sh"
+}

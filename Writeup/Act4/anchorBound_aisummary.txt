@@ -1,0 +1,1 @@
+Anchor upper bound `τ(μ) = ∑_{S ∈ R} c_S(μ) δ_{h_S}` (passs1 Layer 5.2).

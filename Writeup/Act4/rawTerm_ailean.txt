@@ -1,0 +1,9 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Raw cell pushforward term `(1 - η) w(r_S) g_* μ_S` (passs1 Layer 5.2).
+
+**Definition** (`rawTerm`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_anchor`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`apply_of_lt_K`). Stated and proved in Lean; see the source listing below.

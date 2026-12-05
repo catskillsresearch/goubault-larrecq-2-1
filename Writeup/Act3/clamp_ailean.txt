@@ -1,0 +1,21 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Continuous monotone clamping `ℝ≥0∞ → ℝ` at finite level `C`, with `⊤ ↦ C`.
+
+**Definition** (`clamp`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`min_ofReal_ne_top`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`clamp_eq_of_ofReal_le`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`ofReal`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_of_le_ofReal`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`ofReal_le`). Stated and proved in Lean; see the source listing below.

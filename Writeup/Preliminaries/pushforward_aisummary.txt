@@ -1,0 +1,1 @@
+Pushforward of a continuous valuation along a Scott-continuous map.

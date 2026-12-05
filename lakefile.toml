@@ -1,5 +1,5 @@
 name = "GoubaultLarrecq"
-defaultTargets = ["GoubaultLarrecq21"]
+defaultTargets = ["GoubaultLarrecq21", "Challenge", "Solution"]
 
 moreLeanArgs = [
   "-Dbackward.privateInPublic=true",
@@ -33,3 +33,9 @@ rev = "d88814353fcbcc0461c55b2a4585d3f44d903df1"
 [[lean_lib]]
 name = "GoubaultLarrecq21"
 globs = ["GoubaultLarrecq21", "GoubaultLarrecq21.+"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

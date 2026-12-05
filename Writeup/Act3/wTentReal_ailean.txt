@@ -1,0 +1,37 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Two-sided logarithmic tent `w` on `ℝ` (passs1 Layer 4.2).
+
+**Novelty / provenance.** Descending log limb on $[K_0,K]$ is novel relative to Xi–Shen–Zhao.
+
+**Definition** (`wTentReal`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_of_mem_frontier_Iic`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`a1_le_K0`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`wPlusReal_eq_one_of_ge_a1`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`b_mul_log_K_K0`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_one`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_one_of_mem_plateau`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_wPlus_of_le_K0`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono_on_Iic_K0`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_log_on_Icc`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_zero_of_le_a`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_zero_of_K_le`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_wPlus`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`antitone_on_Ici_K0`). Stated and proved in Lean; see the source listing below.

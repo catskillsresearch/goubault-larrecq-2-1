@@ -1,0 +1,1 @@
+Raw cell pushforward term `(1 - η) w(r_S) g_* μ_S` (passs1 Layer 5.2).

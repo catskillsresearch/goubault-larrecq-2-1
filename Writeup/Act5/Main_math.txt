@@ -1,0 +1,15 @@
+<div class="sourcequote" style="border:1px solid #2f7d57; background:#eef7f1; border-radius:4px; padding:0.1em 0.9em; margin:0.7em 0;">
+
+**Goubault-Larrecq, A few open problems in the theory of continuous valuations, Problem 2.1 (exact quotation)**
+
+Does $\mathbf{V}$ define an endofunctor on $\mathbf{FS}$? What about $\mathbf{V}_{\leq 1}$, $\mathbf{V}_1$?
+
+</div>
+
+<div class="sourcequote" style="border:1px solid #2f7d57; background:#eef7f1; border-radius:4px; padding:0.1em 0.9em; margin:0.7em 0;">
+
+**Xi–Shen–Zhao, Probabilistic Powerdomains of Pointed FS-Domains are FS-Domains (arXiv:2610.25051v1), Theorem 1.1 (exact quotation)**
+
+If $D$ is a pointed FS-domain, then both $\mathbf{V}_{\le 1}(D)$ and $\mathbf{V}_1(D)$ are FS-domains.
+
+</div>

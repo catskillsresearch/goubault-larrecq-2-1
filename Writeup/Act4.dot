@@ -1,0 +1,53 @@
+digraph Act4 {
+  graph [rankdir=TD, bgcolor="white", pad="0.15", nodesep="0.22",
+         ranksep="0.40", pack=true, packmode="array_u2", size="8.2,9.5!"];
+  node [shape=box, style="rounded,filled", fillcolor="#ecfdf5",
+        color="#047857", fontname="Helvetica", fontsize=9,
+        fontcolor="#064e3b", margin="0.10,0.06", width=2.2];
+  edge [color="#64748b", arrowsize=0.6];
+
+  "activeProfiles" [label="Active profile sets", URL="Act4/activeProfiles.md", tooltip="GoubaultLarrecq21/activeProfiles.lean"];
+  "kappa" [label="Buffer coefficients \\kappa_S", URL="Act4/kappa.md", tooltip="GoubaultLarrecq21/kappa.lean"];
+  "rawCoeff" [label="Raw anchor coefficients", URL="Act4/rawCoeff.md", tooltip="GoubaultLarrecq21/rawCoeff.lean"];
+  "anchorCoeff" [label="Total anchor coefficients", URL="Act4/anchorCoeff.md", tooltip="GoubaultLarrecq21/anchorCoeff.lean"];
+  "anchorBound" [label="Anchor capacity bound \\tau", URL="Act4/anchorBound.md", tooltip="GoubaultLarrecq21/anchorBound.lean"];
+  "indReal" [label="Real-valued open indicators", URL="Act4/indReal.md", tooltip="GoubaultLarrecq21/indReal.lean"];
+  "cellPushReal" [label="Real cell pushforward mass", URL="Act4/cellPushReal.md", tooltip="GoubaultLarrecq21/cellPushReal.lean"];
+  "cellSelfTaperLe" [label="Self-taper cell compensation", URL="Act4/cellSelfTaperLe.md", tooltip="GoubaultLarrecq21/cellSelfTaperLe.lean"];
+  "upwardMoveUpdates" [label="Upward-move updates", URL="Act4/upwardMoveUpdates.md", tooltip="GoubaultLarrecq21/upwardMoveUpdates.lean"];
+  "approxOpReal" [label="Real-valued form of Q", URL="Act4/approxOpReal.md", tooltip="GoubaultLarrecq21/approxOpReal.lean"];
+  "atomAddUpdates" [label="Atom-addition updates", URL="Act4/atomAddUpdates.md", tooltip="GoubaultLarrecq21/atomAddUpdates.lean"];
+  "splittingLemmaSimple" [label="Splitting lemma for simples", URL="Act4/splittingLemmaSimple.md", tooltip="GoubaultLarrecq21/splittingLemmaSimple.lean"];
+  "component6ElementaryTransport" [label="Elementary transport chains", URL="Act4/component6ElementaryTransport.md", tooltip="GoubaultLarrecq21/component6ElementaryTransport.lean"];
+  "rawTerm" [label="Raw cell pushforward terms", URL="Act4/rawTerm.md", tooltip="GoubaultLarrecq21/rawTerm.lean"];
+  "approxOp" [label="Approximating operator Q", URL="Act4/approxOp.md", tooltip="GoubaultLarrecq21/approxOp.lean"];
+  "coeffMax" [label="Uniform coefficient bound", URL="Act4/coeffMax.md", tooltip="GoubaultLarrecq21/coeffMax.lean"];
+  "gridMesh" [label="Finite-separation grid mesh", URL="Act4/gridMesh.md", tooltip="GoubaultLarrecq21/gridMesh.lean"];
+  "gridVal" [label="Rounded grid valuations", URL="Act4/gridVal.md", tooltip="GoubaultLarrecq21/gridVal.lean"];
+  "Component5" [label="Capacity and finite\nseparation", URL="Act4/Component5.md", tooltip="GoubaultLarrecq21/Component5.lean"];
+  "Component6" [label="Scott continuity of Q", URL="Act4/Component6.md", tooltip="GoubaultLarrecq21/Component6.lean"];
+
+  "kappa" -> "anchorCoeff";
+  "rawCoeff" -> "anchorCoeff";
+  "activeProfiles" -> "anchorBound";
+  "anchorCoeff" -> "anchorBound";
+  "indReal" -> "cellPushReal";
+  "cellPushReal" -> "upwardMoveUpdates";
+  "cellPushReal" -> "approxOpReal";
+  "cellSelfTaperLe" -> "approxOpReal";
+  "upwardMoveUpdates" -> "approxOpReal";
+  "cellPushReal" -> "atomAddUpdates";
+  "splittingLemmaSimple" -> "component6ElementaryTransport";
+  "rawCoeff" -> "rawTerm";
+  "anchorBound" -> "approxOp";
+  "approxOpReal" -> "approxOp";
+  "atomAddUpdates" -> "approxOp";
+  "component6ElementaryTransport" -> "approxOp";
+  "rawTerm" -> "approxOp";
+  "anchorCoeff" -> "coeffMax";
+  "approxOp" -> "Component5";
+  "coeffMax" -> "Component5";
+  "gridMesh" -> "Component5";
+  "gridVal" -> "Component5";
+  "approxOp" -> "Component6";
+}

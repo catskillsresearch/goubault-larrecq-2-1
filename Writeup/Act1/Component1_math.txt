@@ -1,0 +1,7 @@
+<div class="sourcequote" style="border:1px solid #2f7d57; background:#eef7f1; border-radius:4px; padding:0.1em 0.9em; margin:0.7em 0;">
+
+**Xi–Shen–Zhao (arXiv:2610.25051v1), Lemma 2.3 (Finite-batch square saturation) (exact quotation)**
+
+Let $X$ be a continuous dcpo, and let $\mathcal{H}$ be a nonempty family of finitely separated Scott-continuous maps $h:X\to X$. Suppose that for every finite list $u_1\ll x_1,\dots,u_L\ll x_L$ in $X$ there exists $h\in\mathcal{H}$ with $u_j\le h(x_j)$ for all $j$. Then $\{h^2:h\in\mathcal{H}\}$ is a directed FS approximate identity on $X$.
+
+</div>

@@ -1,0 +1,1 @@
+Real-domain cross-profile buffer `F_+(R,t) = u·w_+(R) - W_+(u)` with `u = min(min t R) a₁` (passs1 Layer 4.4).

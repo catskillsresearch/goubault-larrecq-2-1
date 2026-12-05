@@ -1,0 +1,27 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Jones crescent mass on opens, bypassing Pettis: `δ_μ(O, V) := μ(O) - μ(O ∩ V)`. When `μ(V) ≠ ∞` this equals `μ(O ∪ V) - μ(V)`.
+
+**Definition** (`openDiff`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_union_sub`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono_left`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_zero_of_subset`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_left`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`telescope_pair`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`chain_mono`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`telescope_chain`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`add_split`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`split`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`boolean_atoms_sum_finset`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`boolean_atoms_sum`). Stated and proved in Lean; see the source listing below.

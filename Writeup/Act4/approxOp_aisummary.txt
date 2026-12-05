@@ -1,0 +1,1 @@
+Approximating operator `Q(μ)` (passs1 Layer 5.2).

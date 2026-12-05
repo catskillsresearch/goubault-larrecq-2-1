@@ -1,0 +1,27 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Real-domain cross-profile buffer `F_+(R,t) = u·w_+(R) - W_+(u)` with `u = min(min t R) a₁` (passs1 Layer 4.4).
+
+**Definition** (`FPlusReal`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono_right`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono_left`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_diag`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`diagonal_le_cap`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_cap`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`diagonal_le_b_mul_R`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_b_mul_R`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_zero_of_le_a`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`cross_transport`). Stated and proved in Lean; see the source listing below.

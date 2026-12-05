@@ -1,0 +1,1 @@
+Rising logarithmic ramp `w_+` on `ℝ` (passs1 Layer 4.2).

@@ -1,0 +1,1 @@
+A map is Scott-continuous iff it is monotone and preserves directed suprema.

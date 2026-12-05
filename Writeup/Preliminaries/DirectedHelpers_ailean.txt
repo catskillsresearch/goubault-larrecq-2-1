@@ -1,0 +1,7 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+**Theorem** (`directedOn_finset_ub`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`directed_finset_cover_cofinal`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`directed_subtype_atTop_neBot`). Stated and proved in Lean; see the source listing below.

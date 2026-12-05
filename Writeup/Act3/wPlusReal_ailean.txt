@@ -1,0 +1,27 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Rising logarithmic ramp `w_+` on `ℝ` (passs1 Layer 4.2).
+
+**Definition** (`wPlusReal`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_of_mem_frontier_Iic`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`b_mul_log_a1_a`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_one`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_zero_of_le_a`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_log_of_mem_Ioo`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_one_of_gt_a1`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_one_of_ge_a1`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`min_a1`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.

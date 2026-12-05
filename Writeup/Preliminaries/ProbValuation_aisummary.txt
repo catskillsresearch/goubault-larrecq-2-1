@@ -1,0 +1,1 @@
+Directed supremum of probability valuations is a probability valuation.

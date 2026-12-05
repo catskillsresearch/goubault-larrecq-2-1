@@ -1,0 +1,1 @@
+Closed-form antiderivative `W_+(x) = ∫_0^x w_+(s) ds` on `ℝ` (passs1 Layer 4.2).

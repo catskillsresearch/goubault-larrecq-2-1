@@ -1,0 +1,1 @@
+Uniform upper bound `C_max` on anchor coefficients (passs1 Layer 5.2).

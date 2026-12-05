@@ -1,0 +1,1 @@
+Damping parameter `η = |R|² · b` (passs1 Layer 5.2).

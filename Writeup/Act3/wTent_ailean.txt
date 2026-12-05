@@ -1,0 +1,17 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Lifted tent `w` on `ℝ≥0∞` (passs1 Layer 4.5).
+
+**Definition** (`wTent`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_one`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`clamp_eq_toReal_of_le_ofReal_K0`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_zero_of_ofReal_K_le`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_one_on_plateau`). Stated and proved in Lean; see the source listing below.

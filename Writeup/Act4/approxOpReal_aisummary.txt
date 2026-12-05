@@ -1,0 +1,1 @@
+Neutral cells (`V ∉ {S,T}`) in the strict upward-move case.

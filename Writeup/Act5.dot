@@ -1,0 +1,13 @@
+digraph Act5 {
+  graph [rankdir=TD, bgcolor="white", pad="0.15", nodesep="0.22",
+         ranksep="0.40", pack=true, packmode="array_u2", size="8.2,9.5!"];
+  node [shape=box, style="rounded,filled", fillcolor="#ecfdf5",
+        color="#047857", fontname="Helvetica", fontsize=9,
+        fontcolor="#064e3b", margin="0.10,0.06", width=2.2];
+  edge [color="#64748b", arrowsize=0.6];
+
+  "Component7" [label="Finite-batch reaching", URL="Act5/Component7.md", tooltip="GoubaultLarrecq21/Component7.lean"];
+  "Main" [label="Main FS theorems for V", URL="Act5/Main.md", tooltip="GoubaultLarrecq21/Main.lean"];
+
+  "Component7" -> "Main";
+}

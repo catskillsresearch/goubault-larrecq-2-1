@@ -1,0 +1,38 @@
+digraph Act3 {
+  graph [rankdir=TD, bgcolor="white", pad="0.15", nodesep="0.22",
+         ranksep="0.40", pack=true, packmode="array_u2", size="8.2,9.5!"];
+  node [shape=box, style="rounded,filled", fillcolor="#ecfdf5",
+        color="#047857", fontname="Helvetica", fontsize=9,
+        fontcolor="#064e3b", margin="0.10,0.06", width=2.2];
+  edge [color="#64748b", arrowsize=0.6];
+
+  "TentParams" [label="Logarithmic tent parameters", URL="Act3/TentParams.md", tooltip="GoubaultLarrecq21/TentParams.lean"];
+  "wPlusReal" [label="Rising log ramp w_+", URL="Act3/wPlusReal.md", tooltip="GoubaultLarrecq21/wPlusReal.lean"];
+  "WPlusReal" [label="Antiderivative of w_+", URL="Act3/WPlusReal.md", tooltip="GoubaultLarrecq21/WPlusReal.lean"];
+  "wTentReal" [label="Two-sided log tent w", URL="Act3/wTentReal.md", tooltip="GoubaultLarrecq21/wTentReal.lean"];
+  "FPlusReal" [label="Cross-profile buffer F_+", URL="Act3/FPlusReal.md", tooltip="GoubaultLarrecq21/FPlusReal.lean"];
+  "clamp" [label="Finite-level clamping", URL="Act3/clamp.md", tooltip="GoubaultLarrecq21/clamp.lean"];
+  "wTent" [label="Lifted tent w", URL="Act3/wTent.md", tooltip="GoubaultLarrecq21/wTent.lean"];
+  "FPlus" [label="Lifted buffer F_+", URL="Act3/FPlus.md", tooltip="GoubaultLarrecq21/FPlus.lean"];
+  "eta" [label="Damping parameter \\eta", URL="Act3/eta.md", tooltip="GoubaultLarrecq21/eta.lean"];
+  "psiReal" [label="Self-taper buffer \\psi", URL="Act3/psiReal.md", tooltip="GoubaultLarrecq21/psiReal.lean"];
+  "psiBuf" [label="Lifted buffer \\psi", URL="Act3/psiBuf.md", tooltip="GoubaultLarrecq21/psiBuf.lean"];
+  "wPlus" [label="Lifted ramp w_+", URL="Act3/wPlus.md", tooltip="GoubaultLarrecq21/wPlus.lean"];
+
+  "TentParams" -> "wPlusReal";
+  "wPlusReal" -> "WPlusReal";
+  "wPlusReal" -> "wTentReal";
+  "WPlusReal" -> "FPlusReal";
+  "wTentReal" -> "FPlusReal";
+  "clamp" -> "wTent";
+  "wTentReal" -> "wTent";
+  "FPlusReal" -> "FPlus";
+  "wTent" -> "FPlus";
+  "TentParams" -> "eta";
+  "WPlusReal" -> "psiReal";
+  "wTentReal" -> "psiReal";
+  "FPlus" -> "psiBuf";
+  "psiReal" -> "psiBuf";
+  "clamp" -> "wPlus";
+  "wPlusReal" -> "wPlus";
+}

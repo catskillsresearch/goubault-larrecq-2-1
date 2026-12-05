@@ -1,0 +1,17 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Anchor `h_S := f(x_S)` for each `S ∈ R`.
+
+**Theorem** (`cell_dom_aux`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`upper_dom_aux`). Stated and proved in Lean; see the source listing below.
+
+**Definition** (`anchor`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`cell_dom`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`upper_dom`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mem_scottOpen_imp_A_sub`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`not_mem_scottOpen_imp_C_disjoint`). Stated and proved in Lean; see the source listing below.

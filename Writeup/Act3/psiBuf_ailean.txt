@@ -1,0 +1,15 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Lifted self-taper buffer `ψ` on `ℝ≥0∞` (passs1 Layer 4.5).
+
+**Definition** (`psiBuf`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`bound`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`self_taper_comp`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`zero_le_a_vanishes`). Stated and proved in Lean; see the source listing below.

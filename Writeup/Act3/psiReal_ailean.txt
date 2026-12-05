@@ -1,0 +1,25 @@
+The following is a mathematical-English account of every definition, structure, class, theorem and lemma in this Lean module, written from the Lean source and its docstrings.
+
+Self-taper buffer `ψ(x) = b · min((x - K₀)₊, K - K₀)` (passs1 Layer 4.2).
+
+**Novelty / provenance.** Self-taper $\psi$ is novel relative to the mass-$\le 1$ development.
+
+**Definition** (`psiReal`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`nonneg`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_zero_of_le_K0`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_cap_of_K_le`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`eq_of_Icc`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_cap`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`le_b_mul`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`mono`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`continuous`). Stated and proved in Lean; see the source listing below.
+
+**Theorem** (`self_taper`). Stated and proved in Lean; see the source listing below.
