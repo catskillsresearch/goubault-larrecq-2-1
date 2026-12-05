@@ -88,13 +88,6 @@ theorem mem_scottOpen_imp_A_sub {D : Type*} [Dcpo D] (M : Finset D) (f : D → D
     simpa [openA, preimageUpperScottOpen, ScottOpen.carrier, Set.mem_preimage] using hy
   exact U.isUpper (upper_dom M f hSep S hS hsub) hmem
 
-/-- **Subgoal** (anchor): strict profile growth lowers anchors (`S ⊂ T ↦ h_T ≤ h_S`). -/
-theorem h_le_of_ssubset {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
-    (_hf : ScottContinuous f) (hmono : Monotone f) (hSep : ∀ x : D, ∃ m ∈ M, f x ≤ m ∧ m ≤ x)
-    {S T : Finset D} (hS : S ∈ profileRange M f) (_hT : T ∈ profileRange M f) (hST : S ⊂ T) :
-    anchor M f T _hT ≤ anchor M f S hS := by
-  sorry
-
 /-- **Subgoal** (anchor): if `h_S ∉ U` then `f (f x) ∉ U` on the cell `C_S`. -/
 theorem not_mem_scottOpen_imp_C_disjoint {D : Type*} [Dcpo D] (M : Finset D) (f : D → D)
     (hmono : Monotone f) (hSep : ∀ x : D, ∃ m ∈ M, f x ≤ m ∧ m ≤ x)

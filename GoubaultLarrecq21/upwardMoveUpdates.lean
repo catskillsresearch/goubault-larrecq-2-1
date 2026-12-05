@@ -543,20 +543,6 @@ private theorem hT_mem_U_of_ffy_mem_U {D : Type*} [Dcpo D] {f : D → D} (P : Pr
     P.h T (hT ▸ P.mem_R y) ∈ U.carrier :=
   U.isUpper (P.cell_dom T (hT ▸ P.mem_R y) y hT.symm) hyU
 
-private theorem ffx_le_ffy {D : Type*} [Dcpo D] {f : D → D}
-    (hg : ScottContinuous (f ∘ f)) {x y : D} (hxy : x ≤ y) :
-    (f ∘ f) x ≤ (f ∘ f) y :=
-  hg.1 hxy
-
-/-- **Subgoal** (upward moves): `g(y) ≤ g(x)` on strict profile growth (upper-set transport). -/
-private theorem ffy_le_ffx_of_ssubset {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
-    {x y : D} {S T : Finset D} (hS : S = P.k x) (hT : T = P.k y) (hST : S ⊂ T) :
-    (f ∘ f) y ≤ (f ∘ f) x := by
-  have hSR : S ∈ P.R := hS ▸ P.mem_R x
-  have hTR : T ∈ P.R := hT ▸ P.mem_R y
-  exact le_trans (P.cell_dom T hTR y hT.symm)
-    (le_trans (P.h_ssubset S T hSR hTR hST) (P.ff_ge_h S hSR x hS.symm))
-
 private theorem μ'_profile_lt_of_μ_lt {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     {μ μ' : ContValuation D} {q : NNReal} {x y : D}
     (hmove : ∀ U, μ' U + (q : ℝ≥0∞) * dirac x U = μ U + (q : ℝ≥0∞) * dirac y U) {V : Finset D}

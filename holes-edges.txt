@@ -239,7 +239,6 @@ ContValuation -hard-> Misc::mul_log_div_le_sub
 ContValuation -hard-> ProbValuation
 ContValuation -hard-> ProfileData
 ContValuation -hard-> ProfileData::ProfileData.B_sub_A
-ContValuation -hard-> ProfileData::ProfileData.h_le_of_ssubset
 ContValuation -hard-> ProfileData::ProfileData.k_eq_profile
 ContValuation -hard-> ProfileData::ProfileData.mem_R
 ContValuation -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -260,7 +259,6 @@ ContValuation -hard-> TentParams::TentParams.a_lt_K0
 ContValuation -hard-> TentParams::TentParams.a_lt_a1
 ContValuation -hard-> anchor
 ContValuation -hard-> anchor::anchor.cell_dom
-ContValuation -hard-> anchor::anchor.h_le_of_ssubset
 ContValuation -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 ContValuation -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 ContValuation -hard-> anchor::anchor.upper_dom
@@ -420,8 +418,6 @@ ContValuation -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 ContValuation -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 ContValuation -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 ContValuation -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-ContValuation -hard-> upwardMoveUpdates::ffx_le_ffy
-ContValuation -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 ContValuation -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 ContValuation -hard-> upwardMoveUpdates::interBI_subset_interAI
 ContValuation -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -573,7 +569,6 @@ ContinuousDcpo -hard-> Misc
 ContinuousDcpo -hard-> Misc::mul_log_div_le_sub
 ContinuousDcpo -hard-> ProfileData
 ContinuousDcpo -hard-> ProfileData::ProfileData.B_sub_A
-ContinuousDcpo -hard-> ProfileData::ProfileData.h_le_of_ssubset
 ContinuousDcpo -hard-> ProfileData::ProfileData.k_eq_profile
 ContinuousDcpo -hard-> ProfileData::ProfileData.mem_R
 ContinuousDcpo -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -603,7 +598,6 @@ ContinuousDcpo -hard-> TentParams::TentParams.a_lt_K0
 ContinuousDcpo -hard-> TentParams::TentParams.a_lt_a1
 ContinuousDcpo -hard-> anchor
 ContinuousDcpo -hard-> anchor::anchor.cell_dom
-ContinuousDcpo -hard-> anchor::anchor.h_le_of_ssubset
 ContinuousDcpo -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 ContinuousDcpo -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 ContinuousDcpo -hard-> anchor::anchor.upper_dom
@@ -793,7 +787,6 @@ Dcpo -hard-> Misc::mul_log_div_le_sub
 Dcpo -hard-> ProbValuation
 Dcpo -hard-> ProfileData
 Dcpo -hard-> ProfileData::ProfileData.B_sub_A
-Dcpo -hard-> ProfileData::ProfileData.h_le_of_ssubset
 Dcpo -hard-> ProfileData::ProfileData.k_eq_profile
 Dcpo -hard-> ProfileData::ProfileData.mem_R
 Dcpo -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -832,7 +825,6 @@ Dcpo -hard-> activeProfiles::activeProfiles.mem_iff
 Dcpo -hard-> activeProfiles::activeProfiles.upperClosure_props
 Dcpo -hard-> anchor
 Dcpo -hard-> anchor::anchor.cell_dom
-Dcpo -hard-> anchor::anchor.h_le_of_ssubset
 Dcpo -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 Dcpo -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 Dcpo -hard-> anchor::anchor.upper_dom
@@ -999,8 +991,6 @@ Dcpo -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 Dcpo -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 Dcpo -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 Dcpo -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-Dcpo -hard-> upwardMoveUpdates::ffx_le_ffy
-Dcpo -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 Dcpo -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 Dcpo -hard-> upwardMoveUpdates::interBI_subset_interAI
 Dcpo -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -1091,7 +1081,6 @@ DirectedHelpers -hard-> Misc
 DirectedHelpers -hard-> Misc::mul_log_div_le_sub
 DirectedHelpers -hard-> ProfileData
 DirectedHelpers -hard-> ProfileData::ProfileData.B_sub_A
-DirectedHelpers -hard-> ProfileData::ProfileData.h_le_of_ssubset
 DirectedHelpers -hard-> ProfileData::ProfileData.k_eq_profile
 DirectedHelpers -hard-> ProfileData::ProfileData.mem_R
 DirectedHelpers -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -1116,7 +1105,6 @@ DirectedHelpers -hard-> TentParams::TentParams.a_lt_K0
 DirectedHelpers -hard-> TentParams::TentParams.a_lt_a1
 DirectedHelpers -hard-> anchor
 DirectedHelpers -hard-> anchor::anchor.cell_dom
-DirectedHelpers -hard-> anchor::anchor.h_le_of_ssubset
 DirectedHelpers -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 DirectedHelpers -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 DirectedHelpers -hard-> anchor::anchor.upper_dom
@@ -1583,7 +1571,6 @@ IsFSDomain -hard-> Misc
 IsFSDomain -hard-> Misc::mul_log_div_le_sub
 IsFSDomain -hard-> ProfileData
 IsFSDomain -hard-> ProfileData::ProfileData.B_sub_A
-IsFSDomain -hard-> ProfileData::ProfileData.h_le_of_ssubset
 IsFSDomain -hard-> ProfileData::ProfileData.k_eq_profile
 IsFSDomain -hard-> ProfileData::ProfileData.mem_R
 IsFSDomain -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -1604,7 +1591,6 @@ IsFSDomain -hard-> TentParams::TentParams.a_lt_K0
 IsFSDomain -hard-> TentParams::TentParams.a_lt_a1
 IsFSDomain -hard-> anchor
 IsFSDomain -hard-> anchor::anchor.cell_dom
-IsFSDomain -hard-> anchor::anchor.h_le_of_ssubset
 IsFSDomain -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 IsFSDomain -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 IsFSDomain -hard-> anchor::anchor.upper_dom
@@ -1744,7 +1730,6 @@ IsFinitelySeparated -hard-> Misc
 IsFinitelySeparated -hard-> Misc::mul_log_div_le_sub
 IsFinitelySeparated -hard-> ProfileData
 IsFinitelySeparated -hard-> ProfileData::ProfileData.B_sub_A
-IsFinitelySeparated -hard-> ProfileData::ProfileData.h_le_of_ssubset
 IsFinitelySeparated -hard-> ProfileData::ProfileData.k_eq_profile
 IsFinitelySeparated -hard-> ProfileData::ProfileData.mem_R
 IsFinitelySeparated -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -1760,7 +1745,6 @@ IsFinitelySeparated -hard-> TentParams::TentParams.a_lt_K0
 IsFinitelySeparated -hard-> TentParams::TentParams.a_lt_a1
 IsFinitelySeparated -hard-> anchor
 IsFinitelySeparated -hard-> anchor::anchor.cell_dom
-IsFinitelySeparated -hard-> anchor::anchor.h_le_of_ssubset
 IsFinitelySeparated -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 IsFinitelySeparated -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 IsFinitelySeparated -hard-> anchor::anchor.upper_dom
@@ -1896,7 +1880,6 @@ IsSimpleValuation -hard-> Misc
 IsSimpleValuation -hard-> Misc::mul_log_div_le_sub
 IsSimpleValuation -hard-> ProfileData
 IsSimpleValuation -hard-> ProfileData::ProfileData.B_sub_A
-IsSimpleValuation -hard-> ProfileData::ProfileData.h_le_of_ssubset
 IsSimpleValuation -hard-> ProfileData::ProfileData.k_eq_profile
 IsSimpleValuation -hard-> ProfileData::ProfileData.mem_R
 IsSimpleValuation -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -1915,7 +1898,6 @@ IsSimpleValuation -hard-> TentParams::TentParams.a_lt_K0
 IsSimpleValuation -hard-> TentParams::TentParams.a_lt_a1
 IsSimpleValuation -hard-> anchor
 IsSimpleValuation -hard-> anchor::anchor.cell_dom
-IsSimpleValuation -hard-> anchor::anchor.h_le_of_ssubset
 IsSimpleValuation -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 IsSimpleValuation -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 IsSimpleValuation -hard-> anchor::anchor.upper_dom
@@ -2152,7 +2134,6 @@ ProbValuation -hard-> Misc
 ProbValuation -hard-> Misc::mul_log_div_le_sub
 ProbValuation -hard-> ProfileData
 ProbValuation -hard-> ProfileData::ProfileData.B_sub_A
-ProbValuation -hard-> ProfileData::ProfileData.h_le_of_ssubset
 ProbValuation -hard-> ProfileData::ProfileData.k_eq_profile
 ProbValuation -hard-> ProfileData::ProfileData.mem_R
 ProbValuation -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -2166,7 +2147,6 @@ ProbValuation -hard-> TentParams::TentParams.a_lt_K0
 ProbValuation -hard-> TentParams::TentParams.a_lt_a1
 ProbValuation -hard-> anchor
 ProbValuation -hard-> anchor::anchor.cell_dom
-ProbValuation -hard-> anchor::anchor.h_le_of_ssubset
 ProbValuation -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 ProbValuation -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 ProbValuation -hard-> anchor::anchor.upper_dom
@@ -2411,8 +2391,6 @@ ProfileData -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 ProfileData -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 ProfileData -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 ProfileData -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-ProfileData -hard-> upwardMoveUpdates::ffx_le_ffy
-ProfileData -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 ProfileData -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 ProfileData -hard-> upwardMoveUpdates::interBI_subset_interAI
 ProfileData -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -2453,7 +2431,6 @@ ProfileData::ProfileData.B_sub_A -uses-> upwardMoveUpdates::diffVal_eq_upward_at
 ProfileData::ProfileData.B_sub_A -uses-> upwardMoveUpdates::diffVal_eq_upward_neutral
 ProfileData::ProfileData.B_sub_A -uses-> upwardMoveUpdates::diffVal_le_upward_k_eq
 ProfileData::ProfileData.B_sub_A -uses-> upwardMoveUpdates::mem_A_neutral_dirac_balance
-ProfileData::ProfileData.h_le_of_ssubset -hard-> ProfileData
 ProfileData::ProfileData.k_eq_profile -hard-> ProfileData
 ProfileData::ProfileData.k_eq_profile -uses-> activeProfiles::activeProfiles.upperClosure_props
 ProfileData::ProfileData.k_eq_profile -uses-> upperPreimageScottOpen::upper_preimage_scottOpen
@@ -2513,7 +2490,6 @@ ScottContinuous -hard-> Misc
 ScottContinuous -hard-> Misc::mul_log_div_le_sub
 ScottContinuous -hard-> ProfileData
 ScottContinuous -hard-> ProfileData::ProfileData.B_sub_A
-ScottContinuous -hard-> ProfileData::ProfileData.h_le_of_ssubset
 ScottContinuous -hard-> ProfileData::ProfileData.k_eq_profile
 ScottContinuous -hard-> ProfileData::ProfileData.mem_R
 ScottContinuous -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -2538,7 +2514,6 @@ ScottContinuous -hard-> TentParams::TentParams.a_lt_K0
 ScottContinuous -hard-> TentParams::TentParams.a_lt_a1
 ScottContinuous -hard-> anchor
 ScottContinuous -hard-> anchor::anchor.cell_dom
-ScottContinuous -hard-> anchor::anchor.h_le_of_ssubset
 ScottContinuous -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 ScottContinuous -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 ScottContinuous -hard-> anchor::anchor.upper_dom
@@ -2666,8 +2641,6 @@ ScottContinuous -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 ScottContinuous -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 ScottContinuous -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 ScottContinuous -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-ScottContinuous -hard-> upwardMoveUpdates::ffx_le_ffy
-ScottContinuous -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 ScottContinuous -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 ScottContinuous -hard-> upwardMoveUpdates::interBI_subset_interAI
 ScottContinuous -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -2796,7 +2769,6 @@ ScottOpen -hard-> Misc::mul_log_div_le_sub
 ScottOpen -hard-> ProbValuation
 ScottOpen -hard-> ProfileData
 ScottOpen -hard-> ProfileData::ProfileData.B_sub_A
-ScottOpen -hard-> ProfileData::ProfileData.h_le_of_ssubset
 ScottOpen -hard-> ProfileData::ProfileData.k_eq_profile
 ScottOpen -hard-> ProfileData::ProfileData.mem_R
 ScottOpen -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -2820,7 +2792,6 @@ ScottOpen -hard-> activeProfiles::activeProfiles.mem_iff
 ScottOpen -hard-> activeProfiles::activeProfiles.upperClosure_props
 ScottOpen -hard-> anchor
 ScottOpen -hard-> anchor::anchor.cell_dom
-ScottOpen -hard-> anchor::anchor.h_le_of_ssubset
 ScottOpen -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 ScottOpen -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 ScottOpen -hard-> anchor::anchor.upper_dom
@@ -2985,8 +2956,6 @@ ScottOpen -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 ScottOpen -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 ScottOpen -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 ScottOpen -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-ScottOpen -hard-> upwardMoveUpdates::ffx_le_ffy
-ScottOpen -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 ScottOpen -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 ScottOpen -hard-> upwardMoveUpdates::interBI_subset_interAI
 ScottOpen -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -3099,7 +3068,6 @@ SubprobSet -hard-> Misc
 SubprobSet -hard-> Misc::mul_log_div_le_sub
 SubprobSet -hard-> ProfileData
 SubprobSet -hard-> ProfileData::ProfileData.B_sub_A
-SubprobSet -hard-> ProfileData::ProfileData.h_le_of_ssubset
 SubprobSet -hard-> ProfileData::ProfileData.k_eq_profile
 SubprobSet -hard-> ProfileData::ProfileData.mem_R
 SubprobSet -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -3118,7 +3086,6 @@ SubprobSet -hard-> TentParams::TentParams.a_lt_K0
 SubprobSet -hard-> TentParams::TentParams.a_lt_a1
 SubprobSet -hard-> anchor
 SubprobSet -hard-> anchor::anchor.cell_dom
-SubprobSet -hard-> anchor::anchor.h_le_of_ssubset
 SubprobSet -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 SubprobSet -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 SubprobSet -hard-> anchor::anchor.upper_dom
@@ -3251,7 +3218,6 @@ SubprobValuation -hard-> Misc
 SubprobValuation -hard-> Misc::mul_log_div_le_sub
 SubprobValuation -hard-> ProfileData
 SubprobValuation -hard-> ProfileData::ProfileData.B_sub_A
-SubprobValuation -hard-> ProfileData::ProfileData.h_le_of_ssubset
 SubprobValuation -hard-> ProfileData::ProfileData.k_eq_profile
 SubprobValuation -hard-> ProfileData::ProfileData.mem_R
 SubprobValuation -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -3265,7 +3231,6 @@ SubprobValuation -hard-> TentParams::TentParams.a_lt_K0
 SubprobValuation -hard-> TentParams::TentParams.a_lt_a1
 SubprobValuation -hard-> anchor
 SubprobValuation -hard-> anchor::anchor.cell_dom
-SubprobValuation -hard-> anchor::anchor.h_le_of_ssubset
 SubprobValuation -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 SubprobValuation -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 SubprobValuation -hard-> anchor::anchor.upper_dom
@@ -3785,7 +3750,6 @@ WayBelow -hard-> Misc
 WayBelow -hard-> Misc::mul_log_div_le_sub
 WayBelow -hard-> ProfileData
 WayBelow -hard-> ProfileData::ProfileData.B_sub_A
-WayBelow -hard-> ProfileData::ProfileData.h_le_of_ssubset
 WayBelow -hard-> ProfileData::ProfileData.k_eq_profile
 WayBelow -hard-> ProfileData::ProfileData.mem_R
 WayBelow -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -3815,7 +3779,6 @@ WayBelow -hard-> TentParams::TentParams.a_lt_K0
 WayBelow -hard-> TentParams::TentParams.a_lt_a1
 WayBelow -hard-> anchor
 WayBelow -hard-> anchor::anchor.cell_dom
-WayBelow -hard-> anchor::anchor.h_le_of_ssubset
 WayBelow -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 WayBelow -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 WayBelow -hard-> anchor::anchor.upper_dom
@@ -3950,7 +3913,6 @@ WayBelow::WayBelow.le_trans -hard-> WayBelow
 WayBelow::WayBelow.le_trans -uses-> atomAddUpdates::diffVal_le_atom_add
 WayBelow::WayBelow.le_trans -uses-> rawTerm::rawTerm.le_anchor
 WayBelow::WayBelow.le_trans -uses-> upwardMoveUpdates::diffVal_le_upward_k_eq
-WayBelow::WayBelow.le_trans -uses-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 WayBelow::WayBelow.trans_le -uses-> ContinuousDcpo::WayBelow.interpolation
 WayBelow::WayBelow.trans_le -uses-> IsSimpleValuation::IsSimpleValuation.basis_interpolation
 WayBelow::WayBelow.trans_le -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_gt_on_open
@@ -4054,7 +4016,6 @@ anchor -hard-> Misc
 anchor -hard-> Misc::mul_log_div_le_sub
 anchor -hard-> ProfileData
 anchor -hard-> ProfileData::ProfileData.B_sub_A
-anchor -hard-> ProfileData::ProfileData.h_le_of_ssubset
 anchor -hard-> ProfileData::ProfileData.k_eq_profile
 anchor -hard-> ProfileData::ProfileData.mem_R
 anchor -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -4150,8 +4111,6 @@ anchor -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 anchor -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 anchor -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 anchor -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-anchor -hard-> upwardMoveUpdates::ffx_le_ffy
-anchor -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 anchor -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 anchor -hard-> upwardMoveUpdates::interBI_subset_interAI
 anchor -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -4184,9 +4143,6 @@ anchor::anchor.cell_dom -uses-> Component2
 anchor::anchor.cell_dom -uses-> ProfileData
 anchor::anchor.cell_dom -hard-> anchor
 anchor::anchor.cell_dom -uses-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
-anchor::anchor.h_le_of_ssubset -uses-> Component2
-anchor::anchor.h_le_of_ssubset -uses-> ProfileData::ProfileData.h_le_of_ssubset
-anchor::anchor.h_le_of_ssubset -hard-> anchor
 anchor::anchor.mem_scottOpen_imp_A_sub -uses-> Component2::upper_union_A_subset_of_anchors_mem
 anchor::anchor.mem_scottOpen_imp_A_sub -hard-> anchor
 anchor::anchor.not_mem_scottOpen_imp_C_disjoint -hard-> anchor
@@ -4540,7 +4496,6 @@ cellC -hard-> Misc
 cellC -hard-> Misc::mul_log_div_le_sub
 cellC -hard-> ProfileData
 cellC -hard-> ProfileData::ProfileData.B_sub_A
-cellC -hard-> ProfileData::ProfileData.h_le_of_ssubset
 cellC -hard-> ProfileData::ProfileData.k_eq_profile
 cellC -hard-> ProfileData::ProfileData.mem_R
 cellC -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -4554,7 +4509,6 @@ cellC -hard-> TentParams::TentParams.a_lt_K0
 cellC -hard-> TentParams::TentParams.a_lt_a1
 cellC -hard-> anchor
 cellC -hard-> anchor::anchor.cell_dom
-cellC -hard-> anchor::anchor.h_le_of_ssubset
 cellC -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 cellC -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 cellC -hard-> anchor::anchor.upper_dom
@@ -4703,8 +4657,6 @@ cellPushReal -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 cellPushReal -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 cellPushReal -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 cellPushReal -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-cellPushReal -hard-> upwardMoveUpdates::ffx_le_ffy
-cellPushReal -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 cellPushReal -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 cellPushReal -hard-> upwardMoveUpdates::interBI_subset_interAI
 cellPushReal -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -4904,8 +4856,6 @@ cellVal -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 cellVal -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 cellVal -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 cellVal -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-cellVal -hard-> upwardMoveUpdates::ffx_le_ffy
-cellVal -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 cellVal -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 cellVal -hard-> upwardMoveUpdates::interBI_subset_interAI
 cellVal -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -5232,7 +5182,6 @@ diffVal -hard-> Misc
 diffVal -hard-> Misc::mul_log_div_le_sub
 diffVal -hard-> ProfileData
 diffVal -hard-> ProfileData::ProfileData.B_sub_A
-diffVal -hard-> ProfileData::ProfileData.h_le_of_ssubset
 diffVal -hard-> ProfileData::ProfileData.k_eq_profile
 diffVal -hard-> ProfileData::ProfileData.mem_R
 diffVal -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -5246,7 +5195,6 @@ diffVal -hard-> TentParams::TentParams.a_lt_K0
 diffVal -hard-> TentParams::TentParams.a_lt_a1
 diffVal -hard-> anchor
 diffVal -hard-> anchor::anchor.cell_dom
-diffVal -hard-> anchor::anchor.h_le_of_ssubset
 diffVal -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 diffVal -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 diffVal -hard-> anchor::anchor.upper_dom
@@ -5363,8 +5311,6 @@ diffVal -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 diffVal -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 diffVal -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 diffVal -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-diffVal -hard-> upwardMoveUpdates::ffx_le_ffy
-diffVal -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 diffVal -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 diffVal -hard-> upwardMoveUpdates::interBI_subset_interAI
 diffVal -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -5499,7 +5445,6 @@ dirac -hard-> Misc
 dirac -hard-> Misc::mul_log_div_le_sub
 dirac -hard-> ProfileData
 dirac -hard-> ProfileData::ProfileData.B_sub_A
-dirac -hard-> ProfileData::ProfileData.h_le_of_ssubset
 dirac -hard-> ProfileData::ProfileData.k_eq_profile
 dirac -hard-> ProfileData::ProfileData.mem_R
 dirac -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -5513,7 +5458,6 @@ dirac -hard-> TentParams::TentParams.a_lt_K0
 dirac -hard-> TentParams::TentParams.a_lt_a1
 dirac -hard-> anchor
 dirac -hard-> anchor::anchor.cell_dom
-dirac -hard-> anchor::anchor.h_le_of_ssubset
 dirac -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 dirac -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 dirac -hard-> anchor::anchor.upper_dom
@@ -5638,8 +5582,6 @@ dirac -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 dirac -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 dirac -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 dirac -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-dirac -hard-> upwardMoveUpdates::ffx_le_ffy
-dirac -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 dirac -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 dirac -hard-> upwardMoveUpdates::interBI_subset_interAI
 dirac -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -5716,8 +5658,6 @@ ennrealEqAddTsubOfAddEq -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 ennrealEqAddTsubOfAddEq -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 ennrealEqAddTsubOfAddEq -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 ennrealEqAddTsubOfAddEq -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-ennrealEqAddTsubOfAddEq -hard-> upwardMoveUpdates::ffx_le_ffy
-ennrealEqAddTsubOfAddEq -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 ennrealEqAddTsubOfAddEq -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 ennrealEqAddTsubOfAddEq -hard-> upwardMoveUpdates::interBI_subset_interAI
 ennrealEqAddTsubOfAddEq -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -6014,8 +5954,6 @@ indReal -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 indReal -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 indReal -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 indReal -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-indReal -hard-> upwardMoveUpdates::ffx_le_ffy
-indReal -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 indReal -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 indReal -hard-> upwardMoveUpdates::interBI_subset_interAI
 indReal -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -6173,7 +6111,6 @@ openA -hard-> Misc
 openA -hard-> Misc::mul_log_div_le_sub
 openA -hard-> ProfileData
 openA -hard-> ProfileData::ProfileData.B_sub_A
-openA -hard-> ProfileData::ProfileData.h_le_of_ssubset
 openA -hard-> ProfileData::ProfileData.k_eq_profile
 openA -hard-> ProfileData::ProfileData.mem_R
 openA -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -6187,7 +6124,6 @@ openA -hard-> TentParams::TentParams.a_lt_K0
 openA -hard-> TentParams::TentParams.a_lt_a1
 openA -hard-> anchor
 openA -hard-> anchor::anchor.cell_dom
-openA -hard-> anchor::anchor.h_le_of_ssubset
 openA -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 openA -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 openA -hard-> anchor::anchor.upper_dom
@@ -6307,7 +6243,6 @@ openB -hard-> Misc
 openB -hard-> Misc::mul_log_div_le_sub
 openB -hard-> ProfileData
 openB -hard-> ProfileData::ProfileData.B_sub_A
-openB -hard-> ProfileData::ProfileData.h_le_of_ssubset
 openB -hard-> ProfileData::ProfileData.k_eq_profile
 openB -hard-> ProfileData::ProfileData.mem_R
 openB -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -6321,7 +6256,6 @@ openB -hard-> TentParams::TentParams.a_lt_K0
 openB -hard-> TentParams::TentParams.a_lt_a1
 openB -hard-> anchor
 openB -hard-> anchor::anchor.cell_dom
-openB -hard-> anchor::anchor.h_le_of_ssubset
 openB -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 openB -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 openB -hard-> anchor::anchor.upper_dom
@@ -6523,7 +6457,6 @@ preimageUpperScottOpen -hard-> Misc
 preimageUpperScottOpen -hard-> Misc::mul_log_div_le_sub
 preimageUpperScottOpen -hard-> ProfileData
 preimageUpperScottOpen -hard-> ProfileData::ProfileData.B_sub_A
-preimageUpperScottOpen -hard-> ProfileData::ProfileData.h_le_of_ssubset
 preimageUpperScottOpen -hard-> ProfileData::ProfileData.k_eq_profile
 preimageUpperScottOpen -hard-> ProfileData::ProfileData.mem_R
 preimageUpperScottOpen -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -6537,7 +6470,6 @@ preimageUpperScottOpen -hard-> TentParams::TentParams.a_lt_K0
 preimageUpperScottOpen -hard-> TentParams::TentParams.a_lt_a1
 preimageUpperScottOpen -hard-> anchor
 preimageUpperScottOpen -hard-> anchor::anchor.cell_dom
-preimageUpperScottOpen -hard-> anchor::anchor.h_le_of_ssubset
 preimageUpperScottOpen -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 preimageUpperScottOpen -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 preimageUpperScottOpen -hard-> anchor::anchor.upper_dom
@@ -6658,7 +6590,6 @@ profile -hard-> Misc
 profile -hard-> Misc::mul_log_div_le_sub
 profile -hard-> ProfileData
 profile -hard-> ProfileData::ProfileData.B_sub_A
-profile -hard-> ProfileData::ProfileData.h_le_of_ssubset
 profile -hard-> ProfileData::ProfileData.k_eq_profile
 profile -hard-> ProfileData::ProfileData.mem_R
 profile -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -6675,7 +6606,6 @@ profile -hard-> activeProfiles::activeProfiles.mem_iff
 profile -hard-> activeProfiles::activeProfiles.upperClosure_props
 profile -hard-> anchor
 profile -hard-> anchor::anchor.cell_dom
-profile -hard-> anchor::anchor.h_le_of_ssubset
 profile -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 profile -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 profile -hard-> anchor::anchor.upper_dom
@@ -6834,7 +6764,6 @@ profileRange -hard-> Misc
 profileRange -hard-> Misc::mul_log_div_le_sub
 profileRange -hard-> ProfileData
 profileRange -hard-> ProfileData::ProfileData.B_sub_A
-profileRange -hard-> ProfileData::ProfileData.h_le_of_ssubset
 profileRange -hard-> ProfileData::ProfileData.k_eq_profile
 profileRange -hard-> ProfileData::ProfileData.mem_R
 profileRange -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -6848,7 +6777,6 @@ profileRange -hard-> TentParams::TentParams.a_lt_K0
 profileRange -hard-> TentParams::TentParams.a_lt_a1
 profileRange -hard-> anchor
 profileRange -hard-> anchor::anchor.cell_dom
-profileRange -hard-> anchor::anchor.h_le_of_ssubset
 profileRange -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 profileRange -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 profileRange -hard-> anchor::anchor.upper_dom
@@ -6977,7 +6905,6 @@ profileRep -hard-> Misc
 profileRep -hard-> Misc::mul_log_div_le_sub
 profileRep -hard-> ProfileData
 profileRep -hard-> ProfileData::ProfileData.B_sub_A
-profileRep -hard-> ProfileData::ProfileData.h_le_of_ssubset
 profileRep -hard-> ProfileData::ProfileData.k_eq_profile
 profileRep -hard-> ProfileData::ProfileData.mem_R
 profileRep -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -6991,7 +6918,6 @@ profileRep -hard-> TentParams::TentParams.a_lt_K0
 profileRep -hard-> TentParams::TentParams.a_lt_a1
 profileRep -hard-> anchor
 profileRep -hard-> anchor::anchor.cell_dom
-profileRep -hard-> anchor::anchor.h_le_of_ssubset
 profileRep -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 profileRep -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 profileRep -hard-> anchor::anchor.upper_dom
@@ -7081,8 +7007,6 @@ profileRep -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 profileRep -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 profileRep -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 profileRep -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-profileRep -hard-> upwardMoveUpdates::ffx_le_ffy
-profileRep -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 profileRep -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 profileRep -hard-> upwardMoveUpdates::interBI_subset_interAI
 profileRep -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -7370,7 +7294,6 @@ pushforward -hard-> Misc
 pushforward -hard-> Misc::mul_log_div_le_sub
 pushforward -hard-> ProfileData
 pushforward -hard-> ProfileData::ProfileData.B_sub_A
-pushforward -hard-> ProfileData::ProfileData.h_le_of_ssubset
 pushforward -hard-> ProfileData::ProfileData.k_eq_profile
 pushforward -hard-> ProfileData::ProfileData.mem_R
 pushforward -hard-> ProfileData::ProfileData.preimage_insert_union_A
@@ -7384,7 +7307,6 @@ pushforward -hard-> TentParams::TentParams.a_lt_K0
 pushforward -hard-> TentParams::TentParams.a_lt_a1
 pushforward -hard-> anchor
 pushforward -hard-> anchor::anchor.cell_dom
-pushforward -hard-> anchor::anchor.h_le_of_ssubset
 pushforward -hard-> anchor::anchor.mem_scottOpen_imp_A_sub
 pushforward -hard-> anchor::anchor.not_mem_scottOpen_imp_C_disjoint
 pushforward -hard-> anchor::anchor.upper_dom
@@ -7508,8 +7430,6 @@ pushforward -hard-> upwardMoveUpdates::diffVal_eq_upward_neutral
 pushforward -hard-> upwardMoveUpdates::diffVal_le_upward_k_eq
 pushforward -hard-> upwardMoveUpdates::dirac_eq_on_profile_A
 pushforward -hard-> upwardMoveUpdates::dirac_x_le_dirac_y_on_A
-pushforward -hard-> upwardMoveUpdates::ffx_le_ffy
-pushforward -hard-> upwardMoveUpdates::ffy_le_ffx_of_ssubset
 pushforward -hard-> upwardMoveUpdates::hT_mem_U_of_ffy_mem_U
 pushforward -hard-> upwardMoveUpdates::interBI_subset_interAI
 pushforward -hard-> upwardMoveUpdates::le_mass_of_move_eq
@@ -7822,8 +7742,6 @@ upwardMoveUpdates::dirac_eq_on_profile_A -hard-> upwardMoveUpdates
 upwardMoveUpdates::dirac_eq_on_profile_A -uses-> upwardMoveUpdates::profile_mass_eq_of_k_eq
 upwardMoveUpdates::dirac_x_le_dirac_y_on_A -hard-> upwardMoveUpdates
 upwardMoveUpdates::dirac_x_le_dirac_y_on_A -uses-> upwardMoveUpdates::profile_mass_le_move
-upwardMoveUpdates::ffx_le_ffy -hard-> upwardMoveUpdates
-upwardMoveUpdates::ffy_le_ffx_of_ssubset -hard-> upwardMoveUpdates
 upwardMoveUpdates::hT_mem_U_of_ffy_mem_U -hard-> upwardMoveUpdates
 upwardMoveUpdates::interBI_subset_interAI -hard-> upwardMoveUpdates
 upwardMoveUpdates::interBI_subset_interAI -uses-> upwardMoveUpdates::diffVal_eq_upward_at_S
