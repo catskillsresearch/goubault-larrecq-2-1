@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T14:16:16Z  
-**`sorry` occurrences:** 3 · 3 open · 1 blocked · 474 done + 0 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 1, 'provisional': 0, 'done': 73} · subgoals {'open': 3, 'blocked': 0, 'provisional': 0, 'done': 401} · 1 file(s) with `sorry`.
+**Updated:** 2026-12-05T14:40:58Z  
+**`sorry` occurrences:** 0 · 0 open · 0 blocked · 500 done + 0 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 0, 'provisional': 0, 'done': 74} · subgoals {'open': 0, 'blocked': 0, 'provisional': 0, 'done': 426} · 0 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -17,7 +17,7 @@ scripts/serve_holes.sh           # http://127.0.0.1:8772/holes.html
 
 | Status | Module | Paper | `sorry` | Holes |
 |---|---|---|---|---|
-| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 3 | `prob_retract_of_subprob`, `V_one_isFS_of_pointed`, `V_one_twoPoint_not_FS` |
+| done | `Main` | Main theorems (V, V_≤1, V_1) | 0 |  |
 | done | `IsFSDomain` | FS-domain | 0 |  |
 | done | `ContValuation` | continuous valuation V | 0 |  |
 | done | `approxOp` | approximating operator Q (Component 5) | 0 |  |
@@ -127,11 +127,33 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `IsSimpleValuation::IsSimpleValuation.total_lt_top` | subgoal of Jones / Jung–Tix | 0 |
 | done | `IsSimpleValuation::IsSimpleValuation.wayBelow_basis` | subgoal of Jones Thm 5.2 / Cor 5.4 | 0 |
 | done | `IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests` | subgoal of Jones Lemma 4.8 / Thm 5.2 | 0 |
+| done | `Main::DiscreteBool.bernoulli` | subgoal of Unpointed obstruction | 0 |
+| done | `Main::DiscreteBool.bernoulli_zero` | subgoal of Unpointed obstruction | 0 |
+| done | `Main::DiscreteBool.scott` | subgoal of Unpointed obstruction | 0 |
 | done | `Main::V_isFS` | subgoal of Main Theorem A | 0 |
 | done | `Main::V_le_one_isFS` | subgoal of Main Theorem B | 0 |
-| open | `Main::V_one_isFS_of_pointed` | subgoal of V_one_isFS_of_pointed | 1 |
-| open | `Main::V_one_twoPoint_not_FS` | subgoal of Unpointed obstruction | 1 |
-| open | `Main::prob_retract_of_subprob` | subgoal of prob_retract_of_subprob | 1 |
+| done | `Main::V_one_isFS_of_pointed` | subgoal of V_one_isFS_of_pointed | 0 |
+| done | `Main::V_one_twoPoint_not_FS` | subgoal of Unpointed obstruction | 0 |
+| done | `Main::bot_mem_scottOpen_iff_univ` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::cont_dSup_apply` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::dirac_bot_not_univ` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::dirac_bot_univ` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::iSup_image_eq` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::not_isFSDomain_of_infinite_antichain` | subgoal of Unpointed obstruction | 0 |
+| done | `Main::probIncl` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::probIncl_coe` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::probIncl_scott` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::prob_coe_dSup` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::prob_retract_of_subprob` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::subprobRetract` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::subprobRetractVal` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::subprobRetractVal_apply` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::subprobRetractVal_of_not_univ` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::subprobRetractVal_of_univ` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::subprobRetract_apply` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::subprobRetract_probIncl` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::subprobRetract_scott` | subgoal of prob_retract_of_subprob | 0 |
+| done | `Main::subprob_coe_dSup` | subgoal of prob_retract_of_subprob | 0 |
 | done | `Misc::mul_log_div_le_sub` | subgoal of Misc (untagged) | 0 |
 | done | `ProfileData::ProfileData.B_sub_A` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
 | done | `ProfileData::ProfileData.k_eq_profile` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
@@ -533,7 +555,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 3 | `Main::V_one_isFS_of_pointed`, `Main::V_one_twoPoint_not_FS`, `Main::prob_retract_of_subprob` |
+| done | `Main` | Main theorems (V, V_≤1, V_1) | 0 |  |
 
 ### Auxiliary
 

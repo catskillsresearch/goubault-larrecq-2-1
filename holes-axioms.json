@@ -442,6 +442,19 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "Main::DiscreteBool.bernoulli": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::DiscreteBool.bernoulli_zero": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::DiscreteBool.scott": [
+   "Classical.choice"
+  ],
   "Main::V_isFS": [
    "propext",
    "Classical.choice",
@@ -454,19 +467,110 @@
   ],
   "Main::V_one_isFS_of_pointed": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ],
   "Main::V_one_twoPoint_not_FS": [
    "propext",
-   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::bot_mem_scottOpen_iff_univ": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Main::cont_dSup_apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::dirac_bot_not_univ": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::dirac_bot_univ": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::iSup_image_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::not_isFSDomain_of_infinite_antichain": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::probIncl": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::probIncl_coe": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::probIncl_scott": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::prob_coe_dSup": [
+   "propext",
    "Classical.choice",
    "Quot.sound"
   ],
   "Main::prob_retract_of_subprob": [
    "propext",
-   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::subprobRetract": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::subprobRetractVal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::subprobRetractVal_apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::subprobRetractVal_of_not_univ": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::subprobRetractVal_of_univ": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::subprobRetract_apply": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::subprobRetract_probIncl": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::subprobRetract_scott": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Main::subprob_coe_dSup": [
+   "propext",
    "Classical.choice",
    "Quot.sound"
   ],
@@ -1620,5 +1724,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T14:16:16Z"
+ "generated": "2026-12-05T14:40:58Z"
 }

@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T14:16:16Z",
+ "updated": "2026-12-05T14:40:58Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 3,
+ "sorryCount": 0,
  "counts": {
-  "open": 3,
-  "blocked": 1,
+  "open": 0,
+  "blocked": 0,
   "provisional": 0,
-  "done": 474
+  "done": 500
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 1,
-  "provisional": 0,
-  "done": 73
- },
- "subgoalCounts": {
-  "open": 3,
   "blocked": 0,
   "provisional": 0,
-  "done": 401
+  "done": 74
+ },
+ "subgoalCounts": {
+  "open": 0,
+  "blocked": 0,
+  "provisional": 0,
+  "done": 426
  },
  "untagged": [
   "Component1::component1_square_saturation",
@@ -4031,20 +4031,17 @@
    "sectionTitle": "Main theorems",
    "paper": "Main theorems (V, V_≤1, V_1)",
    "file": "GoubaultLarrecq21/Main.lean",
-   "sorryCount": 3,
-   "holes": [
-    "prob_retract_of_subprob",
-    "V_one_isFS_of_pointed",
-    "V_one_twoPoint_not_FS"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 4,
-    "lemma": 1
+    "lemma": 18,
+    "def": 5
    },
    "paperGoal": true,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "blocked",
+   "status": "done",
    "deps": [
     "Component1",
     "Component2",
@@ -4061,11 +4058,33 @@
     "IsFSDomain",
     "IsFinitelySeparated",
     "IsSimpleValuation",
+    "Main::DiscreteBool.bernoulli",
+    "Main::DiscreteBool.bernoulli_zero",
+    "Main::DiscreteBool.scott",
     "Main::V_isFS",
     "Main::V_le_one_isFS",
     "Main::V_one_isFS_of_pointed",
     "Main::V_one_twoPoint_not_FS",
+    "Main::bot_mem_scottOpen_iff_univ",
+    "Main::cont_dSup_apply",
+    "Main::dirac_bot_not_univ",
+    "Main::dirac_bot_univ",
+    "Main::iSup_image_eq",
+    "Main::not_isFSDomain_of_infinite_antichain",
+    "Main::probIncl",
+    "Main::probIncl_coe",
+    "Main::probIncl_scott",
+    "Main::prob_coe_dSup",
     "Main::prob_retract_of_subprob",
+    "Main::subprobRetract",
+    "Main::subprobRetractVal",
+    "Main::subprobRetractVal_apply",
+    "Main::subprobRetractVal_of_not_univ",
+    "Main::subprobRetractVal_of_univ",
+    "Main::subprobRetract_apply",
+    "Main::subprobRetract_probIncl",
+    "Main::subprobRetract_scott",
+    "Main::subprob_coe_dSup",
     "Misc",
     "ProbValuation",
     "ProfileData",
@@ -4111,12 +4130,100 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [
-    "Main::V_one_isFS_of_pointed",
-    "Main::V_one_twoPoint_not_FS",
-    "Main::prob_retract_of_subprob"
+   "blockers": [],
+   "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "Main::DiscreteBool.bernoulli",
+   "label": "bernoulli",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of Unpointed obstruction",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "def": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Unpointed obstruction): Bernoulli valuation `t δ_0 + (1-t) δ_1`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
    ],
-   "detail": "3 sorry: prob_retract_of_subprob, V_one_isFS_of_pointed, V_one_twoPoint_not_FS"
+   "status": "done",
+   "deps": [
+    "dirac::dirac.apply"
+   ],
+   "blockers": [],
+   "detail": "proved: DiscreteBool.bernoulli — subgoal of Unpointed obstruction (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::DiscreteBool.bernoulli_zero",
+   "label": "bernoulli_zero",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of Unpointed obstruction",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Unpointed obstruction): `bernoulli t` evaluates to `t` on `{0}`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Main::DiscreteBool.bernoulli",
+    "Main::DiscreteBool.scott",
+    "dirac::dirac.apply"
+   ],
+   "blockers": [],
+   "detail": "proved: DiscreteBool.bernoulli_zero — subgoal of Unpointed obstruction (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::DiscreteBool.scott",
+   "label": "scott",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of Unpointed obstruction",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "def": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Unpointed obstruction): every subset of an antichain is Scott-open.",
+   "axioms": [
+    "Classical.choice"
+   ],
+   "status": "done",
+   "deps": [
+    "Dcpo::Dcpo.le_dSup",
+    "diffVal::diffVal.scott",
+    "pushforward::pushforward.scott"
+   ],
+   "blockers": [],
+   "detail": "proved: DiscreteBool.scott — subgoal of Unpointed obstruction (in Main) · axioms: Classical.choice"
   },
   {
    "id": "Main::V_isFS",
@@ -4196,42 +4303,29 @@
    "parentGoal": "Main",
    "tagged": true,
    "file": "GoubaultLarrecq21/Main.lean",
-   "sorryCount": 1,
-   "holes": [
-    "V_one_isFS_of_pointed"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (V_one_isFS_of_pointed): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (V_one_isFS_of_pointed): `V_1(D)` is an FS-domain for every pointed FS-domain `D`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
-   "deps": [],
+   "status": "done",
+   "deps": [
+    "IsFSDomain::IsFSDomain.closed_under_retract",
+    "Main::V_le_one_isFS",
+    "Main::prob_retract_of_subprob",
+    "WayBelow::WayBelow.le",
+    "WayBelow::WayBelow.le_trans"
+   ],
    "blockers": [],
-   "detail": "sorry: V_one_isFS_of_pointed — subgoal of V_one_isFS_of_pointed (in Main) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 14.7,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "28 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 28,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: V_one_isFS_of_pointed — subgoal of V_one_isFS_of_pointed (in Main) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Main::V_one_twoPoint_not_FS",
@@ -4243,42 +4337,331 @@
    "parentGoal": "Main",
    "tagged": true,
    "file": "GoubaultLarrecq21/Main.lean",
-   "sorryCount": 1,
-   "holes": [
-    "V_one_twoPoint_not_FS"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (Unpointed obstruction): `V_1` on a two-point discrete dcpo is not FS.",
+   "doc": "**Subgoal** (Unpointed obstruction): `V_1` on the discrete two-point dcpo is not an FS-domain.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
+   "deps": [
+    "ContValuation::ContValuation.congr_carrier",
+    "Main::DiscreteBool.bernoulli",
+    "Main::DiscreteBool.bernoulli_zero",
+    "Main::DiscreteBool.scott",
+    "Main::not_isFSDomain_of_infinite_antichain",
+    "anchorBound::anchorBound.apply",
+    "approxOp::approxOp.apply",
+    "dirac::dirac.apply"
+   ],
+   "blockers": [],
+   "detail": "proved: V_one_twoPoint_not_FS — subgoal of Unpointed obstruction (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::bot_mem_scottOpen_iff_univ",
+   "label": "bot_mem_scottOpen_iff_univ",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): a Scott-open contains `⊥` iff it is the whole space.",
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "status": "done",
    "deps": [],
    "blockers": [],
-   "detail": "sorry: V_one_twoPoint_not_FS — subgoal of Unpointed obstruction (in Main) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 12.2,
-    "tier": "T1",
-    "tierName": "trivial",
-    "reason": "13 tokens; 0 binders; cites 0",
-    "features": {
-     "tokens": 13,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: bot_mem_scottOpen_iff_univ — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Quot.sound"
+  },
+  {
+   "id": "Main::cont_dSup_apply",
+   "label": "cont_dSup_apply",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): directed suprema of continuous valuations are pointwise.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: cont_dSup_apply — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::dirac_bot_not_univ",
+   "label": "dirac_bot_not_univ",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): `δ_⊥` vanishes on every proper Scott-open.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Main::bot_mem_scottOpen_iff_univ",
+    "dirac::dirac.apply"
+   ],
+   "blockers": [],
+   "detail": "proved: dirac_bot_not_univ — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::dirac_bot_univ",
+   "label": "dirac_bot_univ",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): `δ_⊥` is `1` on the whole space.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Main::bot_mem_scottOpen_iff_univ",
+    "dirac::dirac.apply"
+   ],
+   "blockers": [],
+   "detail": "proved: dirac_bot_univ — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::iSup_image_eq",
+   "label": "iSup_image_eq",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): push a supremum along an image.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "anchorBound::anchorBound.apply",
+    "approxOp::approxOp.apply",
+    "dirac::dirac.apply"
+   ],
+   "blockers": [],
+   "detail": "proved: iSup_image_eq — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::not_isFSDomain_of_infinite_antichain",
+   "label": "not_isFSDomain_of_infinite_antichain",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of Unpointed obstruction",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (Unpointed obstruction): an infinite antichain dcpo is not an FS-domain.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: not_isFSDomain_of_infinite_antichain — subgoal of Unpointed obstruction (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::probIncl",
+   "label": "probIncl",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "def": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): inclusion of `V_1` into `V_≤1`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [],
+   "blockers": [],
+   "detail": "proved: probIncl — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::probIncl_coe",
+   "label": "probIncl_coe",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): underlying valuation of the inclusion.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Main::probIncl"
+   ],
+   "blockers": [],
+   "detail": "proved: probIncl_coe — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::probIncl_scott",
+   "label": "probIncl_scott",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): inclusion `V_1 ↪ V_≤1` is Scott-continuous.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Main::probIncl",
+    "Main::prob_coe_dSup",
+    "Main::subprob_coe_dSup"
+   ],
+   "blockers": [],
+   "detail": "proved: probIncl_scott — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::prob_coe_dSup",
+   "label": "prob_coe_dSup",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): coercion of a probability directed supremum is the ambient directed supremum.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Dcpo::Dcpo.dSup_le",
+    "Dcpo::Dcpo.le_dSup",
+    "Main::cont_dSup_apply"
+   ],
+   "blockers": [],
+   "detail": "proved: prob_coe_dSup — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Main::prob_retract_of_subprob",
@@ -4290,44 +4673,320 @@
    "parentGoal": "Main",
    "tagged": true,
    "file": "GoubaultLarrecq21/Main.lean",
-   "sorryCount": 1,
-   "holes": [
-    "prob_retract_of_subprob"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "lemma": 1
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (prob_retract_of_subprob): open tip — body contains `sorry`.",
+   "doc": "**Subgoal** (prob_retract_of_subprob): for pointed `D`, `V_1(D)` is a Scott retract of `V_≤1(D)` via inclusion and `N(μ) = μ + (1 - μ(D)) δ_⊥`.",
    "axioms": [
     "propext",
-    "sorryAx",
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "open",
+   "status": "done",
+   "deps": [
+    "Main::probIncl",
+    "Main::probIncl_scott",
+    "Main::subprobRetract",
+    "Main::subprobRetract_probIncl",
+    "Main::subprobRetract_scott"
+   ],
+   "blockers": [],
+   "detail": "proved: prob_retract_of_subprob — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::subprobRetract",
+   "label": "subprobRetract",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "def": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): normalization `N : V_≤1 → V_1`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Main::subprobRetractVal",
+    "Main::subprobRetractVal_of_univ"
+   ],
+   "blockers": [],
+   "detail": "proved: subprobRetract — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::subprobRetractVal",
+   "label": "subprobRetractVal",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "def": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): `N(μ) = μ + (1 - μ(D)) δ_⊥` as a continuous valuation.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
    "deps": [],
    "blockers": [],
-   "detail": "sorry: prob_retract_of_subprob — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, sorryAx, Classical.choice, Quot.sound",
-   "difficulty": {
-    "score": 51.8,
-    "tier": "T3",
-    "tierName": "medium",
-    "reason": "53 tokens; 2 binders; cites 0; heavy: retract",
-    "features": {
-     "tokens": 53,
-     "binders": 2,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "retract"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "detail": "proved: subprobRetractVal — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::subprobRetractVal_apply",
+   "label": "subprobRetractVal_apply",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): evaluation of the normalization valuation.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Main::subprobRetractVal"
+   ],
+   "blockers": [],
+   "detail": "proved: subprobRetractVal_apply — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::subprobRetractVal_of_not_univ",
+   "label": "subprobRetractVal_of_not_univ",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): normalization does not change proper Scott-opens.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Main::dirac_bot_not_univ",
+    "Main::subprobRetractVal",
+    "Main::subprobRetractVal_apply"
+   ],
+   "blockers": [],
+   "detail": "proved: subprobRetractVal_of_not_univ — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::subprobRetractVal_of_univ",
+   "label": "subprobRetractVal_of_univ",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): normalization sends the whole space to `1`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation::ContValuation.congr_carrier",
+    "Main::dirac_bot_univ",
+    "Main::subprobRetractVal",
+    "Main::subprobRetractVal_apply"
+   ],
+   "blockers": [],
+   "detail": "proved: subprobRetractVal_of_univ — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::subprobRetract_apply",
+   "label": "subprobRetract_apply",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): evaluation of `N`.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Main::subprobRetract",
+    "Main::subprobRetractVal"
+   ],
+   "blockers": [],
+   "detail": "proved: subprobRetract_apply — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::subprobRetract_probIncl",
+   "label": "subprobRetract_probIncl",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): normalization is a retraction of the inclusion.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Main::probIncl",
+    "Main::probIncl_coe",
+    "Main::subprobRetract",
+    "Main::subprobRetractVal_of_not_univ",
+    "Main::subprobRetract_apply"
+   ],
+   "blockers": [],
+   "detail": "proved: subprobRetract_probIncl — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::subprobRetract_scott",
+   "label": "subprobRetract_scott",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): normalization `N` is Scott-continuous.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Main::cont_dSup_apply",
+    "Main::iSup_image_eq",
+    "Main::prob_coe_dSup",
+    "Main::subprobRetract",
+    "Main::subprobRetractVal_of_not_univ",
+    "Main::subprobRetractVal_of_univ",
+    "Main::subprobRetract_apply",
+    "Main::subprob_coe_dSup",
+    "anchorBound::anchorBound.apply",
+    "approxOp::approxOp.apply",
+    "dirac::dirac.apply"
+   ],
+   "blockers": [],
+   "detail": "proved: subprobRetract_scott — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "Main::subprob_coe_dSup",
+   "label": "subprob_coe_dSup",
+   "kind": "subgoal",
+   "section": "Main",
+   "sectionTitle": "Main theorems",
+   "paper": "subgoal of prob_retract_of_subprob",
+   "parentGoal": "Main",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/Main.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "lemma": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (prob_retract_of_subprob): coercion of a subprobability directed supremum is the ambient directed supremum.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "Dcpo::Dcpo.dSup_le",
+    "Dcpo::Dcpo.le_dSup",
+    "SubprobValuation::SubprobSet.closed_dSup"
+   ],
+   "blockers": [],
+   "detail": "proved: subprob_coe_dSup — subgoal of prob_retract_of_subprob (in Main) · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "Misc",
@@ -16169,6 +16828,16 @@
   },
   {
    "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "Main::V_one_twoPoint_not_FS",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "Main::subprobRetractVal_of_univ",
+   "kind": "uses"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
    "to": "diffVal::diffVal.mono",
    "kind": "uses"
   },
@@ -16814,6 +17483,16 @@
   },
   {
    "from": "Dcpo::Dcpo.dSup_le",
+   "to": "Main::prob_coe_dSup",
+   "kind": "uses"
+  },
+  {
+   "from": "Dcpo::Dcpo.dSup_le",
+   "to": "Main::subprob_coe_dSup",
+   "kind": "uses"
+  },
+  {
+   "from": "Dcpo::Dcpo.dSup_le",
    "to": "ProbValuation",
    "kind": "uses"
   },
@@ -16845,6 +17524,21 @@
   {
    "from": "Dcpo::Dcpo.le_dSup",
    "to": "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
+   "kind": "uses"
+  },
+  {
+   "from": "Dcpo::Dcpo.le_dSup",
+   "to": "Main::DiscreteBool.scott",
+   "kind": "uses"
+  },
+  {
+   "from": "Dcpo::Dcpo.le_dSup",
+   "to": "Main::prob_coe_dSup",
+   "kind": "uses"
+  },
+  {
+   "from": "Dcpo::Dcpo.le_dSup",
+   "to": "Main::subprob_coe_dSup",
    "kind": "uses"
   },
   {
@@ -18063,6 +18757,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "IsFSDomain::IsFSDomain.closed_under_retract",
+   "to": "Main::V_one_isFS_of_pointed",
+   "kind": "uses"
+  },
+  {
    "from": "IsFSDomain::IsFSDomain.dcpo_of_isLowerSet",
    "to": "IsFSDomain",
    "kind": "subgoal"
@@ -18788,6 +19487,46 @@
    "kind": "uses"
   },
   {
+   "from": "Main::DiscreteBool.bernoulli",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::DiscreteBool.bernoulli",
+   "to": "Main::DiscreteBool.bernoulli_zero",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::DiscreteBool.bernoulli",
+   "to": "Main::V_one_twoPoint_not_FS",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::DiscreteBool.bernoulli_zero",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::DiscreteBool.bernoulli_zero",
+   "to": "Main::V_one_twoPoint_not_FS",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::DiscreteBool.scott",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::DiscreteBool.scott",
+   "to": "Main::DiscreteBool.bernoulli_zero",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::DiscreteBool.scott",
+   "to": "Main::V_one_twoPoint_not_FS",
+   "kind": "uses"
+  },
+  {
    "from": "Main::V_isFS",
    "to": "Main",
    "kind": "subgoal"
@@ -18803,6 +19542,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "Main::V_le_one_isFS",
+   "to": "Main::V_one_isFS_of_pointed",
+   "kind": "uses"
+  },
+  {
    "from": "Main::V_one_isFS_of_pointed",
    "to": "Main",
    "kind": "subgoal"
@@ -18813,9 +19557,294 @@
    "kind": "subgoal"
   },
   {
+   "from": "Main::bot_mem_scottOpen_iff_univ",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::bot_mem_scottOpen_iff_univ",
+   "to": "Main::dirac_bot_not_univ",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::bot_mem_scottOpen_iff_univ",
+   "to": "Main::dirac_bot_univ",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::cont_dSup_apply",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::cont_dSup_apply",
+   "to": "Main::prob_coe_dSup",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::cont_dSup_apply",
+   "to": "Main::subprobRetract_scott",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::dirac_bot_not_univ",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::dirac_bot_not_univ",
+   "to": "Main::subprobRetractVal_of_not_univ",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::dirac_bot_univ",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::dirac_bot_univ",
+   "to": "Main::subprobRetractVal_of_univ",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::iSup_image_eq",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::iSup_image_eq",
+   "to": "Main::subprobRetract_scott",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::not_isFSDomain_of_infinite_antichain",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::not_isFSDomain_of_infinite_antichain",
+   "to": "Main::V_one_twoPoint_not_FS",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::probIncl",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::probIncl",
+   "to": "Main::probIncl_coe",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::probIncl",
+   "to": "Main::probIncl_scott",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::probIncl",
+   "to": "Main::prob_retract_of_subprob",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::probIncl",
+   "to": "Main::subprobRetract_probIncl",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::probIncl_coe",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::probIncl_coe",
+   "to": "Main::subprobRetract_probIncl",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::probIncl_scott",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::probIncl_scott",
+   "to": "Main::prob_retract_of_subprob",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::prob_coe_dSup",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::prob_coe_dSup",
+   "to": "Main::probIncl_scott",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::prob_coe_dSup",
+   "to": "Main::subprobRetract_scott",
+   "kind": "uses"
+  },
+  {
    "from": "Main::prob_retract_of_subprob",
    "to": "Main",
    "kind": "subgoal"
+  },
+  {
+   "from": "Main::prob_retract_of_subprob",
+   "to": "Main::V_one_isFS_of_pointed",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetract",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::subprobRetract",
+   "to": "Main::prob_retract_of_subprob",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetract",
+   "to": "Main::subprobRetract_apply",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetract",
+   "to": "Main::subprobRetract_probIncl",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetract",
+   "to": "Main::subprobRetract_scott",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetractVal",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::subprobRetractVal",
+   "to": "Main::subprobRetract",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetractVal",
+   "to": "Main::subprobRetractVal_apply",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetractVal",
+   "to": "Main::subprobRetractVal_of_not_univ",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetractVal",
+   "to": "Main::subprobRetractVal_of_univ",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetractVal",
+   "to": "Main::subprobRetract_apply",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetractVal_apply",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::subprobRetractVal_apply",
+   "to": "Main::subprobRetractVal_of_not_univ",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetractVal_apply",
+   "to": "Main::subprobRetractVal_of_univ",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetractVal_of_not_univ",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::subprobRetractVal_of_not_univ",
+   "to": "Main::subprobRetract_probIncl",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetractVal_of_not_univ",
+   "to": "Main::subprobRetract_scott",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetractVal_of_univ",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::subprobRetractVal_of_univ",
+   "to": "Main::subprobRetract",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetractVal_of_univ",
+   "to": "Main::subprobRetract_scott",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetract_apply",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::subprobRetract_apply",
+   "to": "Main::subprobRetract_probIncl",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetract_apply",
+   "to": "Main::subprobRetract_scott",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetract_probIncl",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::subprobRetract_probIncl",
+   "to": "Main::prob_retract_of_subprob",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprobRetract_scott",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::subprobRetract_scott",
+   "to": "Main::prob_retract_of_subprob",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprob_coe_dSup",
+   "to": "Main",
+   "kind": "subgoal"
+  },
+  {
+   "from": "Main::subprob_coe_dSup",
+   "to": "Main::probIncl_scott",
+   "kind": "uses"
+  },
+  {
+   "from": "Main::subprob_coe_dSup",
+   "to": "Main::subprobRetract_scott",
+   "kind": "uses"
   },
   {
    "from": "Misc",
@@ -20274,6 +21303,11 @@
   },
   {
    "from": "SubprobValuation::SubprobSet.closed_dSup",
+   "to": "Main::subprob_coe_dSup",
+   "kind": "uses"
+  },
+  {
+   "from": "SubprobValuation::SubprobSet.closed_dSup",
    "to": "SubprobValuation",
    "kind": "subgoal"
   },
@@ -21124,6 +22158,11 @@
   },
   {
    "from": "WayBelow::WayBelow.le",
+   "to": "Main::V_one_isFS_of_pointed",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
    "to": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
    "kind": "uses"
   },
@@ -21175,6 +22214,11 @@
   {
    "from": "WayBelow::WayBelow.le_trans",
    "to": "IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le_trans",
+   "to": "Main::V_one_isFS_of_pointed",
    "kind": "uses"
   },
   {
@@ -21559,6 +22603,21 @@
   },
   {
    "from": "anchorBound::anchorBound.apply",
+   "to": "Main::V_one_twoPoint_not_FS",
+   "kind": "uses"
+  },
+  {
+   "from": "anchorBound::anchorBound.apply",
+   "to": "Main::iSup_image_eq",
+   "kind": "uses"
+  },
+  {
+   "from": "anchorBound::anchorBound.apply",
+   "to": "Main::subprobRetract_scott",
+   "kind": "uses"
+  },
+  {
+   "from": "anchorBound::anchorBound.apply",
    "to": "anchorBound",
    "kind": "subgoal"
   },
@@ -21725,6 +22784,21 @@
   {
    "from": "approxOp::approxOp.apply",
    "to": "Component5",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.apply",
+   "to": "Main::V_one_twoPoint_not_FS",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.apply",
+   "to": "Main::iSup_image_eq",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.apply",
+   "to": "Main::subprobRetract_scott",
    "kind": "uses"
   },
   {
@@ -23429,6 +24503,11 @@
   },
   {
    "from": "diffVal::diffVal.scott",
+   "to": "Main::DiscreteBool.scott",
+   "kind": "uses"
+  },
+  {
+   "from": "diffVal::diffVal.scott",
    "to": "activeProfiles::activeProfiles.upperClosure_props",
    "kind": "uses"
   },
@@ -23655,6 +24734,41 @@
   {
    "from": "dirac::dirac.apply",
    "to": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "kind": "uses"
+  },
+  {
+   "from": "dirac::dirac.apply",
+   "to": "Main::DiscreteBool.bernoulli",
+   "kind": "uses"
+  },
+  {
+   "from": "dirac::dirac.apply",
+   "to": "Main::DiscreteBool.bernoulli_zero",
+   "kind": "uses"
+  },
+  {
+   "from": "dirac::dirac.apply",
+   "to": "Main::V_one_twoPoint_not_FS",
+   "kind": "uses"
+  },
+  {
+   "from": "dirac::dirac.apply",
+   "to": "Main::dirac_bot_not_univ",
+   "kind": "uses"
+  },
+  {
+   "from": "dirac::dirac.apply",
+   "to": "Main::dirac_bot_univ",
+   "kind": "uses"
+  },
+  {
+   "from": "dirac::dirac.apply",
+   "to": "Main::iSup_image_eq",
+   "kind": "uses"
+  },
+  {
+   "from": "dirac::dirac.apply",
+   "to": "Main::subprobRetract_scott",
    "kind": "uses"
   },
   {
@@ -26060,6 +27174,11 @@
   {
    "from": "pushforward::pushforward.le_apply_of_forall_le",
    "to": "upwardMoveUpdates::upward_move_updates_eq",
+   "kind": "uses"
+  },
+  {
+   "from": "pushforward::pushforward.scott",
+   "to": "Main::DiscreteBool.scott",
    "kind": "uses"
   },
   {
@@ -28642,6 +29761,10 @@
   },
   {
    "from": "ContValuation::ContValuation.congr_carrier",
+   "to": "Main::subprobRetractVal_of_univ"
+  },
+  {
+   "from": "ContValuation::ContValuation.congr_carrier",
    "to": "diffVal::diffVal.mono"
   },
   {
@@ -28749,12 +29872,24 @@
    "to": "IsFSDomain::IsFSDomain.dcpo_of_isLowerSet"
   },
   {
+   "from": "Dcpo::Dcpo.dSup_le",
+   "to": "Main::prob_coe_dSup"
+  },
+  {
    "from": "Dcpo::Dcpo.le_dSup",
    "to": "Dcpo"
   },
   {
    "from": "Dcpo::Dcpo.le_dSup",
    "to": "IsFSDomain::IsFSDomain.dcpo_of_isLowerSet"
+  },
+  {
+   "from": "Dcpo::Dcpo.le_dSup",
+   "to": "Main::DiscreteBool.scott"
+  },
+  {
+   "from": "Dcpo::Dcpo.le_dSup",
+   "to": "Main::prob_coe_dSup"
   },
   {
    "from": "Dcpo::Dcpo.le_dSup",
@@ -29109,6 +30244,10 @@
    "to": "IsFSDomain"
   },
   {
+   "from": "IsFSDomain::IsFSDomain.closed_under_retract",
+   "to": "Main::V_one_isFS_of_pointed"
+  },
+  {
    "from": "IsFSDomain::IsFSDomain.dcpo_of_isLowerSet",
    "to": "IsFSDomain::IsFSDomain.subdcpo_of_isLowerSet"
   },
@@ -29317,12 +30456,24 @@
    "to": "IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join"
   },
   {
+   "from": "Main::DiscreteBool.bernoulli",
+   "to": "Main::DiscreteBool.bernoulli_zero"
+  },
+  {
+   "from": "Main::DiscreteBool.bernoulli_zero",
+   "to": "Main::V_one_twoPoint_not_FS"
+  },
+  {
+   "from": "Main::DiscreteBool.scott",
+   "to": "Main::DiscreteBool.bernoulli_zero"
+  },
+  {
    "from": "Main::V_isFS",
    "to": "Main::V_le_one_isFS"
   },
   {
    "from": "Main::V_le_one_isFS",
-   "to": "Main"
+   "to": "Main::V_one_isFS_of_pointed"
   },
   {
    "from": "Main::V_one_isFS_of_pointed",
@@ -29333,8 +30484,112 @@
    "to": "Main"
   },
   {
+   "from": "Main::bot_mem_scottOpen_iff_univ",
+   "to": "Main::dirac_bot_not_univ"
+  },
+  {
+   "from": "Main::bot_mem_scottOpen_iff_univ",
+   "to": "Main::dirac_bot_univ"
+  },
+  {
+   "from": "Main::cont_dSup_apply",
+   "to": "Main::prob_coe_dSup"
+  },
+  {
+   "from": "Main::dirac_bot_not_univ",
+   "to": "Main::subprobRetractVal_of_not_univ"
+  },
+  {
+   "from": "Main::dirac_bot_univ",
+   "to": "Main::subprobRetractVal_of_univ"
+  },
+  {
+   "from": "Main::iSup_image_eq",
+   "to": "Main::subprobRetract_scott"
+  },
+  {
+   "from": "Main::not_isFSDomain_of_infinite_antichain",
+   "to": "Main::V_one_twoPoint_not_FS"
+  },
+  {
+   "from": "Main::probIncl",
+   "to": "Main::probIncl_coe"
+  },
+  {
+   "from": "Main::probIncl",
+   "to": "Main::probIncl_scott"
+  },
+  {
+   "from": "Main::probIncl_coe",
+   "to": "Main::subprobRetract_probIncl"
+  },
+  {
+   "from": "Main::probIncl_scott",
+   "to": "Main::prob_retract_of_subprob"
+  },
+  {
+   "from": "Main::prob_coe_dSup",
+   "to": "Main::probIncl_scott"
+  },
+  {
+   "from": "Main::prob_coe_dSup",
+   "to": "Main::subprobRetract_scott"
+  },
+  {
    "from": "Main::prob_retract_of_subprob",
-   "to": "Main"
+   "to": "Main::V_one_isFS_of_pointed"
+  },
+  {
+   "from": "Main::subprobRetract",
+   "to": "Main::subprobRetract_apply"
+  },
+  {
+   "from": "Main::subprobRetractVal",
+   "to": "Main::subprobRetractVal_apply"
+  },
+  {
+   "from": "Main::subprobRetractVal_apply",
+   "to": "Main::subprobRetractVal_of_not_univ"
+  },
+  {
+   "from": "Main::subprobRetractVal_apply",
+   "to": "Main::subprobRetractVal_of_univ"
+  },
+  {
+   "from": "Main::subprobRetractVal_of_not_univ",
+   "to": "Main::subprobRetract_probIncl"
+  },
+  {
+   "from": "Main::subprobRetractVal_of_not_univ",
+   "to": "Main::subprobRetract_scott"
+  },
+  {
+   "from": "Main::subprobRetractVal_of_univ",
+   "to": "Main::subprobRetract"
+  },
+  {
+   "from": "Main::subprobRetract_apply",
+   "to": "Main::subprobRetract_probIncl"
+  },
+  {
+   "from": "Main::subprobRetract_apply",
+   "to": "Main::subprobRetract_scott"
+  },
+  {
+   "from": "Main::subprobRetract_probIncl",
+   "to": "Main::prob_retract_of_subprob"
+  },
+  {
+   "from": "Main::subprobRetract_scott",
+   "to": "Main::prob_retract_of_subprob"
+  },
+  {
+   "from": "Main::subprob_coe_dSup",
+   "to": "Main::probIncl_scott"
+  },
+  {
+   "from": "Main::subprob_coe_dSup",
+   "to": "Main::subprobRetract_scott"
   },
   {
    "from": "Misc",
@@ -29607,6 +30862,10 @@
   {
    "from": "SubprobValuation::SubprobSet.closed_dSup",
    "to": "Main::V_le_one_isFS"
+  },
+  {
+   "from": "SubprobValuation::SubprobSet.closed_dSup",
+   "to": "Main::subprob_coe_dSup"
   },
   {
    "from": "SubprobValuation::SubprobSet.closed_dSup",
@@ -30011,6 +31270,14 @@
   {
    "from": "approxOp",
    "to": "Misc"
+  },
+  {
+   "from": "approxOp::approxOp.apply",
+   "to": "Main::V_one_twoPoint_not_FS"
+  },
+  {
+   "from": "approxOp::approxOp.apply",
+   "to": "Main::iSup_image_eq"
   },
   {
    "from": "approxOp::approxOp.apply",
@@ -30606,6 +31873,10 @@
   },
   {
    "from": "diffVal::diffVal.scott",
+   "to": "Main::DiscreteBool.scott"
+  },
+  {
+   "from": "diffVal::diffVal.scott",
    "to": "activeProfiles::activeProfiles.upperClosure_props"
   },
   {
@@ -30639,6 +31910,18 @@
   {
    "from": "dirac::dirac.apply",
    "to": "IsSimpleValuation::IsSimpleValuation.total_lt_top"
+  },
+  {
+   "from": "dirac::dirac.apply",
+   "to": "Main::DiscreteBool.bernoulli"
+  },
+  {
+   "from": "dirac::dirac.apply",
+   "to": "Main::dirac_bot_not_univ"
+  },
+  {
+   "from": "dirac::dirac.apply",
+   "to": "Main::dirac_bot_univ"
   },
   {
    "from": "dirac::dirac.apply",
@@ -31295,6 +32578,10 @@
   {
    "from": "pushforward::pushforward.le_apply_of_forall_le",
    "to": "upwardMoveUpdates::upward_move_updates_eq"
+  },
+  {
+   "from": "pushforward::pushforward.scott",
+   "to": "Main::DiscreteBool.scott"
   },
   {
    "from": "pushforward::pushforward.scott",
@@ -32319,9 +33606,9 @@
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 2,
+   "T1": 0,
    "T2": 0,
-   "T3": 1,
+   "T3": 0,
    "T4": 0,
    "T5": 0
   },
