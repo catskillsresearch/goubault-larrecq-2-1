@@ -278,6 +278,8 @@ ContValuation -hard-> SubprobSet::SubprobSet.isLowerSet
 ContValuation -hard-> SubprobValuation
 ContValuation -hard-> SubprobValuation::SubprobSet.closed_dSup
 ContValuation -hard-> SubprobValuation::SubprobValuation.eq_subtype
+ContValuation -hard-> SubprobValuation::SubprobValuation.wayBelow_basis
+ContValuation -hard-> SubprobValuation::SubprobValuation.wayBelow_of_ambient
 ContValuation -hard-> TentParams
 ContValuation -hard-> TentParams::TentParams.K0_lt_K
 ContValuation -hard-> TentParams::TentParams.K0_pos
@@ -549,6 +551,8 @@ ContinuousDcpo -hard-> SubprobSet::SubprobSet.isLowerSet
 ContinuousDcpo -hard-> SubprobValuation
 ContinuousDcpo -hard-> SubprobValuation::SubprobSet.closed_dSup
 ContinuousDcpo -hard-> SubprobValuation::SubprobValuation.eq_subtype
+ContinuousDcpo -hard-> SubprobValuation::SubprobValuation.wayBelow_basis
+ContinuousDcpo -hard-> SubprobValuation::SubprobValuation.wayBelow_of_ambient
 ContinuousDcpo -hard-> TentParams
 ContinuousDcpo -hard-> TentParams::TentParams.K0_lt_K
 ContinuousDcpo -hard-> TentParams::TentParams.K0_pos
@@ -780,6 +784,8 @@ Dcpo -hard-> SubprobSet::SubprobSet.isLowerSet
 Dcpo -hard-> SubprobValuation
 Dcpo -hard-> SubprobValuation::SubprobSet.closed_dSup
 Dcpo -hard-> SubprobValuation::SubprobValuation.eq_subtype
+Dcpo -hard-> SubprobValuation::SubprobValuation.wayBelow_basis
+Dcpo -hard-> SubprobValuation::SubprobValuation.wayBelow_of_ambient
 Dcpo -hard-> TentParams
 Dcpo -hard-> TentParams::TentParams.K0_lt_K
 Dcpo -hard-> TentParams::TentParams.K0_pos
@@ -917,12 +923,14 @@ Dcpo::Dcpo.dSup_le -uses-> IsFSDomain
 Dcpo::Dcpo.dSup_le -uses-> IsFSDomain::IsFSDomain.dcpo_of_isLowerSet
 Dcpo::Dcpo.dSup_le -uses-> IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis
 Dcpo::Dcpo.dSup_le -uses-> ProbValuation
+Dcpo::Dcpo.dSup_le -uses-> SubprobValuation
 Dcpo::Dcpo.le_dSup -uses-> ContinuousDcpo::WayBelow.interpolation
 Dcpo::Dcpo.le_dSup -hard-> Dcpo
 Dcpo::Dcpo.le_dSup -uses-> IsFSDomain
 Dcpo::Dcpo.le_dSup -uses-> IsFSDomain::IsFSDomain.dcpo_of_isLowerSet
 Dcpo::Dcpo.le_dSup -uses-> IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis
 Dcpo::Dcpo.le_dSup -uses-> ProbValuation
+Dcpo::Dcpo.le_dSup -uses-> SubprobValuation
 Dcpo::Dcpo.le_dSup -uses-> WayBelow::WayBelow.le
 Dcpo::Dcpo.le_dSup -uses-> dirac::dirac.le_dSup_image
 DirectedHelpers -hard-> Component1
@@ -1465,6 +1473,8 @@ IsFSDomain -hard-> SubprobSet::SubprobSet.isLowerSet
 IsFSDomain -hard-> SubprobValuation
 IsFSDomain -hard-> SubprobValuation::SubprobSet.closed_dSup
 IsFSDomain -hard-> SubprobValuation::SubprobValuation.eq_subtype
+IsFSDomain -hard-> SubprobValuation::SubprobValuation.wayBelow_basis
+IsFSDomain -hard-> SubprobValuation::SubprobValuation.wayBelow_of_ambient
 IsFSDomain -hard-> TentParams
 IsFSDomain -hard-> TentParams::TentParams.K0_lt_K
 IsFSDomain -hard-> TentParams::TentParams.K0_pos
@@ -1798,6 +1808,8 @@ IsSimpleValuation -hard-> ProfileData
 IsSimpleValuation -hard-> SubprobValuation
 IsSimpleValuation -hard-> SubprobValuation::SubprobSet.closed_dSup
 IsSimpleValuation -hard-> SubprobValuation::SubprobValuation.eq_subtype
+IsSimpleValuation -hard-> SubprobValuation::SubprobValuation.wayBelow_basis
+IsSimpleValuation -hard-> SubprobValuation::SubprobValuation.wayBelow_of_ambient
 IsSimpleValuation -hard-> TentParams
 IsSimpleValuation -hard-> TentParams::TentParams.K0_lt_K
 IsSimpleValuation -hard-> TentParams::TentParams.K0_pos
@@ -1905,6 +1917,7 @@ IsSimpleValuation -hard-> wTentReal
 IsSimpleValuation -hard-> wTentReal::wTentReal.continuous
 IsSimpleValuation::IsSimpleValuation.basis_interpolation -hard-> IsSimpleValuation
 IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis -hard-> IsSimpleValuation
+IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis -uses-> SubprobValuation
 IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point -hard-> IsSimpleValuation
 IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_passing_tests
 IsSimpleValuation::IsSimpleValuation.exists_lt_one_smul_ge -hard-> IsSimpleValuation
@@ -1962,6 +1975,7 @@ IsSimpleValuation::IsSimpleValuation.total_lt_top -uses-> IsSimpleValuation::IsS
 IsSimpleValuation::IsSimpleValuation.wayBelow_basis -hard-> IsSimpleValuation
 IsSimpleValuation::IsSimpleValuation.wayBelow_basis -uses-> IsSimpleValuation::IsSimpleValuation.basis_interpolation
 IsSimpleValuation::IsSimpleValuation.wayBelow_basis -uses-> IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis
+IsSimpleValuation::IsSimpleValuation.wayBelow_basis -uses-> SubprobValuation::SubprobValuation.wayBelow_basis
 IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests -hard-> IsSimpleValuation
 IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests -uses-> IsSimpleValuation::IsSimpleValuation.exists_simple_wayBelow_join
 Main::V_isFS -hard-> Main
@@ -2587,6 +2601,8 @@ ScottOpen -hard-> SubprobSet::SubprobSet.isLowerSet
 ScottOpen -hard-> SubprobValuation
 ScottOpen -hard-> SubprobValuation::SubprobSet.closed_dSup
 ScottOpen -hard-> SubprobValuation::SubprobValuation.eq_subtype
+ScottOpen -hard-> SubprobValuation::SubprobValuation.wayBelow_basis
+ScottOpen -hard-> SubprobValuation::SubprobValuation.wayBelow_of_ambient
 ScottOpen -hard-> TentParams
 ScottOpen -hard-> TentParams::TentParams.K0_lt_K
 ScottOpen -hard-> TentParams::TentParams.K0_pos
@@ -2812,6 +2828,8 @@ SubprobSet -hard-> ProfileData
 SubprobSet -hard-> SubprobValuation
 SubprobSet -hard-> SubprobValuation::SubprobSet.closed_dSup
 SubprobSet -hard-> SubprobValuation::SubprobValuation.eq_subtype
+SubprobSet -hard-> SubprobValuation::SubprobValuation.wayBelow_basis
+SubprobSet -hard-> SubprobValuation::SubprobValuation.wayBelow_of_ambient
 SubprobSet -hard-> TentParams
 SubprobSet -hard-> TentParams::TentParams.K0_lt_K
 SubprobSet -hard-> TentParams::TentParams.K0_pos
@@ -2918,6 +2936,7 @@ SubprobSet -hard-> wTent::wTent.nonneg
 SubprobSet -hard-> wTentReal
 SubprobSet -hard-> wTentReal::wTentReal.continuous
 SubprobSet::SubprobSet.isLowerSet -hard-> SubprobSet
+SubprobSet::SubprobSet.isLowerSet -uses-> SubprobValuation::SubprobValuation.wayBelow_basis
 SubprobValuation -hard-> Component1
 SubprobValuation -hard-> Component1::batch_reaching_list
 SubprobValuation -hard-> Component1::component1_square_saturation
@@ -3077,6 +3096,9 @@ SubprobValuation -hard-> wTentReal
 SubprobValuation -hard-> wTentReal::wTentReal.continuous
 SubprobValuation::SubprobSet.closed_dSup -hard-> SubprobValuation
 SubprobValuation::SubprobValuation.eq_subtype -hard-> SubprobValuation
+SubprobValuation::SubprobValuation.wayBelow_basis -hard-> SubprobValuation
+SubprobValuation::SubprobValuation.wayBelow_of_ambient -hard-> SubprobValuation
+SubprobValuation::SubprobValuation.wayBelow_of_ambient -uses-> SubprobValuation::SubprobValuation.wayBelow_basis
 TentParams -hard-> Component1
 TentParams -hard-> Component1::batch_reaching_list
 TentParams -hard-> Component1::component1_square_saturation
@@ -3409,6 +3431,11 @@ WayBelow -hard-> ScottOpen::ScottOpen.union_scott
 WayBelow -hard-> ScottOpen::ScottOpen.wayBelow_mem
 WayBelow -hard-> SubprobSet
 WayBelow -hard-> SubprobSet::SubprobSet.isLowerSet
+WayBelow -hard-> SubprobValuation
+WayBelow -hard-> SubprobValuation::SubprobSet.closed_dSup
+WayBelow -hard-> SubprobValuation::SubprobValuation.eq_subtype
+WayBelow -hard-> SubprobValuation::SubprobValuation.wayBelow_basis
+WayBelow -hard-> SubprobValuation::SubprobValuation.wayBelow_of_ambient
 WayBelow -hard-> TentParams
 WayBelow -hard-> TentParams::TentParams.K0_lt_K
 WayBelow -hard-> TentParams::TentParams.K0_pos
@@ -3542,6 +3569,8 @@ WayBelow::WayBelow.le -uses-> IsSimpleValuation::IsSimpleValuation.smul_dirac_wa
 WayBelow::WayBelow.le -uses-> IsSimpleValuation::IsSimpleValuation.smul_diracs_wayBelow
 WayBelow::WayBelow.le -uses-> IsSimpleValuation::IsSimpleValuation.wayBelow_basis
 WayBelow::WayBelow.le -uses-> ScottOpen::ScottOpen.eq_iUnion_wayBelow
+WayBelow::WayBelow.le -uses-> SubprobValuation
+WayBelow::WayBelow.le -uses-> SubprobValuation::SubprobValuation.wayBelow_basis
 WayBelow::WayBelow.le -hard-> WayBelow
 WayBelow::WayBelow.le -uses-> dirac::dirac.smul_wayBelow_of_wayBelow
 WayBelow::WayBelow.le_trans -uses-> ContValuation

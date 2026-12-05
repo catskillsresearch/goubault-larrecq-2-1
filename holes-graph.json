@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T04:30:36Z",
+ "updated": "2026-12-05T04:32:20Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
- "sorryCount": 141,
+ "sorryCount": 140,
  "counts": {
-  "open": 1,
-  "blocked": 149,
+  "open": 5,
+  "blocked": 144,
   "provisional": 7,
-  "done": 113
+  "done": 116
  },
  "goalCounts": {
-  "open": 1,
+  "open": 0,
   "blocked": 43,
   "provisional": 2,
-  "done": 16
+  "done": 17
  },
  "subgoalCounts": {
-  "open": 0,
-  "blocked": 106,
+  "open": 5,
+  "blocked": 101,
   "provisional": 5,
-  "done": 97
+  "done": 99
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -73,6 +73,8 @@
   "SubprobSet::SubprobSet.isLowerSet",
   "SubprobValuation::SubprobSet.closed_dSup",
   "SubprobValuation::SubprobValuation.eq_subtype",
+  "SubprobValuation::SubprobValuation.wayBelow_basis",
+  "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
   "TentParams::TentParams.K0_lt_K",
   "TentParams::TentParams.K0_pos",
   "TentParams::TentParams.K_pos",
@@ -247,7 +249,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -369,7 +370,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -512,7 +512,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -643,7 +642,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -767,7 +765,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -907,7 +904,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -1047,7 +1043,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -1205,7 +1200,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -1334,7 +1328,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -1476,7 +1469,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -1621,7 +1613,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -1765,7 +1756,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -1909,7 +1899,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -2051,7 +2040,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -2193,7 +2181,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -2342,7 +2329,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -2470,7 +2456,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -2617,7 +2602,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -2768,7 +2752,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -2915,7 +2898,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -3081,7 +3063,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -3211,7 +3192,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -3360,7 +3340,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -3506,7 +3485,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -3657,7 +3635,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -3805,7 +3782,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -3951,7 +3927,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -4099,7 +4074,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -4245,7 +4219,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -4391,7 +4364,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -4547,7 +4519,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -4682,7 +4653,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -4834,7 +4804,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -4984,7 +4953,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -5132,7 +5100,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -5280,7 +5247,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -6594,7 +6560,6 @@
     "FPlus::FPlus.mono",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -6683,7 +6648,6 @@
    "blockers": [
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -6797,7 +6761,6 @@
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
@@ -6909,7 +6872,6 @@
    "blockers": [
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -7016,7 +6978,6 @@
    "blockers": [
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -7113,7 +7074,6 @@
    "blockers": [
     "FPlusReal::FPlusReal.continuous",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -7198,7 +7158,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
@@ -8747,7 +8706,6 @@
     "Main::prob_retract_of_subprob",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -8884,7 +8842,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -9037,7 +8994,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -9190,7 +9146,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -9340,7 +9295,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -9493,7 +9447,6 @@
     "FPlusReal",
     "Misc",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -9627,7 +9580,6 @@
     "FPlusReal",
     "Misc::mul_log_div_le_sub",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -9747,7 +9699,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -9873,7 +9824,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "anchor",
     "anchor::anchor.cell_dom",
     "anchor::anchor.upper_dom",
@@ -10315,32 +10265,37 @@
    "sectionTitle": "Continuous valuations",
    "paper": "V_≤1",
    "file": "GoubaultLarrecq21/SubprobValuation.lean",
-   "sorryCount": 1,
-   "holes": [
-    "instContinuousDcpoSubprob"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
-    "def": 1,
-    "theorem": 2,
+    "def": 2,
+    "theorem": 4,
     "instance": 2
    },
    "paperGoal": false,
-   "verified": false,
+   "verified": true,
    "kind": "goal",
-   "status": "open",
+   "status": "done",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
     "Dcpo",
+    "Dcpo::Dcpo.dSup_le",
+    "Dcpo::Dcpo.le_dSup",
     "IsFSDomain",
     "IsSimpleValuation",
+    "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
     "ScottOpen",
     "SubprobSet",
     "SubprobValuation::SubprobSet.closed_dSup",
-    "SubprobValuation::SubprobValuation.eq_subtype"
+    "SubprobValuation::SubprobValuation.eq_subtype",
+    "SubprobValuation::SubprobValuation.wayBelow_basis",
+    "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+    "WayBelow",
+    "WayBelow::WayBelow.le"
    ],
    "blockers": [],
-   "detail": "1 sorry: instContinuousDcpoSubprob"
+   "detail": "Verified (builds, no sorry)."
   },
   {
    "id": "SubprobValuation::SubprobSet.closed_dSup",
@@ -10352,10 +10307,8 @@
    "parentGoal": "SubprobValuation",
    "tagged": false,
    "file": "GoubaultLarrecq21/SubprobValuation.lean",
-   "sorryCount": 1,
-   "holes": [
-    "SubprobSet.closed_dSup"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
@@ -10376,10 +10329,11 @@
     "IsFSDomain::IsFSDomain.dcpo_of_isLowerSet",
     "IsSimpleValuation",
     "ScottOpen",
-    "SubprobSet"
+    "SubprobSet",
+    "WayBelow"
    ],
    "blockers": [],
-   "detail": "sorry: SubprobSet.closed_dSup — subgoal of V_≤1 (in SubprobValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+   "detail": "proved: SubprobSet.closed_dSup — subgoal of V_≤1 (in SubprobValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "SubprobValuation::SubprobValuation.eq_subtype",
@@ -10412,10 +10366,89 @@
     "IsFSDomain",
     "IsSimpleValuation",
     "ScottOpen",
-    "SubprobSet"
+    "SubprobSet",
+    "WayBelow"
    ],
    "blockers": [],
    "detail": "proved: SubprobValuation.eq_subtype — subgoal of V_≤1 (in SubprobValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "label": "wayBelow_basis",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of V_≤1",
+   "parentGoal": "SubprobValuation",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/SubprobValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "Jones basis for `V_≤1`: restrict the simple way-below basis of `V` (mass ≤ 1 is automatic from `ν ≪ μ`).",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "IsFSDomain",
+    "IsSimpleValuation",
+    "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobSet::SubprobSet.isLowerSet",
+    "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+    "WayBelow",
+    "WayBelow::WayBelow.le"
+   ],
+   "blockers": [],
+   "detail": "proved: SubprobValuation.wayBelow_basis — subgoal of V_≤1 (in SubprobValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
+  },
+  {
+   "id": "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+   "label": "wayBelow_of_ambient",
+   "kind": "subgoal",
+   "section": "Valuation",
+   "sectionTitle": "Continuous valuations",
+   "paper": "subgoal of V_≤1",
+   "parentGoal": "SubprobValuation",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/SubprobValuation.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "Ambient way-below into the subtype: if `ν ≪ μ` in `V(D)` and both are subprobability, then the subtype pair is way-below.",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "IsFSDomain",
+    "IsSimpleValuation",
+    "ScottOpen",
+    "SubprobSet",
+    "WayBelow"
+   ],
+   "blockers": [],
+   "detail": "proved: SubprobValuation.wayBelow_of_ambient — subgoal of V_≤1 (in SubprobValuation) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, Classical.choice, Quot.sound"
   },
   {
    "id": "TentParams",
@@ -10474,7 +10507,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "TentParams::TentParams.K0_lt_K",
     "TentParams::TentParams.K0_pos",
     "TentParams::TentParams.K_pos",
@@ -10551,7 +10583,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "anchor",
     "cellC",
     "cellVal",
@@ -10636,7 +10667,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "anchor",
     "cellC",
     "cellVal",
@@ -10705,7 +10735,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "anchor",
     "cellC",
     "cellVal",
@@ -10774,7 +10803,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "anchor",
     "cellC",
     "cellVal",
@@ -10843,7 +10871,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "anchor",
     "cellC",
     "cellVal",
@@ -10914,7 +10941,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "anchor",
     "cellC",
     "cellVal",
@@ -10999,7 +11025,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal::WPlusReal.continuous",
     "anchor",
@@ -11082,7 +11107,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "anchor",
     "cellC",
@@ -11293,7 +11317,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -11377,7 +11400,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "anchor::anchor.cell_dom",
     "anchor::anchor.mem_scottOpen_imp_A_sub",
     "anchor::anchor.not_mem_scottOpen_imp_C_disjoint",
@@ -11446,7 +11468,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "cellC",
     "diffVal",
     "openA",
@@ -11528,7 +11549,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "cellC",
     "diffVal",
     "openA",
@@ -11610,7 +11630,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "cellC",
     "diffVal",
     "openA",
@@ -11693,7 +11712,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "cellC",
     "diffVal",
     "openA",
@@ -11791,7 +11809,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -11886,7 +11903,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -12005,7 +12021,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -12123,7 +12138,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -12246,7 +12260,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -12369,7 +12382,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -12493,7 +12505,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -12616,7 +12627,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -12740,7 +12750,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -12869,7 +12878,6 @@
     "FPlus::FPlus.mono",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -12995,7 +13003,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -13118,7 +13125,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -13241,7 +13247,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -13364,7 +13369,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -13487,7 +13491,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -13606,7 +13609,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -13680,7 +13682,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "openA",
     "openB",
@@ -13763,7 +13764,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -13850,7 +13850,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "anchor",
     "cellC",
     "cellVal::cellVal.le_A",
@@ -13921,7 +13920,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "anchor",
     "cellC",
     "diffVal",
@@ -14006,7 +14004,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "anchor",
     "cellC",
     "diffVal",
@@ -14089,7 +14086,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "anchor",
     "cellC",
@@ -14164,7 +14160,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "anchor",
     "cellC",
@@ -14253,7 +14248,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "anchor",
     "cellC",
@@ -14350,7 +14344,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -14425,7 +14418,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal::diffVal.modular",
     "diffVal::diffVal.mono",
     "diffVal::diffVal.scott",
@@ -14460,7 +14452,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -14478,9 +14470,7 @@
     "dirac",
     "pushforward"
    ],
-   "blockers": [
-    "SubprobValuation"
-   ],
+   "blockers": [],
    "detail": "sorry: diffVal.modular — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.5,
@@ -14525,7 +14515,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -14543,9 +14533,7 @@
     "dirac",
     "pushforward"
    ],
-   "blockers": [
-    "SubprobValuation"
-   ],
+   "blockers": [],
    "detail": "sorry: diffVal.mono — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 0.0,
@@ -14590,7 +14578,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -14609,9 +14597,7 @@
     "pushforward",
     "pushforward::pushforward.scott"
    ],
-   "blockers": [
-    "SubprobValuation"
-   ],
+   "blockers": [],
    "detail": "sorry: diffVal.scott — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 18.5,
@@ -14656,7 +14642,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -14674,9 +14660,7 @@
     "dirac",
     "pushforward"
    ],
-   "blockers": [
-    "SubprobValuation"
-   ],
+   "blockers": [],
    "detail": "sorry: diffVal.strict — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.5,
@@ -14721,7 +14705,7 @@
     "Classical.choice",
     "Quot.sound"
    ],
-   "status": "blocked",
+   "status": "open",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -14739,9 +14723,7 @@
     "dirac",
     "pushforward"
    ],
-   "blockers": [
-    "SubprobValuation"
-   ],
+   "blockers": [],
    "detail": "sorry: diffVal.telescoping_inter — subgoal of diffVal (in diffVal) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
    "difficulty": {
     "score": 14.5,
@@ -15114,7 +15096,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -15213,7 +15194,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -15324,7 +15304,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -15433,7 +15412,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -15542,7 +15520,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -15651,7 +15628,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -15754,7 +15730,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -15861,7 +15836,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -15959,7 +15933,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -16034,7 +16007,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "openA::openA.antitone",
     "openA::openA.preimage_insert_union",
@@ -16095,7 +16067,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "preimageUpperScottOpen",
     "profile",
@@ -16167,7 +16138,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "preimageUpperScottOpen",
     "profile",
@@ -16239,7 +16209,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "preimageUpperScottOpen",
     "profile",
@@ -16311,7 +16280,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "preimageUpperScottOpen",
     "profile",
@@ -16383,7 +16351,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "preimageUpperScottOpen",
     "profile",
@@ -16451,7 +16418,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "openA",
     "openB::openB.subset_A",
@@ -16510,7 +16476,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "openA",
     "preimageUpperScottOpen",
@@ -16975,7 +16940,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "profile",
     "profileRange"
@@ -17032,7 +16996,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "profile::profile.attains_dSup",
     "profile::profile.exists_mem_of_dSup",
@@ -17088,7 +17051,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal"
    ],
    "detail": "sorry: profile.attains_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Quot.sound",
@@ -17158,7 +17120,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal"
    ],
    "detail": "sorry: profile.exists_mem_of_dSup — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -17228,7 +17189,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal"
    ],
    "detail": "sorry: profile.mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -17298,7 +17258,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "diffVal::diffVal.mono"
    ],
@@ -17368,7 +17327,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal"
    ],
    "detail": "sorry: profile.not_mem_iff — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -17437,7 +17395,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal"
    ],
    "detail": "sorry: profile.subset_sep — subgoal of profile (in profile) [UNTAGGED: add **Subgoal** (…) to its docstring] · axioms: propext, sorryAx, Classical.choice, Quot.sound",
@@ -17501,7 +17458,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "profile",
     "profileRange::profileRange.mem_iff"
@@ -17556,7 +17512,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "diffVal",
     "profile",
     "profile::profile.mem_iff"
@@ -17627,7 +17582,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "cellC",
     "diffVal",
     "openA",
@@ -17691,7 +17645,6 @@
     "pushforward"
    ],
    "blockers": [
-    "SubprobValuation",
     "cellC",
     "diffVal",
     "openA",
@@ -17791,7 +17744,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -17887,7 +17839,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -17996,7 +17947,6 @@
     "FPlus::FPlus.bound",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -18114,7 +18064,6 @@
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
@@ -18232,7 +18181,6 @@
     "FPlus::FPlus.mono",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -18341,7 +18289,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -18437,7 +18384,6 @@
    "blockers": [
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -18527,7 +18473,6 @@
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
@@ -18690,7 +18635,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -18779,7 +18723,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -18888,7 +18831,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -19013,7 +18955,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -19149,7 +19090,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -19288,7 +19228,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -19427,7 +19366,6 @@
     "FPlus",
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "activeProfiles",
@@ -19623,7 +19561,6 @@
    "blockers": [
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -19719,7 +19656,6 @@
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
@@ -19825,7 +19761,6 @@
    "blockers": [
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -19928,7 +19863,6 @@
    "blockers": [
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -20029,7 +19963,6 @@
    "blockers": [
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -20118,7 +20051,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "anchor",
     "cellC",
@@ -20195,7 +20127,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "anchor",
     "cellC",
@@ -20294,7 +20225,6 @@
    "blockers": [
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -20393,7 +20323,6 @@
     "FPlusReal",
     "FPlusReal::FPlusReal.continuous",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "WPlusReal::WPlusReal.continuous",
@@ -20503,7 +20432,6 @@
    "blockers": [
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -20610,7 +20538,6 @@
    "blockers": [
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -20715,7 +20642,6 @@
    "blockers": [
     "FPlusReal",
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "WPlusReal",
     "anchor",
@@ -20807,7 +20733,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "anchor",
     "cellC",
@@ -20887,7 +20812,6 @@
    ],
    "blockers": [
     "ProfileData",
-    "SubprobValuation",
     "TentParams",
     "anchor",
     "cellC",
@@ -22321,6 +22245,16 @@
   },
   {
    "from": "ContValuation",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -23676,6 +23610,16 @@
   },
   {
    "from": "ContinuousDcpo",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -24831,6 +24775,16 @@
   },
   {
    "from": "Dcpo",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -25515,6 +25469,11 @@
    "kind": "uses"
   },
   {
+   "from": "Dcpo::Dcpo.dSup_le",
+   "to": "SubprobValuation",
+   "kind": "uses"
+  },
+  {
    "from": "Dcpo::Dcpo.le_dSup",
    "to": "ContinuousDcpo::WayBelow.interpolation",
    "kind": "uses"
@@ -25542,6 +25501,11 @@
   {
    "from": "Dcpo::Dcpo.le_dSup",
    "to": "ProbValuation",
+   "kind": "uses"
+  },
+  {
+   "from": "Dcpo::Dcpo.le_dSup",
+   "to": "SubprobValuation",
    "kind": "uses"
   },
   {
@@ -28256,6 +28220,16 @@
   },
   {
    "from": "IsFSDomain",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -29921,6 +29895,16 @@
   },
   {
    "from": "IsSimpleValuation",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -30455,6 +30439,11 @@
    "kind": "subgoal"
   },
   {
+   "from": "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
+   "to": "SubprobValuation",
+   "kind": "uses"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.exists_finite_open_or_top_point",
    "to": "IsSimpleValuation",
    "kind": "subgoal"
@@ -30737,6 +30726,11 @@
   {
    "from": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
    "to": "IsSimpleValuation::IsSimpleValuation.continuousDcpo_of_wayBelow_basis",
+   "kind": "uses"
+  },
+  {
+   "from": "IsSimpleValuation::IsSimpleValuation.wayBelow_basis",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
    "kind": "uses"
   },
   {
@@ -33866,6 +33860,16 @@
   },
   {
    "from": "ScottOpen",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -34991,6 +34995,16 @@
   },
   {
    "from": "SubprobSet",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -35518,6 +35532,11 @@
    "from": "SubprobSet::SubprobSet.isLowerSet",
    "to": "SubprobSet",
    "kind": "subgoal"
+  },
+  {
+   "from": "SubprobSet::SubprobSet.isLowerSet",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "kind": "uses"
   },
   {
    "from": "SubprobValuation",
@@ -36313,6 +36332,21 @@
    "from": "SubprobValuation::SubprobValuation.eq_subtype",
    "to": "SubprobValuation",
    "kind": "subgoal"
+  },
+  {
+   "from": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "to": "SubprobValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+   "to": "SubprobValuation",
+   "kind": "subgoal"
+  },
+  {
+   "from": "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "kind": "uses"
   },
   {
    "from": "TentParams",
@@ -37976,6 +38010,31 @@
   },
   {
    "from": "WayBelow",
+   "to": "SubprobValuation",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "SubprobValuation::SubprobSet.closed_dSup",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "SubprobValuation::SubprobValuation.eq_subtype",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "TentParams",
    "kind": "hard"
   },
@@ -38637,6 +38696,16 @@
   {
    "from": "WayBelow::WayBelow.le",
    "to": "ScottOpen::ScottOpen.eq_iUnion_wayBelow",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
+   "to": "SubprobValuation",
+   "kind": "uses"
+  },
+  {
+   "from": "WayBelow::WayBelow.le",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_basis",
    "kind": "uses"
   },
   {
@@ -57071,6 +57140,10 @@
    "to": "SubprobValuation::SubprobValuation.eq_subtype"
   },
   {
+   "from": "IsSimpleValuation",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_of_ambient"
+  },
+  {
    "from": "IsSimpleValuation::IsSimpleValuation.basis_interpolation",
    "to": "IsSimpleValuation"
   },
@@ -57347,6 +57420,10 @@
    "to": "SubprobValuation::SubprobValuation.eq_subtype"
   },
   {
+   "from": "SubprobSet",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_of_ambient"
+  },
+  {
    "from": "SubprobSet::SubprobSet.isLowerSet",
    "to": "SubprobSet"
   },
@@ -57377,6 +57454,14 @@
   {
    "from": "SubprobValuation::SubprobValuation.eq_subtype",
    "to": "SubprobValuation"
+  },
+  {
+   "from": "SubprobValuation::SubprobValuation.wayBelow_basis",
+   "to": "SubprobValuation"
+  },
+  {
+   "from": "SubprobValuation::SubprobValuation.wayBelow_of_ambient",
+   "to": "SubprobValuation::SubprobValuation.wayBelow_basis"
   },
   {
    "from": "TentParams",
@@ -58209,14 +58294,14 @@
  ],
  "difficultyCounts": {
   "open": {
-   "T1": 0,
+   "T1": 5,
    "T2": 0,
    "T3": 0,
    "T4": 0,
    "T5": 0
   },
   "blocked": {
-   "T1": 56,
+   "T1": 51,
    "T2": 9,
    "T3": 32,
    "T4": 9,

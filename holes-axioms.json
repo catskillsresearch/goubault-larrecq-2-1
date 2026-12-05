@@ -503,6 +503,16 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "SubprobValuation::SubprobValuation.wayBelow_basis": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "SubprobValuation::SubprobValuation.wayBelow_of_ambient": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "TentParams::TentParams.K0_lt_K": [
    "propext",
    "sorryAx",
@@ -1011,5 +1021,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T04:30:31Z"
+ "generated": "2026-12-05T04:32:18Z"
 }
