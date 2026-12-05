@@ -111,6 +111,8 @@ VERIFIED: set[str] = {
     "FPlus",
     "psiBuf",
     "eta",
+    "activeProfiles",
+    "finsetExistsMinimalSubset",
     "kappa",
     "rawTerm",
     "rawCoeff",

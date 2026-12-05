@@ -75,7 +75,67 @@ theorem nonneg {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentP
 theorem le_linear {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) (p : TentParams)
     (hEta : eta P p < 1 / 2) (μ : ContValuation D) {S : Finset D} (hS : S ∈ P.R) :
     ENNReal.ofReal (kappa P p μ S) ≤
-      ENNReal.ofReal ((1 - eta P p) * (P.R.card : ℝ) * p.b) * μ (P.A S) := sorry
+      ENNReal.ofReal ((1 - eta P p) * (P.R.card : ℝ) * p.b) * μ (P.A S) := by
+  classical
+  set r := μ (P.A S)
+  set J := P.R.filter (fun T => S ⊂ T)
+  have hηle : 0 ≤ 1 - eta P p := le_of_lt (eta.one_sub_pos P p hEta)
+  have hpos : 0 < 1 - eta P p := eta.one_sub_pos P p hEta
+  have hψ : ENNReal.ofReal (psiBuf p r) ≤ ENNReal.ofReal p.b * r := (psiBuf.bound p r).2.2
+  have hF :
+      ∀ T ∈ J, ENNReal.ofReal (FPlus p r (μ (P.A T))) ≤ ENNReal.ofReal p.b * r := fun T _ =>
+    (FPlus.bound p r (μ (P.A T))).2.2
+  have hsum :
+      (∑ T ∈ J, ENNReal.ofReal (FPlus p r (μ (P.A T)))) ≤ ↑(J.card) * (ENNReal.ofReal p.b * r) :=
+    calc ∑ T ∈ J, ENNReal.ofReal (FPlus p r (μ (P.A T)))
+        ≤ ∑ _T ∈ J, ENNReal.ofReal p.b * r := Finset.sum_le_sum hF
+      _ = ↑(J.card) * (ENNReal.ofReal p.b * r) := by simp [Finset.sum_const, nsmul_eq_mul]
+  have hFnn : 0 ≤ ∑ T ∈ J, FPlus p r (μ (P.A T)) :=
+    Finset.sum_nonneg fun T _ => (FPlus.bound p r (μ (P.A T))).1
+  have hinner :
+      0 ≤ psiBuf p r + ∑ T ∈ J, FPlus p r (μ (P.A T)) :=
+    add_nonneg (psiBuf.bound p r).1 hFnn
+  have hsplit :
+      ENNReal.ofReal (psiBuf p r + ∑ T ∈ J, FPlus p r (μ (P.A T))) ≤
+        ENNReal.ofReal (psiBuf p r) + ENNReal.ofReal (∑ T ∈ J, FPlus p r (μ (P.A T))) :=
+    ENNReal.ofReal_add_le
+  have hsum' :
+      ENNReal.ofReal (∑ T ∈ J, FPlus p r (μ (P.A T))) =
+        ∑ T ∈ J, ENNReal.ofReal (FPlus p r (μ (P.A T))) :=
+    ENNReal.ofReal_sum_of_nonneg fun T _ => (FPlus.bound p r (μ (P.A T))).1
+  have hJsub : J ⊆ P.R := Finset.filter_subset _ _
+  have hSnot : S ∉ J := by
+    simp [J, Finset.mem_filter, Finset.ssubset_iff_subset_ne]
+  have hJne : J ≠ P.R := by
+    intro heq
+    exact hSnot (heq ▸ hS)
+  have hstrict : J ⊂ P.R := Finset.ssubset_iff_subset_ne.mpr ⟨hJsub, hJne⟩
+  have hcount : (1 : ℝ≥0∞) + ↑(J.card) ≤ ↑(P.R.card) := by
+    have hnat : J.card + 1 ≤ P.R.card := by
+      simpa [Nat.succ_eq_add_one] using Nat.succ_le_of_lt (Finset.card_lt_card hstrict)
+    exact_mod_cast (show (1 + J.card) ≤ P.R.card by rw [add_comm]; exact hnat)
+  have hsumReal :
+      ENNReal.ofReal (psiBuf p r + ∑ T ∈ J, FPlus p r (μ (P.A T))) ≤
+        ENNReal.ofReal ((P.R.card : ℝ) * p.b) * r := by
+    refine hsplit.trans ?_
+    rw [hsum']
+    refine (add_le_add hψ hsum).trans ?_
+    have hnn : 0 ≤ (P.R.card : ℝ) * p.b :=
+      mul_nonneg (Nat.cast_nonneg _) (le_of_lt p.hb)
+    calc ENNReal.ofReal p.b * r + ↑(J.card) * (ENNReal.ofReal p.b * r)
+        = (1 + ↑(J.card)) * (ENNReal.ofReal p.b * r) := by ring
+      _ ≤ ↑(P.R.card) * (ENNReal.ofReal p.b * r) :=
+          mul_le_mul_of_nonneg_right hcount (by positivity)
+      _ = ENNReal.ofReal ((P.R.card : ℝ) * p.b) * r := by
+          simp [← ENNReal.ofReal_natCast, ← ENNReal.ofReal_mul hnn, mul_assoc]
+  dsimp [kappa]
+  have hmul := mul_le_mul_of_nonneg_left hsumReal (le_of_lt (ENNReal.ofReal_pos.mpr hpos))
+  rw [ENNReal.ofReal_mul hηle]
+  have hbridge :
+      ENNReal.ofReal (1 - eta P p) * (ENNReal.ofReal (↑P.R.card * p.b) * r) =
+        ENNReal.ofReal ((1 - eta P p) * (P.R.card : ℝ) * p.b) * r := by
+    simp [ENNReal.ofReal_mul hηle, mul_assoc]
+  exact hmul.trans (le_of_eq hbridge)
 
 end kappa
 
