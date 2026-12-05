@@ -67,6 +67,10 @@ theorem apply {D : Type*} [Dcpo D] (x : D) (U : ScottOpen D) :
     (x ∈ U.carrier → dirac x U = 1) ∧ (x ∉ U.carrier → dirac x U = 0) := by
   constructor <;> intro h <;> simp [dirac, h]
 
+/-- **Subgoal** (Dirac δ_x): closed form for evaluation (passs1 `dirac_apply`). -/
+theorem apply_eq {D : Type*} [Dcpo D] (x : D) (U : ScottOpen D) :
+    dirac x U = if x ∈ U.carrier then (1 : ℝ≥0∞) else 0 := rfl
+
 /-- **Subgoal** (Dirac δ_x): `δ_a ≤ δ_b` iff `a ≤ b`. -/
 theorem le_iff {D : Type*} [Dcpo D] (a b : D) :
     dirac a ≤ dirac b ↔ a ≤ b := by
