@@ -1010,12 +1010,21 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "wTentReal::wTentReal.a1_le_K0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "wTentReal::wTentReal.b_mul_log_K_K0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "wTentReal::wTentReal.continuous": [
    "propext",
-   "sorryAx",
    "Classical.choice",
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T05:01:21Z"
+ "generated": "2026-12-05T05:05:23Z"
 }
