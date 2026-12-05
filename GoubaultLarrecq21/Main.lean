@@ -13,16 +13,22 @@ public import GoubaultLarrecq21.Component7
 /-!
 # Main theorems for Goubault-Larrecq Problem 2.1
 
-Pointed `V_≤1` / `V_1` were settled informally by Xi–Shen–Zhao
-(`arXiv:2610.25051`, Oct 2026; local `sources/xi-shen-zhao-2026.pdf`).
-This development formalizes that case as the `K₀ = 1` / retraction
-specialization of a single extended construction, and adds:
+Xi–Shen–Zhao (`arXiv:2610.25051`, Theorem 1.1; local
+`sources/xi-shen-zhao-2026.pdf`) prove the pointed cases of `V_≤1` / `V_1`
+informally; whether theirs is the first informal proof is unknown. This
+development adapts their finite-batch square-saturation argument (Lemma 2.3)
+and recovers those pointed cases as the `K₀ = 1` / Scott-retraction
+specializations of a single approximating operator `Q` on `V(D)`. Relative to
+that preprint (not a priority or uniqueness claim), the Lean account also
+treats:
 
 * the unbounded functor `V` (values in `[0, ∞]`: two-sided log tent + `ψ`);
 * unpointed FS-domains (`V` / `V_≤1` yes; `V_1` no on `{0,1}`);
-* a machine-checked Lean 4 proof.
+* a machine-checked Lean 4 proof of the compared Main theorems.
 
-See `passs1.md` § “Relation to Xi–Shen–Zhao (2026): intersection vs. extensions”.
+Whether a prior formalization of this combined material exists is unknown.
+See `passs1.md` § “Relation to Xi–Shen–Zhao (2026)” and `formalization.yaml`
+(`relationship: adapts`).
 -/
 
 @[expose] public section

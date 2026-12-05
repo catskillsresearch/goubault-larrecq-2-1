@@ -20,7 +20,8 @@ including instance fields; see PalomarPolicy `CONTRIBUTING.md` §2.2–2.3).
 Proofs of the four Main theorems are in `GoubaultLarrecq21/Main.lean` via
 `Solution.lean`.
 
-Pointed `V_≤1` / `V_1` informal prior: Xi–Shen–Zhao, arXiv:2610.25051, Theorem 1.1.
+Pointed `V_≤1` / `V_1` informal prior: Xi–Shen–Zhao, arXiv:2610.25051,
+Theorem 1.1 (adapted / recovered; see `formalization.yaml`).
 -/
 
 @[expose] public section

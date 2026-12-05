@@ -4,13 +4,17 @@ Lean 4 / Mathlib formalization of answers to Jean Goubault-Larrecq's
 [Problem 2.1](sources/goubault-larrecq_2.1.md): whether the continuous-valuation
 functors $\mathbf{V}$, $\mathbf{V}_{\le 1}$ and $\mathbf{V}_1$ preserve FS-domains.
 
-Pointed $\mathbf{V}_{\le 1}$ and $\mathbf{V}_1$ were proved informally by
-Xi–Shen–Zhao ([arXiv:2610.25051](https://arxiv.org/abs/2610.25051)); this
-development recovers those cases as the $K_0=1$ / Scott-retraction specializations
-of a single extended approximating operator $Q$ on $\mathbf{V}(D)$, and treats
-extended valuations and unpointed FS-domains. Chen–Kou–Lyu
-([arXiv:2608.03073](https://arxiv.org/abs/2608.03073), $\omega\mathbf{FVA}$) are
-cited as related Jung–Tix background, not as the compared Main theorems.
+Xi–Shen–Zhao ([arXiv:2610.25051](https://arxiv.org/abs/2610.25051), Theorem 1.1)
+prove the pointed cases of $\mathbf{V}_{\le 1}$ and $\mathbf{V}_1$ informally;
+whether theirs is the first informal proof is unknown. This development **adapts**
+their finite-batch square-saturation argument and recovers those pointed cases as
+the $K_0=1$ / Scott-retraction specializations of a single approximating operator
+$Q$ on $\mathbf{V}(D)$. Relative to that preprint (not a priority or uniqueness
+claim), the Lean account also treats extended valuations and unpointed FS-domains;
+whether a prior formalization of this combined material exists is unknown.
+Chen–Kou–Lyu ([arXiv:2608.03073](https://arxiv.org/abs/2608.03073),
+$\omega\mathbf{FVA}$) are cited as related Jung–Tix background, not as the compared
+Main theorems.
 
 Mathlib is the only Lake dependency. **No `vendor/` tree.** Palomar packaging
 follows the Mathlib-only template of `archive/scott1982`.

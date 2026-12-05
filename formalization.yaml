@@ -6,10 +6,14 @@ project:
   description: >-
     A Lean 4 / Mathlib formalization of answers to Jean Goubault-Larrecq's
     Problem 2.1: whether the continuous-valuation functors V, V_≤1 and V_1
-    preserve FS-domains. Pointed V_≤1 and V_1 were proved informally by
-    Xi–Shen–Zhao (arXiv:2610.25051); this development recovers those cases as
-    the K₀=1 / Scott-retraction specializations of a single extended approximating
-    operator Q on V(D), and treats extended valuations and unpointed FS-domains.
+    preserve FS-domains. Xi–Shen–Zhao (arXiv:2610.25051, Theorem 1.1) prove the
+    pointed cases of V_≤1 and V_1 informally; whether theirs is the first informal
+    proof is unknown. This development adapts their finite-batch square-saturation
+    argument (Lemma 2.3) and recovers those pointed cases as the K₀=1 /
+    Scott-retraction specializations of a single approximating operator Q on V(D).
+    Relative to that preprint (not a priority or uniqueness claim), the Lean
+    account also treats extended valuations and unpointed FS-domains; whether a
+    prior formalization of this combined material exists is unknown.
     Chen–Kou–Lyu (arXiv:2608.03073) solve a related Jung–Tix form (ωFVA) and are
     cited as background, not as the compared Main theorems. Challenge.lean imports
     Mathlib only. There is no sorry outside Challenge.lean, no project-defined
@@ -84,11 +88,15 @@ status:
 
 fidelity:
   divergences: >-
-    Pointed V_≤1 / V_1 follow Xi–Shen–Zhao as specializations of extended Q
-    (K₀=1 and the bot retraction). Extended V uses a two-sided log tent and
-    self-taper ψ absent from Xi–Shen–Zhao. Unpointed V / V_≤1 and the two-point
-    V_1 obstruction are treated explicitly. Chen–Kou–Lyu ωFVA is a different
-    Jung–Tix theorem (CCC subclass), not formalized as the compared claims.
+    Pointed V_≤1 / V_1 are recovered from Xi–Shen–Zhao Theorem 1.1 as
+    specializations of extended Q (K₀=1 and the bot retraction); square
+    saturation adapts their Lemma 2.3. Extended V uses a two-sided log tent and
+    self-taper ψ absent from Xi–Shen–Zhao (comparison only—not absolute
+    novelty). Unpointed V / V_≤1 and the two-point V_1 obstruction are treated
+    explicitly. Priority of the pointed informal proofs and existence of a prior
+    formalization of this combined material are unknown. Chen–Kou–Lyu ωFVA is a
+    different Jung–Tix theorem (CCC subclass), not formalized as the compared
+    claims.
 
 sources:
   - title: A few open problems in the theory of continuous valuations

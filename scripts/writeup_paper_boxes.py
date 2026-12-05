@@ -9,7 +9,8 @@ Narrative spine (not the old C1–C8 checklist):
   5. Reaching and readout (batch reaching + Main theorems)
 
 Cite Xi–Shen–Zhao / Chen–Kou–Lyu as prior where claims overlap; describe our
-route when it differs; mark extended V / unpointed material as novel.
+route when it differs; mark material absent from a cited preprint comparatively
+(not as absolute novelty). Structured provenance: formalization.yaml (adapts).
 """
 
 from __future__ import annotations
@@ -43,9 +44,9 @@ SECTION_BLURBS = {
     "Act1": (
         "Finite-batch square saturation: a nonempty family of finitely separated "
         "Scott-continuous maps that meets every finite way-below batch yields a "
-        "directed FS approximate identity via squares. Informal prior: "
-        "Xi–Shen–Zhao Lemma 2.3 (related to Chen–Kou–Lyu Lem. 4.4); we use the "
-        "finite-batch form stated in Lean."
+        "directed FS approximate identity via squares. Adapts Xi–Shen–Zhao "
+        "Lemma 2.3 (related to Chen–Kou–Lyu Lem. 4.4); we use the finite-batch "
+        "form stated in Lean."
     ),
     "Act2": (
         "From a finitely separated map, build profiles $k$, opens "
@@ -59,7 +60,7 @@ SECTION_BLURBS = {
         "$(a,b,K_0,K)$, rising ramp $w_+$, two-sided tent $w$, buffers $F_+$ and "
         "$\\psi$. Setting $K_0=1$ kills $\\psi$ on $[0,1]$ and recovers the "
         "one-sided weight of Xi–Shen–Zhao. The descending limb and $\\psi$ are "
-        "novel relative to that preprint."
+        "absent from that preprint (comparison only)."
     ),
     "Act4": (
         "Assemble the approximating operator $Q$; prove capacity and finite "
@@ -247,18 +248,20 @@ ALIGNMENT: dict[str, str] = {
         "($\\omega\\mathbf{FVA}$), not the same theorem."
     ),
     "Component1": (
-        "Finite-batch square saturation follows Xi–Shen–Zhao Lemma 2.3 "
+        "Finite-batch square saturation adapts Xi–Shen–Zhao Lemma 2.3 "
         "(related to Chen–Kou–Lyu Lemma 4.4)."
     ),
     "TentParams": (
-        "Upper cutoffs $K_0,K$ are part of the extended-$\\mathbf{V}$ "
-        "construction; Xi–Shen–Zhao work with mass $\\le 1$."
+        "Upper cutoffs $K_0,K$ appear in the extended-$\\mathbf{V}$ construction "
+        "relative to Xi–Shen–Zhao (mass $\\le 1$); comparison only."
     ),
     "wTentReal": (
-        "Descending log limb on $[K_0,K]$ is novel relative to Xi–Shen–Zhao."
+        "Descending log limb on $[K_0,K]$ is absent from Xi–Shen–Zhao "
+        "(mass $\\le 1$); comparison only."
     ),
     "psiReal": (
-        "Self-taper $\\psi$ is novel relative to the mass-$\\le 1$ development."
+        "Self-taper $\\psi$ is absent from the mass-$\\le 1$ Xi–Shen–Zhao "
+        "development; comparison only."
     ),
 }
 

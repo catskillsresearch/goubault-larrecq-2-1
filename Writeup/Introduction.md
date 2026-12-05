@@ -39,10 +39,10 @@ they settle the RB case). Goubault-Larrecq recorded the same open problem as:
 > What about $\mathbf{V}_{\le 1}$, $\mathbf{V}_1$?
 
 (The local transcription is `sources/goubault-larrecq_2.1.md`.) Partial English
-answers came later (see the next subsection). This formalization settles the
-question in Lean for both the pointed and unpointed readings of $\mathbf{FS}$,
-treating extended valuations $\mathbf{V}$ alongside $\mathbf{V}_{\le 1}$ and
-$\mathbf{V}_1$.
+answers came later (see the next subsection). For the compared Main theorems, this
+Lean development treats both the pointed and unpointed readings of $\mathbf{FS}$,
+with extended valuations $\mathbf{V}$ alongside $\mathbf{V}_{\le 1}$ and
+$\mathbf{V}_1$ (see `formalization.yaml` / `comparator.json`).
 
 ## Prior English proofs and what is new
 
@@ -97,9 +97,10 @@ Lean file. The mathematical-English accounts of Lean definitions, theorem statem
 and proofs in those subsections are AI-generated from the Lean source (and its
 docstrings), not from informal English proof writeups; the human author reviews them.
 Where a declaration is tied to Goubault-Larrecq's Problem 2.1 statement or to a
-reference theorem we formalize, a green box quotes that source **exactly**. Novel
-material is marked in the English account. The complete Lean source of each module is
-reproduced with a link to GitHub [@gh-goubault-larrecq-2-1].
+reference theorem we formalize, a green box quotes that source **exactly**. Material
+absent from a cited preprint is marked comparatively in the English account (not as
+an absolute novelty claim). The complete Lean source of each module is reproduced
+with a link to GitHub [@gh-goubault-larrecq-2-1].
 
 The library `GoubaultLarrecq21` is sorry-free and declares no Lean `axiom` beyond Lean's
 standard `propext`, `Classical.choice` and `Quot.sound`. Jean Goubault-Larrecq, Xi–Shen–Zhao,

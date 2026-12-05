@@ -1,6 +1,6 @@
 Two-sided logarithmic tent $w$ on $\mathbb{R}$ (Component 4): rising limb of $w_+$ up to $K_0$, then descending log down to $K$.
 
-**Novelty / provenance.** Descending log limb on $[K_0,K]$ is novel relative to Xi–Shen–Zhao.
+**Novelty / provenance.** Descending log limb on $[K_0,K]$ is absent from Xi–Shen–Zhao (mass $\le 1$); comparison only, not an absolute novelty claim.
 
 **Definition** (`wTentReal`). For tent parameters $p$ and $x\in\mathbb{R}$,
 $$w(x)\;:=\;

@@ -1,6 +1,6 @@
 Self-taper buffer $\psi$ on $\mathbb{R}$ (Component 4), compensating the descending limb of the tent.
 
-**Novelty / provenance.** Self-taper $\psi$ is novel relative to the mass-$\le 1$ development.
+**Novelty / provenance.** Self-taper $\psi$ is absent from the mass-$\le 1$ Xi–Shen–Zhao development; comparison only, not an absolute novelty claim.
 
 **Definition** (`psiReal`). For tent parameters $p$ and $x\in\mathbb{R}$,
 $$\psi(x)\;:=\;b\cdot\min\bigl((x-K_0)_+,\,K-K_0\bigr).$$

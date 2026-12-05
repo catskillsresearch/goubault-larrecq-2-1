@@ -1,6 +1,6 @@
 Alias of `sqFamily.batch_reaching_list` (Component 1.3a), packaged as the closing lemma that turns batch reaching into the FS-domain axiom.
 
-**Novelty / provenance.** Finite-batch square saturation follows Xi–Shen–Zhao Lemma 2.3 (related to Chen–Kou–Lyu Lemma 4.4).
+**Novelty / provenance.** Finite-batch square saturation adapts Xi–Shen–Zhao Lemma 2.3 (related to Chen–Kou–Lyu Lemma 4.4).
 
 **Abbreviation** (`batch_reaching_list`). Synonym for `sqFamily.batch_reaching_list`: finite list-form batch reaching for a family $H$.
 
