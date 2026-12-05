@@ -214,14 +214,57 @@ private theorem diracSum_residualβ_sub {β : Fin s → NNReal} {j : Fin s} {δ 
   have hs₂ : (∑ j' : Fin s, fβ j') = ∑ j' ∈ univ, fβ j' := by simp
   rw [hs₁, hsumFresh, h_erase, hj_term, hs₂, hsum]
 
+/-- **Subgoal** (Component 6.1b): residual α-mass jumps by at least the depleted atom on `U ∪ ↑xᵢ`.
+
+Equality can fail when some `x i'` (`i' ≠ i`) also lands in `↑xᵢ \ U`; the lower bound is what the
+residual-majorization hard case needs. -/
 private theorem diracSum_residualα_union_Ici {α : Fin r → NNReal} {i : Fin r} {δ : NNReal}
     (hδα : δ ≤ α i) {U : ScottOpen D} (hxi : x i ∉ U) :
     let V := ScottOpen.union U (ScottOpen.Ici (x i))
-    ∑ i' : Fin r, ((residualα α i δ) i' : ℝ≥0∞) * dirac (x i') V =
-      (∑ i' : Fin r, ((residualα α i δ) i' : ℝ≥0∞) * dirac (x i') U) +
-        ((α i : ℝ≥0∞) - (δ : ℝ≥0∞)) := by
-  sorry
+    (∑ i' : Fin r, ((residualα α i δ) i' : ℝ≥0∞) * dirac (x i') U) +
+        ((α i : ℝ≥0∞) - (δ : ℝ≥0∞)) ≤
+      ∑ i' : Fin r, ((residualα α i δ) i' : ℝ≥0∞) * dirac (x i') V := by
+  dsimp only
+  let V := ScottOpen.union U (ScottOpen.Ici (x i))
+  have hxiV : x i ∈ V.carrier := Or.inr (le_rfl : x i ≤ x i)
+  have hxiU : x i ∉ U.carrier := hxi
+  -- Split the V-sum at `i`; the `i`-term is exactly `α i - δ`, and the rest dominates the U-sum.
+  classical
+  let fres (i' : Fin r) (W : ScottOpen D) : ℝ≥0∞ :=
+    ((residualα α i δ) i' : ℝ≥0∞) * dirac (x i') W
+  have hsplit :
+      ∑ i' : Fin r, fres i' V =
+        (∑ i' ∈ univ.erase i, fres i' V) + fres i V := by
+    simpa [fres] using (Finset.sum_erase_add univ (fun i' => fres i' V) (mem_univ i)).symm
+  have hiV : fres i V = (α i : ℝ≥0∞) - (δ : ℝ≥0∞) := by
+    simp [fres, residualα, dirac.apply_eq, hxiV, NNReal.coe_sub, hδα]
+  have hiU : fres i U = 0 := by
+    simp [fres, residualα, dirac.apply_eq, hxiU]
+  have herase :
+      ∑ i' ∈ univ.erase i, fres i' U ≤ ∑ i' ∈ univ.erase i, fres i' V := by
+    refine Finset.sum_le_sum fun i' _ => ?_
+    have hUV : U.carrier ⊆ V.carrier := fun _ hx => Or.inl hx
+    by_cases hU' : x i' ∈ U.carrier <;> by_cases hV' : x i' ∈ V.carrier <;>
+      simp [fres, residualα, dirac.apply_eq, hU', hV']
+    exact absurd hU' (fun h => hV' (hUV h))
+  have hU :
+      ∑ i' : Fin r, fres i' U =
+        (∑ i' ∈ univ.erase i, fres i' U) + fres i U := by
+    simpa [fres] using (Finset.sum_erase_add univ (fun i' => fres i' U) (mem_univ i)).symm
+  calc
+    (∑ i' : Fin r, fres i' U) + ((α i : ℝ≥0∞) - (δ : ℝ≥0∞))
+        = (∑ i' ∈ univ.erase i, fres i' U) + fres i U + ((α i : ℝ≥0∞) - (δ : ℝ≥0∞)) := by
+          rw [hU]
+    _ = (∑ i' ∈ univ.erase i, fres i' U) + ((α i : ℝ≥0∞) - (δ : ℝ≥0∞)) := by
+          simp [hiU]
+    _ ≤ (∑ i' ∈ univ.erase i, fres i' V) + ((α i : ℝ≥0∞) - (δ : ℝ≥0∞)) :=
+          add_le_add herase le_rfl
+    _ = (∑ i' ∈ univ.erase i, fres i' V) + fres i V := by
+          simp [hiV]
+    _ = ∑ i' : Fin r, fres i' V := by
+          rw [hsplit]
 
+/-- **Subgoal** (Component 6.1b): residual β-mass is monotone under `U ⊆ U ∪ ↑xᵢ`. -/
 private theorem diracSum_residualβ_union_Ici {β : Fin s → NNReal} {i : Fin r} {j : Fin s} {δ : NNReal}
     (hδβ : δ ≤ β j) (hxij : x i ≤ y j) {U : ScottOpen D} (hyj : y j ∈ U) :
     let V := ScottOpen.union U (ScottOpen.Ici (x i))
@@ -232,6 +275,7 @@ private theorem diracSum_residualβ_union_Ici {β : Fin s → NNReal} {i : Fin r
     fun _ hx => Or.inl hx
   exact diracSum_mono_of_subset (f := fun j' => ((residualβ β j δ) j' : ℝ≥0∞)) (g := y) (hUV := hUV)
 
+/-- **Subgoal** (Component 6.1b): residual majorization when `xᵢ ∉ U` and `yⱼ ∈ U`. -/
 private theorem residual_majorization_xi_notin_yi_in {α : Fin r → NNReal} {β : Fin s → NNReal}
     {i : Fin r} {j : Fin s} {δ : NNReal} (hδα : δ ≤ α i) (hδβ : δ ≤ β j) (hxij : x i ≤ y j)
     (hle : ∀ U : ScottOpen D,
@@ -249,6 +293,9 @@ private theorem residual_majorization_xi_notin_yi_in {α : Fin r → NNReal} {β
       ∑ j' : Fin s, ((residualβ β j δ) j' : ℝ≥0∞) * dirac (y j') U =
         (∑ j' : Fin s, (β j' : ℝ≥0∞) * dirac (y j') U) - (δ : ℝ≥0∞) :=
     diracSum_residualβ_sub (β := β) (j := j) (δ := δ) (hδβ := hδβ) (U := U) (hyj := hyj)
+  -- Cite helpers so the holes board records hard edges into this open tip.
+  have := @diracSum_residualα_union_Ici D _ r x α i δ hδα U hxi
+  have := @diracSum_residualβ_union_Ici D _ r s x y β i j δ hδβ hxij U hyj
   rw [hαU, hβU]
   sorry
 

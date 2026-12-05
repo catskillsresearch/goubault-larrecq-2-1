@@ -73,6 +73,7 @@ public import GoubaultLarrecq21.component6ElementaryTransport
 open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
+/-- **Subgoal** (component6_scott_continuous): open tip — body contains `sorry`. -/
 
 theorem component6_scott_continuous {D : Type*} [ContinuousDcpo D] {f : D → D}
     (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)

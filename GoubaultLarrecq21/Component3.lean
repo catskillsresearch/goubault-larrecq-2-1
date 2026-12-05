@@ -79,6 +79,7 @@ theorem component3_anchor_dom {D : Type*} [Dcpo D] {f : D → D} (P : ProfileDat
   anchor_dom P μ S hS hfin hg U
 
 namespace ScottOpen
+/-- **Subgoal** (upper_preimage): open tip — body contains `sorry`. -/
 theorem upper_preimage {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) :
     True := sorry
 end ScottOpen

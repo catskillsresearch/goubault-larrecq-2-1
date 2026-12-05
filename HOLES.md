@@ -2,8 +2,8 @@
 
 File-level inventory of Lean modules. A module is **done** only if it is listed in `VERIFIED` in `scripts/build_holes.py`, all hard import-deps are done, **and** the file contains no `sorry`. A subgoal is **done** exactly when `sorryAx` is not among its `#print axioms` (recorded by `scripts/axioms_check.py` in `holes-axioms.json`); it is **open** if its own body has `sorry`, and **blocked** if it uses `sorry` only through lemmas it cites.
 
-**Updated:** 2026-12-05T10:37:44Z  
-**`sorry` occurrences:** 28 · 1 open · 38 blocked · 389 done + 5 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 13, 'provisional': 1, 'done': 60} · subgoals {'open': 1, 'blocked': 25, 'provisional': 4, 'done': 329} · 13 file(s) with `sorry`.
+**Updated:** 2026-12-05T12:04:46Z  
+**`sorry` occurrences:** 29 · 29 open · 14 blocked · 356 done + 60 provisional (goals + subgoals) · goals {'open': 0, 'blocked': 14, 'provisional': 53, 'done': 7} · subgoals {'open': 29, 'blocked': 0, 'provisional': 7, 'done': 349} · 14 file(s) with `sorry`.
 
 **Live board:** [`holes.html`](holes.html) (graph embedded; open the file directly).
 
@@ -18,8 +18,8 @@ scripts/serve_holes.sh           # http://127.0.0.1:8772/holes.html
 | Status | Module | Paper | `sorry` | Holes |
 |---|---|---|---|---|
 | blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `V_isFS`, `V_le_one_isFS`, `prob_retract_of_subprob`, `V_one_isFS_of_pointed`, `V_one_twoPoint_not_FS` |
-| done | `IsFSDomain` | FS-domain | 0 |  |
-| done | `ContValuation` | continuous valuation V | 0 |  |
+| provisional | `IsFSDomain` | FS-domain | 0 |  |
+| provisional | `ContValuation` | continuous valuation V | 0 |  |
 | blocked | `approxOp` | approximating operator Q (Component 5) | 2 | `mono`, `tendsto_along_directed` |
 
 ## Open now
@@ -32,27 +32,32 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 
 | Status | Subgoal | Label | `sorry` |
 |---|---|---|---|
-| blocked | `Component1::batch_reaching_list` | subgoal of Component 1: square saturation (untagged) | 1 |
+| open | `Component1::batch_reaching_list` | subgoal of batch_reaching_list | 1 |
 | provisional | `Component1::component1_square_saturation` | subgoal of Component 1: square saturation (untagged) | 0 |
 | done | `Component2::cell_dom_aux` | subgoal of Component 2 | 0 |
 | done | `Component2::upper_dom_aux` | subgoal of Component 2 | 0 |
 | done | `Component2::upper_union_A_subset_of_anchors_mem` | subgoal of Component 2 | 0 |
-| blocked | `Component3::ScottOpen.upper_preimage` | subgoal of Component 3: cell valuations (untagged) | 1 |
+| open | `Component3::ScottOpen.upper_preimage` | subgoal of upper_preimage | 1 |
 | done | `Component3::component3_anchor_dom` | subgoal of Component 3 | 0 |
-| blocked | `Component5::active_upperClosure_props` | subgoal of Component 5: capacity & separation (untagged) | 1 |
-| blocked | `Component5::component5_capacity_and_separation` | subgoal of Component 5: capacity & separation (untagged) | 1 |
-| blocked | `Component5::component5_finite_separation` | subgoal of Component 5: capacity & separation (untagged) | 1 |
-| blocked | `Component5::roundGrid_spec` | subgoal of Component 5: capacity & separation (untagged) | 1 |
-| blocked | `Component6::component6_scott_continuous` | subgoal of Component 6: Scott continuity of Q (untagged) | 1 |
+| open | `Component5::active_upperClosure_props` | subgoal of active_upperClosure_props | 1 |
+| open | `Component5::component5_capacity_and_separation` | subgoal of component5_capacity_and_separation | 1 |
+| open | `Component5::component5_finite_separation` | subgoal of component5_finite_separation | 1 |
+| open | `Component5::roundGrid_spec` | subgoal of roundGrid_spec | 1 |
+| open | `Component6::component6_scott_continuous` | subgoal of component6_scott_continuous | 1 |
 | done | `Component6::eval_tendsto_of_dSup` | subgoal of Component 6: Scott continuity of Q (untagged) | 0 |
-| blocked | `Component7::TentParams.choose` | subgoal of Component 7: batch reaching (untagged) | 1 |
-| blocked | `Component7::component7_batch_reaching` | subgoal of Component 7: batch reaching (untagged) | 1 |
-| blocked | `Component7::fin_batch_fs_pushforward_reach` | subgoal of Component 7: batch reaching (untagged) | 1 |
-| blocked | `Component7::finset_pos_min_and_max` | subgoal of Component 7: batch reaching (untagged) | 1 |
-| blocked | `Component7::single_fs_pushforward_reach` | subgoal of Component 7: batch reaching (untagged) | 1 |
+| open | `Component7::TentParams.choose` | subgoal of choose | 1 |
+| open | `Component7::component7_batch_reaching` | subgoal of component7_batch_reaching | 1 |
+| open | `Component7::fin_batch_fs_pushforward_reach` | subgoal of fin_batch_fs_pushforward_reach | 1 |
+| open | `Component7::finset_pos_min_and_max` | subgoal of finset_pos_min_and_max | 1 |
+| open | `Component7::single_fs_pushforward_reach` | subgoal of single_fs_pushforward_reach | 1 |
 | done | `ContValuation::ContValuation.congr_carrier` | subgoal of continuous valuation V (untagged) | 0 |
 | done | `ContValuation::ContValuation.finsetSum_apply` | subgoal of continuous valuation V (untagged) | 0 |
 | done | `ContValuation::ContValuation.finsetSum_exists` | subgoal of continuous valuation V (untagged) | 0 |
+| open | `ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow` | subgoal of continuous dcpo | 1 |
+| provisional | `ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup` | subgoal of continuous dcpo | 0 |
+| done | `ContinuousDcpo::ContinuousDcpo.finite_wayBelow_bounds_exist` | subgoal of continuous dcpo | 0 |
+| done | `ContinuousDcpo::ContinuousDcpo.not_le_iff_exists_wayBelow_not_le` | subgoal of continuous dcpo (untagged) | 0 |
+| done | `ContinuousDcpo::ContinuousDcpo.wayBelow_forall_le_iff_le` | subgoal of continuous dcpo (untagged) | 0 |
 | done | `ContinuousDcpo::WayBelow.interpolation` | subgoal of continuous dcpo | 0 |
 | done | `Dcpo::Dcpo.dSup_le` | subgoal of dcpo | 0 |
 | done | `Dcpo::Dcpo.le_dSup` | subgoal of dcpo | 0 |
@@ -128,12 +133,12 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `IsSimpleValuation::IsSimpleValuation.total_lt_top` | subgoal of Jones / Jung–Tix | 0 |
 | done | `IsSimpleValuation::IsSimpleValuation.wayBelow_basis` | subgoal of Jones Thm 5.2 / Cor 5.4 | 0 |
 | done | `IsSimpleValuation::IsSimpleValuation.wayBelow_of_finite_strict_tests` | subgoal of Jones Lemma 4.8 / Thm 5.2 | 0 |
-| blocked | `Main::V_isFS` | subgoal of Main theorems (V, V_≤1, V_1) (untagged) | 1 |
-| blocked | `Main::V_le_one_isFS` | subgoal of Main theorems (V, V_≤1, V_1) (untagged) | 1 |
-| blocked | `Main::V_one_isFS_of_pointed` | subgoal of Main theorems (V, V_≤1, V_1) (untagged) | 1 |
-| blocked | `Main::V_one_twoPoint_not_FS` | subgoal of Main theorems (V, V_≤1, V_1) (untagged) | 1 |
-| blocked | `Main::prob_retract_of_subprob` | subgoal of Main theorems (V, V_≤1, V_1) (untagged) | 1 |
-| blocked | `Misc::mul_log_div_le_sub` | subgoal of Misc (untagged) | 1 |
+| open | `Main::V_isFS` | subgoal of V_isFS | 1 |
+| open | `Main::V_le_one_isFS` | subgoal of V_le_one_isFS | 1 |
+| open | `Main::V_one_isFS_of_pointed` | subgoal of V_one_isFS_of_pointed | 1 |
+| open | `Main::V_one_twoPoint_not_FS` | subgoal of V_one_twoPoint_not_FS | 1 |
+| open | `Main::prob_retract_of_subprob` | subgoal of prob_retract_of_subprob | 1 |
+| open | `Misc::mul_log_div_le_sub` | subgoal of mul_log_div_le_sub | 1 |
 | done | `ProfileData::ProfileData.B_sub_A` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
 | done | `ProfileData::ProfileData.k_eq_profile` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
 | done | `ProfileData::ProfileData.mem_R` | subgoal of profile–anchor data (Component 2) (untagged) | 0 |
@@ -141,7 +146,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `ProfileData::ProfileData.preimage_inter_A_eq_B` | subgoal of ProfileData | 0 |
 | done | `ScottContinuous::ScottContinuous.comp` | subgoal of Scott continuity | 0 |
 | done | `ScottOpen::ScottOpen.compl_finset_Iic` | subgoal of Scott topology | 0 |
-| done | `ScottOpen::ScottOpen.eq_iUnion_wayBelow` | subgoal of Jones §2.1.3 | 0 |
+| done | `ScottOpen::ScottOpen.eq_iUnion_wayBelow` | subgoal of Scott topology (untagged) | 0 |
 | done | `ScottOpen::ScottOpen.finsetInter_carrier` | subgoal of Scott topology (untagged) | 0 |
 | done | `ScottOpen::ScottOpen.finsetUnion_carrier` | subgoal of Scott topology (untagged) | 0 |
 | done | `ScottOpen::ScottOpen.inter_scott` | subgoal of Scott topology | 0 |
@@ -186,17 +191,17 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `approxOp::approxOp.apply` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.dirac_apply_nonneg` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.eq_ofReal_of_finite` | subgoal of approxOp | 0 |
-| provisional | `approxOp::approxOp.finset_sum_ofReal` | subgoal of approximating operator Q (Component 5) (untagged) | 0 |
+| done | `approxOp::approxOp.finset_sum_ofReal` | subgoal of approximating operator Q (Component 5) (untagged) | 0 |
 | done | `approxOp::approxOp.ge_on_plateau` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.ge_sum_rawTerm` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.le_anchorBound` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.le_capacity` | subgoal of approxOp | 0 |
-| blocked | `approxOp::approxOp.mono` | subgoal of approximating operator Q (Component 5) (untagged) | 1 |
+| open | `approxOp::approxOp.mono` | subgoal of mono | 1 |
 | done | `approxOp::approxOp.mono_atom_add` | subgoal of approxOp | 0 |
 | provisional | `approxOp::approxOp.mono_of_simple_wayBelow` | subgoal of approxOp | 0 |
 | provisional | `approxOp::approxOp.mono_simple` | subgoal of approxOp | 0 |
 | done | `approxOp::approxOp.mono_upward_move` | subgoal of approximating operator Q (Component 5) (untagged) | 0 |
-| blocked | `approxOp::approxOp.tendsto_along_directed` | subgoal of approximating operator Q (Component 5) (untagged) | 1 |
+| open | `approxOp::approxOp.tendsto_along_directed` | subgoal of tendsto_along_directed | 1 |
 | done | `approxOpReal::approxOpReal.indReal_ffx_le_hS` | subgoal of approxOpReal (untagged) | 0 |
 | done | `approxOpReal::approxOpReal.indReal_le_of_le` | subgoal of approxOpReal (untagged) | 0 |
 | done | `approxOpReal::approxOpReal.mono_upward_ssubset` | subgoal of approxOpReal | 0 |
@@ -233,7 +238,7 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `clamp::clamp.ofReal_le` | subgoal of clamp | 0 |
 | done | `component3PushforwardSum::component3_pushforward_sum` | subgoal of Component 3 | 0 |
 | done | `component3Telescoping::component3_telescoping` | subgoal of Component 3 | 0 |
-| blocked | `component6ElementaryTransport::component6_elementary_transport` | subgoal of Component 6.1c | 1 |
+| open | `component6ElementaryTransport::component6_elementary_transport` | subgoal of Component 6.1c | 1 |
 | done | `diffVal::diffVal.modular` | subgoal of Component 3 / Layer 3.2b | 0 |
 | done | `diffVal::diffVal.mono` | subgoal of Component 3 / Layer 3.2a | 0 |
 | done | `diffVal::diffVal.scott` | subgoal of Component 3 / Layer 3.2 | 0 |
@@ -252,6 +257,8 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `eta::eta.one_sub_sq_pos` | subgoal of eta | 0 |
 | done | `eta::eta.pos_of_nonempty` | subgoal of eta | 0 |
 | done | `finsetExistsMinimalSubset::finset_exists_minimal_subset` | subgoal of Component 3 | 0 |
+| open | `gridMesh::gridMesh` | subgoal of gridMesh | 1 |
+| open | `gridVal::gridVal` | subgoal of gridVal | 1 |
 | done | `indReal::indReal.dirac_apply_eq` | subgoal of indReal | 0 |
 | done | `indReal::indReal.nonneg` | subgoal of indReal (untagged) | 0 |
 | done | `kappa::kappa.le_linear` | subgoal of kappa | 0 |
@@ -298,11 +305,30 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 | done | `rawCoeff::rawCoeff.nonneg` | subgoal of rawCoeff | 0 |
 | done | `rawTerm::rawTerm.apply_of_lt_K` | subgoal of rawTerm | 0 |
 | done | `rawTerm::rawTerm.le_anchor` | subgoal of rawTerm | 0 |
-| open | `splittingLemmaSimple::splitting_lemma_simple` | subgoal of Component 6.1b | 1 |
-| blocked | `sqFamily::sqFamily.directed` | subgoal of square family {h²} (untagged) | 1 |
-| blocked | `sqFamily::sqFamily.dominated_pair` | subgoal of square family {h²} (untagged) | 1 |
-| blocked | `sqFamily::sqFamily.fs` | subgoal of square family {h²} (untagged) | 1 |
-| blocked | `sqFamily::sqFamily.isLUB` | subgoal of square family {h²} (untagged) | 1 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.diracSum_mono_of_subset` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_eq` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_sub` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.diracSum_residualα_union_Ici` | subgoal of Component 6.1b | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_eq` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_sub` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.diracSum_residualβ_union_Ici` | subgoal of Component 6.1b | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.dirac_le_of_elem_le` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.exists_positive_neighbor` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.hall_of_majorization` | subgoal of Component 6.1b | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.mem_neighbor_singleton_le` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.neighbor_mem_of_single` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.posCols_residual_subset` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.posRows_residual_subset` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| provisional | `splittingLemmaSimple::splittingLemmaSimple.residual_majorization` | subgoal of Component 6.1b | 0 |
+| open | `splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in` | subgoal of Component 6.1b | 1 |
+| provisional | `splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple` | subgoal of Component 6.1b | 0 |
+| provisional | `splittingLemmaSimple::splittingLemmaSimple.splitting_lemma_simple_go` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.splitting_transport_step` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| done | `splittingLemmaSimple::splittingLemmaSimple.transportMeasure_residual_lt` | subgoal of splittingLemmaSimple (untagged) | 0 |
+| open | `sqFamily::sqFamily.directed` | subgoal of directed | 1 |
+| open | `sqFamily::sqFamily.dominated_pair` | subgoal of dominated_pair | 1 |
+| open | `sqFamily::sqFamily.fs` | subgoal of fs | 1 |
+| open | `sqFamily::sqFamily.isLUB` | subgoal of isLUB | 1 |
 | done | `sqFamily::sqFamily.nonempty` | subgoal of square family {h²} (untagged) | 0 |
 | done | `telescopingInter::telescoping_inter` | subgoal of Component 3 | 0 |
 | done | `upperEraseMinimalProps::upper_erase_minimal_props` | subgoal of Component 3 | 0 |
@@ -398,101 +424,101 @@ Each helper a goal depends on is its own board node `Module::Name`. Label it by 
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| done | `ContinuousDcpo` | continuous dcpo | 0 |  |
+| blocked | `ContinuousDcpo` | continuous dcpo | 1 | `ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow`, `ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup` |
 | done | `Dcpo` | dcpo (unpointed) | 0 |  |
 | done | `DirectedHelpers` |  | 0 |  |
-| done | `IsFSDomain` | FS-domain | 0 |  |
+| provisional | `IsFSDomain` | FS-domain | 0 | `ContinuousDcpo` |
 | done | `IsFinitelySeparated` | finitely separated map | 0 |  |
 | done | `ScottContinuous` | Scott continuity | 0 |  |
-| done | `ScottOpen` | Scott topology | 0 |  |
+| provisional | `ScottOpen` | Scott topology | 0 | `ContinuousDcpo`, `ContinuousDcpo::ContinuousDcpo.exists_ge_of_le_dSup` |
 | done | `WayBelow` | way-below ≪ | 0 |  |
 
 ### Continuous valuations
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| done | `ContValuation` | continuous valuation V | 0 |  |
-| done | `Dissection` | dissection (Jones §5.1) | 0 |  |
-| done | `IsSimpleValuation` | simple valuations | 0 |  |
-| done | `ProbValuation` | V_1 | 0 |  |
-| done | `SubprobSet` | subprobability set | 0 |  |
-| done | `SubprobValuation` | V_≤1 | 0 |  |
-| done | `cellVal` |  | 0 |  |
-| done | `diffVal` |  | 0 |  |
-| done | `dirac` | Dirac δ_x | 0 |  |
-| done | `openDiff` | crescent mass δ_μ (Jones §5.1) | 0 |  |
-| done | `pushforward` | pushforward g_*μ | 0 |  |
+| provisional | `ContValuation` | continuous valuation V | 0 | `ScottOpen` |
+| provisional | `Dissection` | dissection (Jones §5.1) | 0 | `ContValuation`, `ContinuousDcpo`, `ScottOpen`, `dirac`, `openDiff` |
+| provisional | `IsSimpleValuation` | simple valuations | 0 | `ContValuation`, `ContinuousDcpo`, `Dissection`, `ScottOpen`, `dirac`, `openDiff` |
+| provisional | `ProbValuation` | V_1 | 0 | `ContValuation`, `ScottOpen` |
+| provisional | `SubprobSet` | subprobability set | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `ScottOpen` |
+| provisional | `SubprobValuation` | V_≤1 | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `IsSimpleValuation`, `ScottOpen`, `SubprobSet` |
+| provisional | `cellVal` |  | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `anchor`, `cellC`, `diffVal`, `dirac`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `pushforward` |
+| provisional | `diffVal` |  | 0 | `ContValuation`, `ScottOpen` |
+| provisional | `dirac` | Dirac δ_x | 0 | `ContValuation`, `ContinuousDcpo`, `ScottOpen` |
+| provisional | `openDiff` | crescent mass δ_μ (Jones §5.1) | 0 | `ContValuation`, `ScottOpen` |
+| provisional | `pushforward` | pushforward g_*μ | 0 | `ContValuation`, `ScottOpen` |
 
 ### Profile–anchor decomposition
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| done | `ProfileData` | profile–anchor data (Component 2) | 0 |  |
-| done | `anchor` |  | 0 |  |
-| done | `cellC` |  | 0 |  |
-| done | `openA` |  | 0 |  |
-| done | `openB` |  | 0 |  |
-| done | `preimageUpperScottOpen` |  | 0 |  |
-| done | `profile` |  | 0 |  |
-| done | `profileRange` |  | 0 |  |
-| done | `profileRep` |  | 0 |  |
+| provisional | `ProfileData` | profile–anchor data (Component 2) | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `anchor`, `cellC`, `diffVal`, `dirac`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `pushforward` |
+| provisional | `anchor` |  | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `cellC`, `diffVal`, `dirac`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `pushforward` |
+| provisional | `cellC` |  | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `diffVal`, `dirac`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `pushforward` |
+| provisional | `openA` |  | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `diffVal`, `dirac`, `preimageUpperScottOpen`, `profile`, `profileRange`, `pushforward` |
+| provisional | `openB` |  | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `diffVal`, `dirac`, `openA`, `preimageUpperScottOpen`, `profile`, `profileRange`, `pushforward` |
+| provisional | `preimageUpperScottOpen` |  | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `diffVal`, `dirac`, `profile`, `profileRange`, `pushforward` |
+| provisional | `profile` |  | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `diffVal`, `dirac`, `pushforward` |
+| provisional | `profileRange` |  | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `diffVal`, `dirac`, `profile`, `pushforward` |
+| provisional | `profileRep` |  | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `cellC`, `diffVal`, `dirac`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `pushforward` |
 
 ### Logarithmic tent & buffers
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| done | `FPlus` |  | 0 |  |
-| done | `FPlusReal` |  | 0 |  |
-| done | `TentParams` | log-tent parameters (Component 4) | 0 |  |
-| done | `WPlusReal` |  | 0 |  |
-| done | `clamp` |  | 0 |  |
-| done | `psiBuf` |  | 0 |  |
-| done | `psiReal` |  | 0 |  |
-| done | `wPlus` |  | 0 |  |
-| done | `wPlusReal` |  | 0 |  |
-| done | `wTent` |  | 0 |  |
-| done | `wTentReal` |  | 0 |  |
+| provisional | `FPlus` |  | 0 | `FPlusReal`, `TentParams`, `clamp`, `wTent`, `wTentReal` |
+| provisional | `FPlusReal` |  | 0 | `TentParams`, `WPlusReal`, `wPlusReal`, `wTentReal` |
+| provisional | `TentParams` | log-tent parameters (Component 4) | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `anchor`, `cellC`, `cellVal`, `diffVal`, `dirac`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `pushforward` |
+| provisional | `WPlusReal` |  | 0 | `TentParams`, `wPlusReal` |
+| provisional | `clamp` |  | 0 | `ContValuation`, `ContinuousDcpo`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `anchor`, `cellC`, `cellVal`, `diffVal`, `dirac`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `pushforward` |
+| provisional | `psiBuf` |  | 0 | `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `anchor`, `cellC`, `cellVal`, `clamp`, `diffVal`, `dirac`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiReal`, `pushforward`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| provisional | `psiReal` |  | 0 | `TentParams`, `WPlusReal`, `wTentReal` |
+| provisional | `wPlus` |  | 0 | `TentParams`, `clamp`, `wPlusReal` |
+| provisional | `wPlusReal` |  | 0 | `TentParams` |
+| provisional | `wTent` |  | 0 | `TentParams`, `clamp`, `wTentReal` |
+| provisional | `wTentReal` |  | 0 | `TentParams`, `wPlusReal` |
 
 ### Approximating operator Q
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| done | `activeProfiles` |  | 0 |  |
-| done | `anchorBound` |  | 0 |  |
-| done | `anchorCoeff` |  | 0 |  |
-| blocked | `approxOp` | approximating operator Q (Component 5) | 2 | `approxOp::approxOp.finset_sum_ofReal`, `approxOp::approxOp.mono`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.tendsto_along_directed`, `component6ElementaryTransport` |
-| done | `approxOpReal` |  | 0 |  |
-| done | `cellPushReal` |  | 0 |  |
-| done | `coeffMax` |  | 0 |  |
-| done | `eta` |  | 0 |  |
-| blocked | `gridMesh` |  | 1 | `approxOp` |
-| blocked | `gridVal` |  | 1 | `approxOp`, `gridMesh` |
-| done | `indReal` |  | 0 |  |
-| done | `kappa` |  | 0 |  |
-| done | `rawCoeff` |  | 0 |  |
-| done | `rawTerm` |  | 0 |  |
-| blocked | `sqFamily` | square family {h²} | 4 | `approxOp`, `gridMesh`, `gridVal`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB` |
+| provisional | `activeProfiles` |  | 0 | `ProfileData`, `ScottOpen`, `profile` |
+| provisional | `anchorBound` |  | 0 | `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorCoeff`, `cellC`, `cellVal`, `clamp`, `coeffMax`, `component3Telescoping`, `diffVal`, `dirac`, `eta`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| provisional | `anchorCoeff` |  | 0 | `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `anchor`, `cellC`, `cellVal`, `clamp`, `diffVal`, `dirac`, `eta`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| blocked | `approxOp` | approximating operator Q (Component 5) | 2 | `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp::approxOp.mono`, `approxOp::approxOp.mono_of_simple_wayBelow`, `approxOp::approxOp.mono_simple`, `approxOp::approxOp.tendsto_along_directed`, `approxOpReal`, `atomAddUpdates`, `cellC`, `cellSelfTaperLe`, `cellVal`, `clamp`, `coeffMax`, `component3PushforwardSum`, `component6ElementaryTransport`, `diffVal`, `dirac`, `eta`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `upwardMoveUpdates`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| provisional | `approxOpReal` |  | 0 | `ContValuation`, `FPlus`, `ProfileData`, `ScottOpen`, `TentParams`, `cellPushReal`, `cellSelfTaperLe`, `indReal`, `psiBuf`, `upwardMoveUpdates`, `wTent` |
+| provisional | `cellPushReal` |  | 0 | `ContValuation`, `ProfileData`, `ScottOpen`, `cellVal`, `dirac`, `indReal`, `pushforward` |
+| provisional | `coeffMax` |  | 0 | `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `anchor`, `anchorCoeff`, `cellC`, `cellVal`, `clamp`, `diffVal`, `dirac`, `eta`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| provisional | `eta` |  | 0 | `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `anchor`, `cellC`, `cellVal`, `clamp`, `diffVal`, `dirac`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| blocked | `gridMesh` |  | 1 | `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp`, `cellC`, `cellVal`, `clamp`, `coeffMax`, `diffVal`, `dirac`, `eta`, `gridMesh::gridMesh`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| blocked | `gridVal` |  | 1 | `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp`, `cellC`, `cellVal`, `clamp`, `coeffMax`, `diffVal`, `dirac`, `eta`, `gridMesh`, `gridVal::gridVal`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| provisional | `indReal` |  | 0 | `ScottOpen`, `dirac` |
+| provisional | `kappa` |  | 0 | `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `anchor`, `cellC`, `cellVal`, `clamp`, `diffVal`, `dirac`, `eta`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| provisional | `rawCoeff` |  | 0 | `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `anchor`, `cellC`, `cellVal`, `clamp`, `diffVal`, `dirac`, `eta`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| provisional | `rawTerm` |  | 0 | `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `anchor`, `cellC`, `cellVal`, `clamp`, `diffVal`, `dirac`, `eta`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| blocked | `sqFamily` | square family {h²} | 4 | `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellC`, `cellPushReal`, `cellVal`, `clamp`, `coeffMax`, `diffVal`, `dirac`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `sqFamily::sqFamily.directed`, `sqFamily::sqFamily.dominated_pair`, `sqFamily::sqFamily.fs`, `sqFamily::sqFamily.isLUB`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
 
 ### Proof components 1–7
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Component1` | Component 1: square saturation | 1 | `Component1::batch_reaching_list`, `Component1::component1_square_saturation`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| blocked | `Component3` | Component 3: cell valuations | 1 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| blocked | `Component5` | Component 5: capacity & separation | 4 | `Component1`, `Component2`, `Component3`, `Component5::active_upperClosure_props`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Component5::roundGrid_spec`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
-| blocked | `Component6` | Component 6: Scott continuity of Q | 1 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::component6_scott_continuous`, `Misc`, `approxOp`, `component6ElementaryTransport`, `gridMesh`, `gridVal`, `splittingLemmaSimple`, `sqFamily` |
-| blocked | `Component7` | Component 7: batch reaching | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::TentParams.choose`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::finset_pos_min_and_max`, `Component7::single_fs_pushforward_reach`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| blocked | `Component1` | Component 1: square saturation | 1 | `Component1::batch_reaching_list`, `Component1::component1_square_saturation`, `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `Misc`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellC`, `cellPushReal`, `cellVal`, `clamp`, `coeffMax`, `diffVal`, `dirac`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| provisional | `Component2` | Component 2: profiles | 0 | `Component1`, `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `Misc`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellC`, `cellPushReal`, `cellVal`, `clamp`, `coeffMax`, `diffVal`, `dirac`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| blocked | `Component3` | Component 3: cell valuations | 1 | `Component1`, `Component2`, `Component3::ScottOpen.upper_preimage`, `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `Misc`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellC`, `cellPushReal`, `cellVal`, `clamp`, `coeffMax`, `component3PushforwardSum`, `component3Telescoping`, `diffVal`, `dirac`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| blocked | `Component5` | Component 5: capacity & separation | 4 | `Component1`, `Component2`, `Component3`, `Component5::active_upperClosure_props`, `Component5::component5_capacity_and_separation`, `Component5::component5_finite_separation`, `Component5::roundGrid_spec`, `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `Misc`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellC`, `cellPushReal`, `cellVal`, `clamp`, `coeffMax`, `diffVal`, `dirac`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| blocked | `Component6` | Component 6: Scott continuity of Q | 1 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6::component6_scott_continuous`, `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `Misc`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `atomAddUpdates`, `cellC`, `cellPushReal`, `cellSelfTaperLe`, `cellVal`, `clamp`, `coeffMax`, `component6ElementaryTransport`, `diffVal`, `dirac`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `splittingLemmaSimple`, `sqFamily`, `upwardMoveUpdates`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
+| blocked | `Component7` | Component 7: batch reaching | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7::TentParams.choose`, `Component7::component7_batch_reaching`, `Component7::fin_batch_fs_pushforward_reach`, `Component7::finset_pos_min_and_max`, `Component7::single_fs_pushforward_reach`, `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `Misc`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellC`, `cellPushReal`, `cellVal`, `clamp`, `coeffMax`, `diffVal`, `dirac`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
 
 ### Main theorems
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7`, `Main::V_isFS`, `Main::V_le_one_isFS`, `Main::V_one_isFS_of_pointed`, `Main::V_one_twoPoint_not_FS`, `Main::prob_retract_of_subprob`, `Misc`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| blocked | `Main` | Main theorems (V, V_≤1, V_1) | 5 | `Component1`, `Component2`, `Component3`, `Component5`, `Component6`, `Component7`, `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `Main::V_isFS`, `Main::V_le_one_isFS`, `Main::V_one_isFS_of_pointed`, `Main::V_one_twoPoint_not_FS`, `Main::prob_retract_of_subprob`, `Misc`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellC`, `cellPushReal`, `cellVal`, `clamp`, `coeffMax`, `diffVal`, `dirac`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
 
 ### Auxiliary
 
 | Status | Module | Paper | `sorry` | Blocked by |
 |---|---|---|---|---|
-| blocked | `Misc` |  | 1 | `Misc::mul_log_div_le_sub`, `approxOp`, `gridMesh`, `gridVal`, `sqFamily` |
+| blocked | `Misc` |  | 1 | `ContValuation`, `ContinuousDcpo`, `FPlus`, `FPlusReal`, `IsFSDomain`, `IsSimpleValuation`, `Misc::mul_log_div_le_sub`, `ProbValuation`, `ProfileData`, `ScottOpen`, `SubprobSet`, `SubprobValuation`, `TentParams`, `WPlusReal`, `activeProfiles`, `anchor`, `anchorBound`, `anchorCoeff`, `approxOp`, `approxOpReal`, `cellC`, `cellPushReal`, `cellVal`, `clamp`, `coeffMax`, `diffVal`, `dirac`, `eta`, `gridMesh`, `gridVal`, `indReal`, `kappa`, `openA`, `openB`, `preimageUpperScottOpen`, `profile`, `profileRange`, `profileRep`, `psiBuf`, `psiReal`, `pushforward`, `rawCoeff`, `rawTerm`, `sqFamily`, `wPlus`, `wPlusReal`, `wTent`, `wTentReal` |
 

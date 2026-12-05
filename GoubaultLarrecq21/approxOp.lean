@@ -266,6 +266,7 @@ theorem ge_on_plateau {D : Type*} [Dcpo D] [DecidableEq D] {f : D → D}
   · have hw1 : wTent p (ν (P.A S)) = 1 :=
       wTent.eq_one_on_plateau p hge_a1 (le_of_lt (hupper S hS))
     rw [hw1, mul_one]
+/-- **Subgoal** (mono): open tip — body contains `sorry`. -/
 
 theorem mono {D : Type*} [ContinuousDcpo D] {f : D → D}
     (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
@@ -379,6 +380,7 @@ theorem mono_simple {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
       · exact mono_atom_add P p hEta hg hfin1 hfin2 hadd
       · exact mono_upward_move P p hEta hg hfin1 hfin2 hxy hmove
     exact hprev.trans hnext
+/-- **Subgoal** (tendsto_along_directed): open tip — body contains `sorry`. -/
 
 theorem tendsto_along_directed {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     (p : TentParams) (hg : ScottContinuous (f ∘ f))

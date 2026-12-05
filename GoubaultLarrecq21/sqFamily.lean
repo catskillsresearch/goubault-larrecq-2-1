@@ -70,12 +70,15 @@ namespace sqFamily
 
 theorem nonempty {X : Type*} {H : Set (X → X)} (hH : H.Nonempty) :
     (sqFamily H).Nonempty := hH.image _
+/-- **Subgoal** (fs): open tip — body contains `sorry`. -/
 
 theorem fs {X : Type*} [Dcpo X] {H : Set (X → X)}
     (hH : ∀ h ∈ H, IsFinitelySeparated h) :
     ∀ q ∈ sqFamily H, IsFinitelySeparated q := sorry
+/-- **Subgoal** (dominated_pair): open tip — body contains `sorry`. -/
 
 theorem dominated_pair {X : Type*} [ContinuousDcpo X] : True := sorry
+/-- **Subgoal** (directed): open tip — body contains `sorry`. -/
 
 theorem directed {X : Type*} [ContinuousDcpo X]
     (H : Set (X → X))
@@ -83,6 +86,7 @@ theorem directed {X : Type*} [ContinuousDcpo X]
     (hH_batch : ∀ (n : ℕ) (u x : Fin n → X),
       (∀ i, u i ≪ x i) → ∃ h ∈ H, ∀ i, u i ≤ h (x i)) :
     DirectedOn (· ≤ ·) (sqFamily H) := sorry
+/-- **Subgoal** (isLUB): open tip — body contains `sorry`. -/
 
 theorem isLUB {X : Type*} [ContinuousDcpo X]
     (H : Set (X → X))

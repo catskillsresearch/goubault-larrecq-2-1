@@ -290,7 +290,11 @@ def subgoals_of(mod: str, raw: str):
     return subs
 
 
-IDENT_RE = re.compile(r"(?<![A-Za-z0-9_'.])@?([A-Za-z_][A-Za-z0-9_']*(?:\.[A-Za-z_][A-Za-z0-9_']*)*)")
+# Lean identifiers may include Unicode letters (e.g. residualα_union_Ici).
+IDENT_RE = re.compile(
+    r"(?<![\w.'])@?((?:[^\W\d]|_)(?:\w|')*(?:\.(?:[^\W\d]|_)(?:\w|')*)*)",
+    re.UNICODE,
+)
 
 
 def import_closure(direct):
@@ -403,9 +407,9 @@ def discover():
             }
             sub_edges.append((sid, mod))
             decls_by_mod[mod].append((sg["name"], sid, sg["body"]))
-            for a, b in edges:
-                if b == mod:
-                    sub_edges.append((a, sid))
+            # Do not copy module hard-import edges onto every subgoal tip: that made leaf
+            # open tips look blocked on unrelated import work (e.g. ContinuousDcpo). Tip
+            # readiness is gated by `uses` citations and the parent goal by imports.
     uses = reference_edges(nodes, decls_by_mod, direct)
     return nodes, sorted(set(edges)), sorted(set(sub_edges) | uses), uses
 
@@ -469,12 +473,11 @@ def build():
     for m in nodes:
         if status[m] == "?":
             status[m] = "open" if all(status[d] == "done" for d in deps[m]) else "blocked"
-    # A subgoal is only open if every node it depends on (subgoal or module, `uses` or drawn
-    # edge) is done; a module dep that is not done (e.g. one still waiting on a blocked import)
-    # makes it blocked. Only demotes open -> blocked, so one pass suffices.
+    # A subgoal tip is only open once every *cited* subgoal (`uses`) is done. Module import
+    # edges gate the parent goal, not helper tips (see discover()).
     for m, n in nodes.items():
         if n["kind"] == "subgoal" and status[m] == "open" and any(
-                status.get(d) != "done" for d in deps[m] | sub_uses[m]):
+                status.get(d) != "done" for d in sub_uses[m]):
             status[m] = "blocked"
     for m, n in nodes.items():
         n["status"] = status[m]

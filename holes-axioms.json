@@ -968,6 +968,18 @@
    "Classical.choice",
    "Quot.sound"
   ],
+  "gridMesh::gridMesh": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "gridVal::gridVal": [
+   "propext",
+   "sorryAx",
+   "Classical.choice",
+   "Quot.sound"
+  ],
   "indReal::indReal.dirac_apply_eq": [
    "propext",
    "Classical.choice",
@@ -1417,5 +1429,5 @@
    "Quot.sound"
   ]
  },
- "generated": "2026-12-05T11:39:04Z"
+ "generated": "2026-12-05T12:04:46Z"
 }

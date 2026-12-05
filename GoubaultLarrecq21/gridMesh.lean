@@ -57,6 +57,7 @@ public import GoubaultLarrecq21.activeProfiles
 open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
+/-- **Subgoal** (gridMesh): open tip — body contains `sorry`. -/
 
 noncomputable def gridMesh {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) : True := sorry
 namespace gridMesh

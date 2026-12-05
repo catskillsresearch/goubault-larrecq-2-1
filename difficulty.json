@@ -1,45 +1,23 @@
 {
- "updated": "2026-12-05T10:37:44Z",
+ "updated": "2026-12-05T12:04:46Z",
  "formula": "Quick heuristic difficulty ranking of unfinished subgoals (no proving, no Lean runs).\n\nEach open or blocked subgoal gets a 0–100 score from cheap static features of its Lean statement\nand docstring, and a tier T1 (trivial) … T5 (major theorem):\n\n  score = 10 (base)\n        + length   min(30, tokens / 6)          statement size\n        + binders  min(15, 1.5 · #∀∃∑∫⨆⨅⋃fun)   quantifier / binder load\n        + uses     min(20, 4 · #cited subgoals)  how many other subgoals it assembles\n        + depth    min(15, 1.5 · #unfinished subgoals reachable only transitively through cited\n                   subgoals)  how much unfinished theory sits underneath it\n        + heavy    30 if it names a big theorem or theory (BDG, Fukushima, Riesz, Hausdorff,\n                   stopping times / first exit times, joint measurability, …),\n                   +10 more if the docstring cites a reference ([AM71], [Fuk93], …) or says\n                   \"standard\"; +10 for an assembly step (\"assembly\", \"proof\")\n        − light    15 if it looks like bookkeeping (coord, mono, congr, measurable, a.e.\n                   transfer, linearity, monotonicity, subsequence, trivial cases) and names no\n                   heavy theory\n  clamped to [0, 100].  Tiers: T1 < 20 ≤ T2 < 35 ≤ T3 < 55 ≤ T4 < 75 ≤ T5.",
  "counts": {
   "open": {
+   "T1": 15,
+   "T2": 0,
+   "T3": 5,
+   "T4": 8,
+   "T5": 1
+  },
+  "blocked": {
    "T1": 0,
    "T2": 0,
    "T3": 0,
    "T4": 0,
-   "T5": 1
-  },
-  "blocked": {
-   "T1": 13,
-   "T2": 0,
-   "T3": 4,
-   "T4": 7,
-   "T5": 1
+   "T5": 0
   }
  },
  "open": [
-  {
-   "id": "splittingLemmaSimple::splitting_lemma_simple",
-   "score": 80.3,
-   "tier": "T5",
-   "tierName": "major theorem",
-   "reason": "161 tokens; 9 binders; cites 0; heavy: component",
-   "features": {
-    "tokens": 161,
-    "binders": 9,
-    "uses": 0,
-    "deep": 0,
-    "heavy": [
-     "component"
-    ],
-    "cite": false,
-    "assembly": false,
-    "light": false
-   },
-   "paper": "subgoal of Component 6.1b"
-  }
- ],
- "blocked": [
   {
    "id": "Component5::active_upperClosure_props",
    "score": 0.0,
@@ -56,7 +34,7 @@
     "assembly": false,
     "light": true
    },
-   "paper": "subgoal of Component 5: capacity & separation"
+   "paper": "subgoal of active_upperClosure_props"
   },
   {
    "id": "Component5::roundGrid_spec",
@@ -74,7 +52,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Component 5: capacity & separation"
+   "paper": "subgoal of roundGrid_spec"
   },
   {
    "id": "Main::V_one_twoPoint_not_FS",
@@ -92,7 +70,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
+   "paper": "subgoal of V_one_twoPoint_not_FS"
   },
   {
    "id": "Component1::batch_reaching_list",
@@ -110,7 +88,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Component 1: square saturation"
+   "paper": "subgoal of batch_reaching_list"
   },
   {
    "id": "Component7::fin_batch_fs_pushforward_reach",
@@ -128,7 +106,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Component 7: batch reaching"
+   "paper": "subgoal of fin_batch_fs_pushforward_reach"
   },
   {
    "id": "Component7::finset_pos_min_and_max",
@@ -146,7 +124,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Component 7: batch reaching"
+   "paper": "subgoal of finset_pos_min_and_max"
   },
   {
    "id": "Component7::single_fs_pushforward_reach",
@@ -164,7 +142,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Component 7: batch reaching"
+   "paper": "subgoal of single_fs_pushforward_reach"
   },
   {
    "id": "Main::V_isFS",
@@ -182,7 +160,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
+   "paper": "subgoal of V_isFS"
   },
   {
    "id": "Main::V_le_one_isFS",
@@ -200,7 +178,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
+   "paper": "subgoal of V_le_one_isFS"
   },
   {
    "id": "Component3::ScottOpen.upper_preimage",
@@ -218,7 +196,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Component 3: cell valuations"
+   "paper": "subgoal of upper_preimage"
   },
   {
    "id": "Component7::TentParams.choose",
@@ -236,7 +214,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Component 7: batch reaching"
+   "paper": "subgoal of choose"
   },
   {
    "id": "Main::V_one_isFS_of_pointed",
@@ -254,7 +232,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
+   "paper": "subgoal of V_one_isFS_of_pointed"
   },
   {
    "id": "Misc::mul_log_div_le_sub",
@@ -272,7 +250,43 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Misc"
+   "paper": "subgoal of mul_log_div_le_sub"
+  },
+  {
+   "id": "gridMesh::gridMesh",
+   "score": 14.7,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "28 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 28,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of gridMesh"
+  },
+  {
+   "id": "gridVal::gridVal",
+   "score": 14.7,
+   "tier": "T1",
+   "tierName": "trivial",
+   "reason": "28 tokens; 0 binders; cites 0",
+   "features": {
+    "tokens": 28,
+    "binders": 0,
+    "uses": 0,
+    "deep": 0,
+    "heavy": [],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of gridVal"
   },
   {
    "id": "sqFamily::sqFamily.dominated_pair",
@@ -292,7 +306,29 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of square family {h²}"
+   "paper": "subgoal of dominated_pair"
+  },
+  {
+   "id": "ContinuousDcpo::ContinuousDcpo.exists_bound_forall_wayBelow",
+   "score": 44.0,
+   "tier": "T3",
+   "tierName": "medium",
+   "reason": "0 tokens; 0 binders; cites 1; heavy: ≪, continuous Dcpo, ContinuousDcpo",
+   "features": {
+    "tokens": 0,
+    "binders": 0,
+    "uses": 1,
+    "deep": 0,
+    "heavy": [
+     "≪",
+     "continuous Dcpo",
+     "ContinuousDcpo"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of continuous dcpo"
   },
   {
    "id": "Component6::component6_scott_continuous",
@@ -312,7 +348,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Component 6: Scott continuity of Q"
+   "paper": "subgoal of component6_scott_continuous"
   },
   {
    "id": "sqFamily::sqFamily.fs",
@@ -332,7 +368,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of square family {h²}"
+   "paper": "subgoal of fs"
   },
   {
    "id": "Main::prob_retract_of_subprob",
@@ -352,7 +388,27 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Main theorems (V, V_≤1, V_1)"
+   "paper": "subgoal of prob_retract_of_subprob"
+  },
+  {
+   "id": "splittingLemmaSimple::splittingLemmaSimple.residual_majorization_xi_notin_yi_in",
+   "score": 56.0,
+   "tier": "T4",
+   "tierName": "hard",
+   "reason": "0 tokens; 0 binders; cites 4; heavy: component",
+   "features": {
+    "tokens": 0,
+    "binders": 0,
+    "uses": 4,
+    "deep": 0,
+    "heavy": [
+     "component"
+    ],
+    "cite": false,
+    "assembly": false,
+    "light": false
+   },
+   "paper": "subgoal of Component 6.1b"
   },
   {
    "id": "Component5::component5_capacity_and_separation",
@@ -374,7 +430,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Component 5: capacity & separation"
+   "paper": "subgoal of component5_capacity_and_separation"
   },
   {
    "id": "Component5::component5_finite_separation",
@@ -395,7 +451,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Component 5: capacity & separation"
+   "paper": "subgoal of component5_finite_separation"
   },
   {
    "id": "approxOp::approxOp.tendsto_along_directed",
@@ -415,7 +471,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of approximating operator Q (Component 5)"
+   "paper": "subgoal of tendsto_along_directed"
   },
   {
    "id": "sqFamily::sqFamily.directed",
@@ -435,7 +491,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of square family {h²}"
+   "paper": "subgoal of directed"
   },
   {
    "id": "Component7::component7_batch_reaching",
@@ -455,7 +511,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of Component 7: batch reaching"
+   "paper": "subgoal of component7_batch_reaching"
   },
   {
    "id": "sqFamily::sqFamily.isLUB",
@@ -475,7 +531,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of square family {h²}"
+   "paper": "subgoal of isLUB"
   },
   {
    "id": "approxOp::approxOp.mono",
@@ -495,7 +551,7 @@
     "assembly": false,
     "light": false
    },
-   "paper": "subgoal of approximating operator Q (Component 5)"
+   "paper": "subgoal of mono"
   },
   {
    "id": "component6ElementaryTransport::component6_elementary_transport",
@@ -518,5 +574,6 @@
    },
    "paper": "subgoal of Component 6.1c"
   }
- ]
+ ],
+ "blocked": []
 }

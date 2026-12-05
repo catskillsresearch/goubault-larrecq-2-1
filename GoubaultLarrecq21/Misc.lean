@@ -63,6 +63,7 @@ public import GoubaultLarrecq21.sqFamily
 open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
+/-- **Subgoal** (mul_log_div_le_sub): open tip — body contains `sorry`. -/
 
 theorem mul_log_div_le_sub : True := sorry
 

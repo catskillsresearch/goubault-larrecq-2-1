@@ -67,12 +67,14 @@ public import GoubaultLarrecq21.Component3
 open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
+/-- **Subgoal** (component5_capacity_and_separation): open tip — body contains `sorry`. -/
 
 theorem component5_capacity_and_separation {D : Type*} [Dcpo D] {f : D → D}
     (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
     (hg : ScottContinuous (f ∘ f)) :
     ∃ M : Finset (ContValuation D), ∀ μ, ∃ lam ∈ M, approxOp P p hg μ ≤ lam ∧ lam ≤ μ :=
   sorry
+/-- **Subgoal** (component5_finite_separation): open tip — body contains `sorry`. -/
 
 theorem component5_finite_separation {D : Type*} [Dcpo D] {f : D → D}
     (P : ProfileData f) (p : TentParams) (hEta : eta P p < 1 / 2)
@@ -80,8 +82,10 @@ theorem component5_finite_separation {D : Type*} [Dcpo D] {f : D → D}
     ∃ M : Finset (ContValuation D),
       ∀ μ : ContValuation D, ∃ m ∈ M, approxOp P p hg μ ≤ m ∧ m ≤ μ :=
   sorry
+/-- **Subgoal** (active_upperClosure_props): open tip — body contains `sorry`. -/
 
 theorem active_upperClosure_props {D : Type*} [Dcpo D] : True := sorry
+/-- **Subgoal** (roundGrid_spec): open tip — body contains `sorry`. -/
 theorem roundGrid_spec : True := sorry
 
 end GoubaultLarrecq21

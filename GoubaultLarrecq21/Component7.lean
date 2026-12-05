@@ -69,6 +69,7 @@ public import GoubaultLarrecq21.Component6
 open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
+/-- **Subgoal** (component7_batch_reaching): open tip — body contains `sorry`. -/
 
 theorem component7_batch_reaching {D : Type*} [ContinuousDcpo D]
     (hFS : IsFSDomain D) (n : ℕ)
@@ -78,12 +79,16 @@ theorem component7_batch_reaching {D : Type*} [ContinuousDcpo D]
       ∀ i, u i ≤ approxOp (component2_profile_anchor hf) p
         (ScottContinuous.comp hf.1 hf.1) (x i) :=
   sorry
+/-- **Subgoal** (single_fs_pushforward_reach): open tip — body contains `sorry`. -/
 
 theorem single_fs_pushforward_reach {D : Type*} [ContinuousDcpo D] : True := sorry
+/-- **Subgoal** (fin_batch_fs_pushforward_reach): open tip — body contains `sorry`. -/
 theorem fin_batch_fs_pushforward_reach {D : Type*} [ContinuousDcpo D] : True := sorry
+/-- **Subgoal** (finset_pos_min_and_max): open tip — body contains `sorry`. -/
 theorem finset_pos_min_and_max {D : Type*} [Dcpo D] : True := sorry
 
 namespace TentParams
+/-- **Subgoal** (choose): open tip — body contains `sorry`. -/
 theorem choose {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f) : True := sorry
 end TentParams
 

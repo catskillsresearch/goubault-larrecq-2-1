@@ -85,23 +85,28 @@ See `passs1.md` § “Relation to Xi–Shen–Zhao (2026): intersection vs. exte
 open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
+/-- **Subgoal** (V_isFS): open tip — body contains `sorry`. -/
 
 theorem V_isFS {D : Type*} [Dcpo D] (hFS : IsFSDomain D) :
     IsFSDomain (ContValuation D) :=
   sorry
+/-- **Subgoal** (V_le_one_isFS): open tip — body contains `sorry`. -/
 
 theorem V_le_one_isFS {D : Type*} [Dcpo D] (hFS : IsFSDomain D) :
     IsFSDomain (SubprobValuation D) :=
   sorry
+/-- **Subgoal** (prob_retract_of_subprob): open tip — body contains `sorry`. -/
 
 lemma prob_retract_of_subprob {D : Type*} [Dcpo D] [OrderBot D] :
     ∃ (i : ProbValuation D → SubprobValuation D) (r : SubprobValuation D → ProbValuation D),
       ScottContinuous i ∧ ScottContinuous r ∧ ∀ μ, r (i μ) = μ :=
   sorry
+/-- **Subgoal** (V_one_isFS_of_pointed): open tip — body contains `sorry`. -/
 
 theorem V_one_isFS_of_pointed {D : Type*} [Dcpo D] [OrderBot D] (hFS : IsFSDomain D) :
     IsFSDomain (ProbValuation D) :=
   sorry
+/-- **Subgoal** (V_one_twoPoint_not_FS): open tip — body contains `sorry`. -/
 
 theorem V_one_twoPoint_not_FS :
     True :=

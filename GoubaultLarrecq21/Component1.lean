@@ -64,6 +64,7 @@ public import GoubaultLarrecq21.Misc
 open scoped ENNReal BigOperators
 
 namespace GoubaultLarrecq21
+/-- **Subgoal** (batch_reaching_list): open tip — body contains `sorry`. -/
 
 theorem batch_reaching_list {X : Type*} [ContinuousDcpo X] : True := sorry
 
