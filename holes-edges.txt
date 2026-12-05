@@ -298,6 +298,7 @@ ContValuation -hard-> approxOp
 ContValuation -hard-> approxOp::approxOp.apply
 ContValuation -hard-> approxOp::approxOp.dirac_apply_nonneg
 ContValuation -hard-> approxOp::approxOp.eq_ofReal_of_finite
+ContValuation -hard-> approxOp::approxOp.finset_sum_ofReal
 ContValuation -hard-> approxOp::approxOp.ge_on_plateau
 ContValuation -hard-> approxOp::approxOp.ge_sum_rawTerm
 ContValuation -hard-> approxOp::approxOp.le_anchorBound
@@ -316,6 +317,9 @@ ContValuation -hard-> cellC::openA.preimage_inter_eq_B
 ContValuation -hard-> cellC::openA.sdiff_B_eq_C
 ContValuation -hard-> cellC::openA.subset_B_of_ssubset
 ContValuation -hard-> cellPushReal
+ContValuation -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
+ContValuation -hard-> cellPushReal::cellPushReal.nonneg
+ContValuation -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
 ContValuation -hard-> cellVal
 ContValuation -hard-> cellVal::anchor_dom
 ContValuation -hard-> cellVal::cellVal.le_A
@@ -578,6 +582,7 @@ ContinuousDcpo -hard-> approxOp
 ContinuousDcpo -hard-> approxOp::approxOp.apply
 ContinuousDcpo -hard-> approxOp::approxOp.dirac_apply_nonneg
 ContinuousDcpo -hard-> approxOp::approxOp.eq_ofReal_of_finite
+ContinuousDcpo -hard-> approxOp::approxOp.finset_sum_ofReal
 ContinuousDcpo -hard-> approxOp::approxOp.ge_on_plateau
 ContinuousDcpo -hard-> approxOp::approxOp.ge_sum_rawTerm
 ContinuousDcpo -hard-> approxOp::approxOp.le_anchorBound
@@ -808,6 +813,7 @@ Dcpo -hard-> approxOp
 Dcpo -hard-> approxOp::approxOp.apply
 Dcpo -hard-> approxOp::approxOp.dirac_apply_nonneg
 Dcpo -hard-> approxOp::approxOp.eq_ofReal_of_finite
+Dcpo -hard-> approxOp::approxOp.finset_sum_ofReal
 Dcpo -hard-> approxOp::approxOp.ge_on_plateau
 Dcpo -hard-> approxOp::approxOp.ge_sum_rawTerm
 Dcpo -hard-> approxOp::approxOp.le_anchorBound
@@ -826,6 +832,9 @@ Dcpo -hard-> cellC::openA.preimage_inter_eq_B
 Dcpo -hard-> cellC::openA.sdiff_B_eq_C
 Dcpo -hard-> cellC::openA.subset_B_of_ssubset
 Dcpo -hard-> cellPushReal
+Dcpo -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
+Dcpo -hard-> cellPushReal::cellPushReal.nonneg
+Dcpo -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
 Dcpo -hard-> cellVal
 Dcpo -hard-> cellVal::anchor_dom
 Dcpo -hard-> cellVal::cellVal.le_A
@@ -866,6 +875,8 @@ Dcpo -hard-> eta::eta.pos_of_nonempty
 Dcpo -hard-> gridMesh
 Dcpo -hard-> gridVal
 Dcpo -hard-> indReal
+Dcpo -hard-> indReal::indReal.dirac_apply_eq
+Dcpo -hard-> indReal::indReal.nonneg
 Dcpo -hard-> kappa
 Dcpo -hard-> kappa::kappa.le_linear
 Dcpo -hard-> kappa::kappa.nonneg
@@ -1027,6 +1038,7 @@ DirectedHelpers -hard-> approxOp
 DirectedHelpers -hard-> approxOp::approxOp.apply
 DirectedHelpers -hard-> approxOp::approxOp.dirac_apply_nonneg
 DirectedHelpers -hard-> approxOp::approxOp.eq_ofReal_of_finite
+DirectedHelpers -hard-> approxOp::approxOp.finset_sum_ofReal
 DirectedHelpers -hard-> approxOp::approxOp.ge_on_plateau
 DirectedHelpers -hard-> approxOp::approxOp.ge_sum_rawTerm
 DirectedHelpers -hard-> approxOp::approxOp.le_anchorBound
@@ -1262,6 +1274,7 @@ FPlus -hard-> approxOp
 FPlus -hard-> approxOp::approxOp.apply
 FPlus -hard-> approxOp::approxOp.dirac_apply_nonneg
 FPlus -hard-> approxOp::approxOp.eq_ofReal_of_finite
+FPlus -hard-> approxOp::approxOp.finset_sum_ofReal
 FPlus -hard-> approxOp::approxOp.ge_on_plateau
 FPlus -hard-> approxOp::approxOp.ge_sum_rawTerm
 FPlus -hard-> approxOp::approxOp.le_anchorBound
@@ -1303,6 +1316,7 @@ FPlus -hard-> sqFamily::sqFamily.fs
 FPlus -hard-> sqFamily::sqFamily.isLUB
 FPlus -hard-> sqFamily::sqFamily.nonempty
 FPlus::FPlus.bound -hard-> FPlus
+FPlus::FPlus.bound -uses-> approxOp::approxOp.eq_ofReal_of_finite
 FPlus::FPlus.bound -uses-> kappa::kappa.le_linear
 FPlus::FPlus.bound -uses-> kappa::kappa.nonneg
 FPlus::FPlus.bound -uses-> psiBuf::psiBuf.bound
@@ -1370,6 +1384,7 @@ FPlusReal -hard-> approxOp
 FPlusReal -hard-> approxOp::approxOp.apply
 FPlusReal -hard-> approxOp::approxOp.dirac_apply_nonneg
 FPlusReal -hard-> approxOp::approxOp.eq_ofReal_of_finite
+FPlusReal -hard-> approxOp::approxOp.finset_sum_ofReal
 FPlusReal -hard-> approxOp::approxOp.ge_on_plateau
 FPlusReal -hard-> approxOp::approxOp.ge_sum_rawTerm
 FPlusReal -hard-> approxOp::approxOp.le_anchorBound
@@ -1520,6 +1535,7 @@ IsFSDomain -hard-> approxOp
 IsFSDomain -hard-> approxOp::approxOp.apply
 IsFSDomain -hard-> approxOp::approxOp.dirac_apply_nonneg
 IsFSDomain -hard-> approxOp::approxOp.eq_ofReal_of_finite
+IsFSDomain -hard-> approxOp::approxOp.finset_sum_ofReal
 IsFSDomain -hard-> approxOp::approxOp.ge_on_plateau
 IsFSDomain -hard-> approxOp::approxOp.ge_sum_rawTerm
 IsFSDomain -hard-> approxOp::approxOp.le_anchorBound
@@ -1677,6 +1693,7 @@ IsFinitelySeparated -hard-> approxOp
 IsFinitelySeparated -hard-> approxOp::approxOp.apply
 IsFinitelySeparated -hard-> approxOp::approxOp.dirac_apply_nonneg
 IsFinitelySeparated -hard-> approxOp::approxOp.eq_ofReal_of_finite
+IsFinitelySeparated -hard-> approxOp::approxOp.finset_sum_ofReal
 IsFinitelySeparated -hard-> approxOp::approxOp.ge_on_plateau
 IsFinitelySeparated -hard-> approxOp::approxOp.ge_sum_rawTerm
 IsFinitelySeparated -hard-> approxOp::approxOp.le_anchorBound
@@ -1833,6 +1850,7 @@ IsSimpleValuation -hard-> approxOp
 IsSimpleValuation -hard-> approxOp::approxOp.apply
 IsSimpleValuation -hard-> approxOp::approxOp.dirac_apply_nonneg
 IsSimpleValuation -hard-> approxOp::approxOp.eq_ofReal_of_finite
+IsSimpleValuation -hard-> approxOp::approxOp.finset_sum_ofReal
 IsSimpleValuation -hard-> approxOp::approxOp.ge_on_plateau
 IsSimpleValuation -hard-> approxOp::approxOp.ge_sum_rawTerm
 IsSimpleValuation -hard-> approxOp::approxOp.le_anchorBound
@@ -2089,6 +2107,7 @@ ProbValuation -hard-> approxOp
 ProbValuation -hard-> approxOp::approxOp.apply
 ProbValuation -hard-> approxOp::approxOp.dirac_apply_nonneg
 ProbValuation -hard-> approxOp::approxOp.eq_ofReal_of_finite
+ProbValuation -hard-> approxOp::approxOp.finset_sum_ofReal
 ProbValuation -hard-> approxOp::approxOp.ge_on_plateau
 ProbValuation -hard-> approxOp::approxOp.ge_sum_rawTerm
 ProbValuation -hard-> approxOp::approxOp.le_anchorBound
@@ -2225,6 +2244,7 @@ ProfileData -hard-> approxOp
 ProfileData -hard-> approxOp::approxOp.apply
 ProfileData -hard-> approxOp::approxOp.dirac_apply_nonneg
 ProfileData -hard-> approxOp::approxOp.eq_ofReal_of_finite
+ProfileData -hard-> approxOp::approxOp.finset_sum_ofReal
 ProfileData -hard-> approxOp::approxOp.ge_on_plateau
 ProfileData -hard-> approxOp::approxOp.ge_sum_rawTerm
 ProfileData -hard-> approxOp::approxOp.le_anchorBound
@@ -2237,6 +2257,9 @@ ProfileData -hard-> approxOp::approxOp.mono_upward_move
 ProfileData -hard-> approxOp::approxOp.tendsto_along_directed
 ProfileData -hard-> approxOpReal
 ProfileData -hard-> cellPushReal
+ProfileData -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
+ProfileData -hard-> cellPushReal::cellPushReal.nonneg
+ProfileData -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
 ProfileData -hard-> cellVal
 ProfileData -hard-> cellVal::anchor_dom
 ProfileData -hard-> cellVal::cellVal.le_A
@@ -2397,6 +2420,7 @@ ScottContinuous -hard-> approxOp
 ScottContinuous -hard-> approxOp::approxOp.apply
 ScottContinuous -hard-> approxOp::approxOp.dirac_apply_nonneg
 ScottContinuous -hard-> approxOp::approxOp.eq_ofReal_of_finite
+ScottContinuous -hard-> approxOp::approxOp.finset_sum_ofReal
 ScottContinuous -hard-> approxOp::approxOp.ge_on_plateau
 ScottContinuous -hard-> approxOp::approxOp.ge_sum_rawTerm
 ScottContinuous -hard-> approxOp::approxOp.le_anchorBound
@@ -2415,6 +2439,9 @@ ScottContinuous -hard-> cellC::openA.preimage_inter_eq_B
 ScottContinuous -hard-> cellC::openA.sdiff_B_eq_C
 ScottContinuous -hard-> cellC::openA.subset_B_of_ssubset
 ScottContinuous -hard-> cellPushReal
+ScottContinuous -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
+ScottContinuous -hard-> cellPushReal::cellPushReal.nonneg
+ScottContinuous -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
 ScottContinuous -hard-> cellVal
 ScottContinuous -hard-> cellVal::anchor_dom
 ScottContinuous -hard-> cellVal::cellVal.le_A
@@ -2616,6 +2643,7 @@ ScottOpen -hard-> approxOp
 ScottOpen -hard-> approxOp::approxOp.apply
 ScottOpen -hard-> approxOp::approxOp.dirac_apply_nonneg
 ScottOpen -hard-> approxOp::approxOp.eq_ofReal_of_finite
+ScottOpen -hard-> approxOp::approxOp.finset_sum_ofReal
 ScottOpen -hard-> approxOp::approxOp.ge_on_plateau
 ScottOpen -hard-> approxOp::approxOp.ge_sum_rawTerm
 ScottOpen -hard-> approxOp::approxOp.le_anchorBound
@@ -2634,6 +2662,9 @@ ScottOpen -hard-> cellC::openA.preimage_inter_eq_B
 ScottOpen -hard-> cellC::openA.sdiff_B_eq_C
 ScottOpen -hard-> cellC::openA.subset_B_of_ssubset
 ScottOpen -hard-> cellPushReal
+ScottOpen -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
+ScottOpen -hard-> cellPushReal::cellPushReal.nonneg
+ScottOpen -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
 ScottOpen -hard-> cellVal
 ScottOpen -hard-> cellVal::anchor_dom
 ScottOpen -hard-> cellVal::cellVal.le_A
@@ -2674,6 +2705,8 @@ ScottOpen -hard-> eta::eta.pos_of_nonempty
 ScottOpen -hard-> gridMesh
 ScottOpen -hard-> gridVal
 ScottOpen -hard-> indReal
+ScottOpen -hard-> indReal::indReal.dirac_apply_eq
+ScottOpen -hard-> indReal::indReal.nonneg
 ScottOpen -hard-> kappa
 ScottOpen -hard-> kappa::kappa.le_linear
 ScottOpen -hard-> kappa::kappa.nonneg
@@ -2849,6 +2882,7 @@ SubprobSet -hard-> approxOp
 SubprobSet -hard-> approxOp::approxOp.apply
 SubprobSet -hard-> approxOp::approxOp.dirac_apply_nonneg
 SubprobSet -hard-> approxOp::approxOp.eq_ofReal_of_finite
+SubprobSet -hard-> approxOp::approxOp.finset_sum_ofReal
 SubprobSet -hard-> approxOp::approxOp.ge_on_plateau
 SubprobSet -hard-> approxOp::approxOp.ge_sum_rawTerm
 SubprobSet -hard-> approxOp::approxOp.le_anchorBound
@@ -2997,6 +3031,7 @@ SubprobValuation -hard-> approxOp
 SubprobValuation -hard-> approxOp::approxOp.apply
 SubprobValuation -hard-> approxOp::approxOp.dirac_apply_nonneg
 SubprobValuation -hard-> approxOp::approxOp.eq_ofReal_of_finite
+SubprobValuation -hard-> approxOp::approxOp.finset_sum_ofReal
 SubprobValuation -hard-> approxOp::approxOp.ge_on_plateau
 SubprobValuation -hard-> approxOp::approxOp.ge_sum_rawTerm
 SubprobValuation -hard-> approxOp::approxOp.le_anchorBound
@@ -3155,6 +3190,7 @@ TentParams -hard-> approxOp
 TentParams -hard-> approxOp::approxOp.apply
 TentParams -hard-> approxOp::approxOp.dirac_apply_nonneg
 TentParams -hard-> approxOp::approxOp.eq_ofReal_of_finite
+TentParams -hard-> approxOp::approxOp.finset_sum_ofReal
 TentParams -hard-> approxOp::approxOp.ge_on_plateau
 TentParams -hard-> approxOp::approxOp.ge_sum_rawTerm
 TentParams -hard-> approxOp::approxOp.le_anchorBound
@@ -3235,6 +3271,7 @@ TentParams -hard-> wTent
 TentParams -hard-> wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0
 TentParams -hard-> wTent::wTent.continuous
 TentParams -hard-> wTent::wTent.eq_one_on_plateau
+TentParams -hard-> wTent::wTent.eq_zero_of_ofReal_K_le
 TentParams -hard-> wTent::wTent.le_one
 TentParams -hard-> wTent::wTent.nonneg
 TentParams -hard-> wTentReal
@@ -3347,6 +3384,7 @@ WPlusReal -hard-> approxOp
 WPlusReal -hard-> approxOp::approxOp.apply
 WPlusReal -hard-> approxOp::approxOp.dirac_apply_nonneg
 WPlusReal -hard-> approxOp::approxOp.eq_ofReal_of_finite
+WPlusReal -hard-> approxOp::approxOp.finset_sum_ofReal
 WPlusReal -hard-> approxOp::approxOp.ge_on_plateau
 WPlusReal -hard-> approxOp::approxOp.ge_sum_rawTerm
 WPlusReal -hard-> approxOp::approxOp.le_anchorBound
@@ -3551,6 +3589,7 @@ WayBelow -hard-> approxOp
 WayBelow -hard-> approxOp::approxOp.apply
 WayBelow -hard-> approxOp::approxOp.dirac_apply_nonneg
 WayBelow -hard-> approxOp::approxOp.eq_ofReal_of_finite
+WayBelow -hard-> approxOp::approxOp.finset_sum_ofReal
 WayBelow -hard-> approxOp::approxOp.ge_on_plateau
 WayBelow -hard-> approxOp::approxOp.ge_sum_rawTerm
 WayBelow -hard-> approxOp::approxOp.le_anchorBound
@@ -3799,6 +3838,7 @@ anchor -hard-> approxOp
 anchor -hard-> approxOp::approxOp.apply
 anchor -hard-> approxOp::approxOp.dirac_apply_nonneg
 anchor -hard-> approxOp::approxOp.eq_ofReal_of_finite
+anchor -hard-> approxOp::approxOp.finset_sum_ofReal
 anchor -hard-> approxOp::approxOp.ge_on_plateau
 anchor -hard-> approxOp::approxOp.ge_sum_rawTerm
 anchor -hard-> approxOp::approxOp.le_anchorBound
@@ -3915,6 +3955,7 @@ anchorBound -hard-> approxOp
 anchorBound -hard-> approxOp::approxOp.apply
 anchorBound -hard-> approxOp::approxOp.dirac_apply_nonneg
 anchorBound -hard-> approxOp::approxOp.eq_ofReal_of_finite
+anchorBound -hard-> approxOp::approxOp.finset_sum_ofReal
 anchorBound -hard-> approxOp::approxOp.ge_on_plateau
 anchorBound -hard-> approxOp::approxOp.ge_sum_rawTerm
 anchorBound -hard-> approxOp::approxOp.le_anchorBound
@@ -3992,6 +4033,7 @@ anchorCoeff -hard-> approxOp
 anchorCoeff -hard-> approxOp::approxOp.apply
 anchorCoeff -hard-> approxOp::approxOp.dirac_apply_nonneg
 anchorCoeff -hard-> approxOp::approxOp.eq_ofReal_of_finite
+anchorCoeff -hard-> approxOp::approxOp.finset_sum_ofReal
 anchorCoeff -hard-> approxOp::approxOp.ge_on_plateau
 anchorCoeff -hard-> approxOp::approxOp.ge_sum_rawTerm
 anchorCoeff -hard-> approxOp::approxOp.le_anchorBound
@@ -4064,11 +4106,14 @@ approxOp -hard-> sqFamily::sqFamily.fs
 approxOp -hard-> sqFamily::sqFamily.isLUB
 approxOp -hard-> sqFamily::sqFamily.nonempty
 approxOp::approxOp.apply -hard-> approxOp
+approxOp::approxOp.apply -uses-> approxOp::approxOp.eq_ofReal_of_finite
 approxOp::approxOp.apply -uses-> approxOp::approxOp.ge_on_plateau
 approxOp::approxOp.apply -uses-> approxOp::approxOp.ge_sum_rawTerm
 approxOp::approxOp.dirac_apply_nonneg -hard-> approxOp
 approxOp::approxOp.dirac_apply_nonneg -uses-> approxOp::approxOp.ge_sum_rawTerm
 approxOp::approxOp.eq_ofReal_of_finite -hard-> approxOp
+approxOp::approxOp.finset_sum_ofReal -hard-> approxOp
+approxOp::approxOp.finset_sum_ofReal -uses-> approxOp::approxOp.eq_ofReal_of_finite
 approxOp::approxOp.ge_on_plateau -hard-> approxOp
 approxOp::approxOp.ge_sum_rawTerm -hard-> approxOp
 approxOp::approxOp.ge_sum_rawTerm -uses-> approxOp::approxOp.ge_on_plateau
@@ -4128,6 +4173,7 @@ approxOpReal -hard-> approxOp
 approxOpReal -hard-> approxOp::approxOp.apply
 approxOpReal -hard-> approxOp::approxOp.dirac_apply_nonneg
 approxOpReal -hard-> approxOp::approxOp.eq_ofReal_of_finite
+approxOpReal -hard-> approxOp::approxOp.finset_sum_ofReal
 approxOpReal -hard-> approxOp::approxOp.ge_on_plateau
 approxOpReal -hard-> approxOp::approxOp.ge_sum_rawTerm
 approxOpReal -hard-> approxOp::approxOp.le_anchorBound
@@ -4217,6 +4263,7 @@ cellC -hard-> approxOp
 cellC -hard-> approxOp::approxOp.apply
 cellC -hard-> approxOp::approxOp.dirac_apply_nonneg
 cellC -hard-> approxOp::approxOp.eq_ofReal_of_finite
+cellC -hard-> approxOp::approxOp.finset_sum_ofReal
 cellC -hard-> approxOp::approxOp.ge_on_plateau
 cellC -hard-> approxOp::approxOp.ge_sum_rawTerm
 cellC -hard-> approxOp::approxOp.le_anchorBound
@@ -4326,6 +4373,11 @@ cellPushReal -hard-> sqFamily::sqFamily.dominated_pair
 cellPushReal -hard-> sqFamily::sqFamily.fs
 cellPushReal -hard-> sqFamily::sqFamily.isLUB
 cellPushReal -hard-> sqFamily::sqFamily.nonempty
+cellPushReal::cellPushReal.le_mass_mul_ind -hard-> cellPushReal
+cellPushReal::cellPushReal.nonneg -uses-> approxOp::approxOp.eq_ofReal_of_finite
+cellPushReal::cellPushReal.nonneg -hard-> cellPushReal
+cellPushReal::cellPushReal.pushforward_eq_ofReal -uses-> approxOp::approxOp.eq_ofReal_of_finite
+cellPushReal::cellPushReal.pushforward_eq_ofReal -hard-> cellPushReal
 cellVal -hard-> Component1
 cellVal -hard-> Component1::batch_reaching_list
 cellVal -hard-> Component1::component1_square_saturation
@@ -4386,6 +4438,7 @@ cellVal -hard-> approxOp
 cellVal -hard-> approxOp::approxOp.apply
 cellVal -hard-> approxOp::approxOp.dirac_apply_nonneg
 cellVal -hard-> approxOp::approxOp.eq_ofReal_of_finite
+cellVal -hard-> approxOp::approxOp.finset_sum_ofReal
 cellVal -hard-> approxOp::approxOp.ge_on_plateau
 cellVal -hard-> approxOp::approxOp.ge_sum_rawTerm
 cellVal -hard-> approxOp::approxOp.le_anchorBound
@@ -4397,6 +4450,9 @@ cellVal -hard-> approxOp::approxOp.mono_simple
 cellVal -hard-> approxOp::approxOp.mono_upward_move
 cellVal -hard-> approxOp::approxOp.tendsto_along_directed
 cellVal -hard-> cellPushReal
+cellVal -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
+cellVal -hard-> cellPushReal::cellPushReal.nonneg
+cellVal -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
 cellVal -hard-> clamp
 cellVal -hard-> clamp::clamp.clamp_eq_of_ofReal_le
 cellVal -hard-> clamp::clamp.continuous
@@ -4441,6 +4497,7 @@ cellVal::anchor_dom -uses-> Component3::component3_anchor_dom
 cellVal::anchor_dom -hard-> cellVal
 cellVal::anchor_dom -uses-> rawTerm::rawTerm.le_anchor
 cellVal::cellVal.le_A -uses-> approxOp::approxOp.ge_on_plateau
+cellVal::cellVal.le_A -uses-> cellPushReal::cellPushReal.pushforward_eq_ofReal
 cellVal::cellVal.le_A -hard-> cellVal
 cellVal::cellVal.univ -hard-> cellVal
 cellVal::cellVal.univ -uses-> cellVal::anchor_dom
@@ -4502,6 +4559,7 @@ clamp -hard-> approxOp
 clamp -hard-> approxOp::approxOp.apply
 clamp -hard-> approxOp::approxOp.dirac_apply_nonneg
 clamp -hard-> approxOp::approxOp.eq_ofReal_of_finite
+clamp -hard-> approxOp::approxOp.finset_sum_ofReal
 clamp -hard-> approxOp::approxOp.ge_on_plateau
 clamp -hard-> approxOp::approxOp.ge_sum_rawTerm
 clamp -hard-> approxOp::approxOp.le_anchorBound
@@ -4550,6 +4608,7 @@ clamp -hard-> wTent
 clamp -hard-> wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0
 clamp -hard-> wTent::wTent.continuous
 clamp -hard-> wTent::wTent.eq_one_on_plateau
+clamp -hard-> wTent::wTent.eq_zero_of_ofReal_K_le
 clamp -hard-> wTent::wTent.le_one
 clamp -hard-> wTent::wTent.nonneg
 clamp::clamp.clamp_eq_of_ofReal_le -hard-> clamp
@@ -4637,6 +4696,7 @@ coeffMax -hard-> approxOp
 coeffMax -hard-> approxOp::approxOp.apply
 coeffMax -hard-> approxOp::approxOp.dirac_apply_nonneg
 coeffMax -hard-> approxOp::approxOp.eq_ofReal_of_finite
+coeffMax -hard-> approxOp::approxOp.finset_sum_ofReal
 coeffMax -hard-> approxOp::approxOp.ge_on_plateau
 coeffMax -hard-> approxOp::approxOp.ge_sum_rawTerm
 coeffMax -hard-> approxOp::approxOp.le_anchorBound
@@ -4666,6 +4726,7 @@ component3PushforwardSum -hard-> approxOp
 component3PushforwardSum -hard-> approxOp::approxOp.apply
 component3PushforwardSum -hard-> approxOp::approxOp.dirac_apply_nonneg
 component3PushforwardSum -hard-> approxOp::approxOp.eq_ofReal_of_finite
+component3PushforwardSum -hard-> approxOp::approxOp.finset_sum_ofReal
 component3PushforwardSum -hard-> approxOp::approxOp.ge_on_plateau
 component3PushforwardSum -hard-> approxOp::approxOp.ge_sum_rawTerm
 component3PushforwardSum -hard-> approxOp::approxOp.le_anchorBound
@@ -4765,6 +4826,7 @@ diffVal -hard-> approxOp
 diffVal -hard-> approxOp::approxOp.apply
 diffVal -hard-> approxOp::approxOp.dirac_apply_nonneg
 diffVal -hard-> approxOp::approxOp.eq_ofReal_of_finite
+diffVal -hard-> approxOp::approxOp.finset_sum_ofReal
 diffVal -hard-> approxOp::approxOp.ge_on_plateau
 diffVal -hard-> approxOp::approxOp.ge_sum_rawTerm
 diffVal -hard-> approxOp::approxOp.le_anchorBound
@@ -4976,6 +5038,7 @@ dirac -hard-> approxOp
 dirac -hard-> approxOp::approxOp.apply
 dirac -hard-> approxOp::approxOp.dirac_apply_nonneg
 dirac -hard-> approxOp::approxOp.eq_ofReal_of_finite
+dirac -hard-> approxOp::approxOp.finset_sum_ofReal
 dirac -hard-> approxOp::approxOp.ge_on_plateau
 dirac -hard-> approxOp::approxOp.ge_sum_rawTerm
 dirac -hard-> approxOp::approxOp.le_anchorBound
@@ -5013,6 +5076,9 @@ dirac -hard-> eta::eta.one_sub_sq_pos
 dirac -hard-> eta::eta.pos_of_nonempty
 dirac -hard-> gridMesh
 dirac -hard-> gridVal
+dirac -hard-> indReal
+dirac -hard-> indReal::indReal.dirac_apply_eq
+dirac -hard-> indReal::indReal.nonneg
 dirac -hard-> kappa
 dirac -hard-> kappa::kappa.le_linear
 dirac -hard-> kappa::kappa.nonneg
@@ -5131,6 +5197,7 @@ eta -hard-> approxOp
 eta -hard-> approxOp::approxOp.apply
 eta -hard-> approxOp::approxOp.dirac_apply_nonneg
 eta -hard-> approxOp::approxOp.eq_ofReal_of_finite
+eta -hard-> approxOp::approxOp.finset_sum_ofReal
 eta -hard-> approxOp::approxOp.ge_on_plateau
 eta -hard-> approxOp::approxOp.ge_sum_rawTerm
 eta -hard-> approxOp::approxOp.le_anchorBound
@@ -5166,6 +5233,7 @@ eta::eta.nonneg -uses-> eta::eta.one_sub_sq_pos
 eta::eta.nonneg -uses-> kappa::kappa.nonneg
 eta::eta.nonneg -uses-> rawCoeff::rawCoeff.nonneg
 eta::eta.one_sub_pos -uses-> anchorBound::anchorBound.le_capacity
+eta::eta.one_sub_pos -uses-> approxOp::approxOp.eq_ofReal_of_finite
 eta::eta.one_sub_pos -hard-> eta
 eta::eta.one_sub_pos -uses-> kappa::kappa.le_linear
 eta::eta.one_sub_pos -uses-> kappa::kappa.nonneg
@@ -5323,12 +5391,21 @@ indReal -hard-> Main::prob_retract_of_subprob
 indReal -hard-> Misc
 indReal -hard-> Misc::mul_log_div_le_sub
 indReal -hard-> approxOpReal
+indReal -hard-> cellPushReal
+indReal -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
+indReal -hard-> cellPushReal::cellPushReal.nonneg
+indReal -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
 indReal -hard-> sqFamily
 indReal -hard-> sqFamily::sqFamily.directed
 indReal -hard-> sqFamily::sqFamily.dominated_pair
 indReal -hard-> sqFamily::sqFamily.fs
 indReal -hard-> sqFamily::sqFamily.isLUB
 indReal -hard-> sqFamily::sqFamily.nonempty
+indReal::indReal.dirac_apply_eq -uses-> approxOp::approxOp.eq_ofReal_of_finite
+indReal::indReal.dirac_apply_eq -hard-> indReal
+indReal::indReal.nonneg -uses-> approxOp::approxOp.eq_ofReal_of_finite
+indReal::indReal.nonneg -uses-> cellPushReal::cellPushReal.nonneg
+indReal::indReal.nonneg -hard-> indReal
 kappa -hard-> Component1
 kappa -hard-> Component1::batch_reaching_list
 kappa -hard-> Component1::component1_square_saturation
@@ -5382,6 +5459,7 @@ kappa -hard-> approxOp
 kappa -hard-> approxOp::approxOp.apply
 kappa -hard-> approxOp::approxOp.dirac_apply_nonneg
 kappa -hard-> approxOp::approxOp.eq_ofReal_of_finite
+kappa -hard-> approxOp::approxOp.finset_sum_ofReal
 kappa -hard-> approxOp::approxOp.ge_on_plateau
 kappa -hard-> approxOp::approxOp.ge_sum_rawTerm
 kappa -hard-> approxOp::approxOp.le_anchorBound
@@ -5487,6 +5565,7 @@ openA -hard-> approxOp
 openA -hard-> approxOp::approxOp.apply
 openA -hard-> approxOp::approxOp.dirac_apply_nonneg
 openA -hard-> approxOp::approxOp.eq_ofReal_of_finite
+openA -hard-> approxOp::approxOp.finset_sum_ofReal
 openA -hard-> approxOp::approxOp.ge_on_plateau
 openA -hard-> approxOp::approxOp.ge_sum_rawTerm
 openA -hard-> approxOp::approxOp.le_anchorBound
@@ -5622,6 +5701,7 @@ openB -hard-> approxOp
 openB -hard-> approxOp::approxOp.apply
 openB -hard-> approxOp::approxOp.dirac_apply_nonneg
 openB -hard-> approxOp::approxOp.eq_ofReal_of_finite
+openB -hard-> approxOp::approxOp.finset_sum_ofReal
 openB -hard-> approxOp::approxOp.ge_on_plateau
 openB -hard-> approxOp::approxOp.ge_sum_rawTerm
 openB -hard-> approxOp::approxOp.le_anchorBound
@@ -5839,6 +5919,7 @@ preimageUpperScottOpen -hard-> approxOp
 preimageUpperScottOpen -hard-> approxOp::approxOp.apply
 preimageUpperScottOpen -hard-> approxOp::approxOp.dirac_apply_nonneg
 preimageUpperScottOpen -hard-> approxOp::approxOp.eq_ofReal_of_finite
+preimageUpperScottOpen -hard-> approxOp::approxOp.finset_sum_ofReal
 preimageUpperScottOpen -hard-> approxOp::approxOp.ge_on_plateau
 preimageUpperScottOpen -hard-> approxOp::approxOp.ge_sum_rawTerm
 preimageUpperScottOpen -hard-> approxOp::approxOp.le_anchorBound
@@ -5978,6 +6059,7 @@ profile -hard-> approxOp
 profile -hard-> approxOp::approxOp.apply
 profile -hard-> approxOp::approxOp.dirac_apply_nonneg
 profile -hard-> approxOp::approxOp.eq_ofReal_of_finite
+profile -hard-> approxOp::approxOp.finset_sum_ofReal
 profile -hard-> approxOp::approxOp.ge_on_plateau
 profile -hard-> approxOp::approxOp.ge_sum_rawTerm
 profile -hard-> approxOp::approxOp.le_anchorBound
@@ -6152,6 +6234,7 @@ profileRange -hard-> approxOp
 profileRange -hard-> approxOp::approxOp.apply
 profileRange -hard-> approxOp::approxOp.dirac_apply_nonneg
 profileRange -hard-> approxOp::approxOp.eq_ofReal_of_finite
+profileRange -hard-> approxOp::approxOp.finset_sum_ofReal
 profileRange -hard-> approxOp::approxOp.ge_on_plateau
 profileRange -hard-> approxOp::approxOp.ge_sum_rawTerm
 profileRange -hard-> approxOp::approxOp.le_anchorBound
@@ -6296,6 +6379,7 @@ profileRep -hard-> approxOp
 profileRep -hard-> approxOp::approxOp.apply
 profileRep -hard-> approxOp::approxOp.dirac_apply_nonneg
 profileRep -hard-> approxOp::approxOp.eq_ofReal_of_finite
+profileRep -hard-> approxOp::approxOp.finset_sum_ofReal
 profileRep -hard-> approxOp::approxOp.ge_on_plateau
 profileRep -hard-> approxOp::approxOp.ge_sum_rawTerm
 profileRep -hard-> approxOp::approxOp.le_anchorBound
@@ -6404,6 +6488,7 @@ psiBuf -hard-> approxOp
 psiBuf -hard-> approxOp::approxOp.apply
 psiBuf -hard-> approxOp::approxOp.dirac_apply_nonneg
 psiBuf -hard-> approxOp::approxOp.eq_ofReal_of_finite
+psiBuf -hard-> approxOp::approxOp.finset_sum_ofReal
 psiBuf -hard-> approxOp::approxOp.ge_on_plateau
 psiBuf -hard-> approxOp::approxOp.ge_sum_rawTerm
 psiBuf -hard-> approxOp::approxOp.le_anchorBound
@@ -6439,6 +6524,7 @@ psiBuf -hard-> sqFamily::sqFamily.fs
 psiBuf -hard-> sqFamily::sqFamily.isLUB
 psiBuf -hard-> sqFamily::sqFamily.nonempty
 psiBuf::TentParams.zero_le_a_vanishes -hard-> psiBuf
+psiBuf::psiBuf.bound -uses-> approxOp::approxOp.eq_ofReal_of_finite
 psiBuf::psiBuf.bound -uses-> kappa::kappa.le_linear
 psiBuf::psiBuf.bound -uses-> kappa::kappa.nonneg
 psiBuf::psiBuf.bound -hard-> psiBuf
@@ -6499,6 +6585,7 @@ psiReal -hard-> approxOp
 psiReal -hard-> approxOp::approxOp.apply
 psiReal -hard-> approxOp::approxOp.dirac_apply_nonneg
 psiReal -hard-> approxOp::approxOp.eq_ofReal_of_finite
+psiReal -hard-> approxOp::approxOp.finset_sum_ofReal
 psiReal -hard-> approxOp::approxOp.ge_on_plateau
 psiReal -hard-> approxOp::approxOp.ge_sum_rawTerm
 psiReal -hard-> approxOp::approxOp.le_anchorBound
@@ -6640,6 +6727,7 @@ pushforward -hard-> approxOp
 pushforward -hard-> approxOp::approxOp.apply
 pushforward -hard-> approxOp::approxOp.dirac_apply_nonneg
 pushforward -hard-> approxOp::approxOp.eq_ofReal_of_finite
+pushforward -hard-> approxOp::approxOp.finset_sum_ofReal
 pushforward -hard-> approxOp::approxOp.ge_on_plateau
 pushforward -hard-> approxOp::approxOp.ge_sum_rawTerm
 pushforward -hard-> approxOp::approxOp.le_anchorBound
@@ -6657,6 +6745,9 @@ pushforward -hard-> cellC::openA.preimage_inter_eq_B
 pushforward -hard-> cellC::openA.sdiff_B_eq_C
 pushforward -hard-> cellC::openA.subset_B_of_ssubset
 pushforward -hard-> cellPushReal
+pushforward -hard-> cellPushReal::cellPushReal.le_mass_mul_ind
+pushforward -hard-> cellPushReal::cellPushReal.nonneg
+pushforward -hard-> cellPushReal::cellPushReal.pushforward_eq_ofReal
 pushforward -hard-> cellVal
 pushforward -hard-> cellVal::anchor_dom
 pushforward -hard-> cellVal::cellVal.le_A
@@ -6769,6 +6860,7 @@ rawCoeff -hard-> approxOp
 rawCoeff -hard-> approxOp::approxOp.apply
 rawCoeff -hard-> approxOp::approxOp.dirac_apply_nonneg
 rawCoeff -hard-> approxOp::approxOp.eq_ofReal_of_finite
+rawCoeff -hard-> approxOp::approxOp.finset_sum_ofReal
 rawCoeff -hard-> approxOp::approxOp.ge_on_plateau
 rawCoeff -hard-> approxOp::approxOp.ge_sum_rawTerm
 rawCoeff -hard-> approxOp::approxOp.le_anchorBound
@@ -6846,6 +6938,7 @@ rawTerm -hard-> approxOp
 rawTerm -hard-> approxOp::approxOp.apply
 rawTerm -hard-> approxOp::approxOp.dirac_apply_nonneg
 rawTerm -hard-> approxOp::approxOp.eq_ofReal_of_finite
+rawTerm -hard-> approxOp::approxOp.finset_sum_ofReal
 rawTerm -hard-> approxOp::approxOp.ge_on_plateau
 rawTerm -hard-> approxOp::approxOp.ge_sum_rawTerm
 rawTerm -hard-> approxOp::approxOp.le_anchorBound
@@ -6865,6 +6958,7 @@ rawTerm -hard-> sqFamily::sqFamily.dominated_pair
 rawTerm -hard-> sqFamily::sqFamily.fs
 rawTerm -hard-> sqFamily::sqFamily.isLUB
 rawTerm -hard-> sqFamily::sqFamily.nonempty
+rawTerm::rawTerm.apply_of_lt_K -uses-> approxOp::approxOp.eq_ofReal_of_finite
 rawTerm::rawTerm.apply_of_lt_K -uses-> approxOp::approxOp.ge_on_plateau
 rawTerm::rawTerm.apply_of_lt_K -hard-> rawTerm
 rawTerm::rawTerm.le_anchor -uses-> approxOp::approxOp.le_anchorBound
@@ -6990,6 +7084,7 @@ wPlus -hard-> approxOp
 wPlus -hard-> approxOp::approxOp.apply
 wPlus -hard-> approxOp::approxOp.dirac_apply_nonneg
 wPlus -hard-> approxOp::approxOp.eq_ofReal_of_finite
+wPlus -hard-> approxOp::approxOp.finset_sum_ofReal
 wPlus -hard-> approxOp::approxOp.ge_on_plateau
 wPlus -hard-> approxOp::approxOp.ge_sum_rawTerm
 wPlus -hard-> approxOp::approxOp.le_anchorBound
@@ -7113,6 +7208,7 @@ wPlusReal -hard-> approxOp
 wPlusReal -hard-> approxOp::approxOp.apply
 wPlusReal -hard-> approxOp::approxOp.dirac_apply_nonneg
 wPlusReal -hard-> approxOp::approxOp.eq_ofReal_of_finite
+wPlusReal -hard-> approxOp::approxOp.finset_sum_ofReal
 wPlusReal -hard-> approxOp::approxOp.ge_on_plateau
 wPlusReal -hard-> approxOp::approxOp.ge_sum_rawTerm
 wPlusReal -hard-> approxOp::approxOp.le_anchorBound
@@ -7303,6 +7399,7 @@ wTent -hard-> approxOp
 wTent -hard-> approxOp::approxOp.apply
 wTent -hard-> approxOp::approxOp.dirac_apply_nonneg
 wTent -hard-> approxOp::approxOp.eq_ofReal_of_finite
+wTent -hard-> approxOp::approxOp.finset_sum_ofReal
 wTent -hard-> approxOp::approxOp.ge_on_plateau
 wTent -hard-> approxOp::approxOp.ge_sum_rawTerm
 wTent -hard-> approxOp::approxOp.le_anchorBound
@@ -7350,9 +7447,12 @@ wTent::wTent.continuous -uses-> psiBuf::psiBuf.continuous
 wTent::wTent.continuous -hard-> wTent
 wTent::wTent.eq_one_on_plateau -uses-> approxOp::approxOp.ge_on_plateau
 wTent::wTent.eq_one_on_plateau -hard-> wTent
+wTent::wTent.eq_zero_of_ofReal_K_le -uses-> approxOp::approxOp.eq_ofReal_of_finite
+wTent::wTent.eq_zero_of_ofReal_K_le -hard-> wTent
 wTent::wTent.le_one -uses-> rawCoeff::rawCoeff.le_beta
 wTent::wTent.le_one -hard-> wTent
 wTent::wTent.nonneg -uses-> anchorCoeff::anchorCoeff.nonneg
+wTent::wTent.nonneg -uses-> approxOp::approxOp.eq_ofReal_of_finite
 wTent::wTent.nonneg -uses-> eta::eta.nonneg
 wTent::wTent.nonneg -uses-> kappa::kappa.nonneg
 wTent::wTent.nonneg -uses-> rawCoeff::rawCoeff.nonneg
@@ -7428,6 +7528,7 @@ wTentReal -hard-> approxOp
 wTentReal -hard-> approxOp::approxOp.apply
 wTentReal -hard-> approxOp::approxOp.dirac_apply_nonneg
 wTentReal -hard-> approxOp::approxOp.eq_ofReal_of_finite
+wTentReal -hard-> approxOp::approxOp.finset_sum_ofReal
 wTentReal -hard-> approxOp::approxOp.ge_on_plateau
 wTentReal -hard-> approxOp::approxOp.ge_sum_rawTerm
 wTentReal -hard-> approxOp::approxOp.le_anchorBound
@@ -7481,6 +7582,7 @@ wTentReal -hard-> wTent
 wTentReal -hard-> wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0
 wTentReal -hard-> wTent::wTent.continuous
 wTentReal -hard-> wTent::wTent.eq_one_on_plateau
+wTentReal -hard-> wTent::wTent.eq_zero_of_ofReal_K_le
 wTentReal -hard-> wTent::wTent.le_one
 wTentReal -hard-> wTent::wTent.nonneg
 wTentReal::wTentReal.a1_le_K0 -hard-> wTentReal
@@ -7515,6 +7617,7 @@ wTentReal::wTentReal.eq_wPlus_of_le_K0 -uses-> wTentReal::wTentReal.mono_on_Iic_
 wTentReal::wTentReal.eq_zero_of_K_le -uses-> FPlus::FPlus.cross_transport_comp
 wTentReal::wTentReal.eq_zero_of_K_le -uses-> psiBuf::psiBuf.self_taper_comp
 wTentReal::wTentReal.eq_zero_of_K_le -uses-> psiReal::psiReal.self_taper
+wTentReal::wTentReal.eq_zero_of_K_le -uses-> wTent::wTent.eq_zero_of_ofReal_K_le
 wTentReal::wTentReal.eq_zero_of_K_le -hard-> wTentReal
 wTentReal::wTentReal.eq_zero_of_K_le -uses-> wTentReal::wTentReal.antitone_on_Ici_K0
 wTentReal::wTentReal.eq_zero_of_le_a -uses-> FPlusReal::FPlusReal.eq_zero_of_le_a

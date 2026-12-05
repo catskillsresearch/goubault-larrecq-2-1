@@ -44,7 +44,17 @@ private theorem clamp_eq_toReal_of_le_ofReal_K0 (p : TentParams) {r : ℝ≥0∞
     exact absurd (lt_of_le_of_lt h2 ENNReal.ofReal_lt_top) (lt_irrefl _)
   · rw [min_eq_left hrK]
 
-/-- **Subgoal** (wTent): unit value on the plateau `a₁ ≤ r ≤ K₀`. -/
+/-- **Subgoal** (wTent): vanishes above the cutoff `K` on lifts. -/
+theorem eq_zero_of_ofReal_K_le (p : TentParams) {r : ℝ≥0∞} (hr : ENNReal.ofReal p.K ≤ r) :
+    wTent p r = 0 := by
+  rcases eq_top_or_lt_top r with htop | hlt
+  · rw [htop]
+    unfold wTent clamp
+    rw [min_top_left, ENNReal.toReal_ofReal (le_of_lt p.K_pos), wTentReal.eq_zero_of_K_le p le_rfl]
+  · unfold wTent clamp
+    have hmin : min r (ENNReal.ofReal p.K) = ENNReal.ofReal p.K := min_eq_right hr
+    rw [hmin, ENNReal.toReal_ofReal (le_of_lt p.K_pos), wTentReal.eq_zero_of_K_le p le_rfl]
+
 theorem eq_one_on_plateau (p : TentParams) {r : ℝ≥0∞}
     (h1 : ENNReal.ofReal p.a1 ≤ r) (h2 : r ≤ ENNReal.ofReal p.K0) : wTent p r = 1 := by
   have hlt : r < ⊤ := lt_of_le_of_lt h2 ENNReal.ofReal_lt_top

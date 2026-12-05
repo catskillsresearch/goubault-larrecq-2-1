@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05T07:08:44Z",
+ "updated": "2026-12-05T07:19:38Z",
  "paper": "A. Ananova and R. Cont, A pathwise Ito formula for weakly differentiable functions, arXiv:2608.07365v2",
  "sorryCount": 42,
  "counts": {
-  "open": 7,
-  "blocked": 44,
-  "provisional": 8,
-  "done": 304
+  "open": 1,
+  "blocked": 51,
+  "provisional": 17,
+  "done": 301
  },
  "goalCounts": {
   "open": 0,
-  "blocked": 11,
-  "provisional": 1,
-  "done": 57
+  "blocked": 12,
+  "provisional": 2,
+  "done": 55
  },
  "subgoalCounts": {
-  "open": 7,
-  "blocked": 33,
-  "provisional": 7,
-  "done": 247
+  "open": 1,
+  "blocked": 39,
+  "provisional": 15,
+  "done": 246
  },
  "untagged": [
   "Component1::batch_reaching_list",
@@ -88,6 +88,7 @@
   "activeProfiles::activeProfiles.mem_iff",
   "anchor::cell_dom_aux",
   "anchor::upper_dom_aux",
+  "approxOp::approxOp.finset_sum_ofReal",
   "approxOp::approxOp.mono",
   "approxOp::approxOp.mono_atom_add",
   "approxOp::approxOp.mono_of_simple_wayBelow",
@@ -97,6 +98,7 @@
   "clamp::clamp.clamp_eq_of_ofReal_le",
   "clamp::clamp.min_ofReal_ne_top",
   "clamp::clamp.nonneg",
+  "indReal::indReal.nonneg",
   "psiReal::psiReal.eq_cap_of_K_le",
   "psiReal::psiReal.eq_of_Icc",
   "psiReal::psiReal.eq_zero_of_le_K0",
@@ -121,6 +123,7 @@
   "wPlusReal::wPlusReal.min_a1",
   "wPlusReal::wPlusReal.nonneg",
   "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
+  "wTent::wTent.eq_one_on_plateau",
   "wTent::wTent.le_one",
   "wTent::wTent.nonneg",
   "wTentReal::wTentReal.a1_le_K0",
@@ -235,6 +238,8 @@
     "Component1::component1_square_saturation",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -320,6 +325,8 @@
    "blockers": [
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -423,6 +430,8 @@
    "blockers": [
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily",
@@ -521,6 +530,8 @@
     "Component2::upper_union_A_subset_of_anchors_mem",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -608,6 +619,8 @@
     "Component1",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -695,6 +708,8 @@
     "Component1",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -781,6 +796,8 @@
     "Component1",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -884,6 +901,8 @@
     "Component3::upper_erase_minimal_props",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -975,6 +994,8 @@
     "Component2",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -1081,6 +1102,8 @@
     "Component2",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -1171,6 +1194,8 @@
     "Component2",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -1263,6 +1288,8 @@
     "Component2",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -1371,6 +1398,8 @@
     "Component2",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -1479,6 +1508,8 @@
     "Component2",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -1594,6 +1625,8 @@
     "Component5::roundGrid_spec",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -1685,6 +1718,8 @@
     "Component3",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -1792,6 +1827,8 @@
     "Component3",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -1903,6 +1940,8 @@
     "Component3",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2013,6 +2052,8 @@
     "Component3",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2145,6 +2186,8 @@
     "Component6::upward_move_updates_ssubset",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2238,6 +2281,8 @@
     "Component5",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2347,6 +2392,8 @@
     "Component5",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2456,6 +2503,8 @@
     "Component5",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2567,6 +2616,8 @@
     "Component5",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2678,6 +2729,8 @@
     "Component5",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2787,6 +2840,8 @@
     "Component5",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -2898,6 +2953,8 @@
     "Component5",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -3007,6 +3064,8 @@
     "Component5",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -3116,6 +3175,8 @@
     "Component5",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -3238,6 +3299,8 @@
     "Component7::single_fs_pushforward_reach",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -3333,6 +3396,8 @@
     "Component6",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -3445,6 +3510,8 @@
     "Component6",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -3558,6 +3625,8 @@
     "Component6",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -3669,6 +3738,8 @@
     "Component6",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -3780,6 +3851,8 @@
     "Component6",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -6765,6 +6838,8 @@
     "Main::prob_retract_of_subprob",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -6862,6 +6937,8 @@
     "Component7",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -6975,6 +7052,8 @@
     "Component7",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -7088,6 +7167,8 @@
     "Component7",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -7201,6 +7282,8 @@
     "Component7",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -7314,6 +7397,8 @@
     "Component7",
     "Misc",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -7414,6 +7499,8 @@
    "blockers": [
     "Misc::mul_log_div_le_sub",
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -7498,6 +7585,8 @@
    ],
    "blockers": [
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily"
@@ -10004,9 +10093,8 @@
    "sectionTitle": "Approximating operator Q",
    "paper": "approximating operator Q (Component 5)",
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 7,
+   "sorryCount": 6,
    "holes": [
-    "eq_ofReal_of_finite",
     "mono",
     "mono_simple",
     "mono_atom_add",
@@ -10016,8 +10104,8 @@
    ],
    "declKinds": {
     "def": 1,
-    "lemma": 1,
-    "theorem": 12
+    "theorem": 13,
+    "lemma": 1
    },
    "paperGoal": true,
    "verified": false,
@@ -10048,6 +10136,7 @@
     "approxOp::approxOp.apply",
     "approxOp::approxOp.dirac_apply_nonneg",
     "approxOp::approxOp.eq_ofReal_of_finite",
+    "approxOp::approxOp.finset_sum_ofReal",
     "approxOp::approxOp.ge_on_plateau",
     "approxOp::approxOp.ge_sum_rawTerm",
     "approxOp::approxOp.le_anchorBound",
@@ -10085,15 +10174,23 @@
     "wTentReal"
    ],
    "blockers": [
+    "approxOp::approxOp.apply",
+    "approxOp::approxOp.dirac_apply_nonneg",
     "approxOp::approxOp.eq_ofReal_of_finite",
+    "approxOp::approxOp.finset_sum_ofReal",
+    "approxOp::approxOp.ge_on_plateau",
+    "approxOp::approxOp.ge_sum_rawTerm",
+    "approxOp::approxOp.le_anchorBound",
+    "approxOp::approxOp.le_capacity",
     "approxOp::approxOp.mono",
     "approxOp::approxOp.mono_atom_add",
     "approxOp::approxOp.mono_of_simple_wayBelow",
     "approxOp::approxOp.mono_simple",
     "approxOp::approxOp.mono_upward_move",
-    "approxOp::approxOp.tendsto_along_directed"
+    "approxOp::approxOp.tendsto_along_directed",
+    "approxOpReal"
    ],
-   "detail": "7 sorry: eq_ofReal_of_finite, mono, mono_simple, mono_atom_add, mono_upward_move, mono_of_simple_wayBelow, tendsto_along_directed"
+   "detail": "6 sorry: mono, mono_simple, mono_atom_add, mono_upward_move, mono_of_simple_wayBelow, tendsto_along_directed"
   },
   {
    "id": "approxOp::approxOp.apply",
@@ -10113,7 +10210,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): evaluation formula (passs1 `approxOp_apply`).",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContValuation::ContValuation.finsetSum_apply",
@@ -10165,8 +10262,10 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.apply — subgoal of approxOp (in approxOp)"
+   "blockers": [
+    "approxOpReal"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.apply — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.dirac_apply_nonneg",
@@ -10186,7 +10285,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): Dirac evaluation is nonnegative.",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10235,8 +10334,10 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.dirac_apply_nonneg — subgoal of approxOp (in approxOp)"
+   "blockers": [
+    "approxOpReal"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.dirac_apply_nonneg — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.eq_ofReal_of_finite",
@@ -10248,17 +10349,101 @@
    "parentGoal": "approxOp",
    "tagged": true,
    "file": "GoubaultLarrecq21/approxOp.lean",
-   "sorryCount": 1,
-   "holes": [
-    "approxOp.eq_ofReal_of_finite"
-   ],
+   "sorryCount": 0,
+   "holes": [],
    "declKinds": {
     "theorem": 1
    },
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): finite-real formula (passs1 `approxOp_eq_ofReal_of_finite`).",
-   "status": "open",
+   "status": "provisional",
+   "deps": [
+    "ContValuation",
+    "ContinuousDcpo",
+    "Dcpo",
+    "DirectedHelpers",
+    "FPlus",
+    "FPlus::FPlus.bound",
+    "FPlusReal",
+    "IsFSDomain",
+    "IsFinitelySeparated",
+    "IsSimpleValuation",
+    "ProbValuation",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "SubprobSet",
+    "SubprobValuation",
+    "TentParams",
+    "WPlusReal",
+    "WayBelow",
+    "anchor",
+    "anchorBound",
+    "anchorCoeff",
+    "approxOp::approxOp.apply",
+    "approxOp::approxOp.finset_sum_ofReal",
+    "approxOpReal",
+    "cellC",
+    "cellPushReal::cellPushReal.nonneg",
+    "cellPushReal::cellPushReal.pushforward_eq_ofReal",
+    "cellVal",
+    "clamp",
+    "coeffMax",
+    "component3PushforwardSum",
+    "diffVal",
+    "dirac",
+    "eta",
+    "eta::eta.one_sub_pos",
+    "indReal::indReal.dirac_apply_eq",
+    "indReal::indReal.nonneg",
+    "kappa",
+    "openA",
+    "openB",
+    "preimageUpperScottOpen",
+    "profile",
+    "profileRange",
+    "profileRep",
+    "psiBuf",
+    "psiBuf::psiBuf.bound",
+    "psiReal",
+    "pushforward",
+    "rawCoeff",
+    "rawTerm",
+    "rawTerm::rawTerm.apply_of_lt_K",
+    "wPlus",
+    "wPlusReal",
+    "wTent",
+    "wTent::wTent.eq_zero_of_ofReal_K_le",
+    "wTent::wTent.nonneg",
+    "wTentReal"
+   ],
+   "blockers": [
+    "approxOp::approxOp.apply",
+    "approxOp::approxOp.finset_sum_ofReal",
+    "approxOpReal"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.eq_ofReal_of_finite — subgoal of approxOp (in approxOp)"
+  },
+  {
+   "id": "approxOp::approxOp.finset_sum_ofReal",
+   "label": "finset_sum_ofReal",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of approximating operator Q (Component 5)",
+   "parentGoal": "approxOp",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/approxOp.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10307,26 +10492,10 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "sorry: approxOp.eq_ofReal_of_finite — subgoal of approxOp (in approxOp)",
-   "difficulty": {
-    "score": 56.0,
-    "tier": "T4",
-    "tierName": "hard",
-    "reason": "96 tokens; 0 binders; cites 0; heavy: approxOp",
-    "features": {
-     "tokens": 96,
-     "binders": 0,
-     "uses": 0,
-     "deep": 0,
-     "heavy": [
-      "approxOp"
-     ],
-     "cite": false,
-     "assembly": false,
-     "light": false
-    }
-   }
+   "blockers": [
+    "approxOpReal"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.finset_sum_ofReal — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "approxOp::approxOp.ge_on_plateau",
@@ -10346,7 +10515,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): plateau lower bound (passs1 `approxOp_ge_on_plateau`).",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10401,8 +10570,12 @@
     "wTent::wTent.eq_one_on_plateau",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.ge_on_plateau — subgoal of approxOp (in approxOp)"
+   "blockers": [
+    "approxOp::approxOp.apply",
+    "approxOp::approxOp.ge_sum_rawTerm",
+    "approxOpReal"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.ge_on_plateau — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.ge_sum_rawTerm",
@@ -10422,7 +10595,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): raw terms sum below `Q` (passs1 `approxOp_ge_sum_rawTerm`).",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10473,8 +10646,12 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.ge_sum_rawTerm — subgoal of approxOp (in approxOp)"
+   "blockers": [
+    "approxOp::approxOp.apply",
+    "approxOp::approxOp.dirac_apply_nonneg",
+    "approxOpReal"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.ge_sum_rawTerm — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.le_anchorBound",
@@ -10494,7 +10671,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): `Q(μ) ≤ τ(μ)` (passs1 `approxOp_le_anchorBound`).",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContValuation::ContValuation.finsetSum_apply",
@@ -10547,8 +10724,10 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.le_anchorBound — subgoal of approxOp (in approxOp)"
+   "blockers": [
+    "approxOpReal"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.le_anchorBound — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.le_capacity",
@@ -10568,7 +10747,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "**Subgoal** (approxOp): capacity bound (passs1 `approxOp_le_capacity`).",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10619,8 +10798,11 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
-   "detail": "proved: approxOp.le_capacity — subgoal of approxOp (in approxOp)"
+   "blockers": [
+    "approxOp::approxOp.le_anchorBound",
+    "approxOpReal"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · proved: approxOp.le_capacity — subgoal of approxOp (in approxOp)"
   },
   {
    "id": "approxOp::approxOp.mono",
@@ -10642,7 +10824,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "open",
+   "status": "blocked",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10698,7 +10880,9 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
+   "blockers": [
+    "approxOpReal"
+   ],
    "detail": "sorry: approxOp.mono — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 69.5,
@@ -10739,7 +10923,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "open",
+   "status": "blocked",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10788,7 +10972,9 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
+   "blockers": [
+    "approxOpReal"
+   ],
    "detail": "sorry: approxOp.mono_atom_add — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 62.8,
@@ -10829,7 +11015,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "open",
+   "status": "blocked",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10878,7 +11064,9 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
+   "blockers": [
+    "approxOpReal"
+   ],
    "detail": "sorry: approxOp.mono_of_simple_wayBelow — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 53.7,
@@ -10919,7 +11107,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "open",
+   "status": "blocked",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -10968,7 +11156,9 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
+   "blockers": [
+    "approxOpReal"
+   ],
    "detail": "sorry: approxOp.mono_simple — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 54.8,
@@ -11009,7 +11199,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "open",
+   "status": "blocked",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11058,7 +11248,9 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
+   "blockers": [
+    "approxOpReal"
+   ],
    "detail": "sorry: approxOp.mono_upward_move — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 66.2,
@@ -11099,7 +11291,7 @@
    "paperGoal": false,
    "verified": true,
    "doc": "",
-   "status": "open",
+   "status": "blocked",
    "deps": [
     "ContValuation",
     "ContinuousDcpo",
@@ -11148,7 +11340,9 @@
     "wTent",
     "wTentReal"
    ],
-   "blockers": [],
+   "blockers": [
+    "approxOpReal"
+   ],
    "detail": "sorry: approxOp.tendsto_along_directed — subgoal of approximating operator Q (Component 5) (in approxOp) [UNTAGGED: add **Subgoal** (…) to its docstring]",
    "difficulty": {
     "score": 59.0,
@@ -11184,7 +11378,7 @@
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
-   "status": "done",
+   "status": "provisional",
    "deps": [
     "ContValuation",
     "Dcpo",
@@ -11198,8 +11392,10 @@
     "psiBuf",
     "wTent"
    ],
-   "blockers": [],
-   "detail": "Verified (builds, no sorry)."
+   "blockers": [
+    "cellPushReal"
+   ],
+   "detail": "PROVISIONAL (no sorry of its own; waiting on dependencies) · Verified (builds, no sorry)."
   },
   {
    "id": "cellC",
@@ -11483,14 +11679,104 @@
    "sectionTitle": "Approximating operator Q",
    "paper": null,
    "file": "GoubaultLarrecq21/cellPushReal.lean",
-   "sorryCount": 0,
-   "holes": [],
+   "sorryCount": 1,
+   "holes": [
+    "le_mass_mul_ind"
+   ],
    "declKinds": {
-    "def": 1
+    "def": 1,
+    "theorem": 3
    },
    "paperGoal": false,
    "verified": true,
    "kind": "goal",
+   "status": "blocked",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellPushReal::cellPushReal.le_mass_mul_ind",
+    "cellPushReal::cellPushReal.nonneg",
+    "cellPushReal::cellPushReal.pushforward_eq_ofReal",
+    "cellVal",
+    "indReal",
+    "pushforward"
+   ],
+   "blockers": [
+    "cellPushReal::cellPushReal.le_mass_mul_ind"
+   ],
+   "detail": "1 sorry: le_mass_mul_ind"
+  },
+  {
+   "id": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "label": "le_mass_mul_ind",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of cellPushReal",
+   "parentGoal": "cellPushReal",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/cellPushReal.lean",
+   "sorryCount": 1,
+   "holes": [
+    "cellPushReal.le_mass_mul_ind"
+   ],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (cellPushReal): domination by `r_V · 1_{h_V ∈ U}` (passs1 `cellPushReal_bounds`).",
+   "status": "open",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellVal",
+    "indReal",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "sorry: cellPushReal.le_mass_mul_ind — subgoal of cellPushReal (in cellPushReal)",
+   "difficulty": {
+    "score": 26.0,
+    "tier": "T2",
+    "tierName": "easy",
+    "reason": "96 tokens; 0 binders; cites 0",
+    "features": {
+     "tokens": 96,
+     "binders": 0,
+     "uses": 0,
+     "deep": 0,
+     "heavy": [],
+     "cite": false,
+     "assembly": false,
+     "light": false
+    }
+   }
+  },
+  {
+   "id": "cellPushReal::cellPushReal.nonneg",
+   "label": "nonneg",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of cellPushReal",
+   "parentGoal": "cellPushReal",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/cellPushReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (cellPushReal): nonnegativity when `μ(univ) < ⊤`.",
    "status": "done",
    "deps": [
     "ContValuation",
@@ -11499,10 +11785,45 @@
     "ScottContinuous",
     "ScottOpen",
     "cellVal",
+    "indReal",
+    "indReal::indReal.nonneg",
     "pushforward"
    ],
    "blockers": [],
-   "detail": "Verified (builds, no sorry)."
+   "detail": "proved: cellPushReal.nonneg — subgoal of cellPushReal (in cellPushReal)"
+  },
+  {
+   "id": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
+   "label": "pushforward_eq_ofReal",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of cellPushReal",
+   "parentGoal": "cellPushReal",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/cellPushReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (cellPushReal): matches pushforward mass when `μ(A_V) < ⊤`.",
+   "status": "done",
+   "deps": [
+    "ContValuation",
+    "Dcpo",
+    "ProfileData",
+    "ScottContinuous",
+    "ScottOpen",
+    "cellVal",
+    "cellVal::cellVal.le_A",
+    "indReal",
+    "pushforward"
+   ],
+   "blockers": [],
+   "detail": "proved: cellPushReal.pushforward_eq_ofReal — subgoal of cellPushReal (in cellPushReal)"
   },
   {
    "id": "cellVal",
@@ -13335,7 +13656,8 @@
    "sorryCount": 0,
    "holes": [],
    "declKinds": {
-    "def": 1
+    "def": 1,
+    "theorem": 2
    },
    "paperGoal": false,
    "verified": true,
@@ -13343,10 +13665,67 @@
    "status": "done",
    "deps": [
     "Dcpo",
-    "ScottOpen"
+    "ScottOpen",
+    "dirac",
+    "indReal::indReal.dirac_apply_eq",
+    "indReal::indReal.nonneg"
    ],
    "blockers": [],
    "detail": "Verified (builds, no sorry)."
+  },
+  {
+   "id": "indReal::indReal.dirac_apply_eq",
+   "label": "dirac_apply_eq",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of indReal",
+   "parentGoal": "indReal",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/indReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (indReal): matches `dirac` on `ℝ≥0∞`.",
+   "status": "done",
+   "deps": [
+    "Dcpo",
+    "ScottOpen",
+    "dirac"
+   ],
+   "blockers": [],
+   "detail": "proved: indReal.dirac_apply_eq — subgoal of indReal (in indReal)"
+  },
+  {
+   "id": "indReal::indReal.nonneg",
+   "label": "nonneg",
+   "kind": "subgoal",
+   "section": "Operator",
+   "sectionTitle": "Approximating operator Q",
+   "paper": "subgoal of indReal",
+   "parentGoal": "indReal",
+   "tagged": false,
+   "file": "GoubaultLarrecq21/indReal.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "",
+   "status": "done",
+   "deps": [
+    "Dcpo",
+    "ScottOpen",
+    "dirac"
+   ],
+   "blockers": [],
+   "detail": "proved: indReal.nonneg — subgoal of indReal (in indReal) [UNTAGGED: add **Subgoal** (…) to its docstring]"
   },
   {
    "id": "kappa",
@@ -15773,6 +16152,8 @@
    ],
    "blockers": [
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal",
     "sqFamily::sqFamily.directed",
@@ -15859,6 +16240,8 @@
    ],
    "blockers": [
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal"
    ],
@@ -15958,6 +16341,8 @@
    ],
    "blockers": [
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal"
    ],
@@ -16057,6 +16442,8 @@
    ],
    "blockers": [
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal"
    ],
@@ -16156,6 +16543,8 @@
    ],
    "blockers": [
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal"
    ],
@@ -16253,6 +16642,8 @@
    ],
    "blockers": [
     "approxOp",
+    "approxOpReal",
+    "cellPushReal",
     "gridMesh",
     "gridVal"
    ],
@@ -16916,7 +17307,7 @@
    "holes": [],
    "declKinds": {
     "def": 1,
-    "theorem": 5
+    "theorem": 6
    },
    "paperGoal": false,
    "verified": true,
@@ -16928,6 +17319,7 @@
     "wTent::wTent.clamp_eq_toReal_of_le_ofReal_K0",
     "wTent::wTent.continuous",
     "wTent::wTent.eq_one_on_plateau",
+    "wTent::wTent.eq_zero_of_ofReal_K_le",
     "wTent::wTent.le_one",
     "wTent::wTent.nonneg",
     "wTentReal"
@@ -17001,7 +17393,7 @@
    "sectionTitle": "Logarithmic tent & buffers",
    "paper": "subgoal of wTent",
    "parentGoal": "wTent",
-   "tagged": true,
+   "tagged": false,
    "file": "GoubaultLarrecq21/wTent.lean",
    "sorryCount": 0,
    "holes": [],
@@ -17010,7 +17402,7 @@
    },
    "paperGoal": false,
    "verified": true,
-   "doc": "**Subgoal** (wTent): unit value on the plateau `a₁ ≤ r ≤ K₀`.",
+   "doc": "",
    "status": "done",
    "deps": [
     "TentParams",
@@ -17020,7 +17412,35 @@
     "wTentReal::wTentReal.eq_one_of_mem_plateau"
    ],
    "blockers": [],
-   "detail": "proved: wTent.eq_one_on_plateau — subgoal of wTent (in wTent)"
+   "detail": "proved: wTent.eq_one_on_plateau — subgoal of wTent (in wTent) [UNTAGGED: add **Subgoal** (…) to its docstring]"
+  },
+  {
+   "id": "wTent::wTent.eq_zero_of_ofReal_K_le",
+   "label": "eq_zero_of_ofReal_K_le",
+   "kind": "subgoal",
+   "section": "Tent",
+   "sectionTitle": "Logarithmic tent & buffers",
+   "paper": "subgoal of wTent",
+   "parentGoal": "wTent",
+   "tagged": true,
+   "file": "GoubaultLarrecq21/wTent.lean",
+   "sorryCount": 0,
+   "holes": [],
+   "declKinds": {
+    "theorem": 1
+   },
+   "paperGoal": false,
+   "verified": true,
+   "doc": "**Subgoal** (wTent): vanishes above the cutoff `K` on lifts.",
+   "status": "done",
+   "deps": [
+    "TentParams",
+    "clamp",
+    "wTentReal",
+    "wTentReal::wTentReal.eq_zero_of_K_le"
+   ],
+   "blockers": [],
+   "detail": "proved: wTent.eq_zero_of_ofReal_K_le — subgoal of wTent (in wTent)"
   },
   {
    "id": "wTent::wTent.le_one",
@@ -19041,6 +19461,11 @@
   },
   {
    "from": "ContValuation",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -19127,6 +19552,21 @@
   {
    "from": "ContValuation",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "cellPushReal::cellPushReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "ContValuation",
+   "to": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
    "kind": "hard"
   },
   {
@@ -20437,6 +20877,11 @@
   {
    "from": "ContinuousDcpo",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "ContinuousDcpo",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -21591,6 +22036,11 @@
   },
   {
    "from": "Dcpo",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -21677,6 +22127,21 @@
   {
    "from": "Dcpo",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "cellPushReal::cellPushReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
    "kind": "hard"
   },
   {
@@ -21877,6 +22342,16 @@
   {
    "from": "Dcpo",
    "to": "indReal",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "indReal::indReal.dirac_apply_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "Dcpo",
+   "to": "indReal::indReal.nonneg",
    "kind": "hard"
   },
   {
@@ -22682,6 +23157,11 @@
   {
    "from": "DirectedHelpers",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "DirectedHelpers",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -23861,6 +24341,11 @@
   },
   {
    "from": "FPlus",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "FPlus",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -24063,6 +24548,11 @@
    "from": "FPlus::FPlus.bound",
    "to": "FPlus",
    "kind": "subgoal"
+  },
+  {
+   "from": "FPlus::FPlus.bound",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
   },
   {
    "from": "FPlus::FPlus.bound",
@@ -24397,6 +24887,11 @@
   {
    "from": "FPlusReal",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "FPlusReal",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -25147,6 +25642,11 @@
   {
    "from": "IsFSDomain",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFSDomain",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -25936,6 +26436,11 @@
   },
   {
    "from": "IsFinitelySeparated",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "IsFinitelySeparated",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -26712,6 +27217,11 @@
   {
    "from": "IsSimpleValuation",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "IsSimpleValuation",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -27996,6 +28506,11 @@
   },
   {
    "from": "ProbValuation",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ProbValuation",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -28676,6 +29191,11 @@
   },
   {
    "from": "ProfileData",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -28732,6 +29252,21 @@
   {
    "from": "ProfileData",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "cellPushReal::cellPushReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "ProfileData",
+   "to": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
    "kind": "hard"
   },
   {
@@ -29536,6 +30071,11 @@
   },
   {
    "from": "ScottContinuous",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -29622,6 +30162,21 @@
   {
    "from": "ScottContinuous",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "cellPushReal::cellPushReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottContinuous",
+   "to": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
    "kind": "hard"
   },
   {
@@ -30631,6 +31186,11 @@
   },
   {
    "from": "ScottOpen",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -30717,6 +31277,21 @@
   {
    "from": "ScottOpen",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "cellPushReal::cellPushReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
    "kind": "hard"
   },
   {
@@ -30917,6 +31492,16 @@
   {
    "from": "ScottOpen",
    "to": "indReal",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "indReal::indReal.dirac_apply_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "ScottOpen",
+   "to": "indReal::indReal.nonneg",
    "kind": "hard"
   },
   {
@@ -31796,6 +32381,11 @@
   },
   {
    "from": "SubprobSet",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobSet",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -32532,6 +33122,11 @@
   {
    "from": "SubprobValuation",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "SubprobValuation",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -33326,6 +33921,11 @@
   },
   {
    "from": "TentParams",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -33722,6 +34322,11 @@
   {
    "from": "TentParams",
    "to": "wTent::wTent.eq_one_on_plateau",
+   "kind": "hard"
+  },
+  {
+   "from": "TentParams",
+   "to": "wTent::wTent.eq_zero_of_ofReal_K_le",
    "kind": "hard"
   },
   {
@@ -34282,6 +34887,11 @@
   {
    "from": "WPlusReal",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "WPlusReal",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -35306,6 +35916,11 @@
   },
   {
    "from": "WayBelow",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "WayBelow",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -36546,6 +37161,11 @@
   },
   {
    "from": "anchor",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "anchor",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -37126,6 +37746,11 @@
   },
   {
    "from": "anchorBound",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "anchorBound",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -37511,6 +38136,11 @@
   },
   {
    "from": "anchorCoeff",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "anchorCoeff",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -37871,6 +38501,11 @@
   },
   {
    "from": "approxOp::approxOp.apply",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
+  },
+  {
+   "from": "approxOp::approxOp.apply",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "uses"
   },
@@ -37893,6 +38528,16 @@
    "from": "approxOp::approxOp.eq_ofReal_of_finite",
    "to": "approxOp",
    "kind": "subgoal"
+  },
+  {
+   "from": "approxOp::approxOp.finset_sum_ofReal",
+   "to": "approxOp",
+   "kind": "subgoal"
+  },
+  {
+   "from": "approxOp::approxOp.finset_sum_ofReal",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
   },
   {
    "from": "approxOp::approxOp.ge_on_plateau",
@@ -38187,6 +38832,11 @@
   {
    "from": "approxOpReal",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "approxOpReal",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -38632,6 +39282,11 @@
   {
    "from": "cellC",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "cellC",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -39180,6 +39835,31 @@
    "kind": "hard"
   },
   {
+   "from": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "to": "cellPushReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "cellPushReal::cellPushReal.nonneg",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
+  },
+  {
+   "from": "cellPushReal::cellPushReal.nonneg",
+   "to": "cellPushReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
+  },
+  {
+   "from": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
+   "to": "cellPushReal",
+   "kind": "subgoal"
+  },
+  {
    "from": "cellVal",
    "to": "Component1",
    "kind": "hard"
@@ -39481,6 +40161,11 @@
   },
   {
    "from": "cellVal",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -39532,6 +40217,21 @@
   {
    "from": "cellVal",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "cellPushReal::cellPushReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "cellVal",
+   "to": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
    "kind": "hard"
   },
   {
@@ -39752,6 +40452,11 @@
   {
    "from": "cellVal::cellVal.le_A",
    "to": "approxOp::approxOp.ge_on_plateau",
+   "kind": "uses"
+  },
+  {
+   "from": "cellVal::cellVal.le_A",
+   "to": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
    "kind": "uses"
   },
   {
@@ -40061,6 +40766,11 @@
   },
   {
    "from": "clamp",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "clamp",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -40297,6 +41007,11 @@
   {
    "from": "clamp",
    "to": "wTent::wTent.eq_one_on_plateau",
+   "kind": "hard"
+  },
+  {
+   "from": "clamp",
+   "to": "wTent::wTent.eq_zero_of_ofReal_K_le",
    "kind": "hard"
   },
   {
@@ -40736,6 +41451,11 @@
   },
   {
    "from": "coeffMax",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "coeffMax",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -40877,6 +41597,11 @@
   {
    "from": "component3PushforwardSum",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "component3PushforwardSum",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -41372,6 +42097,11 @@
   {
    "from": "diffVal",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "diffVal",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -42431,6 +43161,11 @@
   },
   {
    "from": "dirac",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -42612,6 +43347,21 @@
   {
    "from": "dirac",
    "to": "gridVal",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "indReal",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "indReal::indReal.dirac_apply_eq",
+   "kind": "hard"
+  },
+  {
+   "from": "dirac",
+   "to": "indReal::indReal.nonneg",
    "kind": "hard"
   },
   {
@@ -43206,6 +43956,11 @@
   },
   {
    "from": "eta",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "eta",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -43377,6 +44132,11 @@
   {
    "from": "eta::eta.one_sub_pos",
    "to": "anchorBound::anchorBound.le_capacity",
+   "kind": "uses"
+  },
+  {
+   "from": "eta::eta.one_sub_pos",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
    "kind": "uses"
   },
   {
@@ -44166,6 +44926,26 @@
   },
   {
    "from": "indReal",
+   "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "indReal",
+   "to": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "kind": "hard"
+  },
+  {
+   "from": "indReal",
+   "to": "cellPushReal::cellPushReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "indReal",
+   "to": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "indReal",
    "to": "sqFamily",
    "kind": "hard"
   },
@@ -44193,6 +44973,31 @@
    "from": "indReal",
    "to": "sqFamily::sqFamily.nonempty",
    "kind": "hard"
+  },
+  {
+   "from": "indReal::indReal.dirac_apply_eq",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
+  },
+  {
+   "from": "indReal::indReal.dirac_apply_eq",
+   "to": "indReal",
+   "kind": "subgoal"
+  },
+  {
+   "from": "indReal::indReal.nonneg",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
+  },
+  {
+   "from": "indReal::indReal.nonneg",
+   "to": "cellPushReal::cellPushReal.nonneg",
+   "kind": "uses"
+  },
+  {
+   "from": "indReal::indReal.nonneg",
+   "to": "indReal",
+   "kind": "subgoal"
   },
   {
    "from": "kappa",
@@ -44457,6 +45262,11 @@
   {
    "from": "kappa",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "kappa",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -44982,6 +45792,11 @@
   {
    "from": "openA",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "openA",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -45657,6 +46472,11 @@
   {
    "from": "openB",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "openB",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -46746,6 +47566,11 @@
   },
   {
    "from": "preimageUpperScottOpen",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "preimageUpperScottOpen",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -47437,6 +48262,11 @@
   {
    "from": "profile",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "profile",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -48311,6 +49141,11 @@
   },
   {
    "from": "profileRange",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRange",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -49031,6 +49866,11 @@
   },
   {
    "from": "profileRep",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "profileRep",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -49571,6 +50411,11 @@
   },
   {
    "from": "psiBuf",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "psiBuf",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -49743,6 +50588,11 @@
    "from": "psiBuf::TentParams.zero_le_a_vanishes",
    "to": "psiBuf",
    "kind": "subgoal"
+  },
+  {
+   "from": "psiBuf::psiBuf.bound",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
   },
   {
    "from": "psiBuf::psiBuf.bound",
@@ -50042,6 +50892,11 @@
   {
    "from": "psiReal",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "psiReal",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -50751,6 +51606,11 @@
   },
   {
    "from": "pushforward",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -50832,6 +51692,21 @@
   {
    "from": "pushforward",
    "to": "cellPushReal",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "cellPushReal::cellPushReal.nonneg",
+   "kind": "hard"
+  },
+  {
+   "from": "pushforward",
+   "to": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
    "kind": "hard"
   },
   {
@@ -51396,6 +52271,11 @@
   },
   {
    "from": "rawCoeff",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "rawCoeff",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -51781,6 +52661,11 @@
   },
   {
    "from": "rawTerm",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "rawTerm",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -51873,6 +52758,11 @@
    "from": "rawTerm",
    "to": "sqFamily::sqFamily.nonempty",
    "kind": "hard"
+  },
+  {
+   "from": "rawTerm::rawTerm.apply_of_lt_K",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
   },
   {
    "from": "rawTerm::rawTerm.apply_of_lt_K",
@@ -52501,6 +53391,11 @@
   },
   {
    "from": "wPlus",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "wPlus",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -53112,6 +54007,11 @@
   {
    "from": "wPlusReal",
    "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "hard"
+  },
+  {
+   "from": "wPlusReal",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
    "kind": "hard"
   },
   {
@@ -54066,6 +54966,11 @@
   },
   {
    "from": "wTent",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "wTent",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -54300,6 +55205,16 @@
    "kind": "subgoal"
   },
   {
+   "from": "wTent::wTent.eq_zero_of_ofReal_K_le",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
+   "kind": "uses"
+  },
+  {
+   "from": "wTent::wTent.eq_zero_of_ofReal_K_le",
+   "to": "wTent",
+   "kind": "subgoal"
+  },
+  {
    "from": "wTent::wTent.le_one",
    "to": "rawCoeff::rawCoeff.le_beta",
    "kind": "uses"
@@ -54312,6 +55227,11 @@
   {
    "from": "wTent::wTent.nonneg",
    "to": "anchorCoeff::anchorCoeff.nonneg",
+   "kind": "uses"
+  },
+  {
+   "from": "wTent::wTent.nonneg",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite",
    "kind": "uses"
   },
   {
@@ -54691,6 +55611,11 @@
   },
   {
    "from": "wTentReal",
+   "to": "approxOp::approxOp.finset_sum_ofReal",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
    "to": "approxOp::approxOp.ge_on_plateau",
    "kind": "hard"
   },
@@ -54956,6 +55881,11 @@
   },
   {
    "from": "wTentReal",
+   "to": "wTent::wTent.eq_zero_of_ofReal_K_le",
+   "kind": "hard"
+  },
+  {
+   "from": "wTentReal",
    "to": "wTent::wTent.le_one",
    "kind": "hard"
   },
@@ -55122,6 +56052,11 @@
   {
    "from": "wTentReal::wTentReal.eq_zero_of_K_le",
    "to": "psiReal::psiReal.self_taper",
+   "kind": "uses"
+  },
+  {
+   "from": "wTentReal::wTentReal.eq_zero_of_K_le",
+   "to": "wTent::wTent.eq_zero_of_ofReal_K_le",
    "kind": "uses"
   },
   {
@@ -56244,10 +57179,6 @@
    "to": "ContValuation::ContValuation.finsetSum_exists"
   },
   {
-   "from": "ScottOpen",
-   "to": "indReal"
-  },
-  {
    "from": "ScottOpen::ScottOpen.compl_finset_Iic",
    "to": "ScottOpen"
   },
@@ -56565,7 +57496,7 @@
   },
   {
    "from": "anchorBound",
-   "to": "approxOp::approxOp.eq_ofReal_of_finite"
+   "to": "approxOp::approxOp.finset_sum_ofReal"
   },
   {
    "from": "anchorBound",
@@ -56621,6 +57552,10 @@
   },
   {
    "from": "approxOp::approxOp.apply",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite"
+  },
+  {
+   "from": "approxOp::approxOp.apply",
    "to": "approxOp::approxOp.ge_sum_rawTerm"
   },
   {
@@ -56630,6 +57565,10 @@
   {
    "from": "approxOp::approxOp.eq_ofReal_of_finite",
    "to": "approxOp"
+  },
+  {
+   "from": "approxOp::approxOp.finset_sum_ofReal",
+   "to": "approxOp::approxOp.eq_ofReal_of_finite"
   },
   {
    "from": "approxOp::approxOp.ge_on_plateau",
@@ -56681,7 +57620,7 @@
   },
   {
    "from": "approxOpReal",
-   "to": "approxOp::approxOp.eq_ofReal_of_finite"
+   "to": "approxOp::approxOp.finset_sum_ofReal"
   },
   {
    "from": "approxOpReal",
@@ -56740,6 +57679,18 @@
    "to": "approxOpReal"
   },
   {
+   "from": "cellPushReal::cellPushReal.le_mass_mul_ind",
+   "to": "cellPushReal"
+  },
+  {
+   "from": "cellPushReal::cellPushReal.nonneg",
+   "to": "cellPushReal"
+  },
+  {
+   "from": "cellPushReal::cellPushReal.pushforward_eq_ofReal",
+   "to": "cellPushReal"
+  },
+  {
    "from": "cellVal",
    "to": "TentParams::TentParams.K0_pos"
   },
@@ -56761,7 +57712,15 @@
   },
   {
    "from": "cellVal",
-   "to": "cellPushReal"
+   "to": "cellPushReal::cellPushReal.le_mass_mul_ind"
+  },
+  {
+   "from": "cellVal",
+   "to": "cellPushReal::cellPushReal.nonneg"
+  },
+  {
+   "from": "cellVal",
+   "to": "cellPushReal::cellPushReal.pushforward_eq_ofReal"
   },
   {
    "from": "cellVal",
@@ -56802,6 +57761,10 @@
   {
    "from": "clamp",
    "to": "wTent::wTent.continuous"
+  },
+  {
+   "from": "clamp",
+   "to": "wTent::wTent.eq_zero_of_ofReal_K_le"
   },
   {
    "from": "clamp",
@@ -56865,7 +57828,7 @@
   },
   {
    "from": "component3PushforwardSum",
-   "to": "approxOp::approxOp.eq_ofReal_of_finite"
+   "to": "approxOp::approxOp.finset_sum_ofReal"
   },
   {
    "from": "component3PushforwardSum",
@@ -56976,6 +57939,14 @@
    "to": "Dissection::Dissection.wayBelow_subset_of_mem"
   },
   {
+   "from": "dirac",
+   "to": "indReal::indReal.dirac_apply_eq"
+  },
+  {
+   "from": "dirac",
+   "to": "indReal::indReal.nonneg"
+  },
+  {
    "from": "dirac::dirac.apply",
    "to": "dirac::dirac.le_dSup_image"
   },
@@ -57077,7 +58048,23 @@
   },
   {
    "from": "indReal",
-   "to": "approxOpReal"
+   "to": "cellPushReal::cellPushReal.le_mass_mul_ind"
+  },
+  {
+   "from": "indReal",
+   "to": "cellPushReal::cellPushReal.nonneg"
+  },
+  {
+   "from": "indReal",
+   "to": "cellPushReal::cellPushReal.pushforward_eq_ofReal"
+  },
+  {
+   "from": "indReal::indReal.dirac_apply_eq",
+   "to": "indReal"
+  },
+  {
+   "from": "indReal::indReal.nonneg",
+   "to": "indReal"
   },
   {
    "from": "kappa",
@@ -57668,6 +58655,10 @@
    "to": "wTent"
   },
   {
+   "from": "wTent::wTent.eq_zero_of_ofReal_K_le",
+   "to": "wTent"
+  },
+  {
    "from": "wTent::wTent.le_one",
    "to": "wTent"
   },
@@ -57734,6 +58725,10 @@
   {
    "from": "wTentReal",
    "to": "wTent::wTent.continuous"
+  },
+  {
+   "from": "wTentReal",
+   "to": "wTent::wTent.eq_zero_of_ofReal_K_le"
   },
   {
    "from": "wTentReal",
@@ -57831,16 +58826,16 @@
  "difficultyCounts": {
   "open": {
    "T1": 0,
-   "T2": 0,
-   "T3": 2,
-   "T4": 5,
+   "T2": 1,
+   "T3": 0,
+   "T4": 0,
    "T5": 0
   },
   "blocked": {
    "T1": 22,
    "T2": 0,
-   "T3": 6,
-   "T4": 5,
+   "T3": 8,
+   "T4": 9,
    "T5": 0
   }
  }

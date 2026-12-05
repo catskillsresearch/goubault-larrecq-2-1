@@ -67,6 +67,17 @@ noncomputable def approxOp {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f
 
 namespace approxOp
 
+private theorem finset_sum_ofReal {ι} (t : Finset ι) (f : ι → ℝ) (hf : ∀ i ∈ t, 0 ≤ f i) :
+    ∑ i ∈ t, ENNReal.ofReal (f i) = ENNReal.ofReal (∑ i ∈ t, f i) := by
+  classical
+  induction t using Finset.induction with
+  | empty => simp [ENNReal.ofReal_zero]
+  | insert a s ha ih =>
+    have hf' : ∀ i ∈ s, 0 ≤ f i := fun i hi => hf i (Finset.mem_insert_of_mem hi)
+    have hfa : 0 ≤ f a := hf a (Finset.mem_insert_self a s)
+    have hsumm : 0 ≤ ∑ i ∈ s, f i := Finset.sum_nonneg hf'
+    rw [Finset.sum_insert ha, ih hf', ← ENNReal.ofReal_add hfa hsumm, Finset.sum_insert ha]
+
 /-- **Subgoal** (approxOp): Dirac evaluation is nonnegative. -/
 lemma dirac_apply_nonneg {D : Type*} [Dcpo D] (x : D) (U : ScottOpen D) :
     0 ≤ dirac x U := by
@@ -118,7 +129,108 @@ theorem le_capacity {D : Type*} [Dcpo D] [DecidableEq D] {f : D → D} (P : Prof
 theorem eq_ofReal_of_finite {D : Type*} [Dcpo D] {f : D → D} (P : ProfileData f)
     (p : TentParams) (hEta : eta P p < 1 / 2) (hg : ScottContinuous (f ∘ f))
     {μ : ContValuation D} (hfin : μ (ScottOpen.univ D) < ⊤) (U : ScottOpen D) :
-    approxOp P p hg μ U = ENNReal.ofReal ((1 - eta P p) * approxOpReal P p hg μ U) := sorry
+    approxOp P p hg μ U = ENNReal.ofReal ((1 - eta P p) * approxOpReal P p hg μ U) := by
+  classical
+  set τ := 1 - eta P p
+  have hτpos : 0 < τ := eta.one_sub_pos P p hEta
+  have hτ₀ : 0 ≤ τ := le_of_lt hτpos
+  rw [apply]
+  dsimp [approxOpReal]
+  have hcell :
+      ∀ (V : { x // x ∈ P.R }),
+        rawTerm P p hg μ V.1 U + ENNReal.ofReal (kappa P p μ V.1) * dirac (P.h V.1 V.2) U =
+          ENNReal.ofReal (τ * (wTent p (μ (P.A V.1)) * cellPushReal P hg μ V.1 U +
+            psiBuf p (μ (P.A V.1)) * indReal (P.h V.1 V.2) U +
+            (∑ W ∈ P.R.filter (fun W => V.1 ⊂ W), FPlus p (μ (P.A V.1)) (μ (P.A W))) *
+              indReal (P.h V.1 V.2) U)) := by
+    intro V
+    set r := μ (P.A V.1)
+    have hAfin : r < ⊤ :=
+      lt_of_le_of_lt (μ.mono (P.A V.1) (ScottOpen.univ D) fun _ _ => Set.mem_univ _) hfin
+    set w := wTent p r
+    set ψ := psiBuf p r
+    set Fsum := ∑ W ∈ P.R.filter (fun W => V.1 ⊂ W), FPlus p r (μ (P.A W))
+    set m := cellPushReal P hg μ V.1 U
+    set d := indReal (P.h V.1 V.2) U
+    set realV := w * m + ψ * d + Fsum * d
+    have hw₀ : 0 ≤ w := wTent.nonneg p r
+    have hm₀ : 0 ≤ m := cellPushReal.nonneg P hg hfin V.1 U
+    have hψ₀ : 0 ≤ ψ := (psiBuf.bound p r).1
+    have hF₀ : 0 ≤ Fsum := Finset.sum_nonneg fun W _ => (FPlus.bound p _ _).1
+    have hd₀ : 0 ≤ d := indReal.nonneg _ _
+    have hbuf₀ : 0 ≤ ψ + Fsum := add_nonneg hψ₀ hF₀
+    have hreal₀ : 0 ≤ realV := by
+      dsimp [realV]
+      nlinarith [mul_nonneg hw₀ hm₀, mul_nonneg hbuf₀ hd₀]
+    by_cases hK : r < ENNReal.ofReal p.K
+    · have hτw : 0 ≤ τ * w := mul_nonneg hτ₀ hw₀
+      have hτbuf : 0 ≤ τ * (ψ + Fsum) := mul_nonneg hτ₀ hbuf₀
+      have hwm : 0 ≤ τ * w * m := mul_nonneg hτw hm₀
+      have hbd : 0 ≤ τ * (ψ + Fsum) * d := mul_nonneg hτbuf hd₀
+      rw [rawTerm.apply_of_lt_K P p hg μ V.1 hK U, kappa]
+      rw [cellPushReal.pushforward_eq_ofReal P hg μ V.1 hAfin U, indReal.dirac_apply_eq]
+      rw [← ENNReal.ofReal_mul hτw, ← ENNReal.ofReal_mul hτbuf, ← ENNReal.ofReal_add hwm hbd]
+      congr 1
+      dsimp [realV]
+      ring
+    · have hKle : ENNReal.ofReal p.K ≤ r := le_of_not_gt hK
+      have hw : w = 0 := wTent.eq_zero_of_ofReal_K_le p hKle
+      have hτbuf : 0 ≤ τ * (ψ + Fsum) := mul_nonneg hτ₀ hbuf₀
+      have hbd : 0 ≤ τ * (ψ + Fsum) * d := mul_nonneg hτbuf hd₀
+      have hK' : ¬ μ (P.A V.1) < ENNReal.ofReal p.K := hK
+      dsimp [rawTerm]
+      simp only [hK', ↓reduceIte, ContValuation.zero, zero_add]
+      dsimp [kappa, eta]
+      have hp : 0 ≤ (1 - ↑(P.R.card) ^ 2 * p.b) * (ψ + Fsum) := by simpa [eta, τ] using hτbuf
+      rw [indReal.dirac_apply_eq, zero_add]
+      calc ENNReal.ofReal ((1 - ↑(P.R.card) ^ 2 * p.b) * (ψ + Fsum)) * ENNReal.ofReal d
+          _ = ENNReal.ofReal (((1 - ↑(P.R.card) ^ 2 * p.b) * (ψ + Fsum)) * d) :=
+            (ENNReal.ofReal_mul hp).symm
+          _ = ENNReal.ofReal (τ * realV) :=
+            congrArg ENNReal.ofReal (by
+              have hτeq : (1 - ↑(P.R.card) ^ 2 * p.b) = τ := by dsimp [τ, eta]
+              have hrv : realV = (ψ + Fsum) * d := by
+                dsimp [realV, m]
+                nlinarith [hw]
+              calc ((1 - ↑(P.R.card) ^ 2 * p.b) * (ψ + Fsum)) * d
+                  _ = τ * (ψ + Fsum) * d := by rw [hτeq]
+                  _ = τ * realV := by rw [hrv, mul_assoc])
+  have hterm₀ :
+      ∀ (V : { x // x ∈ P.R }),
+        0 ≤ τ * (wTent p (μ (P.A V.1)) * cellPushReal P hg μ V.1 U +
+          psiBuf p (μ (P.A V.1)) * indReal (P.h V.1 V.2) U +
+          (∑ W ∈ P.R.filter (fun W => V.1 ⊂ W), FPlus p (μ (P.A V.1)) (μ (P.A W))) *
+            indReal (P.h V.1 V.2) U) := by
+    intro V
+    have hw₀ : 0 ≤ wTent p (μ (P.A V.1)) := wTent.nonneg p _
+    have hm₀ : 0 ≤ cellPushReal P hg μ V.1 U := cellPushReal.nonneg P hg hfin V.1 U
+    have hψ₀ : 0 ≤ psiBuf p (μ (P.A V.1)) := (psiBuf.bound p _).1
+    have hF₀ : 0 ≤ ∑ W ∈ P.R.filter (fun W => V.1 ⊂ W), FPlus p (μ (P.A V.1)) (μ (P.A W)) :=
+      Finset.sum_nonneg fun W _ => (FPlus.bound p _ _).1
+    have hd₀ : 0 ≤ indReal (P.h V.1 V.2) U := indReal.nonneg _ _
+    nlinarith [mul_nonneg hw₀ hm₀, mul_nonneg (add_nonneg hψ₀ hF₀) hd₀]
+  calc ∑ _V ∈ P.R.attach,
+          (rawTerm P p hg μ _V.1 U + ENNReal.ofReal (kappa P p μ _V.1) * dirac (P.h _V.1 _V.2) U)
+      = ∑ _V ∈ P.R.attach,
+          ENNReal.ofReal (τ * (wTent p (μ (P.A _V.1)) * cellPushReal P hg μ _V.1 U +
+            psiBuf p (μ (P.A _V.1)) * indReal (P.h _V.1 _V.2) U +
+            (∑ W ∈ P.R.filter (fun W => _V.1 ⊂ W), FPlus p (μ (P.A _V.1)) (μ (P.A W))) *
+              indReal (P.h _V.1 _V.2) U)) :=
+        Finset.sum_congr rfl fun V _ => hcell V
+    _ = ENNReal.ofReal
+          (∑ _V ∈ P.R.attach,
+            τ * (wTent p (μ (P.A _V.1)) * cellPushReal P hg μ _V.1 U +
+              psiBuf p (μ (P.A _V.1)) * indReal (P.h _V.1 _V.2) U +
+              (∑ W ∈ P.R.filter (fun W => _V.1 ⊂ W), FPlus p (μ (P.A _V.1)) (μ (P.A W))) *
+                indReal (P.h _V.1 _V.2) U)) := by
+      refine finset_sum_ofReal P.R.attach _ fun V _ => hterm₀ V
+    _ = ENNReal.ofReal (τ * ∑ _V ∈ P.R.attach,
+            (wTent p (μ (P.A _V.1)) * cellPushReal P hg μ _V.1 U +
+              psiBuf p (μ (P.A _V.1)) * indReal (P.h _V.1 _V.2) U +
+              (∑ W ∈ P.R.filter (fun W => _V.1 ⊂ W), FPlus p (μ (P.A _V.1)) (μ (P.A W))) *
+                indReal (P.h _V.1 _V.2) U)) := by
+      rw [← Finset.mul_sum]
+    _ = ENNReal.ofReal ((1 - eta P p) * approxOpReal P p hg μ U) := by simp [τ, approxOpReal]
 
 /-- **Subgoal** (approxOp): plateau lower bound (passs1 `approxOp_ge_on_plateau`). -/
 theorem ge_on_plateau {D : Type*} [Dcpo D] [DecidableEq D] {f : D → D}
